@@ -12,15 +12,15 @@ The CDIF **core** profile is done (`core/`). The other profiles (discovery next)
 python -m pytest tests -q                              # all tests
 python -m pytest tests -q -k licence                   # one test, by name
 python validate.py record.ttl                          # validate a file (-v also lists warnings and info)
-python validate.py ../converters/DCAT/dcatExamplesOK   # validate a directory, recursively (slow: over 10 minutes for this corpus)
+python validate.py ../converters/DCAT/dcatExamplesOK   # validate a directory, recursively (about 30 seconds)
 ```
 
-`validate.py` exits 1 if any input has a SHACL violation or a JSON Schema error.
+`validate.py` exits 1 if any input has a SHACL violation or a JSON Schema error, or describes no `dcat:Dataset`.
 
 ## Layout
 
 - `core/coreRules.shacl` — the profile. Each shape restates one CDIF core rule on DCAT terms, and its message ends with the CDIF property it stands for, e.g. `(CDIF: schema:name)`. New shapes use the CDIF `cdifd:` namespace with a `DCAT` / `dcat` name prefix so they cannot collide with the CDIF shapes of the same name.
-- `core/core-frame.jsonld` — frames a graph into one tree per `dcat:Dataset`. Its context fixes the prefixes and makes the properties the schema tests `@set` containers, so they are always arrays.
+- `core/core-frame.jsonld` — frames a graph into one tree per `dcat:Dataset`. Its context fixes the prefixes and makes the properties the schema tests `@set` containers, so they are always arrays. Only distributions are embedded; `validate.py` frames with `embed: @never`, because embedding everything is exponential on a catalogue whose nodes refer to each other (it ran to 19 GB on the PSDI catalogue).
 - `core/coreSchema.json` — repeats the required dataset and distribution rules for the framed tree. It does not cover the catalog record or agents; SHACL does.
 - `validate.py` — parses any input with rdflib and runs SHACL. For JSON-LD it then frames **rdflib's re-serialization of the graph**, not the source document, so the source's own context style (remote context, `@vocab`, nested contexts) does not matter to the schema check.
 - `tests/` — `valid.ttl` and `valid.jsonld` are the same record and produce no results at all, not even warnings. Each test removes or changes one thing and asserts exactly which shape reports it. Add a rule by adding its test first.
@@ -29,6 +29,7 @@ python validate.py ../converters/DCAT/dcatExamplesOK   # validate a directory, r
 
 - **CDIF requirements DCAT lacks are hard requirements here.** `dcterms:identifier` or `adms:identifier`, `dcat:landingPage` or `dcat:distribution`, a licence or rights statement, and `dcterms:modified` are each `sh:Violation`. None of the converter's fallbacks counts: not the dataset URI as identifier, not `dcterms:issued` for the modified date, not a nil URI.
 - **Rights must be on the dataset**, as in CDIF. A licence only on a distribution (the usual DCAT-AP placement) does not satisfy the rule.
+- **A JSON-LD document that uses a CURIE whose prefix it never declares cannot be framed** (most often `xsd:date` as a datatype) and fails the schema check with "cannot be framed". The fix is in the document.
 - **Variant IRIs are not normalized.** A record using the terms in `dcat-aliases.sssom.tsv` (for example Project Open Data's `dcat:identifier`) fails the rule for the standard term.
 - **Not carried over from CDIF core:** the exception that lets a bundle distribution with listed parts omit its URL, the `skos:Concept` label rules, and the WebAPI rules for service type, terms of service and actions (DCAT has no counterpart the crosswalk maps).
 

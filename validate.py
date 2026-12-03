@@ -8,7 +8,8 @@ and each dcat:Dataset in it checked against the JSON Schema.
     python validate.py catalog.jsonld -v
     python validate.py some/directory
 
-Exit status is 1 if any input has a SHACL violation or a schema error.
+Exit status is 1 if any input has a SHACL violation or a schema error, or
+describes no dcat:Dataset.
 """
 import argparse
 import json
@@ -45,7 +46,10 @@ def shacl_results(graph, shapes):
 def frame_datasets(graph, frame):
     """The graph's dcat:Dataset nodes, each as a JSON tree."""
     expanded = json.loads(graph.serialize(format="json-ld"))
-    framed = jsonld.frame(expanded, frame)
+    # Only what the frame names is embedded (distributions); every other
+    # node stays a reference. Embedding everything is exponential on a catalogue whose
+    # datasets, catalogs and agents refer to each other.
+    framed = jsonld.frame(expanded, frame, {"embed": "@never", "omitDefault": True})
     if "@graph" in framed:
         return framed["@graph"]
     framed.pop("@context", None)
@@ -89,6 +93,10 @@ def main():
             graph = rdflib.Graph().parse(f, format=RDF_FORMATS[f.suffix])
         except Exception as e:
             print(f"ERROR {f}: cannot parse: {e}")
+            failed += 1
+            continue
+        if (None, rdflib.RDF.type, rdflib.DCAT.Dataset) not in graph:
+            print(f"NONE {f}  (no dcat:Dataset: nothing to check)")
             failed += 1
             continue
         shacl = shacl_results(graph, shapes)

@@ -16,9 +16,8 @@
     "dcat:distribution": {"@id": "dcat:distribution", "@container": "@set"},
     "dcat:downloadURL": {"@id": "dcat:downloadURL", "@container": "@set"},
     "dcat:accessURL": {"@id": "dcat:accessURL", "@container": "@set"},
-    "dcat:accessService": {"@id": "dcat:accessService", "@container": "@set"},
     "dcterms:conformsTo": {"@id": "dcterms:conformsTo", "@container": "@set"}
   },
   "@type": "dcat:Dataset",
-  "@embed": "@always"
+  "dcat:distribution": {"@embed": "@always"}
 }
