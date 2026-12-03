@@ -1,0 +1,92 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CDIF core requirements on a DCAT dataset",
+  "description": "Validates one dcat:Dataset as framed by core-frame.jsonld. It repeats the required (sh:Violation) rules of coreRules.shacl that concern the dataset and its distributions; the SHACL shapes are the complete statement of the profile. The frame makes the properties tested here arrays.",
+  "type": "object",
+  "required": ["@id", "dcterms:title", "dcterms:modified"],
+  "properties": {
+    "@id": {
+      "description": "A dataset must be identified by a URI, not a blank node.",
+      "type": "string",
+      "pattern": "^(?!_:)[a-zA-Z][a-zA-Z0-9+.-]*:"
+    },
+    "dcterms:title": {
+      "description": "CDIF schema:name. A non-empty string or language-tagged string.",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "anyOf": [
+          {"type": "string", "minLength": 1},
+          {
+            "type": "object",
+            "required": ["@value"],
+            "properties": {"@value": {"type": "string", "minLength": 1}}
+          }
+        ]
+      }
+    },
+    "dcterms:modified": {
+      "description": "CDIF schema:dateModified.",
+      "type": "array",
+      "minItems": 1,
+      "items": {"$ref": "#/$defs/date"}
+    },
+    "dcterms:issued": {
+      "description": "CDIF schema:datePublished.",
+      "type": "array",
+      "items": {"$ref": "#/$defs/date"}
+    },
+    "dcat:distribution": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/distribution"}
+    }
+  },
+  "allOf": [
+    {
+      "description": "CDIF schema:identifier. The dataset URI alone does not count.",
+      "anyOf": [{"required": ["dcterms:identifier"]}, {"required": ["adms:identifier"]}]
+    },
+    {
+      "description": "CDIF schema:url or schema:distribution.",
+      "anyOf": [{"required": ["dcat:landingPage"]}, {"required": ["dcat:distribution"]}]
+    },
+    {
+      "description": "CDIF schema:license or schema:conditionsOfAccess, on the dataset itself.",
+      "anyOf": [
+        {"required": ["dcterms:license"]},
+        {"required": ["dcterms:accessRights"]},
+        {"required": ["dcterms:rights"]}
+      ]
+    }
+  ],
+  "$defs": {
+    "date": {
+      "description": "An ISO 8601 date: YYYY, YYYY-MM, YYYY-MM-DD or a date-time, as a string or a typed literal.",
+      "anyOf": [
+        {"$ref": "#/$defs/dateString"},
+        {"type": "object", "required": ["@value"], "properties": {"@value": {"$ref": "#/$defs/dateString"}}}
+      ]
+    },
+    "dateString": {
+      "type": "string",
+      "pattern": "^[0-9]{4}(-(0[1-9]|1[0-2])(-(0[1-9]|[12][0-9]|3[01])(T([01][0-9]|2[0-3]):[0-5][0-9](:[0-5][0-9](\\.[0-9]+)?)?)?(Z|[+-]([01][0-9]|2[0-3]):[0-5][0-9])?)?)?$"
+    },
+    "distribution": {
+      "description": "CDIF schema:DataDownload or schema:WebAPI. It must give a URL that gets the data.",
+      "type": "object",
+      "anyOf": [
+        {"required": ["dcat:downloadURL"]},
+        {"required": ["dcat:accessURL"]},
+        {
+          "required": ["dcat:accessService"],
+          "properties": {
+            "dcat:accessService": {
+              "type": "array",
+              "contains": {"type": "object", "required": ["dcat:endpointURL"]}
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://example.org/dataset/1> a dcat:Dataset ;
+    dcterms:title "Example dataset"@en ;
+    dcterms:description "A dataset that meets every CDIF core requirement." ;
+    dcterms:identifier "https://doi.org/10.1234/example" ;
+    dcterms:modified "2025-03-01"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:creator [ a foaf:Person ; foaf:name "Ada Example" ] ;
+    dcat:keyword "example" ;
+    dcat:landingPage <https://example.org/dataset/1/about> ;
+    dcat:distribution [ a dcat:Distribution ;
+            dcat:downloadURL <https://example.org/dataset/1/data.csv> ;
+            dcterms:conformsTo <https://www.rfc-editor.org/rfc/rfc4180> ] .
+
+<https://example.org/record/1> a dcat:CatalogRecord ;
+    foaf:primaryTopic <https://example.org/dataset/1> ;
+    dcterms:conformsTo <https://example.org/a-metadata-profile> .

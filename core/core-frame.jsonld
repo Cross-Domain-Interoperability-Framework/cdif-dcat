@@ -1,0 +1,24 @@
+{
+  "@context": {
+    "adms": "http://www.w3.org/ns/adms#",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "prov": "http://www.w3.org/ns/prov#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "spdx": "http://spdx.org/rdf/terms#",
+    "vcard": "http://www.w3.org/2006/vcard/ns#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "dcterms:title": {"@id": "dcterms:title", "@container": "@set"},
+    "dcterms:modified": {"@id": "dcterms:modified", "@container": "@set"},
+    "dcterms:issued": {"@id": "dcterms:issued", "@container": "@set"},
+    "dcat:distribution": {"@id": "dcat:distribution", "@container": "@set"},
+    "dcat:downloadURL": {"@id": "dcat:downloadURL", "@container": "@set"},
+    "dcat:accessURL": {"@id": "dcat:accessURL", "@container": "@set"},
+    "dcat:accessService": {"@id": "dcat:accessService", "@container": "@set"},
+    "dcterms:conformsTo": {"@id": "dcterms:conformsTo", "@container": "@set"}
+  },
+  "@type": "dcat:Dataset",
+  "@embed": "@always"
+}

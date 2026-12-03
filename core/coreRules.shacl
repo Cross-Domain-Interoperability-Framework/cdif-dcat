@@ -1,0 +1,223 @@
+# CDIF core requirements, stated on DCAT.
+#
+# Each shape restates a rule of the CDIF core profile
+# (profile-core/coreRules.shacl and cdifCoreStructuredSchema.json) on the DCAT
+# class and properties that carry the same content. The message of each rule
+# names the CDIF property it stands for. Severity carries obligation, as in
+# CDIF: sh:Violation is required, sh:Warning and sh:Info are recommended.
+#
+# CDIF core requires an identifier, a landing page or distribution, a licence or
+# other rights statement and a date of last modification. DCAT requires none of
+# them, and the DCAT-to-CDIF converter fills each gap when the source is silent
+# (the dataset URI as identifier, the OGC nil URI, the conversion time). Here
+# they are required of the DCAT record itself: none of those fallbacks counts.
+#
+# Validate with SHACL advanced features on (pyshacl -a): the dataset shape uses
+# sh:SPARQLTarget.
+
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix cdifd: <https://cdif.org/validation/0.1/shacl#> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix spdx: <http://spdx.org/rdf/terms#> .
+@prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# ---------------------------------------------------------------- dataset
+
+cdifd:DCATDatasetShape a sh:NodeShape ;
+    sh:message "A dcat:Dataset must be identified by a URI (IRI), not a blank node. (CDIF: the Dataset @id)" ;
+    sh:nodeKind sh:IRI ;
+    sh:property cdifd:dcatTitleProperty,
+        cdifd:dcatTitleValueProperty,
+        cdifd:dcatIdentifierProperty,
+        cdifd:dcatModifiedProperty,
+        cdifd:dcatDateValueProperty,
+        cdifd:dcatAccessProperty,
+        cdifd:dcatRightsProperty,
+        cdifd:dcatDescriptionProperty,
+        cdifd:dcatKeywordProperty,
+        cdifd:dcatCreatorProperty,
+        cdifd:dcatAgentValueProperty,
+        cdifd:dcatCreatorListMemberProperty,
+        cdifd:dcatCatalogRecordProperty ;
+    sh:target [ a sh:SPARQLTarget ;
+            sh:select """
+            PREFIX dcat: <http://www.w3.org/ns/dcat#>
+            PREFIX dcterms: <http://purl.org/dc/terms/>
+            PREFIX prov: <http://www.w3.org/ns/prov#>
+            SELECT ?this
+            WHERE {
+              ?this a dcat:Dataset .
+              # A dataset that is only referenced as a source of another is not
+              # the resource this record documents (same exclusions as CDIF core).
+              FILTER NOT EXISTS { ?d1 prov:wasDerivedFrom ?this . }
+              FILTER NOT EXISTS { ?d2 prov:used ?this . }
+              FILTER NOT EXISTS { ?d3 dcterms:source ?this . }
+            }
+            """ ] .
+
+cdifd:dcatTitleProperty a sh:PropertyShape ;
+    sh:message "A dataset must have a dcterms:title. (CDIF: schema:name)" ;
+    sh:minCount 1 ;
+    sh:path dcterms:title .
+
+cdifd:dcatTitleValueProperty a sh:PropertyShape ;
+    sh:message "dcterms:title must be a non-empty string or language-tagged string. (CDIF: schema:name)" ;
+    sh:minLength 1 ;
+    sh:or ( [ sh:datatype xsd:string ] [ sh:datatype rdf:langString ] ) ;
+    sh:path dcterms:title .
+
+cdifd:dcatIdentifierProperty a sh:PropertyShape ;
+    sh:message "A dataset must give an identifier in dcterms:identifier or adms:identifier; its URI alone does not count. (CDIF: schema:identifier)" ;
+    sh:minCount 1 ;
+    sh:path [ sh:alternativePath ( dcterms:identifier adms:identifier ) ] .
+
+cdifd:dcatModifiedProperty a sh:PropertyShape ;
+    sh:message "A dataset must give the date its content was last updated in dcterms:modified. (CDIF: schema:dateModified)" ;
+    sh:minCount 1 ;
+    sh:path dcterms:modified .
+
+cdifd:dcatDateValueProperty a sh:PropertyShape ;
+    sh:message "dcterms:modified and dcterms:issued must be ISO 8601 dates: YYYY, YYYY-MM, YYYY-MM-DD or a date-time. (CDIF: schema:dateModified, schema:datePublished)" ;
+    sh:nodeKind sh:Literal ;
+    sh:path [ sh:alternativePath ( dcterms:modified dcterms:issued ) ] ;
+    sh:pattern "^[0-9]{4}(-(0[1-9]|1[0-2])(-(0[1-9]|[12][0-9]|3[01])(T([01][0-9]|2[0-3]):[0-5][0-9](:[0-5][0-9](\\.[0-9]+)?)?)?(Z|[+-]([01][0-9]|2[0-3]):[0-5][0-9])?)?)?$" .
+
+cdifd:dcatAccessProperty a sh:PropertyShape ;
+    sh:message "A dataset must give a way to reach it: a dcat:landingPage or a dcat:distribution. (CDIF: schema:url or schema:distribution)" ;
+    sh:minCount 1 ;
+    sh:path [ sh:alternativePath ( dcat:landingPage dcat:distribution ) ] .
+
+cdifd:dcatRightsProperty a sh:PropertyShape ;
+    sh:message "A dataset must state a licence or other access or usage conditions: dcterms:license, dcterms:accessRights or dcterms:rights on the dataset itself; a licence given only on a distribution does not count. (CDIF: schema:license or schema:conditionsOfAccess)" ;
+    sh:minCount 1 ;
+    sh:path [ sh:alternativePath ( dcterms:license dcterms:accessRights dcterms:rights ) ] .
+
+cdifd:dcatDescriptionProperty a sh:PropertyShape ;
+    sh:message "A dcterms:description of the dataset is recommended for discovery. (CDIF: schema:description)" ;
+    sh:minCount 1 ;
+    sh:path dcterms:description ;
+    sh:severity sh:Warning .
+
+cdifd:dcatKeywordProperty a sh:PropertyShape ;
+    sh:message "Keywords are recommended for discovery: dcat:keyword, dcat:theme or dcterms:subject. (CDIF: schema:keywords)" ;
+    sh:minCount 1 ;
+    sh:path [ sh:alternativePath ( dcat:keyword dcat:theme dcterms:subject ) ] ;
+    sh:severity sh:Warning .
+
+cdifd:dcatCreatorProperty a sh:PropertyShape ;
+    sh:message "At least one dcterms:creator (author or originator) is recommended. (CDIF: schema:creator)" ;
+    sh:minCount 1 ;
+    sh:path dcterms:creator ;
+    sh:severity sh:Warning .
+
+cdifd:dcatAgentValueProperty a sh:PropertyShape ;
+    sh:message "Each dcterms:creator, dcterms:publisher and dcterms:contributor must be an agent given by URI, an agent node with a non-empty name (foaf:name, rdfs:label, skos:prefLabel or vcard:fn) or a dcterms:identifier, or an RDF list of those; a plain string is not an agent. (CDIF: schema:creator, schema:publisher, schema:contributor)" ;
+    sh:or ( [ sh:node cdifd:DCATAgentNode ] [ sh:property [ sh:minCount 1 ;
+                        sh:path rdf:first ] ] ) ;
+    sh:path [ sh:alternativePath ( dcterms:creator dcterms:publisher dcterms:contributor ) ] .
+
+cdifd:dcatCreatorListMemberProperty a sh:PropertyShape ;
+    sh:message "Each member of an ordered dcterms:creator list must be an agent given by URI or an agent node with a non-empty name or a dcterms:identifier. (CDIF: schema:creator @list)" ;
+    sh:node cdifd:DCATAgentNode ;
+    sh:path ( dcterms:creator [ sh:zeroOrMorePath rdf:rest ] rdf:first ) .
+
+cdifd:DCATAgentNode a sh:NodeShape ;
+    sh:or ( [ sh:nodeKind sh:IRI ]
+            [ sh:property [ sh:minCount 1 ;
+                        sh:minLength 1 ;
+                        sh:path [ sh:alternativePath ( foaf:name rdfs:label skos:prefLabel vcard:fn ) ] ] ]
+            [ sh:property [ sh:minCount 1 ;
+                        sh:path dcterms:identifier ] ] ) .
+
+cdifd:dcatCatalogRecordProperty a sh:PropertyShape ;
+    sh:message "A dataset should be the foaf:primaryTopic of a dcat:CatalogRecord that describes its metadata. (CDIF: schema:subjectOf)" ;
+    sh:minCount 1 ;
+    sh:path [ sh:inversePath foaf:primaryTopic ] ;
+    sh:severity sh:Warning .
+
+# ---------------------------------------------------------- catalog record
+
+cdifd:DCATCatalogRecordShape a sh:NodeShape ;
+    sh:message "A dcat:CatalogRecord must be identified by a URI (IRI). (CDIF: the catalog record @id)" ;
+    sh:nodeKind sh:IRI ;
+    sh:property [ sh:message "A catalog record must name the resource it describes, by URI, in foaf:primaryTopic. (CDIF: schema:about)" ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:path foaf:primaryTopic ],
+        [ sh:message "A catalog record must declare, in dcterms:conformsTo, at least one IRI identifying the conventions its metadata follows. (CDIF: dcterms:conformsTo on the catalog record)" ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:path dcterms:conformsTo ] ;
+    sh:targetClass dcat:CatalogRecord .
+
+# ------------------------------------------------------------ distribution
+
+cdifd:DCATDistributionShape a sh:NodeShape ;
+    sh:property [ sh:message "A distribution must give a URL that gets the data: dcat:downloadURL or dcat:accessURL, or a dcat:accessService with a dcat:endpointURL. (CDIF: schema:contentUrl, or a schema:WebAPI)" ;
+            sh:minCount 1 ;
+            sh:path [ sh:alternativePath ( dcat:downloadURL dcat:accessURL ( dcat:accessService dcat:endpointURL ) ) ] ],
+        [ sh:message "dcat:downloadURL and dcat:accessURL must be a URI. (CDIF: schema:contentUrl)" ;
+            sh:or ( [ sh:nodeKind sh:IRI ] [ sh:nodeKind sh:Literal ;
+                        sh:pattern "^[a-zA-Z][a-zA-Z0-9+.-]*:[^\\s]*$" ] ) ;
+            sh:path [ sh:alternativePath ( dcat:downloadURL dcat:accessURL ) ] ],
+        [ sh:message "Recommended: give dcterms:conformsTo to identify the standard or specification this distribution conforms to. (CDIF: dcterms:conformsTo on a DataDownload)" ;
+            sh:minCount 1 ;
+            sh:path dcterms:conformsTo ;
+            sh:severity sh:Warning ] ;
+    sh:targetClass dcat:Distribution ;
+    sh:targetObjectsOf dcat:distribution .
+
+cdifd:DCATAccessServiceShape a sh:NodeShape ;
+    sh:property [ sh:message "A data service that distributes a dataset must give its dcat:endpointURL. (CDIF: the schema:WebAPI action target)" ;
+            sh:minCount 1 ;
+            sh:path dcat:endpointURL ],
+        [ sh:message "A data service should link a machine-readable description of itself in dcat:endpointDescription, if one exists. (CDIF: schema:documentation)" ;
+            sh:minCount 1 ;
+            sh:path dcat:endpointDescription ;
+            sh:severity sh:Info ] ;
+    sh:targetObjectsOf dcat:accessService .
+
+cdifd:DCATChecksumShape a sh:NodeShape ;
+    sh:class spdx:Checksum ;
+    sh:message "An spdx:checksum value must be typed spdx:Checksum. (CDIF: spdx:checksum)" ;
+    sh:property [ sh:message "An spdx:Checksum must give its spdx:algorithm. (CDIF: spdx:algorithm)" ;
+            sh:minCount 1 ;
+            sh:path spdx:algorithm ],
+        [ sh:message "An spdx:Checksum must give its spdx:checksumValue as a literal. (CDIF: spdx:checksumValue)" ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:path spdx:checksumValue ] ;
+    sh:targetObjectsOf spdx:checksum .
+
+# ------------------------------------------------- contacts and relations
+
+cdifd:DCATContactPointShape a sh:NodeShape ;
+    sh:message "A contact point should give an e-mail address (vcard:hasEmail) or a contact web page (vcard:hasURL); an e-mail address is strongly recommended. (CDIF: schema:contactPoint of the schema:provider)" ;
+    sh:or ( [ sh:nodeKind sh:IRI ]
+            [ sh:property [ sh:minCount 1 ;
+                        sh:path vcard:hasEmail ] ]
+            [ sh:property [ sh:minCount 1 ;
+                        sh:path vcard:hasURL ] ] ) ;
+    sh:severity sh:Info ;
+    sh:targetObjectsOf dcat:contactPoint .
+
+cdifd:DCATRelationshipShape a sh:NodeShape ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "On a dcat:Relationship, dcterms:relation must name the one related resource, as a URI reference (recommended) or a URI-shaped string. (CDIF: dcterms:relation)" ;
+            sh:or ( [ sh:nodeKind sh:IRI ] [ sh:datatype xsd:string ;
+                        sh:pattern "^[a-zA-Z][a-zA-Z0-9+.-]*:[^\\s]*$" ] ) ;
+            sh:path dcterms:relation ;
+            sh:severity sh:Warning ],
+        [ sh:message "dcat:hadRole should classify the role of the related resource: a dcat:Role, a skos:Concept, a URI reference or a string. (CDIF: dcat:hadRole)" ;
+            sh:or ( [ sh:class dcat:Role ] [ sh:class skos:Concept ] [ sh:nodeKind sh:IRI ] [ sh:datatype xsd:string ] ) ;
+            sh:path dcat:hadRole ;
+            sh:severity sh:Warning ] ;
+    sh:targetClass dcat:Relationship .

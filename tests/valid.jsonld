@@ -1,0 +1,33 @@
+{
+  "@context": {
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@graph": [
+    {
+      "@id": "https://example.org/dataset/1",
+      "@type": "dcat:Dataset",
+      "dcterms:title": {"@value": "Example dataset", "@language": "en"},
+      "dcterms:description": "A dataset that meets every CDIF core requirement.",
+      "dcterms:identifier": "https://doi.org/10.1234/example",
+      "dcterms:modified": {"@value": "2025-03-01", "@type": "xsd:date"},
+      "dcterms:license": {"@id": "https://creativecommons.org/licenses/by/4.0/"},
+      "dcterms:creator": {"@type": "foaf:Person", "foaf:name": "Ada Example"},
+      "dcat:keyword": "example",
+      "dcat:landingPage": {"@id": "https://example.org/dataset/1/about"},
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:downloadURL": {"@id": "https://example.org/dataset/1/data.csv"},
+        "dcterms:conformsTo": {"@id": "https://www.rfc-editor.org/rfc/rfc4180"}
+      }
+    },
+    {
+      "@id": "https://example.org/record/1",
+      "@type": "dcat:CatalogRecord",
+      "foaf:primaryTopic": {"@id": "https://example.org/dataset/1"},
+      "dcterms:conformsTo": {"@id": "https://example.org/a-metadata-profile"}
+    }
+  ]
+}
