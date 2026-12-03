@@ -3,6 +3,8 @@
     "dcat": "http://www.w3.org/ns/dcat#",
     "dcterms": "http://purl.org/dc/terms/",
     "foaf": "http://xmlns.com/foaf/0.1/",
+    "gsp": "http://www.opengis.net/ont/geosparql#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
     "xsd": "http://www.w3.org/2001/XMLSchema#"
   },
   "@graph": [
@@ -17,6 +19,16 @@
       "dcterms:creator": {"@type": "foaf:Person", "foaf:name": "Ada Example"},
       "dcat:keyword": "example",
       "dcat:landingPage": {"@id": "https://example.org/dataset/1/about"},
+      "dcterms:spatial": {
+        "@type": "dcterms:Location",
+        "rdfs:label": "North Sea",
+        "dcat:bbox": {"@value": "POLYGON((-4 51,9 51,9 61,-4 61,-4 51))", "@type": "gsp:wktLiteral"}
+      },
+      "dcterms:temporal": {
+        "@type": "dcterms:PeriodOfTime",
+        "dcat:startDate": {"@value": "2020-01-01", "@type": "xsd:date"},
+        "dcat:endDate": {"@value": "2024-12-31", "@type": "xsd:date"}
+      },
       "dcat:distribution": {
         "@type": "dcat:Distribution",
         "dcat:downloadURL": {"@id": "https://example.org/dataset/1/data.csv"},

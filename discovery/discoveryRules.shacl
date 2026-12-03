@@ -1,0 +1,137 @@
+# CDIF discovery requirements, stated on DCAT.
+#
+# The CDIF discovery profile is the core profile plus optional content that
+# helps find and evaluate a dataset: spatial coverage, temporal coverage, quality
+# measurements, measured variables and measurement technique. None of it is
+# required; what the profile adds is rules for how that content is written when
+# present. A record meets discovery when it meets core (core/coreRules.shacl),
+# carries at least one kind of discovery content, and that content is well formed.
+#
+# dcatDiscoveryContentProperty reports, at sh:Info, a dataset with no discovery
+# content at all; validate.py reads that as "no discovery content" rather than
+# as a failure.
+#
+# Not expressible: schema:variableMeasured and schema:measurementTechnique have
+# no DCAT counterpart in the CDIF crosswalk.
+#
+# Validate with SHACL advanced features on (pyshacl -a).
+
+@prefix cdifd: <https://cdif.org/validation/0.1/shacl#> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcat-us: <http://resources.data.gov/ontology/dcat-us#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix dqv: <http://www.w3.org/ns/dqv#> .
+@prefix locn: <http://www.w3.org/ns/locn#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <http://schema.org/> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix time: <http://www.w3.org/2006/time#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# ---------------------------------------------------------------- dataset
+
+cdifd:DCATDiscoveryDatasetShape a sh:NodeShape ;
+    sh:property cdifd:dcatDiscoveryContentProperty,
+        cdifd:dcatSpatialValueProperty,
+        cdifd:dcatTemporalValueProperty,
+        cdifd:dcatTemporalStringProperty ;
+    sh:target [ a sh:SPARQLTarget ;
+            sh:select """
+            PREFIX dcat: <http://www.w3.org/ns/dcat#>
+            PREFIX dcterms: <http://purl.org/dc/terms/>
+            PREFIX prov: <http://www.w3.org/ns/prov#>
+            SELECT ?this
+            WHERE {
+              ?this a dcat:Dataset .
+              # The same datasets the core profile checks.
+              FILTER NOT EXISTS { ?d1 prov:wasDerivedFrom ?this . }
+              FILTER NOT EXISTS { ?d2 prov:used ?this . }
+              FILTER NOT EXISTS { ?d3 dcterms:source ?this . }
+            }
+            """ ] .
+
+cdifd:dcatDiscoveryContentProperty a sh:PropertyShape ;
+    sh:message "The dataset has no discovery content: no dcterms:spatial (or dcat-us:geographicBoundingBox), dcterms:temporal or dqv:hasQualityMeasurement. (CDIF: schema:spatialCoverage, schema:temporalCoverage, dqv:hasQualityMeasurement)" ;
+    sh:minCount 1 ;
+    sh:path [ sh:alternativePath ( dcterms:spatial dcat-us:geographicBoundingBox dcterms:temporal dqv:hasQualityMeasurement ) ] ;
+    sh:severity sh:Info .
+
+# ------------------------------------------------------- spatial coverage
+
+cdifd:dcatSpatialValueProperty a sh:PropertyShape ;
+    sh:message "A dcterms:spatial place should be identified by a URI, a name (rdfs:label, skos:prefLabel or locn:geographicName), a dcterms:identifier, or a geometry (dcat:bbox, dcat:centroid or locn:geometry). (CDIF: schema:spatialCoverage)" ;
+    sh:or ( [ sh:nodeKind sh:IRI ]
+            [ sh:nodeKind sh:Literal ;
+                sh:minLength 1 ]
+            [ sh:property [ sh:minCount 1 ;
+                        sh:path [ sh:alternativePath ( rdfs:label skos:prefLabel locn:geographicName dcterms:identifier dcat:bbox dcat:centroid locn:geometry ) ] ] ] ) ;
+    sh:path dcterms:spatial ;
+    sh:severity sh:Warning .
+
+cdifd:DCATLocationGeometryShape a sh:NodeShape ;
+    sh:property [ sh:message "dcat:bbox and dcat:centroid must be geometry literals, e.g. a WKT string typed geosparql:wktLiteral. (CDIF: schema:geo, geosparql:asWKT)" ;
+            sh:nodeKind sh:Literal ;
+            sh:path [ sh:alternativePath ( dcat:bbox dcat:centroid ) ] ] ;
+    sh:targetObjectsOf dcterms:spatial .
+
+cdifd:DCATBoundingBoxShape a sh:NodeShape ;
+    sh:property [ sh:message "A geographic bounding box must give its dcat-us:northBoundingLatitude, a latitude between -90 and 90. (CDIF: schema:geo box)" ;
+            sh:maxInclusive 90.0 ;
+            sh:minCount 1 ;
+            sh:minInclusive -90.0 ;
+            sh:path dcat-us:northBoundingLatitude ],
+        [ sh:message "A geographic bounding box must give its dcat-us:southBoundingLatitude, a latitude between -90 and 90. (CDIF: schema:geo box)" ;
+            sh:maxInclusive 90.0 ;
+            sh:minCount 1 ;
+            sh:minInclusive -90.0 ;
+            sh:path dcat-us:southBoundingLatitude ],
+        [ sh:message "A geographic bounding box must give its dcat-us:westBoundingLongitude, a longitude between -180 and 180. (CDIF: schema:geo box)" ;
+            sh:maxInclusive 180.0 ;
+            sh:minCount 1 ;
+            sh:minInclusive -180.0 ;
+            sh:path dcat-us:westBoundingLongitude ],
+        [ sh:message "A geographic bounding box must give its dcat-us:eastBoundingLongitude, a longitude between -180 and 180. (CDIF: schema:geo box)" ;
+            sh:maxInclusive 180.0 ;
+            sh:minCount 1 ;
+            sh:minInclusive -180.0 ;
+            sh:path dcat-us:eastBoundingLongitude ] ;
+    sh:targetObjectsOf dcat-us:geographicBoundingBox .
+
+# ------------------------------------------------------ temporal coverage
+
+cdifd:dcatTemporalValueProperty a sh:PropertyShape ;
+    sh:message "A dcterms:temporal period must give at least one bound: dcat:startDate or dcat:endDate (or schema:startDate / schema:endDate, or time:hasBeginning / time:hasEnd). (CDIF: schema:temporalCoverage)" ;
+    sh:or ( [ sh:nodeKind sh:Literal ]
+            [ sh:property [ sh:minCount 1 ;
+                        sh:path [ sh:alternativePath ( dcat:startDate dcat:endDate schema:startDate schema:endDate time:hasBeginning time:hasEnd ) ] ] ] ) ;
+    sh:path dcterms:temporal .
+
+cdifd:dcatTemporalStringProperty a sh:PropertyShape ;
+    sh:message "A dcterms:temporal string should be an ISO 8601 date or date-time, or an ISO 8601 interval of dates (start/end, either may be '..'). (CDIF: schema:temporalCoverage)" ;
+    sh:or ( [ sh:nodeKind sh:BlankNodeOrIRI ]
+            [ sh:pattern "^[1-2][0-9]{3}(-([0][1-9]|[1][0-2])(-([0-2][0-9]|[3][0-1])(T([0-1][0-9]|[2][0-3])(:[0-5][0-9](:[0-5][0-9](\\.[0-9]+)?)?)?(Z|[+-][0-2][0-9]:[0-5][0-9])?)?)?)?$" ]
+            [ sh:pattern "^([1-2][0-9]{3}(-([0][1-9]|[1][0-2])(-([0-2][0-9]|[3][0-1]))?)?|\\.\\.)/([1-2][0-9]{3}(-([0][1-9]|[1][0-2])(-([0-2][0-9]|[3][0-1]))?)?|\\.\\.)$" ] ) ;
+    sh:path dcterms:temporal ;
+    sh:severity sh:Warning .
+
+cdifd:DCATPeriodBoundShape a sh:NodeShape ;
+    sh:property [ sh:message "The start and end dates of a period must be ISO 8601 dates: YYYY, YYYY-MM, YYYY-MM-DD or a date-time. (CDIF: the bounds of schema:temporalCoverage)" ;
+            sh:nodeKind sh:Literal ;
+            sh:path [ sh:alternativePath ( dcat:startDate dcat:endDate schema:startDate schema:endDate ) ] ;
+            sh:pattern "^-?[0-9]{4}(-(0[1-9]|1[0-2])(-(0[1-9]|[12][0-9]|3[01])(T([01][0-9]|2[0-3]):[0-5][0-9](:[0-5][0-9](\\.[0-9]+)?)?)?(Z|[+-]([01][0-9]|2[0-3]):[0-5][0-9])?)?)?$" ] ;
+    sh:targetObjectsOf dcterms:temporal .
+
+# ---------------------------------------------------- quality measurement
+
+cdifd:DCATQualityMeasurementShape a sh:NodeShape ;
+    sh:property [ sh:message "A quality measurement must name the metric it measures in dqv:isMeasurementOf. (CDIF: dqv:isMeasurementOf)" ;
+            sh:minCount 1 ;
+            sh:path dqv:isMeasurementOf ],
+        [ sh:message "A quality measurement must report its result in dqv:value, as a literal. (CDIF: dqv:value)" ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:path dqv:value ] ;
+    sh:targetClass dqv:QualityMeasurement ;
+    sh:targetObjectsOf dqv:hasQualityMeasurement .

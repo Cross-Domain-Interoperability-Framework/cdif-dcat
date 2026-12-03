@@ -1,0 +1,29 @@
+{
+  "@context": {
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dcat-us": "http://resources.data.gov/ontology/dcat-us#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "dqv": "http://www.w3.org/ns/dqv#",
+    "locn": "http://www.w3.org/ns/locn#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "schema": "http://schema.org/",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "time": "http://www.w3.org/2006/time#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "dcterms:spatial": {"@id": "dcterms:spatial", "@container": "@set"},
+    "dcterms:temporal": {"@id": "dcterms:temporal", "@container": "@set"},
+    "dcat-us:geographicBoundingBox": {"@id": "dcat-us:geographicBoundingBox", "@container": "@set"},
+    "dqv:hasQualityMeasurement": {"@id": "dqv:hasQualityMeasurement", "@container": "@set"},
+    "dcat:startDate": {"@id": "dcat:startDate", "@container": "@set"},
+    "dcat:endDate": {"@id": "dcat:endDate", "@container": "@set"},
+    "schema:startDate": {"@id": "schema:startDate", "@container": "@set"},
+    "schema:endDate": {"@id": "schema:endDate", "@container": "@set"},
+    "dcat:bbox": {"@id": "dcat:bbox", "@container": "@set"},
+    "dcat:centroid": {"@id": "dcat:centroid", "@container": "@set"}
+  },
+  "@type": "dcat:Dataset",
+  "dcterms:spatial": {"@embed": "@always"},
+  "dcterms:temporal": {"@embed": "@always"},
+  "dcat-us:geographicBoundingBox": {"@embed": "@always"},
+  "dqv:hasQualityMeasurement": {"@embed": "@always"}
+}

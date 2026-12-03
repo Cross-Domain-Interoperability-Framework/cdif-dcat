@@ -3,7 +3,6 @@
 Starts from tests/valid.ttl and tests/valid.jsonld (the same record), removes or
 replaces one thing, and checks which SHACL shape and which schema rule report it.
 """
-import json
 import sys
 from pathlib import Path
 
@@ -11,7 +10,6 @@ import pytest
 import rdflib
 import rdflib.collection
 import rdflib.compare
-from jsonschema import Draft202012Validator
 from rdflib import DCAT, DCTERMS, FOAF, Literal, URIRef
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -20,9 +18,7 @@ import validate  # noqa: E402
 
 DS = URIRef("https://example.org/dataset/1")
 REC = URIRef("https://example.org/record/1")
-SHAPES = rdflib.Graph().parse(ROOT / "core" / "coreRules.shacl", format="turtle")
-FRAME = json.loads((ROOT / "core" / "core-frame.jsonld").read_text(encoding="utf-8"))
-SCHEMA = Draft202012Validator(json.loads((ROOT / "core" / "coreSchema.json").read_text(encoding="utf-8")))
+SHAPES, FRAME, SCHEMA = validate.load_profile("core")
 
 
 def load(name):

@@ -1,15 +1,23 @@
 #!/usr/bin/env python3
-"""Validate DCAT records against the CDIF core requirements.
+"""Report which CDIF profiles a DCAT record carries the information to meet.
 
-Every input is checked with the SHACL shapes. A JSON-LD input is also framed
-and each dcat:Dataset in it checked against the JSON Schema.
+Each input is checked against the CDIF core profile and the CDIF discovery
+profile. Every input is checked with the SHACL shapes of each profile; a
+JSON-LD input is also framed and each dcat:Dataset in it checked against the
+profile's JSON Schema.
 
     python validate.py record.ttl
     python validate.py catalog.jsonld -v
     python validate.py some/directory
 
-Exit status is 1 if any input has a SHACL violation or a schema error, or
-describes no dcat:Dataset.
+A profile is reported as one of:
+    meets                 every requirement is satisfied
+    fails                 a requirement is not satisfied (each is listed)
+    fails (core not met)  discovery builds on core
+    no discovery content  core is met, but the record has no spatial, temporal
+                          or quality content for the discovery profile to check
+
+Exit status is 1 if any input fails a profile or describes no dcat:Dataset.
 """
 import argparse
 import json
@@ -22,9 +30,19 @@ from pyld import jsonld
 from pyshacl import validate as shacl_validate
 from rdflib.namespace import SH
 
-HERE = Path(__file__).resolve().parent / "core"
+HERE = Path(__file__).resolve().parent
+PROFILES = ("core", "discovery")
+NO_CONTENT = "dcatDiscoveryContentProperty"     # the shape that reports a dataset with no discovery content
 RDF_FORMATS = {".ttl": "turtle", ".rdf": "xml", ".xml": "xml", ".jsonld": "json-ld", ".json": "json-ld"}
 SEVERITIES = {SH.Violation: "Violation", SH.Warning: "Warning", SH.Info: "Info"}
+
+
+def load_profile(name):
+    """(SHACL shapes graph, JSON-LD frame, JSON Schema validator) of one profile."""
+    d = HERE / name
+    return (rdflib.Graph().parse(d / f"{name}Rules.shacl", format="turtle"),
+            json.loads((d / f"{name}-frame.jsonld").read_text(encoding="utf-8")),
+            Draft202012Validator(json.loads((d / f"{name}Schema.json").read_text(encoding="utf-8"))))
 
 
 def shacl_results(graph, shapes):
@@ -46,9 +64,9 @@ def shacl_results(graph, shapes):
 def frame_datasets(graph, frame):
     """The graph's dcat:Dataset nodes, each as a JSON tree."""
     expanded = json.loads(graph.serialize(format="json-ld"))
-    # Only what the frame names is embedded (distributions); every other
-    # node stays a reference. Embedding everything is exponential on a catalogue whose
-    # datasets, catalogs and agents refer to each other.
+    # Only what the frame names is embedded; every other node stays a reference.
+    # Embedding everything is exponential on a catalogue whose datasets, catalogs
+    # and agents refer to each other.
     framed = jsonld.frame(expanded, frame, {"embed": "@never", "omitDefault": True})
     if "@graph" in framed:
         return framed["@graph"]
@@ -72,6 +90,27 @@ def schema_results(graph, frame, validator):
     return out
 
 
+def check(graph, profiles, with_schema):
+    """{profile: (status, SHACL results, schema results)} for one data graph.
+
+    profiles is {name: load_profile(name)}, in the order of PROFILES.
+    """
+    out = {}
+    for name, (shapes, frame, validator) in profiles.items():
+        shacl = shacl_results(graph, shapes)
+        schema = schema_results(graph, frame, validator) if with_schema else []
+        if any(sev == "Violation" for sev, *_ in shacl) or schema:
+            status = "fails"
+        elif name != "core" and out["core"][0] != "meets":
+            status = "fails (core not met)"
+        elif any(shape == NO_CONTENT for _, shape, *_ in shacl):
+            status = "no discovery content"
+        else:
+            status = "meets"
+        out[name] = (status, shacl, schema)
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("inputs", nargs="+", help="DCAT files (.ttl, .rdf, .xml, .jsonld, .json) or directories")
@@ -79,40 +118,37 @@ def main():
     args = ap.parse_args()
     sys.stdout.reconfigure(encoding="utf-8")    # record text is not limited to the console's code page
 
-    shapes = rdflib.Graph().parse(HERE / "coreRules.shacl", format="turtle")
-    frame = json.loads((HERE / "core-frame.jsonld").read_text(encoding="utf-8"))
-    validator = Draft202012Validator(json.loads((HERE / "coreSchema.json").read_text(encoding="utf-8")))
-
+    profiles = {name: load_profile(name) for name in PROFILES}
     files = []
     for p in map(Path, args.inputs):
         files += sorted(f for f in p.rglob("*") if f.suffix in RDF_FORMATS) if p.is_dir() else [p]
 
+    met = dict.fromkeys(PROFILES, 0)
     failed = 0
     for f in files:
+        print(f)
         try:
             graph = rdflib.Graph().parse(f, format=RDF_FORMATS[f.suffix])
         except Exception as e:
-            print(f"ERROR {f}: cannot parse: {e}")
+            print(f"    cannot parse: {e}")
             failed += 1
             continue
         if (None, rdflib.RDF.type, rdflib.DCAT.Dataset) not in graph:
-            print(f"NONE {f}  (no dcat:Dataset: nothing to check)")
+            print("    no dcat:Dataset: nothing to check")
             failed += 1
             continue
-        shacl = shacl_results(graph, shapes)
-        schema = schema_results(graph, frame, validator) if RDF_FORMATS[f.suffix] == "json-ld" else []
-        violations = [r for r in shacl if r[0] == "Violation"]
-        bad = bool(violations or schema)
-        failed += bad
-        others = len(shacl) - len(violations)
-        print(f"{'FAIL' if bad else 'OK  '} {f}  ({len(violations)} violations, {others} warnings/info"
-              + (f", {len(schema)} schema errors)" if RDF_FORMATS[f.suffix] == "json-ld" else ")"))
-        for sev, name, focus, msg in shacl:
-            if sev == "Violation" or args.verbose:
-                print(f"    {sev}: {focus}\n        {name}: {msg}")
-        for ident, path, msg in schema:
-            print(f"    Schema: {ident}\n        {path}: {msg}")
-    print(f"{len(files)} files, {len(files) - failed} pass")
+        results = check(graph, profiles, RDF_FORMATS[f.suffix] == "json-ld")
+        failed += any(status.startswith("fails") for status, _, _ in results.values())
+        for name, (status, _, _) in results.items():
+            met[name] += status == "meets"
+            print(f"    {name}: {status}")
+        for name, (_, shacl, schema) in results.items():
+            for sev, shape, focus, msg in shacl:
+                if sev == "Violation" or (args.verbose and shape != NO_CONTENT):
+                    print(f"        [{name}] {sev}: {focus}\n            {shape}: {msg}")
+            for ident, path, msg in schema:
+                print(f"        [{name}] Schema: {ident}\n            {path}: {msg}")
+    print(f"{len(files)} files: " + ", ".join(f"{name} met by {n}" for name, n in met.items()))
     return 1 if failed else 0
 
 

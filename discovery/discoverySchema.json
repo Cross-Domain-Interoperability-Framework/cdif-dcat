@@ -1,0 +1,84 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CDIF discovery requirements on a DCAT dataset",
+  "description": "Validates one dcat:Dataset as framed by discovery-frame.jsonld. It repeats the required (sh:Violation) rules of discoveryRules.shacl; the SHACL shapes are the complete statement of the profile. Discovery content is optional, so nothing is required at the top level. The core requirements are checked separately by core/coreSchema.json.",
+  "type": "object",
+  "properties": {
+    "dcterms:temporal": {
+      "description": "CDIF schema:temporalCoverage.",
+      "type": "array",
+      "items": {
+        "description": "A period must be a date or interval string, or give at least one bound: dcat:startDate or dcat:endDate (or schema:startDate / schema:endDate, or time:hasBeginning / time:hasEnd).",
+        "anyOf": [
+          {"type": "string"},
+          {"type": "object", "required": ["@value"]},
+          {"$ref": "#/$defs/period"}
+        ]
+      }
+    },
+    "dcterms:spatial": {
+      "description": "CDIF schema:spatialCoverage.",
+      "type": "array",
+      "items": {
+        "if": {"type": "object"},
+        "then": {
+          "properties": {
+            "dcat:bbox": {"type": "array", "items": {"$ref": "#/$defs/literal"}},
+            "dcat:centroid": {"type": "array", "items": {"$ref": "#/$defs/literal"}}
+          }
+        }
+      }
+    },
+    "dcat-us:geographicBoundingBox": {
+      "description": "CDIF schema:geo box.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "dcat-us:northBoundingLatitude", "dcat-us:southBoundingLatitude",
+          "dcat-us:westBoundingLongitude", "dcat-us:eastBoundingLongitude"
+        ]
+      }
+    },
+    "dqv:hasQualityMeasurement": {
+      "description": "CDIF dqv:hasQualityMeasurement.",
+      "type": "array",
+      "items": {"type": "object", "required": ["dqv:isMeasurementOf", "dqv:value"]}
+    }
+  },
+  "$defs": {
+    "period": {
+      "description": "A period must give at least one bound.",
+      "type": "object",
+      "anyOf": [
+        {"required": ["dcat:startDate"]},
+        {"required": ["dcat:endDate"]},
+        {"required": ["schema:startDate"]},
+        {"required": ["schema:endDate"]},
+        {"required": ["time:hasBeginning"]},
+        {"required": ["time:hasEnd"]}
+      ],
+      "properties": {
+        "dcat:startDate": {"type": "array", "items": {"$ref": "#/$defs/date"}},
+        "dcat:endDate": {"type": "array", "items": {"$ref": "#/$defs/date"}},
+        "schema:startDate": {"type": "array", "items": {"$ref": "#/$defs/date"}},
+        "schema:endDate": {"type": "array", "items": {"$ref": "#/$defs/date"}}
+      }
+    },
+    "date": {
+      "description": "An ISO 8601 date: YYYY, YYYY-MM, YYYY-MM-DD or a date-time, as a string or a typed literal.",
+      "anyOf": [
+        {"$ref": "#/$defs/dateString"},
+        {"type": "object", "required": ["@value"], "properties": {"@value": {"$ref": "#/$defs/dateString"}}}
+      ]
+    },
+    "dateString": {
+      "type": "string",
+      "pattern": "^-?[0-9]{4}(-(0[1-9]|1[0-2])(-(0[1-9]|[12][0-9]|3[01])(T([01][0-9]|2[0-3]):[0-5][0-9](:[0-5][0-9](\\.[0-9]+)?)?)?(Z|[+-]([01][0-9]|2[0-3]):[0-5][0-9])?)?)?$"
+    },
+    "literal": {
+      "description": "A literal: a string, or a typed or language-tagged value.",
+      "anyOf": [{"type": "string"}, {"type": "object", "required": ["@value"]}]
+    }
+  }
+}
