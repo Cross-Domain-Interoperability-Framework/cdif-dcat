@@ -8,7 +8,7 @@
       "description": "CDIF schema:temporalCoverage.",
       "type": "array",
       "items": {
-        "description": "A period must be a date or interval string, or give at least one bound: dcat:startDate or dcat:endDate (or schema:startDate / schema:endDate, or time:hasBeginning / time:hasEnd).",
+        "description": "A period must be a date or interval string, or give at least one bound: dcat:startDate or dcat:endDate (or schema:startDate / schema:endDate, or time:hasBeginning / time:hasEnd, or a named era in time:intervalStartedBy / time:intervalFinishedBy).",
         "anyOf": [
           {"type": "string"},
           {"type": "object", "required": ["@value"]},
@@ -56,7 +56,9 @@
         {"required": ["schema:startDate"]},
         {"required": ["schema:endDate"]},
         {"required": ["time:hasBeginning"]},
-        {"required": ["time:hasEnd"]}
+        {"required": ["time:hasEnd"]},
+        {"required": ["time:intervalStartedBy"]},
+        {"required": ["time:intervalFinishedBy"]}
       ],
       "properties": {
         "dcat:startDate": {"type": "array", "items": {"$ref": "#/$defs/date"}},

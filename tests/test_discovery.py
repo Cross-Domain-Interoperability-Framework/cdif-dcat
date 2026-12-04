@@ -17,6 +17,7 @@ import validate  # noqa: E402
 DS = URIRef("https://example.org/dataset/1")
 DQV = Namespace("http://www.w3.org/ns/dqv#")
 DCATUS = Namespace("http://resources.data.gov/ontology/dcat-us#")
+TIME = Namespace("http://www.w3.org/2006/time#")
 PROFILES = {name: validate.load_profile(name) for name in validate.PROFILES}
 
 
@@ -77,6 +78,15 @@ def test_period_without_a_bound():
 def test_open_ended_period():
     g = load()
     g.remove((g.value(DS, DCTERMS.temporal), DCAT.endDate, None))
+    assert verdict(g) == ("meets", "meets", set(), [])
+
+
+def test_period_bounded_by_a_named_era():
+    g = load()
+    period = g.value(DS, DCTERMS.temporal)
+    g.remove((period, DCAT.startDate, None))
+    g.remove((period, DCAT.endDate, None))
+    g.add((period, TIME.intervalStartedBy, URIRef("http://resource.geosciml.org/classifier/ics/ischart/LowerDevonian")))
     assert verdict(g) == ("meets", "meets", set(), [])
 
 

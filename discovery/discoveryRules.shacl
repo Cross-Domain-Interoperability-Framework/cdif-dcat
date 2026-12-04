@@ -102,10 +102,10 @@ cdifd:DCATBoundingBoxShape a sh:NodeShape ;
 # ------------------------------------------------------ temporal coverage
 
 cdifd:dcatTemporalValueProperty a sh:PropertyShape ;
-    sh:message "A dcterms:temporal period must give at least one bound: dcat:startDate or dcat:endDate (or schema:startDate / schema:endDate, or time:hasBeginning / time:hasEnd). (CDIF: schema:temporalCoverage)" ;
+    sh:message "A dcterms:temporal period must give at least one bound: dcat:startDate or dcat:endDate (or schema:startDate / schema:endDate, or time:hasBeginning / time:hasEnd, or a named era in time:intervalStartedBy / time:intervalFinishedBy). (CDIF: schema:temporalCoverage)" ;
     sh:or ( [ sh:nodeKind sh:Literal ]
             [ sh:property [ sh:minCount 1 ;
-                        sh:path [ sh:alternativePath ( dcat:startDate dcat:endDate schema:startDate schema:endDate time:hasBeginning time:hasEnd ) ] ] ] ) ;
+                        sh:path [ sh:alternativePath ( dcat:startDate dcat:endDate schema:startDate schema:endDate time:hasBeginning time:hasEnd time:intervalStartedBy time:intervalFinishedBy ) ] ] ] ) ;
     sh:path dcterms:temporal .
 
 cdifd:dcatTemporalStringProperty a sh:PropertyShape ;

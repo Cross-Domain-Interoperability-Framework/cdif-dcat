@@ -53,7 +53,7 @@ incomplete.ttl
         [core] Violation: https://example.org/dataset/2
             dcatRightsProperty: A dataset must state a licence or other access or usage conditions: dcterms:license, dcterms:accessRights or dcterms:rights on the dataset itself; a licence given only on a distribution does not count. (CDIF: schema:license or schema:conditionsOfAccess)
         [discovery] Violation: https://example.org/dataset/2
-            dcatTemporalValueProperty: A dcterms:temporal period must give at least one bound: dcat:startDate or dcat:endDate (or schema:startDate / schema:endDate, or time:hasBeginning / time:hasEnd). (CDIF: schema:temporalCoverage)
+            dcatTemporalValueProperty: A dcterms:temporal period must give at least one bound: dcat:startDate or dcat:endDate (or schema:startDate / schema:endDate, or time:hasBeginning / time:hasEnd, or a named era in time:intervalStartedBy / time:intervalFinishedBy). (CDIF: schema:temporalCoverage)
 1 files: core met by 0, discovery met by 0
 ```
 
@@ -119,7 +119,7 @@ CDIF discovery requires nothing beyond core. It adds optional content, and rules
 | Content | In DCAT | Rules |
 |---|---|---|
 | Spatial coverage | `dcterms:spatial`, or the DCAT-US `dcat-us:geographicBoundingBox` | `dcat:bbox` and `dcat:centroid` must be literals, for example a WKT string. A DCAT-US bounding box must give all four bounds, latitudes within -90 to 90 and longitudes within -180 to 180. |
-| Temporal coverage | `dcterms:temporal` | A period must give at least one of `dcat:startDate` and `dcat:endDate`, as ISO 8601 dates. A period may also be a string such as `2020-01-01/2024-12-31`. |
+| Temporal coverage | `dcterms:temporal` | A period must give at least one of `dcat:startDate` and `dcat:endDate`, as ISO 8601 dates. A bound that is not a calendar date may be given in OWL-Time: `time:hasBeginning` / `time:hasEnd`, or a named era in `time:intervalStartedBy` / `time:intervalFinishedBy`. A period may also be a string such as `2020-01-01/2024-12-31`. |
 | Quality measurements | `dqv:hasQualityMeasurement` | Each measurement must name its metric in `dqv:isMeasurementOf` and give a literal `dqv:value`. |
 
 Recommended, as warnings: a place should be identified by a URI, a name, an identifier or a geometry; a temporal string should be an ISO 8601 date or an interval of dates.
@@ -183,7 +183,7 @@ Replace `dcterms:publisher "My Agency"` with a node: `dcterms:publisher [ a foaf
 Add `dcat:downloadURL` or `dcat:accessURL` to the distribution.
 
 **"A dcterms:temporal period must give at least one bound."**
-The record has an empty `dcterms:PeriodOfTime`. Add `dcat:startDate`, `dcat:endDate` or both.
+The record has a `dcterms:PeriodOfTime` with no bound. Add `dcat:startDate`, `dcat:endDate` or both; for a bound that is not a calendar date, use the OWL-Time properties listed under [Discovery](#discovery-requirements).
 
 **"cannot be framed: ... IRI confused with prefix"** (JSON-LD only)
 The document uses a prefix it never declares, most often `xsd:` in `"@type": "xsd:date"`. Add the prefix to the document's `@context`, for example `"xsd": "http://www.w3.org/2001/XMLSchema#"`. If the context is a remote URL, make `@context` a list: the URL, then an object with the declaration.
