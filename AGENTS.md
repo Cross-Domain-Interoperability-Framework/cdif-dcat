@@ -67,7 +67,6 @@ Run `python validate.py ../converters/DCAT/dcatExamplesOK` and convert the CDIF 
 
 ## Known gaps upstream
 
-- `cdif_to_dcat.py` cannot express a `time:ProperInterval` bounded by named eras (`time:intervalStartedBy` / `time:intervalFinishedBy`); it writes the interval's JSON into `rdfs:label` of a `dcterms:PeriodOfTime` with no bounds, which fails discovery here. Numeric bounds are written as `time:hasBeginning` / `time:hasEnd`, which the rules accept.
 - Several `profile-core/examples` give `spdx:checksum` without `@type: spdx:Checksum`, which CDIF core itself requires; converted to DCAT they fail `DCATChecksumShape`.
 
 ## Goal
