@@ -69,6 +69,8 @@ Run `python validate.py ../converters/DCAT/dcatExamplesOK` and convert the CDIF 
 
 - `cdif_to_dcat.py` does not write a WebAPI's action target as `dcat:endpointURL`, so a valid CDIF record whose only distribution is a web service converts to DCAT that fails here.
 - `cdif_to_dcat.py` cannot express a `time:ProperInterval` given by numeric time positions; it writes the interval's JSON into `rdfs:label` of a `dcterms:PeriodOfTime` with no bounds, which fails discovery here.
+- `dcat_to_cdif.py` keeps a `dcat:accessService` given on the dataset itself (not on a distribution) as a bare reference and drops the service's description, so converted back to DCAT the service has no `dcat:endpointURL` and fails `DCATAccessServiceShape`.
+- `cdif_to_dcat.py` writes a passed-through `dcat-us:` property without declaring `dcat-us` in the `@context`, so the record cannot be framed by a profile whose frame reaches it.
 - Several `profile-core/examples` give `spdx:checksum` without `@type: spdx:Checksum`, which CDIF core itself requires; converted to DCAT they fail `DCATChecksumShape`.
 
 ## Goal
