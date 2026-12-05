@@ -1,0 +1,50 @@
+PREFIX dcat:   <http://www.w3.org/ns/dcat#>
+PREFIX dcatap: <http://data.europa.eu/r5r/>
+PREFIX dct:    <http://purl.org/dc/terms/>
+PREFIX foaf:   <http://xmlns.com/foaf/0.1/>
+PREFIX rdf:    <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX vcard:  <http://www.w3.org/2006/vcard/ns#>
+
+<https://data.gov.cz/zdroj/datové-sady/inventární-seznam/agendy/A3685/subjekty-a-objekty-údajů/3685-9/kontaktní-bod>
+        rdf:type        vcard:Organization;
+        vcard:fn        "Digitální a informační agentura"@cs;
+        vcard:hasEmail  <mailto:otevrenadata@dia.gov.cz> .
+
+<http://data.europa.eu/88u/distribution/6551f0c2-2c6b-457f-8600-d139221b8e02>
+        rdf:type                      dcat:Distribution;
+        dcatap:applicableLegislation  <http://data.europa.eu/eli/reg/2022/868/oj>;
+        dct:format                    <http://publications.europa.eu/resource/authority/file-type/XML>;
+        dct:license                   <https://data.gov.cz/zdroj/datové-sady/inventární-seznam/agendy/A3685/subjekty-a-objekty-údajů/3685-9/distribuce/1/podmínky-užití>;
+        dcat:accessURL                <https://data.gov.cz/dga-žádost-o-přístup/>;
+        <https://data.gov.cz/slovník/podmínky-užití/specifikace>
+                <https://data.gov.cz/zdroj/datové-sady/inventární-seznam/agendy/A3685/subjekty-a-objekty-údajů/3685-9/distribuce/1/podmínky-užití> .
+
+<https://rpp-opendata.egon.gov.cz/odrpp/zdroj/orgán-veřejné-moci/17651921>
+        rdf:type   foaf:Agent;
+        foaf:name  "Digitální a informační agentura"@cs .
+
+<https://data.gov.cz/zdroj/datové-sady/inventární-seznam/agendy/A3685/subjekty-a-objekty-údajů/3685-9/distribuce/1/podmínky-užití>
+        rdf:type  <https://data.gov.cz/slovník/podmínky-užití/Specifikace>;
+        <https://data.gov.cz/slovník/podmínky-užití/autorské-dílo>
+                <https://data.gov.cz/podmínky-užití/neobsahuje-autorská-díla/>;
+        <https://data.gov.cz/slovník/podmínky-užití/databáze-chráněná-zvláštními-právy>
+                <https://data.gov.cz/podmínky-užití/není-chráněna-zvláštním-právem-pořizovatele-databáze/>;
+        <https://data.gov.cz/slovník/podmínky-užití/databáze-jako-autorské-dílo>
+                <https://data.gov.cz/podmínky-užití/není-autorskoprávně-chráněnou-databází/>;
+        <https://data.gov.cz/slovník/podmínky-užití/osobní-údaje>
+                <https://data.gov.cz/podmínky-užití/není-specifikováno-zda-obsahuje-osobní-údaje/> .
+
+<http://data.europa.eu/88u/dataset/https-data-gov-cz-zdroj-datove-sady-inventa-rni-seznam-agendy-a3685-subjekty-a-objekty-u-daju-3685-9>
+        rdf:type                      dcat:Dataset;
+        dcatap:applicableLegislation  <http://data.europa.eu/eli/reg/2022/868/oj>;
+        dct:accessRights              <http://publications.europa.eu/resource/authority/access-right/RESTRICTED>;
+        dct:accrualPeriodicity        <http://publications.europa.eu/resource/authority/frequency/UNKNOWN>;
+        dct:description               "Datová sada obsahuje informace o subjektu/objektu práva a jeho vlastnostech, který je veden v agendě A3685: Školský rejstřík.\n Základní popis: Statutární orgán právního subjektu vykonávající činnost jako právnická osoba (aktuální údaje)\nEvidované vlastnosti/údaje:\n3685-9-1: Datum vzniku funkce\n3685-9-2: Datum zániku funkce\n3685-9-3: IČO\n3685-9-4: Název\n3685-9-5: Právní forma ROS"@cs;
+        dct:publisher                 <https://rpp-opendata.egon.gov.cz/odrpp/zdroj/orgán-veřejné-moci/17651921>;
+        dct:spatial                   <https://linked.cuzk.cz/resource/ruian/stat/1> , <http://publications.europa.eu/resource/authority/country/CZE>;
+        dct:title                     "3685-9: Statutární orgán jako právnická osoba"@cs;
+        dcat:contactPoint             <https://data.gov.cz/zdroj/datové-sady/inventární-seznam/agendy/A3685/subjekty-a-objekty-údajů/3685-9/kontaktní-bod>;
+        dcat:distribution             <http://data.europa.eu/88u/distribution/6551f0c2-2c6b-457f-8600-d139221b8e02>;
+        dcat:inSeries                 <http://data.europa.eu/88u/series/https-data-gov-cz-zdroj-datove-sady-inventa-rni-seznam-agendy-a3685>;
+        dcat:keyword                  "Statutární orgán jako právnická osoba"@cs , "Školský rejstřík"@cs;
+        dcat:theme                    <http://publications.europa.eu/resource/authority/data-theme/GOVE> .

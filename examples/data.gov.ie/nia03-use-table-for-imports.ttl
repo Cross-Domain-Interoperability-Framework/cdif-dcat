@@ -1,0 +1,95 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://data.gov.ie/dataset/d4427491-c573-4430-a6a6-edcf52e157a4> a dcat:Dataset ;
+    dct:created "2021-07-09T13:23:38"^^xsd:dateTime ;
+    dct:description "Use Table for Imports" ;
+    dct:identifier "d4427491-c573-4430-a6a6-edcf52e157a4" ;
+    dct:issued "2021-07-09T13:23:38"^^xsd:dateTime ;
+    dct:language <http://publications.europa.eu/resource/authority/language/ENG> ;
+    dct:modified "2022-01-04T00:18:22"^^xsd:dateTime ;
+    dct:publisher <https://data.gov.ie/organization/central-statistics-office> ;
+    dct:title "NIA03 - Use Table for Imports" ;
+    dcat:contactPoint [ a vcard:Organization ;
+            vcard:fn "Gordon Cavanagh" ;
+            vcard:hasEmail <mailto:nat_acc@cso.ie> ],
+        [ a vcard:Organization ;
+            vcard:hasTelephone "(+353) 1 498 4307" ] ;
+    dcat:distribution <https://data.gov.ie/dataset/d4427491-c573-4430-a6a6-edcf52e157a4/resource/327abe00-d6ef-446c-a836-9f8cfc73db74>,
+        <https://data.gov.ie/dataset/d4427491-c573-4430-a6a6-edcf52e157a4/resource/3dbba1f3-3b8c-4f58-8130-d10e21751a7d>,
+        <https://data.gov.ie/dataset/d4427491-c573-4430-a6a6-edcf52e157a4/resource/8e31947f-3dfd-4ea4-9d28-17361d0d4161>,
+        <https://data.gov.ie/dataset/d4427491-c573-4430-a6a6-edcf52e157a4/resource/ac5c94f8-58e6-445b-916c-5829b428aa17> ;
+    dcat:keyword "NIA03",
+        "cso",
+        "national-accounts" ;
+    dcat:landingPage <https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/NIA03/JSON-stat/2.0/en> ;
+    dcat:theme <Government>,
+        <http://publications.europa.eu/resource/authority/data-theme/GOVE> .
+
+<http://publications.europa.eu/resource/authority/language/ENG> a dct:LinguisticSystem .
+
+<https://data.gov.ie/dataset/d4427491-c573-4430-a6a6-edcf52e157a4/resource/327abe00-d6ef-446c-a836-9f8cfc73db74> a dcat:Distribution ;
+    dct:format [ a dct:MediaTypeOrExtent ;
+            rdfs:label "json-stat" ;
+            rdf:value "json-stat" ] ;
+    dct:issued "2022-01-04T00:18:22"^^xsd:dateTime ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:modified "2022-01-04T00:18:22"^^xsd:dateTime ;
+    dct:title "Use Table for Imports" ;
+    dcat:accessURL <https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/NIA03/JSON-stat/1.0/en> ;
+    dcat:downloadURL <https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/NIA03/JSON-stat/1.0/en> .
+
+<https://data.gov.ie/dataset/d4427491-c573-4430-a6a6-edcf52e157a4/resource/3dbba1f3-3b8c-4f58-8130-d10e21751a7d> a dcat:Distribution ;
+    dct:format [ a dct:MediaTypeOrExtent ;
+            rdfs:label "px" ;
+            rdf:value "px" ] ;
+    dct:issued "2022-01-04T00:18:22"^^xsd:dateTime ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:modified "2022-01-04T00:18:22"^^xsd:dateTime ;
+    dct:title "Use Table for Imports" ;
+    dcat:accessURL <https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/NIA03/PX/2013/en> ;
+    dcat:downloadURL <https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/NIA03/PX/2013/en> .
+
+<https://data.gov.ie/dataset/d4427491-c573-4430-a6a6-edcf52e157a4/resource/8e31947f-3dfd-4ea4-9d28-17361d0d4161> a dcat:Distribution ;
+    dct:format [ a dct:MediaTypeOrExtent ;
+            rdfs:label "CSV" ;
+            rdf:value "CSV" ] ;
+    dct:issued "2022-01-04T00:18:22"^^xsd:dateTime ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:modified "2022-01-04T00:18:22"^^xsd:dateTime ;
+    dct:title "Use Table for Imports" ;
+    dcat:accessURL <https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/NIA03/CSV/1.0/en> ;
+    dcat:downloadURL <https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/NIA03/CSV/1.0/en> .
+
+<https://data.gov.ie/dataset/d4427491-c573-4430-a6a6-edcf52e157a4/resource/ac5c94f8-58e6-445b-916c-5829b428aa17> a dcat:Distribution ;
+    dct:format [ a dct:MediaTypeOrExtent ;
+            rdfs:label "XLSX" ;
+            rdf:value "XLSX" ] ;
+    dct:issued "2022-01-04T00:18:22"^^xsd:dateTime ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:modified "2022-01-04T00:18:22"^^xsd:dateTime ;
+    dct:title "Use Table for Imports" ;
+    dcat:accessURL <https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/NIA03/XLSX/2007/en> ;
+    dcat:downloadURL <https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/NIA03/XLSX/2007/en> .
+
+<https://data.gov.ie/organization/central-statistics-office> a foaf:Agent ;
+    foaf:name "Central Statistics Office" .
+
+<https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/NIA03/JSON-stat/2.0/en> a foaf:Document .
+
+<https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/NIA03/CSV/1.0/en> a rdfs:Resource .
+
+<https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/NIA03/JSON-stat/1.0/en> a rdfs:Resource .
+
+<https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/NIA03/PX/2013/en> a rdfs:Resource .
+
+<https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/NIA03/XLSX/2007/en> a rdfs:Resource .
+
+<https://creativecommons.org/licenses/by/4.0/> a dct:LicenseDocument ;
+    dct:type <http://purl.org/adms/licencetype/UnknownIPR> .
+

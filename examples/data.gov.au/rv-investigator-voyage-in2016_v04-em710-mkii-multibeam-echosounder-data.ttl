@@ -1,0 +1,73 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix gsp: <http://www.opengis.net/ont/geosparql#> .
+@prefix locn: <http://www.w3.org/ns/locn#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://data.gov.au/dataset/835a75c2-c87d-4c8c-81ca-0b3ee8ee7e32> a dcat:Dataset ;
+    dct:description """This record describes multibeam echosounder data collected on RV Investigator voyage IN2016_V04, 'Influence of temperature and nutrient supply on the biogeochemical function and diversity of ocean microbes' which departed  Sydney on the 31-Aug-2016 and returned to Brisbane on the 23-Sept-2016.
+The Kongsberg EM710 MKII multibeam echosounder was used to acquire seafloor bathymetry, backscatter information and watercolumn backscatter between/around the shelf and upper slopes of the New South Wales coast.
+The EM710 MKII provides a 0.5° by 1° transmit and receive angular resolution respectively. The echosounder's nominal frequency range is from 40 to 100 kHz.
+Data are stored in .all raw format for bathymetry and backscatter and .wcd format for watercolumn backscatter at CSIRO Oceans and Atmosphere. There are 368 files totalling 27.1 GB of raw data in this dataset.
+Sound velocity profiles were applied to this data during data acquisition. Bathymetry data contained in *.all format is corrected for motion and position.
+Tide corrections were not applied to the processed data. Processed data has had outliers removed. Processed line data is available in *.gsf and ascii format and processed bathymetry and backscatter grids in geotiff format.
+Additional information regarding this dataset, including further information on processing streams, is contained in the GSM data acquisition and processing report. Additional data products may be available on request.""" ;
+    dct:identifier "835a75c2-c87d-4c8c-81ca-0b3ee8ee7e32" ;
+    dct:issued "2025-06-25T01:01:00.622638"^^xsd:dateTime ;
+    dct:language "eng" ;
+    dct:modified "2025-06-25T01:01:00.622662"^^xsd:dateTime ;
+    dct:publisher <https://data.gov.au/organization/c0017ec2-e0d5-4e64-9238-27110ef01b78> ;
+    dct:spatial [ a dct:Location ;
+            locn:geometry "POLYGON ((150.1582 -37.3513, 156.7500 -37.3513, 156.7500 -27.2726, 150.1582 -27.2726, 150.1582 -37.3513))"^^gsp:wktLiteral ] ;
+    dct:title "RV Investigator Voyage IN2016_V04 EM710 MKII Multibeam Echosounder Data" ;
+    dcat:distribution <https://data.gov.au/dataset/835a75c2-c87d-4c8c-81ca-0b3ee8ee7e32/resource/0919ae98-bde7-41da-aafc-05fa0ee80244>,
+        <https://data.gov.au/dataset/835a75c2-c87d-4c8c-81ca-0b3ee8ee7e32/resource/31e00477-191a-48d2-9940-e44c0e38346e>,
+        <https://data.gov.au/dataset/835a75c2-c87d-4c8c-81ca-0b3ee8ee7e32/resource/603d5a07-492f-4c03-8675-cfd3b4264822>,
+        <https://data.gov.au/dataset/835a75c2-c87d-4c8c-81ca-0b3ee8ee7e32/resource/b7c9c8cb-813e-46d2-8fc7-c7ad0f93ca94>,
+        <https://data.gov.au/dataset/835a75c2-c87d-4c8c-81ca-0b3ee8ee7e32/resource/df9812a5-0a0f-4fee-be3b-b66d396fb439> .
+
+<https://data.gov.au/dataset/835a75c2-c87d-4c8c-81ca-0b3ee8ee7e32/resource/0919ae98-bde7-41da-aafc-05fa0ee80244> a dcat:Distribution ;
+    dct:description "RV Investigator survey information" ;
+    dct:format "HTML" ;
+    dct:issued "2025-06-25T01:01:00.624658"^^xsd:dateTime ;
+    dct:modified "2025-06-25T01:01:00.619800"^^xsd:dateTime ;
+    dct:title "RV Investigator survey information" ;
+    dcat:accessURL <https://www.marine.csiro.au/data/trawler/survey_list.cfm?source_id=309> .
+
+<https://data.gov.au/dataset/835a75c2-c87d-4c8c-81ca-0b3ee8ee7e32/resource/31e00477-191a-48d2-9940-e44c0e38346e> a dcat:Distribution ;
+    dct:description "Geophysical Survey and Mapping website information for this data set and link to downloading data." ;
+    dct:format "HTML" ;
+    dct:issued "2025-06-25T01:01:00.624653"^^xsd:dateTime ;
+    dct:modified "2025-06-25T01:01:00.619652"^^xsd:dateTime ;
+    dct:title "Geophysical Survey and Mapping website information for this data set" ;
+    dcat:accessURL <https://www.marine.csiro.au/data/gsm/gsm_extract.cfm?survey=IN2016_V04&instrument=EM710> .
+
+<https://data.gov.au/dataset/835a75c2-c87d-4c8c-81ca-0b3ee8ee7e32/resource/603d5a07-492f-4c03-8675-cfd3b4264822> a dcat:Distribution ;
+    dct:description "Marine National Facility home page" ;
+    dct:format "HTML" ;
+    dct:issued "2025-06-25T01:01:00.624659"^^xsd:dateTime ;
+    dct:modified "2025-06-25T01:01:00.619900"^^xsd:dateTime ;
+    dct:title "MNF home page" ;
+    dcat:accessURL <https://mnf.csiro.au/> .
+
+<https://data.gov.au/dataset/835a75c2-c87d-4c8c-81ca-0b3ee8ee7e32/resource/b7c9c8cb-813e-46d2-8fc7-c7ad0f93ca94> a dcat:Distribution ;
+    dct:description "Geophysical Survey and Mapping data acquisition and processing report" ;
+    dct:format "HTML" ;
+    dct:issued "2025-06-25T01:01:00.624661"^^xsd:dateTime ;
+    dct:modified "2025-06-25T01:01:00.619997"^^xsd:dateTime ;
+    dct:title "Geophysical Survey and Mapping data acquisition and processing report" ;
+    dcat:accessURL <https://www.marine.csiro.au/data/gsm/get_report.cfm?survey=in2016_v04> .
+
+<https://data.gov.au/dataset/835a75c2-c87d-4c8c-81ca-0b3ee8ee7e32/resource/df9812a5-0a0f-4fee-be3b-b66d396fb439> a dcat:Distribution ;
+    dct:description "License Graphic" ;
+    dct:format "PNG" ;
+    dct:issued "2025-06-25T01:01:00.624662"^^xsd:dateTime ;
+    dct:modified "2025-06-25T01:01:00.620100"^^xsd:dateTime ;
+    dct:title "Unnamed resource" ;
+    dcat:accessURL <https://i.creativecommons.org/l/by/4.0/88x31.png> .
+
+<https://data.gov.au/organization/c0017ec2-e0d5-4e64-9238-27110ef01b78> a foaf:Agent ;
+    foaf:mbox "hf-data-requests@csiro.au" ;
+    foaf:name "CSIRO Marlin Data Catalogue" .
+

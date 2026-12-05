@@ -1,0 +1,83 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix gsp: <http://www.opengis.net/ont/geosparql#> .
+@prefix locn: <http://www.w3.org/ns/locn#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://data.gov.au/dataset/abd009fb-bb79-40e1-9f3e-57f38fe3d0ab> a dcat:Dataset ;
+    dct:description "A gravity core (GC13) was collected from a depth of 1482 mbsl within the Capricorn Channel, southern Great Barrier Reef (GBR). Samples were separated into different size fractions to determine the % of each grainsize at each sample depth. Although not overly accurate, the information is correlated with analyses of other parameters to impart clues to the environmental changes within the core. The smallest size fraction (&lt;100µm) dominates at all depths. Peaks in the larger grainsize fractions correlate with pteropod accumulations in the sediment, especially in the lower half of the core at 260cm and 290cm. The absence of complete pteropods at the top of the core may be related to the fact that GC13 is presently situated below the aragonite lysocline. This suggests that the aragonite lysocline was probably deeper during the glacials." ;
+    dct:identifier "abd009fb-bb79-40e1-9f3e-57f38fe3d0ab" ;
+    dct:issued "2025-06-23T10:17:46.493633"^^xsd:dateTime ;
+    dct:language "eng" ;
+    dct:modified "2025-06-23T10:17:46.493641"^^xsd:dateTime ;
+    dct:publisher <https://data.gov.au/organization/0143757a-86ab-43e4-bba6-4a3a2a02b6c4> ;
+    dct:spatial [ a dct:Location ;
+            locn:geometry "POLYGON ((154.0000 -24.0000, 154.5000 -24.0000, 154.5000 -23.5000, 154.0000 -23.5000, 154.0000 -24.0000))"^^gsp:wktLiteral ] ;
+    dct:title "Determining the grainsize of sediment with increasing depth in core GC13, located in the Capricorn Channel" ;
+    dcat:distribution <https://data.gov.au/dataset/abd009fb-bb79-40e1-9f3e-57f38fe3d0ab/resource/04dd0963-0eb3-4224-ba98-8ced45317999>,
+        <https://data.gov.au/dataset/abd009fb-bb79-40e1-9f3e-57f38fe3d0ab/resource/172ee278-b451-416e-a040-3640419f54ff>,
+        <https://data.gov.au/dataset/abd009fb-bb79-40e1-9f3e-57f38fe3d0ab/resource/23b6dc1d-7d89-4199-875c-8d25159dce76>,
+        <https://data.gov.au/dataset/abd009fb-bb79-40e1-9f3e-57f38fe3d0ab/resource/2f29481c-c4a6-4b0c-9423-acb762566ebb>,
+        <https://data.gov.au/dataset/abd009fb-bb79-40e1-9f3e-57f38fe3d0ab/resource/b4285289-d50d-42a7-b391-c3c7cdb51571>,
+        <https://data.gov.au/dataset/abd009fb-bb79-40e1-9f3e-57f38fe3d0ab/resource/b9eedc64-878d-4344-a873-317ee97d4538>,
+        <https://data.gov.au/dataset/abd009fb-bb79-40e1-9f3e-57f38fe3d0ab/resource/fd83d171-60af-4d5e-81d3-bb70c09ab6e4> ;
+    dcat:keyword "Oceans | Marine Sediments | Sediment Grain Size",
+        "core_depth",
+        "grainsize_size_category" .
+
+<https://data.gov.au/dataset/abd009fb-bb79-40e1-9f3e-57f38fe3d0ab/resource/04dd0963-0eb3-4224-ba98-8ced45317999> a dcat:Distribution ;
+    dct:format "HTML" ;
+    dct:issued "2025-06-23T10:17:46.496521"^^xsd:dateTime ;
+    dct:modified "2025-06-23T10:17:46.482287"^^xsd:dateTime ;
+    dct:title "Unnamed resource" ;
+    dcat:accessURL <http://www.marine.csiro.au/csquares/index.html> .
+
+<https://data.gov.au/dataset/abd009fb-bb79-40e1-9f3e-57f38fe3d0ab/resource/172ee278-b451-416e-a040-3640419f54ff> a dcat:Distribution ;
+    dct:format "XLS" ;
+    dct:issued "2025-06-23T10:17:46.496507"^^xsd:dateTime ;
+    dct:modified "2025-06-23T10:17:46.481032"^^xsd:dateTime ;
+    dct:title "ANU_Bostock_GC13_3_data.xls" ;
+    dcat:accessURL <https://catalogue.aodn.org.au:443/geonetwork/srv/api/records/5d16d710-2533-11dc-aba4-00188b4c0af8/attachments/ANU_Bostock_GC13_3_data.xls> .
+
+<https://data.gov.au/dataset/abd009fb-bb79-40e1-9f3e-57f38fe3d0ab/resource/23b6dc1d-7d89-4199-875c-8d25159dce76> a dcat:Distribution ;
+    dct:format "HTML" ;
+    dct:issued "2025-06-23T10:17:46.496515"^^xsd:dateTime ;
+    dct:modified "2025-06-23T10:17:46.481533"^^xsd:dateTime ;
+    dct:title "Unnamed resource" ;
+    dcat:accessURL <http://gcmd.gsfc.nasa.gov/Resources/valids/> .
+
+<https://data.gov.au/dataset/abd009fb-bb79-40e1-9f3e-57f38fe3d0ab/resource/2f29481c-c4a6-4b0c-9423-acb762566ebb> a dcat:Distribution ;
+    dct:description "License Graphic" ;
+    dct:format "PNG" ;
+    dct:issued "2025-06-23T10:17:46.496516"^^xsd:dateTime ;
+    dct:modified "2025-06-23T10:17:46.481652"^^xsd:dateTime ;
+    dct:title "Unnamed resource" ;
+    dcat:accessURL <http://i.creativecommons.org/l/by/2.5/au/88x31.png> .
+
+<https://data.gov.au/dataset/abd009fb-bb79-40e1-9f3e-57f38fe3d0ab/resource/b4285289-d50d-42a7-b391-c3c7cdb51571> a dcat:Distribution ;
+    dct:format "HTML" ;
+    dct:issued "2025-06-23T10:17:46.496519"^^xsd:dateTime ;
+    dct:modified "2025-06-23T10:17:46.482020"^^xsd:dateTime ;
+    dct:title "Unnamed resource" ;
+    dcat:accessURL <http://www.aodc.gov.au/> .
+
+<https://data.gov.au/dataset/abd009fb-bb79-40e1-9f3e-57f38fe3d0ab/resource/b9eedc64-878d-4344-a873-317ee97d4538> a dcat:Distribution ;
+    dct:description "Core data - Capricorn Channel" ;
+    dct:format "WMS" ;
+    dct:issued "2025-06-23T10:17:46.496513"^^xsd:dateTime ;
+    dct:modified "2025-06-23T10:17:46.481189"^^xsd:dateTime ;
+    dct:title "aodn: bluenet_datasets_capricorn_channel" ;
+    dcat:accessURL <http://geoserver-123.aodn.org.au/geoserver/wms> .
+
+<https://data.gov.au/dataset/abd009fb-bb79-40e1-9f3e-57f38fe3d0ab/resource/fd83d171-60af-4d5e-81d3-bb70c09ab6e4> a dcat:Distribution ;
+    dct:format "HTML" ;
+    dct:issued "2025-06-23T10:17:46.496518"^^xsd:dateTime ;
+    dct:modified "2025-06-23T10:17:46.481750"^^xsd:dateTime ;
+    dct:title "Unnamed resource" ;
+    dcat:accessURL <http://creativecommons.org/international/au/> .
+
+<https://data.gov.au/organization/0143757a-86ab-43e4-bba6-4a3a2a02b6c4> a foaf:Agent ;
+    foaf:mbox "info@aodn.org.au" ;
+    foaf:name "Australian Ocean Data Network" .
+

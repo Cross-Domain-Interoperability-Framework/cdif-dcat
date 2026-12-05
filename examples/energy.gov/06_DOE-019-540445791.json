@@ -1,0 +1,70 @@
+{
+ "conformsTo": "https://project-open-data.cio.gov/v1.1/schema",
+ "describedBy": "https://project-open-data.cio.gov/v1.1/schema/catalog.json",
+ "@context": "https://project-open-data.cio.gov/v1.1/schema/catalog.jsonld",
+ "@type": "dcat:Catalog",
+ "dataset": [
+  {
+   "@type": "dcat:Dataset",
+   "title": "International Energy Data: Other Products Application Programming Interface (API)",
+   "description": "This API provides international data on other petroleum products production, consumption, imports, and exports. Data organized by country. Users of the EIA API are required to obtain an API Key via this registration form: http://www.eia.gov/beta/api/register.cfm",
+   "modified": "2015-05-18",
+   "accessLevel": "restricted public",
+   "identifier": "DOE-019-540445791",
+   "dataQuality": true,
+   "landingPage": "http://www.eia.gov/beta/international/",
+   "license": "http://creativecommons.org/publicdomain/mark/1.0/other-pd",
+   "spatial": "Global",
+   "temporal": "1980/2013",
+   "publisher": {
+    "@type": "org:Organization",
+    "name": "U.S. Energy Information Administration"
+   },
+   "accrualPeriodicity": "R/P1Y",
+   "isPartOf": "DOE-019-IEDPOL-COLLECTION1",
+   "contactPoint": {
+    "@type": "vcard:Contact",
+    "fn": "William Jeffers",
+    "hasEmail": "mailto:data@eia.gov"
+   },
+   "distribution": [
+    {
+     "@type": "dcat:Distribution",
+     "accessURL": "https://www.eia.gov/beta/api/qb.cfm?category=1506602",
+     "title": "API Web Page"
+    },
+    {
+     "@type": "dcat:Distribution",
+     "accessURL": "https://api.eia.gov/category/?api_key=YOUR_API_KEY_HERE&category_id=1506602",
+     "format": "API",
+     "title": "Other Petroleum Products API"
+    }
+   ],
+   "keyword": [
+    "API",
+    "global data",
+    "international data",
+    "petroleum consumption",
+    "petroleum exports",
+    "petroleum imports",
+    "petroleum production",
+    "world data"
+   ],
+   "bureauCode": [
+    "019:20"
+   ],
+   "programCode": [
+    "019:022"
+   ],
+   "language": [
+    "en-US"
+   ],
+   "references": [
+    "http://www.eia.gov/tools/glossary/index.cfm?id=petroleum"
+   ],
+   "theme": [
+    "energy"
+   ]
+  }
+ ]
+}

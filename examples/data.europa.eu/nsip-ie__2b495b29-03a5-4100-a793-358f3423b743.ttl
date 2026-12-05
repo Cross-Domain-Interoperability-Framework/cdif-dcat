@@ -1,0 +1,20 @@
+PREFIX dcat: <http://www.w3.org/ns/dcat#>
+PREFIX dct:  <http://purl.org/dc/terms/>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+<http://data.europa.eu/88u/dataset/2b495b29-03a5-4100-a793-358f3423b743>
+        rdf:type                dcat:Dataset;
+        dct:accessRights        "restricted";
+        dct:accrualPeriodicity  "Annual";
+        dct:description         "The Survey on Income and Living Conditions (SILC) is primarily focused on the collection of information on the income and living conditions of different types of households and individuals in Ireland, in order to derive indicators on poverty, deprivation and social exclusion.  \r\nIt is a voluntary survey (for selected households).  Up until 2020 the SILC was carried out under EU legislation (Council Regulation No 1177/2003) and commenced in Ireland in June 2003. On 01/01/2021 Council Regulation No 1177/2003 was repealed by Regulation (EU) 2019/1700.\r\n\r\nThe EU-Statistics on Income and Living Conditions (EU-SILC) instrument is used as the EU reference source for comparative statistics on income distribution and social inclusion at national and European level. SILC is concerned with the measurement of income and living conditions of both households and individuals in Ireland. \r\n\r\nThe main poverty and social exclusion statistics presented are the ‘at risk of poverty’ (AROP) rate, the deprivation rate and the consistent poverty rate.  \r\n\r\nIt provides two types of annual data for the 28 European Union countries, Iceland, Norway, Switzerland and Türkiye:  \r\n• Cross-sectional data pertaining to a given time or a certain time period with variables on income, poverty, social exclusion and other living conditions, and  \r\n• Longitudinal data pertaining to individual-level changes over time, observed periodically over a two, three, four, five and six-year period.  \r\n\r\nA number of other key national indicators of poverty and social exclusion are also presented. Income statistics are primarily presented at national level, but they are also broken down by year and the following demographic characteristics;  \r\n• Sex  \r\n• Age Group  \r\n• Principal Economic Status  \r\n• Highest Education Level Attained  \r\n• Household Composition  \r\n• Number of persons at work in the household  \r\n• Tenure status  \r\n• Urban/rural location \r\n• Region Average income is also broken down by the composition of income. \r\n\r\nFurther distribution analysis of income is conducted through the calculation of the Gini coefficient, the quintile share ratio (QSR), quintile analysis and decile analysis.\r\n";
+        dct:identifier          "2b495b29-03a5-4100-a793-358f3423b743";
+        dct:issued              "2025-10-17T11:01:11"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+        dct:modified            "2025-10-17T11:02:57"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+        dct:publisher           <https://datacatalogue.gov.ie/organization/83ad965f-065b-472f-8c33-66717fda4b3b>;
+        dct:title               "Survey on Income and Living Conditions EU-SILC 2004";
+        dcat:theme              <http://publications.europa.eu/resource/authority/data-theme/EDUC> , <http://publications.europa.eu/resource/authority/data-theme/GOVE> , <http://publications.europa.eu/resource/authority/data-theme/SOCI> , <http://publications.europa.eu/resource/authority/data-theme/HEAL> .
+
+<https://datacatalogue.gov.ie/organization/83ad965f-065b-472f-8c33-66717fda4b3b>
+        rdf:type   foaf:Organization;
+        foaf:name  "Central Statistics Office" .

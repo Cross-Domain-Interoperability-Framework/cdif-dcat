@@ -1,0 +1,67 @@
+PREFIX dcat:  <http://www.w3.org/ns/dcat#>
+PREFIX dct:   <http://purl.org/dc/terms/>
+PREFIX foaf:  <http://xmlns.com/foaf/0.1/>
+PREFIX rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX skos:  <http://www.w3.org/2004/02/skos/core#>
+PREFIX vcard: <http://www.w3.org/2006/vcard/ns#>
+
+<http://data.europa.eu/88u/dataset/90a26128-6153-4fce-93d8-6563b1364166>
+        rdf:type                dcat:Dataset;
+        dct:accessRights        <http://publications.europa.eu/resource/authority/access-right/PUBLIC>;
+        dct:accrualPeriodicity  <http://publications.europa.eu/resource/authority/frequency/ANNUAL>;
+        dct:description         "Az adószakmai ellenőrzési tevékenység kiemelt mutatószámai 2016. évben igazgatóságonként és országosan 2015 -2016 évben, és Vám- és pénzügyőr szakmai ellenőrzési tevékenység kiemelt mutatószámai 2015-2016. években.";
+        dct:identifier          "90a26128-6153-4fce-93d8-6563b1364166";
+        dct:issued              "2021-12-15T12:29:49.097107"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+        dct:modified            "2023-04-03T15:05:22.284884"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+        dct:publisher           <https://kozadatportal.hu/organization/693eef29-e6dc-4e12-b3ec-16bd8cbff926>;
+        dct:spatial             <http://publications.europa.eu/resource/authority/atu/HUN>;
+        dct:temporal            [ rdf:type                       dct:PeriodOfTime;
+                                  <http://schema.org/endDate>    "2016-12-31T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+                                  <http://schema.org/startDate>  "2015-01-01T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime>
+                                ];
+        dct:title               "Az adószakmai ellenőrzési tevékenység kiemelt mutatószámai 2016. évben";
+        dcat:contactPoint       [ rdf:type        vcard:Kind;
+                                  vcard:hasEmail  <https://kozadatportal.hu/nav_kozpont@nav.gov.hu>
+                                ];
+        dcat:distribution       <http://data.europa.eu/88u/distribution/af95e8f3-7053-42db-8639-661d26131719>;
+        dcat:keyword            "adó" , "fiskális politika" , "végrehajtó szerv";
+        dcat:theme              <http://publications.europa.eu/resource/authority/data-theme/ECON> .
+
+<http://data.europa.eu/88u/distribution/af95e8f3-7053-42db-8639-661d26131719>
+        rdf:type         dcat:Distribution;
+        dct:description  "Belangrijkste indicatoren van de activiteiten op het gebied van professionele belastinginspecties in 2016 per directoraat en nationaal in 2015-2016, en van de activiteiten op het gebied van professionele douane- en financiële bewaking in 2015-2016."@nl-t-hu-t0-mtec , "2016. aasta maksuvaldkonna kutselise kontrollitegevuse põhinäitajad direktoraatide kaupa ja riigi tasandil aastatel 2015–2016 ning tolli- ja finantsjärelevalve valdkonna kutselise kontrollitegevuse põhinäitajad aastatel 2015–2016."@et-t-hu-t0-mtec , "Príomhtháscairí na gníomhaíochta cigireachta gairmiúla cánach in 2016 de réir stiúrthóireachta agus go náisiúnta in 2015-2016, agus na gníomhaíochta cigireachta gairmiúla garda custaim agus airgeadais in 2015-2016."@ga-t-hu-t0-mtec , "Основні показники діяльності податкової професійної інспекції у 2016 році за дирекціями та на національному рівні у 2015-2016 роках, а також професійної інспекційної діяльності митної та фінансової служби у 2015-2016 роках."@uk-t-hu-t0-mtec , "Nøgleindikatorer for den professionelle skattekontrolvirksomhed i 2016 efter direktorat og nationalt i 2015-2016 og for den professionelle told- og finanskontrolvirksomhed i 2015-2016."@da-t-hu-t0-mtec , "Nyckelindikatorer för yrkesinspektioner på skatteområdet 2016 per direktorat och nationellt 2015–2016 och för yrkesinspektioner på tull- och finansområdet 2015–2016."@sv-t-hu-t0-mtec , "Ključni kazalniki dejavnosti davčnega strokovnega inšpekcijskega nadzora v letu 2016 po direktoratih in na nacionalni ravni v obdobju 2015–2016 ter dejavnosti strokovnega inšpekcijskega nadzora carinskih in finančnih uslužbencev v obdobju 2015–2016."@sl-t-hu-t0-mtec , "Indicatori-cheie ai activității de inspecție profesională fiscală în 2016 pe direcții și la nivel național în perioada 2015-2016 și ai activității de inspecție profesională a agenților vamali și financiari în perioada 2015-2016."@ro-t-hu-t0-mtec , "Pagrindiniai 2016 m. mokesčių srities profesinio tikrinimo veiklos rodikliai pagal direktoratus ir nacionaliniu lygmeniu 2015–2016 m., taip pat 2015–2016 m. muitinės ir finansų apsaugos darbuotojų profesinio tikrinimo veiklos rodikliai."@lt-t-hu-t0-mtec , "Ключови показатели за дейността по професионална данъчна инспекция през 2016 г. по дирекции и на национално равнище през 2015—2016 г. и за дейността по професионална данъчна и финансова инспекция през 2015—2016 г."@bg-t-hu-t0-mtec , "Indicadores-chave da atividade de inspeção profissional fiscal em 2016, por direção e a nível nacional, em 2015-2016, e da atividade de inspeção profissional da guarda aduaneira e financeira em 2015-2016."@pt-t-hu-t0-mtec , "Klíčové ukazatele profesní kontrolní činnosti v oblasti daní v roce 2016 podle ředitelství a na vnitrostátní úrovni v letech 2015–2016 a profesní kontrolní činnosti celní a finanční stráže v letech 2015–2016."@cs-t-hu-t0-mtec , "Kluczowe wskaźniki działalności zawodowej w zakresie kontroli podatkowej w 2016 r. według dyrekcji i na szczeblu krajowym w latach 2015–2016 oraz działalności zawodowej w zakresie kontroli celnej i finansowej w latach 2015–2016."@pl-t-hu-t0-mtec , "Az adószakmai ellenőrzési tevékenység kiemelt mutatószámai 2016. évben igazgatóságonként és országosan 2015 -2016 évben, és Vám- és pénzügyőr szakmai ellenőrzési tevékenység kiemelt mutatószámai 2015-2016. években." , "Veroalan ammattitarkastustoiminnan keskeiset indikaattorit vuonna 2016 osastoittain ja kansallisesti vuosina 2015–2016 sekä tulli- ja talousvartioston ammattitarkastustoiminnan keskeiset indikaattorit vuosina 2015–2016."@fi-t-hu-t0-mtec , "Indikaturi ewlenin tal-attività ta’ spezzjoni professjonali tat-taxxa fl-2016 skont id-direttorat u fil-livell nazzjonali fl-2015-2016, u tal-attività ta’ spezzjoni professjonali tal-gwardji tad-dwana u tal-finanzi fl-2015-2016."@mt-t-hu-t0-mtec , "Indicatori chiave dell'attività di ispezione professionale fiscale nel 2016 per direzione e a livello nazionale nel 2015-2016 e dell'attività di ispezione professionale della guardia doganale e finanziaria nel 2015-2016."@it-t-hu-t0-mtec , "Βασικοί δείκτες της δραστηριότητας επαγγελματικού φορολογικού ελέγχου το 2016 ανά διεύθυνση και σε εθνικό επίπεδο την περίοδο 2015-2016, καθώς και της δραστηριότητας επαγγελματικού ελέγχου τελωνειακών και οικονομικών φρουρών την περίοδο 2015-2016."@el-t-hu-t0-mtec , "Schlüsselindikatoren für die Tätigkeit der Berufsaufsicht im Steuerbereich im Jahr 2016 nach Direktionen und auf nationaler Ebene im Zeitraum 2015-2016 sowie für die Tätigkeit der Berufsaufsicht im Zoll- und Finanzwesen im Zeitraum 2015-2016."@de-t-hu-t0-mtec , "Ključni pokazatelji aktivnosti poreznog stručnog nadzora u 2016. po upravama i na nacionalnoj razini u razdoblju 2015.–2016. te aktivnosti carinskog i financijskog nadzora u razdoblju 2015.–2016."@hr-t-hu-t0-mtec , "Key indicators of the tax professional inspection activity in 2016 by directorate and nationally in 2015-2016, and of the customs and finance guard professional inspection activity in 2015-2016."@en-t-hu-t0-mtec , "Indicadores clave de la actividad de inspección profesional fiscal en 2016 por dirección y a nivel nacional en 2015-2016, y de la actividad de inspección profesional de la guardia de aduanas y finanzas en 2015-2016."@es-t-hu-t0-mtec , "Kľúčové ukazovatele činnosti odbornej daňovej kontroly v roku 2016 podľa riaditeľstva a na vnútroštátnej úrovni v rokoch 2015 – 2016 a činnosti odbornej colnej a finančnej kontroly v rokoch 2015 – 2016."@sk-t-hu-t0-mtec , "Indicateurs clés de l'activité de contrôle professionnel fiscal en 2016 par direction et au niveau national en 2015-2016, et de l'activité de contrôle professionnel des douanes et des finances en 2015-2016."@fr-t-hu-t0-mtec , "Galvenie rādītāji par nodokļu profesionālo inspekciju darbību 2016. gadā sadalījumā pa direktorātiem un valsts līmenī 2015.–2016. gadā un par muitas un finanšu apsardzes profesionālo inspekciju darbību 2015.–2016. gadā."@lv-t-hu-t0-mtec;
+        dct:format       <http://publications.europa.eu/resource/authority/file-type/XLSX>;
+        dct:issued       "2021-12-15T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+        dct:modified     "2023-04-03T14:42:14.773106"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+        dct:title        "Ključni kazalniki dejavnosti davčnega nadzora v letu 2016"@sl-t-hu-t0-mtec , "Indicatori-cheie ai activității de audit fiscal în anul 2016"@ro-t-hu-t0-mtec , "Indicateurs clés de l'activité de contrôle fiscal en 2016"@fr-t-hu-t0-mtec , "2016. aasta maksuauditi peamised näitajad"@et-t-hu-t0-mtec , "Nøgleindikatorer for skatterevisionsaktiviteten i 2016"@da-t-hu-t0-mtec , "Kľúčové ukazovatele činnosti daňového auditu v roku 2016"@sk-t-hu-t0-mtec , "Belangrijkste indicatoren van de belastingcontroleactiviteit in 2016"@nl-t-hu-t0-mtec , "Indicadores clave de la actividad de auditoría fiscal en 2016"@es-t-hu-t0-mtec , "Pagrindiniai 2016 m. mokesčių audito veiklos rodikliai"@lt-t-hu-t0-mtec , "Ključni pokazatelji aktivnosti porezne revizije u 2016."@hr-t-hu-t0-mtec , "Galvenie rādītāji par nodokļu audita darbību 2016.gadā"@lv-t-hu-t0-mtec , "Βασικοί δείκτες της δραστηριότητας φορολογικού ελέγχου το 2016"@el-t-hu-t0-mtec , "Schlüsselindikatoren der Steuerprüfungstätigkeit im Jahr 2016"@de-t-hu-t0-mtec , "Основни показатели на данъчната ревизионна дейност през 2016 г."@bg-t-hu-t0-mtec , "Príomhtháscairí na gníomhaíochta iniúchóireachta cánach in 2016"@ga-t-hu-t0-mtec , "Indicatori chiave dell'attività di audit fiscale nel 2016"@it-t-hu-t0-mtec , "Основні показники діяльності податкової перевірки у 2016 році"@uk-t-hu-t0-mtec , "Indikaturi ewlenin tal-attività tal-awditjar tat-taxxa fl-2016"@mt-t-hu-t0-mtec , "Verotarkastustoiminnan keskeiset indikaattorit vuonna 2016"@fi-t-hu-t0-mtec , "Kluczowe wskaźniki działalności audytu podatkowego w 2016 r."@pl-t-hu-t0-mtec , "Klíčové ukazatele činnosti daňové kontroly v roce 2016"@cs-t-hu-t0-mtec , "Az adószakmai ellenőrzési tevékenység kiemelt mutatószámai 2016. évben" , "Key indicators of the tax audit activity in 2016"@en-t-hu-t0-mtec , "Principais indicadores da atividade de auditoria fiscal em 2016"@pt-t-hu-t0-mtec , "Nyckelindikatorer för skatterevisionen 2016"@sv-t-hu-t0-mtec;
+        dcat:accessURL   <https://kozadatportal.hu/dataset/90a26128-6153-4fce-93d8-6563b1364166/resource/91357810-da3c-4107-a41f-0425b25a9320/download/hat_1_2016.xlsx>;
+        dcat:byteSize    "63919"^^<http://www.w3.org/2001/XMLSchema#decimal>;
+        dcat:mediaType   <https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.spreadsheetml.sheet> .
+
+<https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.spreadsheetml.sheet>
+        rdf:type  dct:MediaType .
+
+<http://publications.europa.eu/resource/authority/data-theme/ECON>
+        rdf:type        skos:Concept;
+        skos:prefLabel  "Economy and finance"@en , "Gazdaság és pénzügy"@hu .
+
+<http://publications.europa.eu/resource/authority/atu/HUN>
+        rdf:type        dct:Location;
+        skos:prefLabel  "Hungary"@en , "Magyarország"@hu .
+
+<https://kozadatportal.hu/organization/693eef29-e6dc-4e12-b3ec-16bd8cbff926>
+        rdf:type       foaf:Organization , foaf:Agent;
+        foaf:homepage  <https://nav.gov.hu/>;
+        foaf:mbox      <mailto:https://nav.gov.hu/ugyfeliranytu/keressen_minket/levelkuldes>;
+        foaf:name      "Nemzeti Adó- és Vámhivatal" .
+
+<http://publications.europa.eu/resource/authority/file-type/XLSX>
+        rdf:type  dct:MediaTypeOrExtent , dct:FileFormat .
+
+<http://publications.europa.eu/resource/authority/access-right/PUBLIC>
+        rdf:type        dct:RightsStatement;
+        skos:prefLabel  "Publikus"@hu , "public"@en .
+
+<http://publications.europa.eu/resource/authority/frequency/ANNUAL>
+        rdf:type        dct:Frequency;
+        skos:prefLabel  "annual"@en , "évenkénti"@hu .

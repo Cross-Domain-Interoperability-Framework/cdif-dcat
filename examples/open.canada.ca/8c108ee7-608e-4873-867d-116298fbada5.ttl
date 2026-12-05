@@ -1,0 +1,162 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://open.canada.ca/dataset/8c108ee7-608e-4873-867d-116298fbada5> a dcat:Dataset ;
+    dct:accrualPeriodicity "not_planned" ;
+    dct:description """Global Affairs Canada uses the audit process as an important way to ensure the efficient use of public funds. The Office of the Chief Audit Executive leads this work by reviewing and assessing management practices and controls. Once the audit engagement is complete, the audit team recommends areas of improvement throughout the department.\r
+\r
+Global Affairs Canada regularly performs internal audits of its foreign affairs, international development and trade programs. The department then follows a diligent process to respond to all audit findings. This includes following up on detailed management action plans to specifically address any gaps or issues identified by the audits.\r
+\r
+These action plans ensure that recommendations are implemented and that risks are mitigated. Ultimately, they provide guidance on appropriate oversight and effective use of public funds so that Global Affairs Canada’s programs and activities in Canada and in missions around the world are delivered diligently. In addition, the Office of the Chief Audit Executive provides regular guidance and follow-up to the department throughout the year to ensure progress is being made on the action plans."""@en,
+        """Pour Affaires mondiales Canada, le processus d’audit est un moyen important de veiller à l’utilisation efficiente des fonds publics. Le Bureau du dirigeant principal de l’audit dirige ces travaux en examinant et en évaluant les pratiques et les contrôles de gestion. Une fois la mission d’audit terminée, l’équipe responsable de l’audit recommande des points à améliorer pour l’ensemble du Ministère.\r
+\r
+Affaires mondiales Canada effectue régulièrement d’audits internes de ses programmes relatifs aux affaires étrangères, au développement international et au commerce international. Le Ministère suit ensuite un processus rigoureux pour répondre à toutes les conclusions d’audits. Il effectue entre autres un suivi des plans d’action détaillés élaborés par la direction pour combler chacune des lacunes relevées dans les audits.\r
+\r
+Ces plans d’action visent à assurer la mise en œuvre des recommandations et l’atténuation des risques. Ultimement, ils fournissent une orientation quant à la surveillance adéquate et à l’utilisation efficiente des fonds publics afin que les programmes et les activités d’Affaires mondiales Canada, au Canada et dans les missions partout dans le monde, soient exécutés avec assiduité. En outre, le Bureau du dirigeant principal de l’audit oriente le Ministère et effectue un suivi auprès de lui tout au long de l’année pour assurer la progression adéquate de la mise en œuvre des plans d’action."""@fr ;
+    dct:identifier "8c108ee7-608e-4873-867d-116298fbada5" ;
+    dct:issued "2023-04-12T13:56:08.730772"^^xsd:dateTime ;
+    dct:modified "2026-09-10T11:52:56.508022"^^xsd:dateTime ;
+    dct:publisher <https://open.canada.ca/organization/d7c2580f-89c5-4705-9d56-6b0e8e5d9538> ;
+    dct:title "Audit of Internal Control over Financial Management (ICFM)"@en,
+        "Audit du contrôle interne en matière de gestion financière (CIGF)"@fr ;
+    dcat:contactPoint [ a vcard:Organization ;
+            vcard:hasEmail <mailto:vbs@international.gc.ca> ] ;
+    dcat:distribution <https://open.canada.ca/dataset/8c108ee7-608e-4873-867d-116298fbada5/resource/63dea9f4-176c-4d3e-868f-b1eabff8122f>,
+        <https://open.canada.ca/dataset/8c108ee7-608e-4873-867d-116298fbada5/resource/66592523-2802-42ef-b153-ac4e051866b3>,
+        <https://open.canada.ca/dataset/8c108ee7-608e-4873-867d-116298fbada5/resource/84f81d97-ca0b-4949-8f7c-fc3b09e657aa>,
+        <https://open.canada.ca/dataset/8c108ee7-608e-4873-867d-116298fbada5/resource/a683ed02-ff95-4e8c-a433-9974a371e613>,
+        <https://open.canada.ca/dataset/8c108ee7-608e-4873-867d-116298fbada5/resource/b02dd1f9-6adf-4b14-ab6d-f762bd657dfb>,
+        <https://open.canada.ca/dataset/8c108ee7-608e-4873-867d-116298fbada5/resource/b09d5e37-b091-4528-9128-eddec02d6c11>,
+        <https://open.canada.ca/dataset/8c108ee7-608e-4873-867d-116298fbada5/resource/c9678cca-365e-4b87-9cd5-9a709c0649df>,
+        <https://open.canada.ca/dataset/8c108ee7-608e-4873-867d-116298fbada5/resource/cdba93ea-9b1b-4de5-9bad-c3439e01adbb> ;
+    dcat:keyword "Audit"@en,
+        "ICFM"@en,
+        "Internal audit"@en,
+        "Office of the Chief Audit Executive"@en,
+        "action plans"@en,
+        "audit of"@en,
+        "control"@en,
+        "effective use"@en,
+        "financial management"@en,
+        "foreign affairs"@en,
+        "guidance"@en,
+        "international development"@en,
+        "missions"@en,
+        "oversight"@en,
+        "programs"@en,
+        "public funds"@en,
+        "risks"@en,
+        "trade"@en,
+        "Audit interne"@fr,
+        "Bureau du dirigeant principal de l’audit"@fr,
+        "CIGF"@fr,
+        "affaires étrangères"@fr,
+        "audit"@fr,
+        "audit de"@fr,
+        "conseils"@fr,
+        "contrôle"@fr,
+        "développement international et au commerce international"@fr,
+        "effectue entre autres"@fr,
+        "fonds publics"@fr,
+        "gestion financière"@fr,
+        "internes de ses programmes relatifs aux"@fr,
+        "missions"@fr,
+        "plans d’action"@fr,
+        "risques"@fr,
+        "surveillance"@fr .
+
+<https://open.canada.ca/dataset/8c108ee7-608e-4873-867d-116298fbada5/resource/63dea9f4-176c-4d3e-868f-b1eabff8122f> a dcat:Distribution ;
+    dct:description ""@en,
+        ""@fr ;
+    dct:format "HTML" ;
+    dct:issued "2026-09-03T13:36:53.747897"^^xsd:dateTime ;
+    dct:language "fr" ;
+    dct:modified "2026-09-03T13:36:53.719509"^^xsd:dateTime ;
+    dct:title "Internal Audit of Financial Management - 2011-03-25"@en,
+        "Vérification interne de la gestion financière - 2011-03-25"@fr ;
+    dcat:accessURL <https://webarchiveweb.wayback.bac-lac.canada.ca/web/20250611143823/https://www.international.gc.ca/gac-amc/publications/audits-verification/2011/dev-fm-gf.aspx?lang=fra> .
+
+<https://open.canada.ca/dataset/8c108ee7-608e-4873-867d-116298fbada5/resource/66592523-2802-42ef-b153-ac4e051866b3> a dcat:Distribution ;
+    dct:description ""@en,
+        ""@fr ;
+    dct:format "HTML" ;
+    dct:issued "2026-09-03T13:36:53.747896"^^xsd:dateTime ;
+    dct:language "en" ;
+    dct:modified "2026-09-03T13:36:53.716809"^^xsd:dateTime ;
+    dct:title "Internal Audit of Financial Management - 2011-03-25"@en,
+        "Vérification interne de la gestion financière - 2011-03-25"@fr ;
+    dcat:accessURL <https://webarchiveweb.wayback.bac-lac.canada.ca/web/20250611143823/https://www.international.gc.ca/gac-amc/publications/audits-verification/2011/dev-fm-gf.aspx?lang=eng> .
+
+<https://open.canada.ca/dataset/8c108ee7-608e-4873-867d-116298fbada5/resource/84f81d97-ca0b-4949-8f7c-fc3b09e657aa> a dcat:Distribution ;
+    dct:description ""@en,
+        ""@fr ;
+    dct:format "HTML" ;
+    dct:issued "2023-04-12T13:56:08.792421"^^xsd:dateTime ;
+    dct:language "en" ;
+    dct:modified "2026-09-10T11:52:56.500519"^^xsd:dateTime ;
+    dct:title "Audit of Internal Control over Financial Management (ICFM) - 2022-06-01"@en,
+        "Audit du contrôle interne en matière de gestion financière (CIGF) - 2022-06-01"@fr ;
+    dcat:accessURL <https://webarchiveweb.wayback.bac-lac.canada.ca/web/20250611141843/https:/www.international.gc.ca/transparency-transparence/audit-evaluation-verification/2022/2022-06-icfm.aspx?lang=eng> .
+
+<https://open.canada.ca/dataset/8c108ee7-608e-4873-867d-116298fbada5/resource/a683ed02-ff95-4e8c-a433-9974a371e613> a dcat:Distribution ;
+    dct:description ""@en,
+        ""@fr ;
+    dct:format "HTML" ;
+    dct:issued "2026-09-03T16:16:29.291872"^^xsd:dateTime ;
+    dct:language "en" ;
+    dct:modified "2026-09-03T16:16:29.270981"^^xsd:dateTime ;
+    dct:title "Audit Procedures Related to the 2010-2011 Departmental Financial Statements - 2011-10-01"@en,
+        "Procédures de vérification relatives aux états financiers ministériels de 2010-2011 - 2011-10-01"@fr ;
+    dcat:accessURL <https://webarchiveweb.wayback.bac-lac.canada.ca/web/20250611143843/https://www.international.gc.ca/gac-amc/publications/audits-verification/2011/ap_pv11.aspx?lang=eng> .
+
+<https://open.canada.ca/dataset/8c108ee7-608e-4873-867d-116298fbada5/resource/b02dd1f9-6adf-4b14-ab6d-f762bd657dfb> a dcat:Distribution ;
+    dct:description ""@en,
+        ""@fr ;
+    dct:format "HTML" ;
+    dct:issued "2026-09-03T16:26:21.323806"^^xsd:dateTime ;
+    dct:language "fr" ;
+    dct:modified "2026-09-03T16:26:21.303059"^^xsd:dateTime ;
+    dct:title "Audit Procedures Related to the 2010-2011 Departmental Financial Statements - 2011-10-01"@en,
+        "Procédures de vérification relatives aux états financiers ministériels de 2010-2011 - 2011-10-01"@fr ;
+    dcat:accessURL <https://webarchiveweb.wayback.bac-lac.canada.ca/web/20250611143843/https://www.international.gc.ca/gac-amc/publications/audits-verification/2011/ap_pv11.aspx?lang=fra> .
+
+<https://open.canada.ca/dataset/8c108ee7-608e-4873-867d-116298fbada5/resource/b09d5e37-b091-4528-9128-eddec02d6c11> a dcat:Distribution ;
+    dct:description ""@en,
+        ""@fr ;
+    dct:format "HTML" ;
+    dct:issued "2026-09-03T13:36:53.747888"^^xsd:dateTime ;
+    dct:language "en" ;
+    dct:modified "2026-09-03T13:36:53.710038"^^xsd:dateTime ;
+    dct:title "Audit of Internal Controls over Financial Reporting - 2017-04-10"@en,
+        "Audit des contrôles internes exercés sur les rapports financiers - 2017-04-10"@fr ;
+    dcat:accessURL <https://webarchiveweb.wayback.bac-lac.canada.ca/web/20240413191508/https://www.international.gc.ca/gac-amc/publications/audits-verification/2017/icfr-cirf.aspx?lang=eng> .
+
+<https://open.canada.ca/dataset/8c108ee7-608e-4873-867d-116298fbada5/resource/c9678cca-365e-4b87-9cd5-9a709c0649df> a dcat:Distribution ;
+    dct:description ""@en,
+        ""@fr ;
+    dct:format "HTML" ;
+    dct:issued "2026-09-03T13:36:53.747895"^^xsd:dateTime ;
+    dct:language "fr" ;
+    dct:modified "2026-09-03T13:36:53.713812"^^xsd:dateTime ;
+    dct:title "Audit of Internal Controls over Financial Reporting - 2017-04-10"@en,
+        "Audit des contrôles internes exercés sur les rapports financiers - 2017-04-10"@fr ;
+    dcat:accessURL <https://webarchiveweb.wayback.bac-lac.canada.ca/web/20240413191508/https://www.international.gc.ca/gac-amc/publications/audits-verification/2017/icfr-cirf.aspx?lang=fra> .
+
+<https://open.canada.ca/dataset/8c108ee7-608e-4873-867d-116298fbada5/resource/cdba93ea-9b1b-4de5-9bad-c3439e01adbb> a dcat:Distribution ;
+    dct:description ""@en,
+        ""@fr ;
+    dct:format "HTML" ;
+    dct:issued "2023-04-12T13:56:08.792427"^^xsd:dateTime ;
+    dct:language "fr" ;
+    dct:modified "2026-09-10T11:52:56.500582"^^xsd:dateTime ;
+    dct:title "Audit of Internal Control over Financial Management (ICFM) - 2022-06-01"@en,
+        "Audit du contrôle interne en matière de gestion financière (CIGF) - 2022-06-01"@fr ;
+    dcat:accessURL <https://webarchiveweb.wayback.bac-lac.canada.ca/web/20250613005431/https://www.international.gc.ca/transparency-transparence/audit-evaluation-verification/2022/2022-06-icfm.aspx?lang=fra> .
+
+<https://open.canada.ca/organization/d7c2580f-89c5-4705-9d56-6b0e8e5d9538> a foaf:Organization ;
+    foaf:name "Global Affairs Canada"@en,
+        "Affaires mondiales Canada"@fr .
+

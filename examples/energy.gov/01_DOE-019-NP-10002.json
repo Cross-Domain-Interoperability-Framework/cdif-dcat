@@ -1,0 +1,46 @@
+{
+ "conformsTo": "https://project-open-data.cio.gov/v1.1/schema",
+ "describedBy": "https://project-open-data.cio.gov/v1.1/schema/catalog.json",
+ "@context": "https://project-open-data.cio.gov/v1.1/schema/catalog.jsonld",
+ "@type": "dcat:Catalog",
+ "dataset": [
+  {
+   "@type": "dcat:Dataset",
+   "title": "Records Archives",
+   "description": "System preserves electronic Records",
+   "modified": "2016-05-04",
+   "accessLevel": "non-public",
+   "identifier": "DOE-019-NP-10002",
+   "dataQuality": true,
+   "license": "https://project-open-data.cio.gov/unknown-license/",
+   "publisher": {
+    "@type": "org:Organization",
+    "name": "Department of Energy"
+   },
+   "contactPoint": {
+    "@type": "vcard:Contact",
+    "fn": "Brenda Coblentz",
+    "hasEmail": "mailto:person-09@example.org"
+   },
+   "distribution": [
+    {
+     "@type": "dcat:Distribution",
+     "mediaType": "text/json",
+     "format": "json",
+     "title": "Records Archives",
+     "conformsTo": "https://project-open-data.cio.gov/v1.1/schema",
+     "downloadURL": "https://inventory.data.gov/dataset/1f31403d-dcee-403b-b1ab-6c855c79b4c2/resource/24cac18e-0c4c-4be2-875a-740d86a8983b/download/recordsarchives.json"
+    }
+   ],
+   "keyword": [
+    "records"
+   ],
+   "bureauCode": [
+    "019:60"
+   ],
+   "programCode": [
+    "019:060"
+   ]
+  }
+ ]
+}

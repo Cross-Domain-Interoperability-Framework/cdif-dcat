@@ -1,0 +1,64 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix gsp: <http://www.opengis.net/ont/geosparql#> .
+@prefix locn: <http://www.w3.org/ns/locn#> .
+@prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://open.canada.ca/dataset/14c97c9a-c9bf-4726-81b1-beda5614c788> a dcat:Dataset ;
+    dct:accrualPeriodicity "as_needed" ;
+    dct:description "This data provides the integrated cadastral framework for the specified Canada Land. The cadastral framework consists of active and superseded cadastral parcel, roads, easements, administrative areas, active lines, points and annotations. The cadastral lines form the boundaries of the parcels. COGO attributes are associated to the lines and depict the adjusted framework of the cadastral fabric. The cadastral annotations consist of lot numbers, block numbers, township numbers, etc. The cadastral framework is compiled from Canada Lands Survey Records (CLSR), Registration Plans (RS) and Location Sketches (LS) archived in the Canada Lands Survey Records."@en,
+        "Ces données fournissent le cadastre intégré pour la Terre du Canada spécifiée. Le canevas cadastral contient les parcelles, les routes, servitudes, zone administratives, lignes cadastrales, annotations et les points. Les lignes cadastrales forment les limites des parcelles. Des attributs COGO sont rattachés à ces lignes et montrent le canevas ajusté du morcellement foncier. Les annotations comprennent les numéros de lot, les numéros de bloc, les numéros de township, etc. Le canevas cadastral est compilé à partir des archives d'arpentage des Terres du Canada (CLSR), des plans d'enregistrement (PE) et des croquis de localisation (CL) archivés dans les Archives d'arpentage des Terres du Canada."@fr ;
+    dct:identifier "14c97c9a-c9bf-4726-81b1-beda5614c788" ;
+    dct:issued "2016-09-24T03:13:19.366394"^^xsd:dateTime ;
+    dct:modified "2017-01-30T09:05:25.320970"^^xsd:dateTime ;
+    dct:publisher <https://open.canada.ca/organization/9391E0A2-9717-4755-B548-4499C21F917B> ;
+    dct:spatial [ a dct:Location ;
+            locn:geometry "POLYGON ((-77.3674 48.0771, -77.3674 48.0430, -77.3323 48.0430, -77.3323 48.0771, -77.3674 48.0771))"^^gsp:wktLiteral,
+                "{\"type\": \"Polygon\", \"coordinates\": [[[-77.3674012, 48.0770928], [-77.3674012, 48.0430177], [-77.3322722, 48.0430177], [-77.3322722, 48.0770928], [-77.3674012, 48.0770928]]]}"^^<https://www.iana.org/assignments/media-types/application/vnd.geo+json> ] ;
+    dct:title "Cadastral Information for Lac Simon"@en,
+        "Information cadastrale pour Lac Simon"@fr ;
+    dcat:contactPoint [ a vcard:Organization ;
+            vcard:hasEmail <mailto:NRCan.geogratis-geogratis.RNCan@canada.ca> ] ;
+    dcat:distribution <https://open.canada.ca/dataset/14c97c9a-c9bf-4726-81b1-beda5614c788/resource/2ac566d8-4cb4-4599-ad7d-3ce82b1b788b>,
+        <https://open.canada.ca/dataset/14c97c9a-c9bf-4726-81b1-beda5614c788/resource/e3406e9c-a982-45a9-aae9-4573d13a2136> ;
+    dcat:keyword "boundaries"@en,
+        "canada lands"@en,
+        "indian lands"@en,
+        "indian reserves"@en,
+        "land management"@en,
+        "parcel"@en,
+        "survey"@en,
+        "arpentage"@fr,
+        "frontière"@fr,
+        "gestion des terres"@fr,
+        "parcelle"@fr,
+        "réserve indienne"@fr,
+        "terre indienne"@fr,
+        "terres du canada"@fr .
+
+<https://open.canada.ca/dataset/14c97c9a-c9bf-4726-81b1-beda5614c788/resource/2ac566d8-4cb4-4599-ad7d-3ce82b1b788b> a dcat:Distribution ;
+    dct:format "other" ;
+    dct:issued "2017-01-30T04:05:26.228149"^^xsd:dateTime ;
+    dct:language "en",
+        "fr" ;
+    dct:modified "2017-01-30T04:05:26.228149"^^xsd:dateTime ;
+    dct:title "Download DWG file through FTP"@en,
+        "Téléchargez le fichier DWG via FTP"@fr ;
+    dcat:accessURL <ftp://ftp.nrcan.gc.ca/ess/sgb_pub/sgb_datasets/qc/LAC_SIMON/LAC_SIMON_DWG.zip> .
+
+<https://open.canada.ca/dataset/14c97c9a-c9bf-4726-81b1-beda5614c788/resource/e3406e9c-a982-45a9-aae9-4573d13a2136> a dcat:Distribution ;
+    dct:format "SHP" ;
+    dct:issued "2017-01-30T04:05:26.228192"^^xsd:dateTime ;
+    dct:language "en",
+        "fr" ;
+    dct:modified "2017-01-30T04:05:26.228192"^^xsd:dateTime ;
+    dct:title "Download SHP file through FTP"@en,
+        "Téléchargez le fichier SHP via FTP"@fr ;
+    dcat:accessURL <ftp://ftp.nrcan.gc.ca/ess/sgb_pub/sgb_datasets/qc/LAC_SIMON/LAC_SIMON_SHP.zip> .
+
+<https://open.canada.ca/organization/9391E0A2-9717-4755-B548-4499C21F917B> a foaf:Organization ;
+    foaf:name "Natural Resources Canada"@en,
+        "Ressources naturelles Canada"@fr .
+

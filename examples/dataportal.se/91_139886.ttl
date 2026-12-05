@@ -1,0 +1,70 @@
+@prefix schema: <http://schema.org/> .
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix odrs: <http://schema.theodi.org/odrs#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
+@prefix store: <https://admin.dataportal.se/store/> .
+@prefix pubeu: <http://publications.europa.eu/resource/authority/> .
+@prefix es: <http://entrystore.org/terms/> .
+@prefix geosparql: <http://www.opengis.net/ont/geosparql#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+<https://statistikdatabasen.scb.se/dataset/TAB1171> a dcat:Dataset;
+  dcterms:modified "2007-12-20T09:30:00"^^xsd:dateTime;
+  dcterms:creator <http://dataportal.se/organisation/SE2021000837>;
+  dcterms:title "Företag och anställda (FDB) efter näringsgren SNI2002 och storleksklass. År 2003 - 2007"@sv,
+    "Enterprises and employees (FDB) by industrial classification SNI 2002 and size class. Year 2003 - 2007"@en;
+  dcterms:description "Företag och anställda (FDB) efter näringsgren SNI 2002, storleksklass, tabellinnehåll och år"@sv,
+    "Enterprises and employees (FDB) by industrial classification NACE Rev. 1.1, size class, observations and year"@en;
+  dcterms:format "application/json";
+  dcterms:publisher <http://dataportal.se/organisation/SE2021000837>;
+  dcterms:license <http://creativecommons.org/publicdomain/zero/1.0/>;
+  dcterms:language <http://publications.europa.eu/resource/authority/language/SWE>,
+    <http://publications.europa.eu/resource/authority/language/ENG>;
+  dcat:distribution <https://statistikdatabasen.scb.se/distribution/sv/TAB1171>, <https://statistikdatabasen.scb.se/distribution/en/TAB1171>;
+  dcat:keyword "Näringsverksamhet"@sv, "Business activities"@en, "Företagsdatabasen (FDB)"@sv,
+    "Statistical Business Register"@en;
+  dcat:theme <http://publications.europa.eu/resource/authority/data-theme/ECON>;
+  dcat:landingPage <https://www.statistikdatabasen.scb.se/goto/sv/ssd/FDBR>, <https://www.statistikdatabasen.scb.se/goto/en/ssd/FDBR>;
+  dcat:contactPoint <https://statistikdatabasen.scb.se/contactperson/3374>;
+  dcterms:accrualPeriodicity <http://publications.europa.eu/resource/authority/frequency/ANNUAL>;
+  dcterms:accessRights <http://publications.europa.eu/resource/authority/access-right/PUBLIC>;
+  dcterms:identifier "TAB1171" .
+
+<https://statistikdatabasen.scb.se/distribution/sv/TAB1171> a dcat:Distribution;
+  dcterms:title "Metadata (sv)"@sv;
+  dcterms:format "application/json";
+  dcterms:license <http://creativecommons.org/publicdomain/zero/1.0/>;
+  dcterms:language <http://publications.europa.eu/resource/authority/language/SWE>;
+  dcat:accessURL <https://api.scb.se/OV0104/v1/doris/sv/ssd/NV/NV0101/FDBR> .
+
+<https://statistikdatabasen.scb.se/distribution/en/TAB1171> a dcat:Distribution;
+  dcterms:title "Metadata (en)"@en;
+  dcterms:format "application/json";
+  dcterms:license <http://creativecommons.org/publicdomain/zero/1.0/>;
+  dcterms:language <http://publications.europa.eu/resource/authority/language/ENG>;
+  dcat:accessURL <https://api.scb.se/OV0104/v1/doris/en/ssd/NV/NV0101/FDBR> .
+
+<https://statistikdatabasen.scb.se/contactperson/3374> a vcard:Individual;
+  vcard:fn "SCB:s företagsregister";
+  vcard:hasEmail <mailto:scbforetag@scb.se> .
+
+<http://dataportal.se/organisation/SE2021000837> a foaf:Agent;
+  dcterms:description "SCB tillgängliggör statistik från ett flertal datamängder inom sin avgiftsfinansierade verksamhet. Dessa datamängder skräddarsys efter kundernas behov genom sambearbetningar från SCB:s olika register. SCB tar ut avgifter för dessa tjänster enligt principen om full kostnadstäckning, vilket innebär att avgiften ska motsvara den faktiska kostnaden för att producera och handlägga uppdraget. Avgiften bestäms av SCB i enlighet med avgiftsförordningen (1992:191) och myndighetens instruktion. Storleken på avgiften varierar beroende på uppdragets omfattning och komplexitet."@sv;
+  foaf:name "Statistikmyndigheten SCB - Statistiska centralbyrån"@sv;
+  foaf:mbox <mailto:px@scb.se>, <mailto:https://www.scb.se/>;
+  foaf:page <https://www.scb.se>;
+  dcterms:type <http://purl.org/adms/publishertype/NationalAuthority>;
+  dcterms:identifier "2021000837";
+  owl:sameAs <https://bolagsverket.se/vardefulla-datamangder-bulkfil/dataset/scb>, <https://bolagsverket.se/vardefulla-datamangder-api/dataset/scb>,
+    <https://www.dataportal.se/organisations/778_1b1c866785c22474e0adb68eec49a4b2>, <https://www.dataportal.se/organisations/612_5673>,
+    <https://www.dataportal.se/organisations/612_5672>;
+  <https://www.w3.org/ns/org#classification> <https://dataportal.se/concepts/orgAspects/feeFinanzing> .

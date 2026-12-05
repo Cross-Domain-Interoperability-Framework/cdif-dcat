@@ -1,0 +1,192 @@
+PREFIX dcat:   <http://www.w3.org/ns/dcat#>
+PREFIX dcatap: <http://data.europa.eu/r5r/>
+PREFIX dct:    <http://purl.org/dc/terms/>
+PREFIX foaf:   <http://xmlns.com/foaf/0.1/>
+PREFIX locn:   <http://www.w3.org/ns/locn#>
+PREFIX prov:   <http://www.w3.org/ns/prov#>
+PREFIX rdf:    <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs:   <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX skos:   <http://www.w3.org/2004/02/skos/core#>
+
+<http://data.europa.eu/88u/distribution/70c1a5cc-073a-4478-ac13-c46aa0e5d611>
+        rdf:type            dcat:Distribution;
+        dct:format          <http://publications.europa.eu/resource/authority/file-type/WMS_SRVC>;
+        dct:modified        "2026-01-23"^^<http://www.w3.org/2001/XMLSchema#date>;
+        dct:rights          [ rdf:type    dct:RightsStatement;
+                              rdfs:label  "brak ograniczeń"@pl
+                            ];
+        dct:title           "pohľad"@sk-t-en-t0-mtec , "vista"@es-t-en-t0-mtec , "προβολή"@el-t-en-t0-mtec , "peržiūrėti"@lt-t-en-t0-mtec , "apskatīt"@lv-t-en-t0-mtec , "vy"@sv-t-en-t0-mtec , "Blick"@de-t-en-t0-mtec , "udsigt"@da-t-en-t0-mtec , "vaade"@et-t-en-t0-mtec , "vista"@pt-t-en-t0-mtec , "view"@en , "näkymä"@fi-t-en-t0-mtec , "kilátás"@hu-t-en-t0-mtec , "pogled"@hr-t-en-t0-mtec , "Visualizza"@it-t-en-t0-mtec , "Zobrazit"@cs-t-en-t0-mtec , "Вид з вікна"@uk-t-en-t0-mtec , "изглед"@bg-t-en-t0-mtec , "vue"@fr-t-en-t0-mtec , "vizualizare"@ro-t-en-t0-mtec , "il-viżwalizzazzjoni"@mt-t-en-t0-mtec , "Bekijk"@nl-t-en-t0-mtec , "widok"@pl-t-en-t0-mtec , "pogled"@sl-t-en-t0-mtec , "amharc"@ga-t-en-t0-mtec;
+        dcat:accessService  <urn:edp-geo-harvest:d25fb94a-15da-471a-a7cc-e83c28ae9d8a_ds>;
+        dcat:accessURL      <https://mpzp.igeomap.pl/cgi-bin/102004> .
+
+<http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/custodian>
+        rdf:type  dcat:Role .
+
+<urn:edp-geo-harvest:d25fb94a-15da-471a-a7cc-e83c28ae9d8a_ds>
+        rdf:type                  dcat:DataService;
+        <http://data.europa.eu/930/serviceProtocol>
+                <http://www.opengeospatial.org/standards/wms>;
+        <http://data.europa.eu/930/serviceType>
+                <http://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceType/view>;
+        dct:title                 "WMS"@en;
+        dcat:endpointDescription  <https://mpzp.igeomap.pl/cgi-bin/102004>;
+        dcat:endpointURL          <https://mpzp.igeomap.pl/cgi-bin/102004> .
+
+<http://data.europa.eu/88u/dataset/d25fb94a-15da-471a-a7cc-e83c28ae9d8a>
+        rdf:type                      dcat:Dataset;
+        <http://data.europa.eu/930/custodian>
+                [ rdf:type       foaf:Organization;
+                  locn:address   [ rdf:type           locn:Address;
+                                   locn:adminUnitL1   "Polska";
+                                   locn:postCode      "95-070";
+                                   locn:postName      "Aleksandrów Łódzki";
+                                   locn:thoroughfare  "ul. Plac Kościuszki 2"
+                                 ];
+                  foaf:homepage  <https://aleksandrow-lodzki.pl/>;
+                  foaf:mbox      <mailto:gmina@aleksandrow-lodzki.pl>;
+                  foaf:name      "Urząd Miejski w Aleksandrowie Łódzkim";
+                  foaf:phone     <tel:+%2B48422700300>
+                ];
+        <http://data.europa.eu/930/resourceType>
+                <http://inspire.ec.europa.eu/metadata-codelist/ResourceType/dataset>;
+        dcatap:applicableLegislation  <http://data.europa.eu/eli/dir/2007/2/oj>;
+        dct:conformsTo                [ rdf:type    dct:Standard;
+                                        dct:issued  "2013-04-04"^^<http://www.w3.org/2001/XMLSchema#date>;
+                                        dct:title   "Technical Guidance for the implementation of INSPIRE View Services"@pl
+                                      ];
+        dct:conformsTo                [ rdf:type    dct:Standard;
+                                        dct:issued  "2009-10-20"^^<http://www.w3.org/2001/XMLSchema#date>;
+                                        dct:title   "Rozporządzenie Komisji (WE) nr 976/2009 z dnia 19 października 2009 r. w sprawie wykonania dyrektywy 2007/2/WE Parlamentu Europejskiego i Rady w zakresie usług sieciowych"@pl
+                                      ];
+        dct:conformsTo                [ rdf:type    dct:Standard;
+                                        dct:issued  "2010-12-08"^^<http://www.w3.org/2001/XMLSchema#date>;
+                                        dct:title   "Rozporządzenie Komisji (UE) nr 1089/2010 z dnia 23 listopada 2010 r. w sprawie wykonania dyrektywy 2007/2/WE Parlamentu Europejskiego i Rady w zakresie interoperacyjności zbiorów i usług danych przestrzennych"@pl
+                                      ];
+        dct:description               "Serviciul de vizualizare OGC WMS pentru publicarea părții grafice (desen) a planurilor locale de zonare ale municipalității Aleksandrów Łódzki (102004 _3). Serviciul vă permite să vizualizați date sub formă de hărți raster."@ro-t-pl-t0-mtec , "OGC WMS skatīšanās pakalpojums Aleksandrów Łódzki pašvaldības vietējo zonējuma plānu grafiskās daļas (rasējuma) publicēšanai (102004 _3). Pakalpojums ļauj apskatīt datus rastra karšu veidā."@lv-t-pl-t0-mtec , "OGC WMS megtekintési szolgáltatás Aleksandrów Łódzki (102004 _3) település helyi területrendezési tervei grafikus részének (rajzának) közzétételére. A szolgáltatás lehetővé teszi az adatok megtekintését raszteres térképek formájában."@hu-t-pl-t0-mtec , "Serviço de visualização OGC WMS para a publicação da parte gráfica (desenho) dos planos de urbanização locais do município de Aleksandrów Łódzki (102004 _3). O serviço permite-lhe visualizar dados na forma de mapas raster."@pt-t-pl-t0-mtec , "OGC WMS vaatamisteenus Aleksandrów Łódzki omavalitsuse kohalike detailplaneeringute graafilise osa (joonise) avaldamiseks (102004 _3). Teenus võimaldab teil vaadata andmeid rasterkaartide kujul."@et-t-pl-t0-mtec , "Prohlížecí služba OGC WMS pro zveřejnění grafické části (kresby) územních plánů obce Aleksandrów Łódzki (102004 _3). Služba umožňuje zobrazit data ve formě rastrových map."@cs-t-pl-t0-mtec , "Seirbhís féachana OGC WMS chun an chuid ghrafach (líníocht) de phleananna criosaithe áitiúla bhardas Aleksandrów Łódzki (102004 _3) a fhoilsiú. Ligeann an tseirbhís duit sonraí a fheiceáil i bhfoirm léarscáileanna raster."@ga-t-pl-t0-mtec , "OGC WMS servizz ta' wiri għall-pubblikazzjoni tal-parti grafika (tfassil) tal-pjanijiet ta' tqassim f'żoni lokali tal-muniċipalità ta' Aleksandrów Łódzki (102004 _3). Is-servizz jippermettilek tara data fil-forma ta 'mapep raster."@mt-t-pl-t0-mtec , "Observatórium OGC WMS na uverejňovanie grafickej časti (kresby) miestnych územných plánov obce Aleksandrów Łódzki (102004 _3). Služba umožňuje zobraziť údaje vo forme rastrových máp."@sk-t-pl-t0-mtec , "Usluga gledanja OGC WMS-a za objavu grafičkog dijela (crteža) lokalnih prostornih planova općine Aleksandrów Łódzki (102004 _3). Usluga vam omogućuje pregled podataka u obliku rasterskih karata."@hr-t-pl-t0-mtec , "OGC WMS servicio de visualización para la publicación de la parte gráfica (dibujo) de los planes de zonificación local del municipio de Aleksandrów Łódzki (102004 _3). El servicio le permite ver los datos en forma de mapas rasterizados."@es-t-pl-t0-mtec , "OGC WMS storitev pregledovanja za objavo grafičnega dela (risbe) lokalnih prostorskih načrtov občine Aleksandrów Łódzki (102004 _3). Storitev vam omogoča ogled podatkov v obliki rastrskih zemljevidov."@sl-t-pl-t0-mtec , "Servizio di visualizzazione OGC WMS per la pubblicazione della parte grafica (disegno) dei piani urbanistici locali del comune di Aleksandrów Łódzki (102004 _3). Il servizio permette di visualizzare i dati sotto forma di mappe raster."@it-t-pl-t0-mtec , "OGC WMS peržiūros paslauga Aleksandruvo Lodzės savivaldybės (102004 _3) vietinių zonų planų grafinei daliai (piešimui) publikuoti. Paslauga leidžia peržiūrėti duomenis rastrinių žemėlapių pavidalu."@lt-t-pl-t0-mtec , "OGC WMS service de visualisation pour la publication de la partie graphique (dessin) des plans de zonage locaux de la municipalité d'Aleksandrów Łódzki (102004 _3). Le service vous permet d'afficher des données sous forme de cartes matricielles."@fr-t-pl-t0-mtec , "OGC WMS-Besichtigungsdienst für die Veröffentlichung des grafischen Teils (Zeichnung) der örtlichen Bebauungspläne der Gemeinde Aleksandrów Łódzki (102004 _3). Mit dem Dienst können Sie Daten in Form von Rasterkarten anzeigen."@de-t-pl-t0-mtec , "OGC WMS-kijkdienst voor de publicatie van het grafische gedeelte (tekening) van de lokale bestemmingsplannen van de gemeente Aleksandrów Łódzki (102004 _3). Met de service kunt u gegevens bekijken in de vorm van rasterkaarten."@nl-t-pl-t0-mtec , "OGC WMS-visningstjeneste til offentliggørelse af den grafiske del (tegning) af lokalplanerne for Aleksandrów Łódzki kommune (102004 _3). Tjenesten giver dig mulighed for at se data i form af rasterkort."@da-t-pl-t0-mtec , "OGC WMS -katselupalvelu Aleksandrów Łódzkin kunnan paikallisten kaavoitussuunnitelmien graafisen osan (piirustus) julkaisemista varten (102004 _3). Palvelun avulla voit tarkastella tietoja rasterikarttojen muodossa."@fi-t-pl-t0-mtec , "OGC WMS viewing service for the publication of the graphic part (drawing) of the local zoning plans of the municipality of Aleksandrów Łódzki (102004 _3) (Υπηρεσία προβολής OGC WMS για τη δημοσίευση του γραφικού τμήματος (σχέδιο) των τοπικών χωροταξικών σχεδίων του δήμου Aleksandrów Łódzki (102004 3)). Η υπηρεσία σας επιτρέπει να δείτε τα δεδομένα με τη μορφή χαρτών ράστερ."@el-t-pl-t0-mtec , "OGC WMS viewing service for the publication of the graphic part (drawing) of the local zoning plans of the municipality of Aleksandrów Łódzki (102004 _3). The service allows you to view data in the form of raster maps."@en-t-pl-t0-mtec , "Usługa przeglądania w standardzie OGC WMS służąca do publikacji części graficznej (rysunek) miejscowych planów zagospodarowania przestrzennego gminy Aleksandrów Łódzki (102004_3). Usługa pozwala na przeglądanie danych w postaci map rastrowych."@pl , "Сервіс перегляду OGC WMS для публікації графічної частини (креслення) планів місцевого районування муніципалітету Александрув-Лодзький (102004 _3). Сервіс дозволяє переглядати дані у вигляді растрових карт."@uk-t-pl-t0-mtec , "OGC WMS visningstjänst för publicering av den grafiska delen (ritningen) av de lokala detaljplanerna för kommunen Aleksandrów Łódzki (102004 _3). Tjänsten låter dig visa data i form av rasterkartor."@sv-t-pl-t0-mtec , "OGC WMS viewing service for the publication of the graphic part (drawing) of the local zoning plans of the municipality of Aleksandrów Łódzki (102004 _3) (Служба за наблюдение на OGC WMS за публикуване на графичната част (чертеж) на местните устройствени планове на община Александров Лодзки (102004 3). Услугата ви позволява да преглеждате данни под формата на растерни карти."@bg-t-pl-t0-mtec;
+        dct:modified                  "2026-01-23"^^<http://www.w3.org/2001/XMLSchema#date>;
+        dct:spatial                   [ rdf:type   dct:Location;
+                                        dcat:bbox  "POLYGON((19.1385541 51.8841449,19.3572732 51.8841449,19.3572732 51.7712184,19.1385541 51.7712184,19.1385541 51.8841449))"^^<http://www.opengis.net/ont/geosparql#wktLiteral>
+                                      ];
+        dct:title                     "Aleksandrów Łódzki - WMS servizz ta' telespettatur tar-reġistru tal-MPZP (102004 _3, iMPZP)"@mt-t-pl-t0-mtec , "Aleksandrów Łódzki - Seirbhís lucht féachana WMS de chlár MPZP (102004 _3, iMPZP)"@ga-t-pl-t0-mtec , "Aleksandrów Łódzki - Servicio de visualización WMS del registro MPZP (102004 _3, iMPZP)"@es-t-pl-t0-mtec , "Aleksandrów Łódzki – WMS-ova usluga gledanja registra MPZP-a (102004 _3, iMPZP)"@hr-t-pl-t0-mtec , "Aleksandrów Łódzki - usługa przeglądania WMS rejestru MPZP (102004_3, iMPZP)"@pl , "Aleksandrów Łódzki - Serviciul de vizualizare WMS al registrului MPZP (102004 _3, iMPZP)"@ro-t-pl-t0-mtec , "Aleksandrów Łódzki - WMS viewer service of the MPZP register (102004 _3, iMPZP) (Услуга за преглед на WMS на регистъра MPZP (102004 3, iMPZP)"@bg-t-pl-t0-mtec , "Aleksandrów Łódzki - WMS viewer service of the MPZP register (102004 _3, iMPZP)"@en-t-pl-t0-mtec , "Aleksandrów Łódzki - Service de visionnage WMS du registre MPZP (102004 _3, iMPZP)"@fr-t-pl-t0-mtec , "Aleksandrów Łódzki - MPZP-rekisterin WMS-katselupalvelu (102004 _3, iMPZP)"@fi-t-pl-t0-mtec , "Aleksandrów Łódzki - MPZP reģistra WMS skatītāju pakalpojums (102004 _3, iMPZP)"@lv-t-pl-t0-mtec , "Aleksandrów Łódzki - Υπηρεσία προβολής WMS του μητρώου MPZP (102004 _3, iMPZP)"@el-t-pl-t0-mtec , "Aleksandrów Łódzki - WMS viewer service van het MPZP register (102004 _3, iMPZP)"@nl-t-pl-t0-mtec , "Aleksandrów Łódzki - WMS-fremvisertjeneste i MPZP-registret (102004 _3, iMPZP)"@da-t-pl-t0-mtec , "Aleksandrów Łódzki - WMS-Betrachterdienst des MPZP-Registers (102004 _3, iMPZP)"@de-t-pl-t0-mtec , "Aleksandrów Łódzki - storitev WMS pregledovalnika registra MPZP (102004 _3, iMPZP)"@sl-t-pl-t0-mtec , "Aleksandrów Łódzki - MPZP registro (102004 _3, iMPZP) WMS žiūrovų tarnyba"@lt-t-pl-t0-mtec , "Aleksandrów Łódzki - Prohlížecí služba WMS registru MPZP (102004 _3, iMPZP)"@cs-t-pl-t0-mtec , "Aleksandrów Łódzki - послуга перегляду WMS реєстру MPZP (102004 _3, iMPZP)"@uk-t-pl-t0-mtec , "Aleksandrów Łódzki - MPZP registri WMS vaatamisteenus (102004 _3, iMPZP)"@et-t-pl-t0-mtec , "Aleksandrów Łódzki - Serviço de visualização WMS do registo MPZP (102004 _3, iMPZP)"@pt-t-pl-t0-mtec , "Aleksandrów Łódzki - WMS-visningstjänst för MPZP-registret (102004 _3, iMPZP)"@sv-t-pl-t0-mtec , "Aleksandrów Łódzki - Servizio di visualizzazione WMS del registro MPZP (102004 _3, iMPZP)"@it-t-pl-t0-mtec , "Aleksandrów Łódzki - WMS divácka služba registra MPZP (102004 _3, iMPZP)"@sk-t-pl-t0-mtec , "Aleksandrów Łódzki - Az MPZP regiszter WMS-megtekintő szolgáltatása (102004 _3, iMPZP)"@hu-t-pl-t0-mtec;
+        dcat:distribution             <http://data.europa.eu/88u/distribution/70c1a5cc-073a-4478-ac13-c46aa0e5d611>;
+        dcat:theme                    <http://publications.europa.eu/resource/authority/data-theme/AGRI>;
+        dcat:theme                    [ rdf:type        skos:Concept;
+                                        skos:inScheme   [ rdf:type    skos:ConceptScheme;
+                                                          dct:issued  "2017-06-17"^^<http://www.w3.org/2001/XMLSchema#date>;
+                                                          dct:title   "Polski Tezaurus Planistyczny POLPLAN"@pl
+                                                        ];
+                                        skos:prefLabel  "Zasięg aktu planowania przestrzennego"
+                                      ];
+        dcat:theme                    [ rdf:type        skos:Concept;
+                                        skos:inScheme   [ rdf:type    skos:ConceptScheme;
+                                                          dct:issued  "2017-06-17"^^<http://www.w3.org/2001/XMLSchema#date>;
+                                                          dct:title   "Polski Tezaurus Planistyczny POLPLAN"@pl
+                                                        ];
+                                        skos:prefLabel  "#PSDI"
+                                      ];
+        dcat:theme                    [ rdf:type        skos:Concept;
+                                        skos:inScheme   [ rdf:type    skos:ConceptScheme;
+                                                          dct:issued  "2008-06-01"^^<http://www.w3.org/2001/XMLSchema#date>;
+                                                          dct:title   "GEMET - INSPIRE themes, version 1.0"@pl
+                                                        ];
+                                        skos:prefLabel  "Zagospodarowanie przestrzenne"
+                                      ];
+        dcat:theme                    [ rdf:type        skos:Concept;
+                                        skos:inScheme   [ rdf:type    skos:ConceptScheme;
+                                                          dct:issued  "2017-06-17"^^<http://www.w3.org/2001/XMLSchema#date>;
+                                                          dct:title   "Polski Tezaurus Planistyczny POLPLAN"@pl
+                                                        ];
+                                        skos:prefLabel  "Akt planowania przestrzennego"
+                                      ];
+        dcat:theme                    [ rdf:type        skos:Concept;
+                                        skos:inScheme   [ rdf:type    skos:ConceptScheme;
+                                                          dct:issued  "2008-12-03"^^<http://www.w3.org/2001/XMLSchema#date>;
+                                                          dct:title   "Rozporządzenie Komisji (WE) nr 1205/2008 z dnia 3 grudnia 2008 r. w sprawie wykonania dyrektywy 2007/2/WE Parlamentu Europejskiego i Rady w zakresie metadanych, Część D 4"@pl
+                                                        ];
+                                        skos:prefLabel  "infoMapAccessService"
+                                      ];
+        dcat:theme                    [ rdf:type        skos:Concept;
+                                        skos:inScheme   [ rdf:type    skos:ConceptScheme;
+                                                          dct:issued  "2017-06-17"^^<http://www.w3.org/2001/XMLSchema#date>;
+                                                          dct:title   "Polski Tezaurus Planistyczny POLPLAN"@pl
+                                                        ];
+                                        skos:prefLabel  "Struktura przestrzenna"
+                                      ];
+        dcat:theme                    [ rdf:type        skos:Concept;
+                                        skos:inScheme   [ rdf:type    skos:ConceptScheme;
+                                                          dct:issued  "2017-06-17"^^<http://www.w3.org/2001/XMLSchema#date>;
+                                                          dct:title   "Polski Tezaurus Planistyczny POLPLAN"@pl
+                                                        ];
+                                        skos:prefLabel  "Struktura funkcjonalna"
+                                      ];
+        dcat:theme                    [ rdf:type        skos:Concept;
+                                        skos:inScheme   [ rdf:type    skos:ConceptScheme;
+                                                          dct:issued  "2017-06-17"^^<http://www.w3.org/2001/XMLSchema#date>;
+                                                          dct:title   "Polski Tezaurus Planistyczny POLPLAN"@pl
+                                                        ];
+                                        skos:prefLabel  "#INSPIRE"
+                                      ];
+        prov:qualifiedAttribution     [ rdf:type      prov:Attribution;
+                                        dcat:hadRole  <http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/custodian>;
+                                        prov:agent    [ rdf:type       foaf:Organization;
+                                                        locn:address   [ rdf:type           locn:Address;
+                                                                         locn:adminUnitL1   "Polska";
+                                                                         locn:postCode      "95-070";
+                                                                         locn:postName      "Aleksandrów Łódzki";
+                                                                         locn:thoroughfare  "ul. Plac Kościuszki 2"
+                                                                       ];
+                                                        foaf:homepage  <https://aleksandrow-lodzki.pl/>;
+                                                        foaf:mbox      <mailto:gmina@aleksandrow-lodzki.pl>;
+                                                        foaf:name      "Urząd Miejski w Aleksandrowie Łódzkim";
+                                                        foaf:phone     <tel:+%2B48422700300>
+                                                      ]
+                                      ];
+        prov:wasUsedBy                [ rdf:type                   prov:Activity;
+                                        prov:generated             [ rdf:type         prov:Entity;
+                                                                     dct:description  "Zasób opracowany zgodnie ze specyfikacją"@pl;
+                                                                     dct:type         <http://inspire.ec.europa.eu/metadata-codelist/DegreeOfConformity/conformant>
+                                                                   ];
+                                        prov:qualifiedAssociation  [ rdf:type      prov:Association;
+                                                                     prov:hadPlan  [ rdf:type             prov:Plan;
+                                                                                     prov:wasDerivedFrom  [ rdf:type    prov:Entity;
+                                                                                                            dct:issued  "2010-12-08"^^<http://www.w3.org/2001/XMLSchema#date>;
+                                                                                                            dct:title   "Rozporządzenie Komisji (UE) nr 1089/2010 z dnia 23 listopada 2010 r. w sprawie wykonania dyrektywy 2007/2/WE Parlamentu Europejskiego i Rady w zakresie interoperacyjności zbiorów i usług danych przestrzennych"@pl
+                                                                                                          ]
+                                                                                   ]
+                                                                   ]
+                                      ];
+        prov:wasUsedBy                [ rdf:type                   prov:Activity;
+                                        prov:generated             [ rdf:type         prov:Entity;
+                                                                     dct:description  "Zasób opracowany zgodnie ze specyfikacją"@pl;
+                                                                     dct:type         <http://inspire.ec.europa.eu/metadata-codelist/DegreeOfConformity/conformant>
+                                                                   ];
+                                        prov:qualifiedAssociation  [ rdf:type      prov:Association;
+                                                                     prov:hadPlan  [ rdf:type             prov:Plan;
+                                                                                     prov:wasDerivedFrom  [ rdf:type    prov:Entity;
+                                                                                                            dct:issued  "2009-10-20"^^<http://www.w3.org/2001/XMLSchema#date>;
+                                                                                                            dct:title   "Rozporządzenie Komisji (WE) nr 976/2009 z dnia 19 października 2009 r. w sprawie wykonania dyrektywy 2007/2/WE Parlamentu Europejskiego i Rady w zakresie usług sieciowych"@pl
+                                                                                                          ]
+                                                                                   ]
+                                                                   ]
+                                      ];
+        prov:wasUsedBy                [ rdf:type                   prov:Activity;
+                                        prov:generated             [ rdf:type         prov:Entity;
+                                                                     dct:description  "Zasób opracowany zgodnie ze specyfikacją"@pl;
+                                                                     dct:type         <http://inspire.ec.europa.eu/metadata-codelist/DegreeOfConformity/conformant>
+                                                                   ];
+                                        prov:qualifiedAssociation  [ rdf:type      prov:Association;
+                                                                     prov:hadPlan  [ rdf:type             prov:Plan;
+                                                                                     prov:wasDerivedFrom  [ rdf:type    prov:Entity;
+                                                                                                            dct:issued  "2013-04-04"^^<http://www.w3.org/2001/XMLSchema#date>;
+                                                                                                            dct:title   "Technical Guidance for the implementation of INSPIRE View Services"@pl
+                                                                                                          ]
+                                                                                   ]
+                                                                   ]
+                                      ];
+        foaf:isPrimaryTopicOf         []  .
+
+<http://publications.europa.eu/resource/authority/file-type/WMS_SRVC>
+        rdf:type  dct:MediaType .
+
+<http://www.opengeospatial.org/standards/wms>
+        rdf:type  dct:Standard .

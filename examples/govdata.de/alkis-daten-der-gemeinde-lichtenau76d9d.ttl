@@ -1,0 +1,88 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcatde: <http://dcat-ap.de/def/dcatde/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix gsp: <http://www.opengis.net/ont/geosparql#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ckan.open.nrw.de/dataset/f74504e9-373a-485a-a9ce-0f89a94d7485> a dcat:Dataset ;
+    dcatde:contributorID <http://dcat-ap.de/def/contributors/gdiDE>,
+        <http://dcat-ap.de/def/contributors/openNRW> ;
+    dct:accessRights <http://publications.europa.eu/resource/authority/access-right/PUBLIC> ;
+    dct:accrualPeriodicity <http://publications.europa.eu/resource/authority/frequency/WEEKLY> ;
+    dct:description "Die hier angebotenen ALKIS-Daten enthalten neben den Flurstücken und Gebäuden alle Elemente der Geobasisdaten des Liegenschaftskatasters. Nicht enthalten sind Daten zu Eigentümern, da diese wegen ihrer datenschutzrechtlichen Relevanz nicht im Rahmen von Open Data abgegeben werden." ;
+    dct:identifier "bf36ad82-c3a4-4636-a768-eee0b65ceed4" ;
+    dct:issued "2024-09-19"^^xsd:date ;
+    dct:language <http://publications.europa.eu/resource/authority/language/DEU> ;
+    dct:modified "2026-07-13"^^xsd:date ;
+    dct:publisher [ a foaf:Agent ;
+            foaf:homepage <https://www.kreis-paderborn.de/> ;
+            foaf:mbox "GIS@kreis-paderborn.de" ;
+            foaf:name "Kreis Paderborn" ] ;
+    dct:spatial [ a dct:Location ;
+            dcat:bbox "POLYGON ((8.7300 51.7000, 9.0100 51.7000, 9.0100 51.5200, 8.7300 51.5200, 8.7300 51.7000))"^^gsp:wktLiteral ] ;
+    dct:title "ALKIS-Daten der Gemeinde Lichtenau" ;
+    dct:type <http://publications.europa.eu/resource/authority/dataset-type/GEOSPATIAL> ;
+    adms:identifier "Nbf7a90dd7ca04b5c8f8af9f147249522" ;
+    dcat:contactPoint [ a vcard:Organization ;
+            vcard:fn "Kreis Paderborn" ;
+            vcard:hasCountryName "Deutschland" ;
+            vcard:hasEmail <mailto:GIS@kreis-paderborn.de> ;
+            vcard:hasLocality "Paderborn" ;
+            vcard:hasPostalCode "33102" ;
+            vcard:hasStreetAddress "Aldegreverstraße 10-14" ;
+            vcard:hasTelephone <tel:+05251-3086240> ;
+            vcard:hasURL <https://www.kreis-paderborn.de/> ] ;
+    dcat:distribution <https://www.kreis-paderborn.de/opendata/alkis/pakete_pro_gemeinde/Lichtenau_NAS.html#download-bf36ad82-c3a4-4636-a768-eee0b65ceed4>,
+        <https://www.kreis-paderborn.de/opendata/alkis/pakete_pro_gemeinde/Lichtenau_SHAPE.html#download-bf36ad82-c3a4-4636-a768-eee0b65ceed4> ;
+    dcat:keyword "alkis",
+        "kreis-paderborn",
+        "lichtenau",
+        "nas",
+        "opendata",
+        "shape" ;
+    dcat:theme <http://publications.europa.eu/resource/authority/data-theme/AGRI>,
+        <http://publications.europa.eu/resource/authority/data-theme/ENVI>,
+        <http://publications.europa.eu/resource/authority/data-theme/GOVE>,
+        <http://publications.europa.eu/resource/authority/data-theme/REGI>,
+        <http://publications.europa.eu/resource/authority/data-theme/TECH>,
+        <http://publications.europa.eu/resource/authority/data-theme/TRAN> .
+
+<http://publications.europa.eu/resource/authority/access-right/PUBLIC> a dct:RightsStatement .
+
+<http://publications.europa.eu/resource/authority/frequency/WEEKLY> a dct:Frequency .
+
+<http://publications.europa.eu/resource/authority/language/DEU> a dct:LinguisticSystem .
+
+<https://www.kreis-paderborn.de/opendata/alkis/pakete_pro_gemeinde/Lichtenau_NAS.html#download-bf36ad82-c3a4-4636-a768-eee0b65ceed4> a dcat:Distribution ;
+    dct:description "ALKIS-Daten der Gemeinde Lichtenau (NAS)" ;
+    dct:format "HTML" ;
+    dct:issued "2026-10-28T10:26:35.325942"^^xsd:dateTime ;
+    dct:license <http://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess/noLimitations> ;
+    dct:modified "2026-10-28T23:52:29.721250"^^xsd:dateTime ;
+    dct:title "ALKIS-Daten der Gemeinde Lichtenau (NAS)" ;
+    dcat:accessURL <https://www.kreis-paderborn.de/opendata/alkis/pakete_pro_gemeinde/Lichtenau_NAS.html> ;
+    dcat:downloadURL <https://www.kreis-paderborn.de/opendata/alkis/pakete_pro_gemeinde/Lichtenau_NAS.html> ;
+    dcat:mediaType "text/html" .
+
+<https://www.kreis-paderborn.de/opendata/alkis/pakete_pro_gemeinde/Lichtenau_SHAPE.html#download-bf36ad82-c3a4-4636-a768-eee0b65ceed4> a dcat:Distribution ;
+    dct:description "ALKIS-Daten der Gemeinde Lichtenau (Shape)" ;
+    dct:format "HTML" ;
+    dct:issued "2026-10-28T10:26:35.325939"^^xsd:dateTime ;
+    dct:license <http://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess/noLimitations> ;
+    dct:modified "2026-10-28T23:52:29.721183"^^xsd:dateTime ;
+    dct:title "ALKIS-Daten der Gemeinde Lichtenau (Shape)" ;
+    dcat:accessURL <https://www.kreis-paderborn.de/opendata/alkis/pakete_pro_gemeinde/Lichtenau_SHAPE.html> ;
+    dcat:downloadURL <https://www.kreis-paderborn.de/opendata/alkis/pakete_pro_gemeinde/Lichtenau_SHAPE.html> ;
+    dcat:mediaType "text/html" .
+
+<http://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess/noLimitations> a dct:LicenseDocument ;
+    dct:type <http://purl.org/adms/licencetype/UnknownIPR> .
+
+<https://www.kreis-paderborn.de/opendata/alkis/pakete_pro_gemeinde/Lichtenau_NAS.html> a rdfs:Resource .
+
+<https://www.kreis-paderborn.de/opendata/alkis/pakete_pro_gemeinde/Lichtenau_SHAPE.html> a rdfs:Resource .
+

@@ -1,0 +1,55 @@
+{
+ "@context": "https://project-open-data.cio.gov/v1.1/schema/catalog.jsonld",
+ "@id": "https://healthdata.gov/data.json",
+ "@type": "dcat:Catalog",
+ "conformsTo": "https://project-open-data.cio.gov/v1.1/schema",
+ "describedBy": "https://project-open-data.cio.gov/v1.1/schema/catalog.json",
+ "dataset": [
+  {
+   "accessLevel": "public",
+   "landingPage": "https://www.fda.gov/drugs",
+   "bureauCode": [
+    "009:10"
+   ],
+   "issued": "2016-09-16",
+   "@type": "dcat:Dataset",
+   "modified": "2025-03-17",
+   "keyword": [
+    "drug",
+    "pharmaceuticals",
+    "medications",
+    "health-care",
+    "prescription-drugs"
+   ],
+   "contactPoint": {
+    "@type": "vcard:Contact",
+    "fn": "Division of Drug Information",
+    "hasEmail": "mailto:druginfo@fda.hhs.gov"
+   },
+   "publisher": {
+    "@type": "org:Organization",
+    "name": "U.S. Food and Drug Administration"
+   },
+   "identifier": "ANDA214088",
+   "description": "Butalbital and Acetaminophen is a prescription oral tablet combining butalbital (a barbiturate for muscle relaxation) and acetaminophen (a pain reliever) to treat tension headaches. Available in strengths like 325mg acetaminophen with 50mg butalbital, it's a controlled substance (Schedule III) manufactured by Burel Pharmaceuticals, LLC under ANDA214088. This information was generated using AI and is provided for informational and research purposes only.",
+   "title": "Butalbital and acetaminophen",
+   "programCode": [
+    "009:002"
+   ],
+   "distribution": [
+    {
+     "mediaType": "text/html",
+     "downloadURL": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=214088",
+     "description": "\n        Access the FDA dataset for Butalbital and acetaminophen — ANDA 214088 submitted by Mylan Institutional LLC\n    ",
+     "@type": "dcat:Distribution",
+     "title": "Butalbital and acetaminophen"
+    }
+   ],
+   "license": "https://open.fda.gov/license",
+   "accrualPeriodicity": "R/P1Y",
+   "theme": [
+    "FDA"
+   ]
+  }
+ ]
+}

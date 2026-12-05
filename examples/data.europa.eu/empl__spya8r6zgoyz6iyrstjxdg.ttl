@@ -1,0 +1,186 @@
+PREFIX dcat:  <http://www.w3.org/ns/dcat#>
+PREFIX dct:   <http://purl.org/dc/terms/>
+PREFIX foaf:  <http://xmlns.com/foaf/0.1/>
+PREFIX rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX skos:  <http://www.w3.org/2004/02/skos/core#>
+PREFIX vcard: <http://www.w3.org/2006/vcard/ns#>
+
+<http://data.europa.eu/88u/dataset/spya8r6zgoyz6iyrstjxdg>
+        rdf:type           dcat:Dataset;
+        <http://data.europa.eu/88u/ontology/dcatapop#debugInfo>
+                "EUODP Legacy->DEU xslt, version:20220321";
+        dct:accessRights   <http://publications.europa.eu/resource/authority/access-right/PUBLIC>;
+        dct:description    "LMP:n interventiomenot – Norja"@fi-t-en-t0-mtec , "Izdatki za intervencijo PNT – Norveška"@sl-t-en-t0-mtec , "Despesas por intervenção PMT — Noruega"@pt-t-en-t0-mtec , "Rashodi po intervenciji u vezi s LMP-om – Norveška"@hr-t-en-t0-mtec , "Az LMP-beavatkozások kiadásai – Norvégia"@hu-t-en-t0-mtec , "Uitgaven in het kader van de LMP-interventie — Noorwegen"@nl-t-en-t0-mtec , "Dépenses par intervention PMT — Norvège"@fr-t-en-t0-mtec , "Ausgaben nach LMP-Interventionen – Norwegen"@de-t-en-t0-mtec , "Expenditure by LMP intervention - Norway"@en , "Išlaidos pagal LMP intervenciją – Norvegija"@lt-t-en-t0-mtec , "Caiteachas de réir idirghabháil BMC — an Iorua"@ga-t-en-t0-mtec , "Udgifter efter LMP-intervention — Norge"@da-t-en-t0-mtec , "Spese per intervento LMP — Norvegia"@it-t-en-t0-mtec , "Výdaje podle intervence LMP – Norsko"@cs-t-en-t0-mtec , "Cheltuieli per intervenție LMP – Norvegia"@ro-t-en-t0-mtec , "Wydatki w ramach interwencji LMP – Norwegia"@pl-t-en-t0-mtec , "Разходи по интервенция на ПНЛП — Норвегия"@bg-t-en-t0-mtec , "Δαπάνες παρέμβασης ΠΔΤ — Νορβηγία"@el-t-en-t0-mtec , "Gastos por intervención de LMP — Noruega"@es-t-en-t0-mtec , "LMP intervences izdevumi — Norvēģija"@lv-t-en-t0-mtec , "Utgifter för åtgärder inom ramen för LMP – Norge"@sv-t-en-t0-mtec , "LMP sekkumise kulud – Norra"@et-t-en-t0-mtec , "Výdavky na intervenciu LMP – Nórsko"@sk-t-en-t0-mtec , "Nefqa skont l-intervent tal-LMP — in-Norveġja"@mt-t-en-t0-mtec;
+        dct:identifier     "http://data.europa.eu/88u/dataset/SPyA8R6zgOYz6iYrSTJxdg" , "LMP_EXPME$NO";
+        dct:modified       "2022-10-26"^^<http://www.w3.org/2001/XMLSchema#date>;
+        dct:publisher      <http://publications.europa.eu/resource/authority/corporate-body/EMPL>;
+        dct:temporal       <http://purl.org/dc/terms/PeriodOfTime/d9a01870-8589-4f3a-acd5-be1f0be6ebdc>;
+        dct:title          "Despesas por intervenção PMT — Noruega"@pt-t-en-t0-mtec , "Nefqa skont l-intervent tal-LMP — in-Norveġja"@mt-t-en-t0-mtec , "Išlaidos pagal LMP intervenciją – Norvegija"@lt-t-en-t0-mtec , "Utgifter för åtgärder inom ramen för LMP – Norge"@sv-t-en-t0-mtec , "LMP intervences izdevumi — Norvēģija"@lv-t-en-t0-mtec , "Разходи по интервенция на ПНЛП — Норвегия"@bg-t-en-t0-mtec , "Uitgaven in het kader van de LMP-interventie — Noorwegen"@nl-t-en-t0-mtec , "LMP sekkumise kulud – Norra"@et-t-en-t0-mtec , "Izdatki za intervencijo PNT – Norveška"@sl-t-en-t0-mtec , "Az LMP-beavatkozások kiadásai – Norvégia"@hu-t-en-t0-mtec , "Wydatki w ramach interwencji LMP – Norwegia"@pl-t-en-t0-mtec , "Cheltuieli per intervenție LMP – Norvegia"@ro-t-en-t0-mtec , "Gastos por intervención de LMP — Noruega"@es-t-en-t0-mtec , "Caiteachas de réir idirghabháil BMC — an Iorua"@ga-t-en-t0-mtec , "Rashodi po intervenciji u vezi s LMP-om – Norveška"@hr-t-en-t0-mtec , "Výdavky na intervenciu LMP – Nórsko"@sk-t-en-t0-mtec , "LMP:n interventiomenot – Norja"@fi-t-en-t0-mtec , "Ausgaben nach LMP-Interventionen – Norwegen"@de-t-en-t0-mtec , "Δαπάνες παρέμβασης ΠΔΤ — Νορβηγία"@el-t-en-t0-mtec , "Dépenses par intervention PMT — Norvège"@fr-t-en-t0-mtec , "Výdaje podle intervence LMP – Norsko"@cs-t-en-t0-mtec , "Udgifter efter LMP-intervention — Norge"@da-t-en-t0-mtec , "Spese per intervento LMP — Norvegia"@it-t-en-t0-mtec , "Expenditure by LMP intervention - Norway"@en;
+        dct:type           <http://publications.europa.eu/resource/authority/dataset-type/STATISTICAL>;
+        dcat:contactPoint  <http://www.w3.org/2006/vcard/ns#Kind/4066a3a6-6746-4e4a-ab69-c57918bbbf90>;
+        dcat:distribution  <http://data.europa.eu/88u/distribution/74437371-f16c-496a-89d0-bacc5e785703> , <http://data.europa.eu/88u/distribution/65aa8dcb-e293-4fbb-a78b-e6bec736e020> , <http://data.europa.eu/88u/distribution/66adc8b1-b5a3-4079-a357-206d53d54554> , <http://data.europa.eu/88u/distribution/89345507-6736-4035-9555-5756bd7b012a> , <http://data.europa.eu/88u/distribution/1fb40c08-534c-4396-8dd8-004269c6c0aa> , <http://data.europa.eu/88u/distribution/7faf9130-3953-440f-8427-2719826000d7>;
+        dcat:landingPage   <https://webgate.ec.europa.eu/empl/redisstat/databrowser/product/page/LMP_EXPME%24NO>;
+        dcat:theme         <http://publications.europa.eu/resource/authority/data-theme/SOCI>;
+        foaf:page          <http://ec.europa.eu/employment_social/employment_analysis/lmp/lmp_esms.htm> , <http://ec.europa.eu/social/home.jsp> , <https://wikis.ec.europa.eu/display/EUROSTATHELP> .
+
+<http://publications.europa.eu/resource/authority/documentation-type/DOCUMENTATION_MAIN>
+        rdf:type  skos:Concept .
+
+<http://publications.europa.eu/resource/authority/documentation-type/WEBPAGE_RELATED>
+        rdf:type  skos:Concept .
+
+<http://data.europa.eu/88u/distribution/1fb40c08-534c-4396-8dd8-004269c6c0aa>
+        rdf:type        dcat:Distribution;
+        dct:format      <http://publications.europa.eu/resource/authority/file-type/OP_DATPRO>;
+        dct:identifier  "http://data.europa.eu/88u/distribution/02d37529-be3a-4f67-adfc-c5404e18ae01";
+        dct:license     <http://publications.europa.eu/resource/authority/licence/CC_BY_4_0>;
+        dct:rights      <http://publications.europa.eu/resource/authority/access-right/PUBLIC>;
+        dct:title       "Visualización de datos. Tablas, gráficos y visualizaciones de mapas también están disponibles."@es-t-en-t0-mtec , "Viżwalizzazzjoni tad-data. It-tabella, il-graffs u l-viżwalizzazzjonijiet tal-mapep huma disponibbli wkoll. Viżwalizzazzjoni tad-data.\nIt-tabella, il-graffs u l-viżwalizzazzjonijiet tal-mapep huma disponibbli wkoll."@mt-t-en-t0-mtec , "Duomenų vizualizacija. Taip pat galima rasti lentelę, grafikus ir žemėlapių vizualizacijas."@lt-t-en-t0-mtec , "Vizualizace dat. K dispozici jsou také tabulky, grafy a mapové vizualizace."@cs-t-en-t0-mtec , "Datavisualisatie. Er zijn ook tabellen, grafieken en kaartvisualisaties beschikbaar."@nl-t-en-t0-mtec , "Data visualization. Table, graphs and map visualizations are also available."@en , "Візуалізація даних. Також доступні таблиці, графіки та візуалізації карт. Візуалізація даних.\nТакож доступні таблиці, графіки та візуалізації карт."@uk-t-en-t0-mtec , "Andmete visualiseerimine. Saadaval on ka tabel, graafikud ja kaardi visualiseerimine."@et-t-en-t0-mtec , "Οπτικοποίηση δεδομένων. Διατίθενται επίσης πίνακες, γραφήματα και απεικονίσεις χαρτών."@el-t-en-t0-mtec , "Visualização de dados. Tabela, gráficos e visualizações de mapas também estão disponíveis."@pt-t-en-t0-mtec , "Vizualizacija podataka. Dostupne su i tablice, grafikoni i vizualizacije karata. Vizualizacija podataka.\nDostupne su i tablice, grafikoni i vizualizacije karata."@hr-t-en-t0-mtec , "Wizualizacja danych. Dostępne są również tabele, wykresy i wizualizacje map."@pl-t-en-t0-mtec , "Datan visualisointi. Saatavilla on myös taulukoita, kaavioita ja karttavisualisointia."@fi-t-en-t0-mtec , "Datavisualisering. Tabeller, grafer och kartvisualiseringar finns också tillgängliga."@sv-t-en-t0-mtec , "Vizualizacija podatkov. Na voljo so tudi tabela, grafi in vizualizacije zemljevidov."@sl-t-en-t0-mtec , "Визуализация на данни. Налични са също таблици, графики и визуализации на карти."@bg-t-en-t0-mtec , "Léirshamhlú sonraí. Tá tábla, graif agus léirshamhlú léarscáile ar fáil freisin."@ga-t-en-t0-mtec , "Datenvisualisierung. Tabellen, Grafiken und Kartenvisualisierungen stehen ebenfalls zur Verfügung."@de-t-en-t0-mtec , "Datu vizualizācija. Pieejamas arī tabulas, diagrammas un karšu vizualizācijas."@lv-t-en-t0-mtec , "Visualisation des données. Des tableaux, des graphiques et des visualisations de cartes sont également disponibles."@fr-t-en-t0-mtec , "Datavisualisering. Tabel, grafer og kortvisualiseringer er også tilgængelige."@da-t-en-t0-mtec , "Adatvizualizáció. Táblázatok, grafikonok és térképmegjelenítések is rendelkezésre állnak."@hu-t-en-t0-mtec , "Visualizzazione dei dati. Sono disponibili anche tabelle, grafici e mappe."@it-t-en-t0-mtec , "Vizualizácia dát. K dispozícii sú aj tabuľky, grafy a vizualizácie máp."@sk-t-en-t0-mtec , "Vizualizarea datelor. Sunt disponibile, de asemenea, tabele, grafice și vizualizări ale hărților."@ro-t-en-t0-mtec;
+        dct:type        <http://publications.europa.eu/resource/authority/distribution-type/VISUALIZATION>;
+        dcat:accessURL  <https://webgate.ec.europa.eu/empl/redisstat/databrowser/product/view/LMP_EXPME$NO> .
+
+<http://ec.europa.eu/employment_social/employment_analysis/lmp/lmp_esms.htm>
+        rdf:type                 foaf:Document;
+        dct:format               <http://publications.europa.eu/resource/authority/file-type/OP_DATPRO>;
+        dct:title                "ESMS metadata (Euro-SDMX Metadata structure) HTML"@en;
+        dct:type                 <http://publications.europa.eu/resource/authority/documentation-type/DOCUMENTATION_MAIN>;
+        <http://schema.org/url>  "http://ec.europa.eu/employment_social/employment_analysis/lmp/lmp_esms.htm"@en;
+        foaf:topic               <http://data.europa.eu/88u/dataset/spya8r6zgoyz6iyrstjxdg> .
+
+<http://data.europa.eu/88u/distribution/65aa8dcb-e293-4fbb-a78b-e6bec736e020>
+        rdf:type        dcat:Distribution;
+        dct:format      <http://publications.europa.eu/resource/authority/file-type/TSV>;
+        dct:identifier  "http://data.europa.eu/88u/distribution/9abdd155-d51f-40f6-b2a0-2688d1a8b106";
+        dct:license     <http://publications.europa.eu/resource/authority/licence/CC_BY_4_0>;
+        dct:rights      <http://publications.europa.eu/resource/authority/access-right/PUBLIC>;
+        dct:title       "Laadige alla andmestik TSV-vormingus (mitte kokkusurutud)"@et-t-en-t0-mtec , "Adatkészlet letöltése TSV formátumban (nem tömörítve)"@hu-t-en-t0-mtec , "Pobierz zestaw danych w formacie TSV (nie skompresowany)"@pl-t-en-t0-mtec , "Stáhněte si datový soubor ve formátu TSV (není komprimovaný)"@cs-t-en-t0-mtec , "Ladda ner dataset i TSV-format (inte komprimerat)"@sv-t-en-t0-mtec , "Λήψη συνόλου δεδομένων σε μορφή TSV (μη συμπιεσμένο)"@el-t-en-t0-mtec , "Télécharger l’ensemble de données au format TSV (non compressé)"@fr-t-en-t0-mtec , "Prenos nabora podatkov v formatu TSV (ne stisnjen)"@sl-t-en-t0-mtec , "Scarica il set di dati in formato TSV (non compresso)"@it-t-en-t0-mtec , "Íoslódáil tacar sonraí i bhformáid TSV (nach bhfuil comhbhrúite)"@ga-t-en-t0-mtec , "Descargar el conjunto de datos en formato TSV (no comprimido)"@es-t-en-t0-mtec , "Descărcați setul de date în format TSV (necomprimat)"@ro-t-en-t0-mtec , "Download datasæt i TSV-format (ikke komprimeret)"@da-t-en-t0-mtec , "Download dataset in TSV-formaat (niet gecomprimeerd)"@nl-t-en-t0-mtec , "Download dataset in TSV format (not compressed)"@en , "Завантажити набір даних у форматі TSV (не стискається)"@uk-t-en-t0-mtec , "Sťahovanie dát vo formáte TSV (nie komprimované)"@sk-t-en-t0-mtec , "Baixe o conjunto de dados no formato TSV (não comprimido)"@pt-t-en-t0-mtec , "Datensatz im TSV-Format herunterladen (nicht komprimiert)"@de-t-en-t0-mtec , "Lataa tietoaineisto TSV-muodossa (ei pakattu)"@fi-t-en-t0-mtec , "Niżżel is-sett tad-data f’format TSV (mhux kompressat)"@mt-t-en-t0-mtec , "Изтегляне на набор от данни във формат TSV (не компресиран)"@bg-t-en-t0-mtec , "Parsisiųsti duomenų rinkinį TSV formatu (nesuspaustas)"@lt-t-en-t0-mtec , "Lejupielādēt datu kopu TSV formātā (nav saspiests)"@lv-t-en-t0-mtec , "Preuzimanje skupova podataka u TSV formatu (ne komprimirano)"@hr-t-en-t0-mtec;
+        dct:type        <http://publications.europa.eu/resource/authority/distribution-type/DOWNLOADABLE_FILE>;
+        dcat:accessURL  <https://webgate.ec.europa.eu/empl/redisstat/api/dissemination/sdmx/2.1/data/lmp_expme$no?format=tsv&compressed=false>;
+        dcat:mediaType  <http://www.iana.org/assignments/media-types/text/tab-separated-values> .
+
+<http://www.iana.org/assignments/media-types/text/tab-separated-values>
+        rdf:type  dct:MediaType .
+
+<http://www.w3.org/2006/vcard/ns#Kind/4066a3a6-6746-4e4a-ab69-c57918bbbf90>
+        rdf:type                 vcard:Kind;
+        vcard:hasAddress         <http://www.w3.org/2006/vcard/ns#Address/b4bbc05d-8abf-41d0-85b8-e24e671cb1e8>;
+        vcard:hasTelephone       <http://data.europa.eu/88u/voice/+3222991111>;
+        vcard:hasURL             <http://ec.europa.eu/social/main.jsp?catId=2&langId=en&acronym=contact>;
+        vcard:organisation-name  "Directorate General for Employment,social affairs & inclusion" .
+
+<http://ec.europa.eu/social/home.jsp>
+        rdf:type                 foaf:Document;
+        dct:format               <http://publications.europa.eu/resource/authority/file-type/OP_DATPRO>;
+        dct:title                "Default_Title"@en;
+        dct:type                 <http://publications.europa.eu/resource/authority/documentation-type/WEBPAGE_RELATED>;
+        <http://schema.org/url>  "http://ec.europa.eu/social/home.jsp"@en;
+        foaf:topic               <http://data.europa.eu/88u/dataset/spya8r6zgoyz6iyrstjxdg> .
+
+<https://webgate.ec.europa.eu/empl/redisstat/databrowser/product/page/LMP_EXPME%24NO>
+        rdf:type                 foaf:Document;
+        <http://schema.org/url>  "https://webgate.ec.europa.eu/empl/redisstat/databrowser/product/page/LMP_EXPME%24NO";
+        foaf:topic               <http://data.europa.eu/88u/dataset/spya8r6zgoyz6iyrstjxdg> .
+
+<http://purl.org/dc/terms/PeriodOfTime/d9a01870-8589-4f3a-acd5-be1f0be6ebdc>
+        rdf:type        dct:PeriodOfTime;
+        dcat:endDate    "2020-01-01"^^<http://www.w3.org/2001/XMLSchema#date>;
+        dcat:startDate  "1998-01-01"^^<http://www.w3.org/2001/XMLSchema#date> .
+
+<http://publications.europa.eu/resource/authority/dataset-type/STATISTICAL>
+        rdf:type  skos:Concept .
+
+<http://publications.europa.eu/resource/authority/file-type/JSON>
+        rdf:type  dct:MediaTypeOrExtent .
+
+<https://wikis.ec.europa.eu/display/EUROSTATHELP>
+        rdf:type                 foaf:Document;
+        dct:format               <http://publications.europa.eu/resource/authority/file-type/OP_DATPRO>;
+        dct:title                "Eurostat - European statistics : online help"@en;
+        dct:type                 <http://publications.europa.eu/resource/authority/documentation-type/WEBPAGE_RELATED>;
+        <http://schema.org/url>  "https://wikis.ec.europa.eu/display/EUROSTATHELP"@en;
+        foaf:topic               <http://data.europa.eu/88u/dataset/spya8r6zgoyz6iyrstjxdg> .
+
+<http://publications.europa.eu/resource/authority/file-type/XML>
+        rdf:type  dct:MediaTypeOrExtent .
+
+<http://ec.europa.eu/social/main.jsp?catId=2&langId=en&acronym=contact>
+        rdf:type                 foaf:Document;
+        <http://schema.org/url>  "http://ec.europa.eu/social/main.jsp?catId=2&langId=en&acronym=contact";
+        foaf:topic               <file:///usr/verticles/> .
+
+<http://data.europa.eu/88u/distribution/66adc8b1-b5a3-4079-a357-206d53d54554>
+        rdf:type        dcat:Distribution;
+        dct:format      <http://publications.europa.eu/resource/authority/file-type/XML>;
+        dct:identifier  "http://data.europa.eu/88u/distribution/35e64f06-0c43-401c-968d-af32da7b35fd";
+        dct:license     <http://publications.europa.eu/resource/authority/licence/CC_BY_4_0>;
+        dct:rights      <http://publications.europa.eu/resource/authority/access-right/PUBLIC>;
+        dct:title       "Download datastruktur i SDMX-ML 2.1 format"@da-t-en-t0-mtec , "Télécharger la structure de données au format SDMX-ML 2.1"@fr-t-en-t0-mtec , "Lataa tietorakenne SDMX-ML 2.1-muodossa"@fi-t-en-t0-mtec , "Sťahovanie dát vo formáte SDMX-ML 2.1"@sk-t-en-t0-mtec , "Κατεβάστε τη δομή δεδομένων σε μορφή SDMX-ML 2.1"@el-t-en-t0-mtec , "Завантажити структуру даних у форматі SDMX-ML 2.1"@uk-t-en-t0-mtec , "Scarica la struttura dati in formato SDMX-ML 2.1"@it-t-en-t0-mtec , "Download data structure in SDMX-ML 2.1 format"@en , "Prenos podatkov v formatu SDMX-ML 2.1"@sl-t-en-t0-mtec , "Pobierz strukturę danych w formacie SDMX-ML 2.1"@pl-t-en-t0-mtec , "Descărcați structura datelor în format SDMX-ML 2.1"@ro-t-en-t0-mtec , "Atsisiųskite duomenų struktūrą SDMX-ML 2.1 formatu"@lt-t-en-t0-mtec , "Ladda ner datastruktur i SDMX-ML 2.1-format"@sv-t-en-t0-mtec , "Изтеглете структурата на данните във формат SDMX-ML 2.1"@bg-t-en-t0-mtec , "Download der Datenstruktur im SDMX-ML 2.1 Format"@de-t-en-t0-mtec , "Baixar estrutura de dados no formato SDMX-ML 2.1"@pt-t-en-t0-mtec , "Download gegevensstructuur in SDMX-ML 2.1-formaat"@nl-t-en-t0-mtec , "Lejupielādēt datu struktūru SDMX-ML 2.1 formātā"@lv-t-en-t0-mtec , "Niżżel l-istruttura tad-data f’format SDMX-ML 2.1"@mt-t-en-t0-mtec , "Stáhněte si strukturu dat ve formátu SDMX-ML 2.1"@cs-t-en-t0-mtec , "Íoslódáil struchtúr sonraí i bhformáid SDMX-ML 2.1"@ga-t-en-t0-mtec , "Descargar la estructura de datos en formato SDMX-ML 2.1"@es-t-en-t0-mtec , "Adatszerkezet letöltése SDMX-ML 2.1 formátumban"@hu-t-en-t0-mtec , "Preuzimanje strukture podataka u SDMX-ML 2.1 formatu"@hr-t-en-t0-mtec , "Laadige alla andmestruktuur SDMX-ML 2.1 formaadis"@et-t-en-t0-mtec;
+        dct:type        <http://publications.europa.eu/resource/authority/distribution-type/DOWNLOADABLE_FILE>;
+        dcat:accessURL  <https://webgate.ec.europa.eu/empl/redisstat/api/dissemination/sdmx/2.1/dataflow/EMPL/lmp_expme$no/1.0?references=descendants&detail=referencepartial&format=sdmx_2.1_generic&compressed=false>;
+        dcat:mediaType  <http://www.iana.org/assignments/media-types/application/xml> .
+
+<http://www.iana.org/assignments/media-types/application/xml>
+        rdf:type  dct:MediaType .
+
+<http://publications.europa.eu/resource/authority/licence/CC_BY_4_0>
+        rdf:type  dct:LicenseDocument .
+
+<http://www.w3.org/2006/vcard/ns#Address/b4bbc05d-8abf-41d0-85b8-e24e671cb1e8>
+        rdf:type              vcard:Address;
+        vcard:street-address  "Directorate-General for Employment, Social Affairs and Inclusion European Commission 1049 Bruxelles/Brussel Belgium" .
+
+<http://publications.europa.eu/resource/authority/file-type/ZIP>
+        rdf:type  dct:MediaTypeOrExtent .
+
+<http://publications.europa.eu/resource/authority/file-type/OP_DATPRO>
+        rdf:type  dct:MediaTypeOrExtent .
+
+<http://data.europa.eu/88u/distribution/74437371-f16c-496a-89d0-bacc5e785703>
+        rdf:type        dcat:Distribution;
+        dct:format      <http://publications.europa.eu/resource/authority/file-type/JSON>;
+        dct:identifier  "http://data.europa.eu/88u/distribution/a2690b30-76bb-42a1-9fd7-324e312d16f0";
+        dct:license     <http://publications.europa.eu/resource/authority/licence/CC_BY_4_0>;
+        dct:rights      <http://publications.europa.eu/resource/authority/access-right/PUBLIC>;
+        dct:title       "Lataa datajoukko JSON-muodossa (ei pakattu)"@fi-t-en-t0-mtec , "Stáhněte si datový soubor ve formátu JSON (není komprimován)"@cs-t-en-t0-mtec , "Ladda ner dataset i JSON-format (inte komprimerat)"@sv-t-en-t0-mtec , "Изтегляне на набор от данни в JSON формат (не компресиран)"@bg-t-en-t0-mtec , "Завантажити набір даних у форматі JSON (не стискається)"@uk-t-en-t0-mtec , "Download datasæt i JSON-format (ikke komprimeret)"@da-t-en-t0-mtec , "Datensatz im JSON-Format herunterladen (nicht komprimiert)"@de-t-en-t0-mtec , "Laadige alla andmekogum JSON-vormingus (mitte kokkusurutud)"@et-t-en-t0-mtec , "Scarica il set di dati in formato JSON (non compresso)"@it-t-en-t0-mtec , "Adatkészlet letöltése JSON formátumban (nem tömörítve)"@hu-t-en-t0-mtec , "Download dataset in JSON formaat (niet gecomprimeerd)"@nl-t-en-t0-mtec , "Descărcați setul de date în format JSON (nu este comprimat)"@ro-t-en-t0-mtec , "Λήψη συνόλου δεδομένων σε μορφή JSON (μη συμπιεσμένο)"@el-t-en-t0-mtec , "Prenos nabora podatkov v formatu JSON (ne stisnjen)"@sl-t-en-t0-mtec , "Sťahovanie dát vo formáte JSON (nie komprimované)"@sk-t-en-t0-mtec , "Íoslódáil tacar sonraí i bhformáid JSON (nach bhfuil comhbhrúite)"@ga-t-en-t0-mtec , "Baixe o conjunto de dados no formato JSON (não comprimido)"@pt-t-en-t0-mtec , "Niżżel is-sett tad-data fil-format JSON (mhux ikkompressat)"@mt-t-en-t0-mtec , "Lejupielādēt datu kopu JSON formātā (nav saspiests)"@lv-t-en-t0-mtec , "Parsisiųsti duomenų rinkinį JSON formatu (nesuspaustas)"@lt-t-en-t0-mtec , "Preuzimanje podataka u JSON formatu (ne komprimirano)"@hr-t-en-t0-mtec , "Télécharger l’ensemble de données au format JSON (non compressé)"@fr-t-en-t0-mtec , "Descargar el conjunto de datos en formato JSON (no comprimido)"@es-t-en-t0-mtec , "Pobierz zestaw danych w formacie JSON (nie skompresowany)"@pl-t-en-t0-mtec , "Download dataset in JSON format (not compressed)"@en;
+        dct:type        <http://publications.europa.eu/resource/authority/distribution-type/DOWNLOADABLE_FILE>;
+        dcat:accessURL  <https://webgate.ec.europa.eu/empl/redisstat/api/dissemination/sdmx/2.1/data/lmp_expme$no?format=json&compressed=false> .
+
+<http://www.iana.org/assignments/media-types/application/zip>
+        rdf:type  dct:MediaType .
+
+<http://publications.europa.eu/resource/authority/access-right/PUBLIC>
+        rdf:type  dct:RightsStatement .
+
+<http://data.europa.eu/88u/distribution/89345507-6736-4035-9555-5756bd7b012a>
+        rdf:type        dcat:Distribution;
+        dct:format      <http://publications.europa.eu/resource/authority/file-type/ZIP>;
+        dct:identifier  "http://data.europa.eu/88u/distribution/d70a4046-4890-4741-a90a-1274fe572c9d";
+        dct:license     <http://publications.europa.eu/resource/authority/licence/CC_BY_4_0>;
+        dct:rights      <http://publications.europa.eu/resource/authority/access-right/PUBLIC>;
+        dct:title       "Laadige alla andmekogum SDMX-ML 2.1 üldvormingus"@et-t-en-t0-mtec , "Adatkészlet letöltése SDMX-ML 2.1 általános formátumban"@hu-t-en-t0-mtec , "Télécharger l’ensemble de données au format générique SDMX-ML 2.1"@fr-t-en-t0-mtec , "Preuzmite skup podataka u SDMX-ML 2.1 generičkom formatu"@hr-t-en-t0-mtec , "Scarica il set di dati in formato generico SDMX-ML 2.1"@it-t-en-t0-mtec , "Niżżel is-sett tad-data f’format ġeneriku SDMX-ML 2.1"@mt-t-en-t0-mtec , "Descărcați setul de date în format generic SDMX-ML 2.1"@ro-t-en-t0-mtec , "Baixar conjunto de dados no formato genérico SDMX-ML 2.1"@pt-t-en-t0-mtec , "Descargar el conjunto de datos en formato genérico SDMX-ML 2.1"@es-t-en-t0-mtec , "Atsisiųsti duomenų rinkinį SDMX-ML 2.1 bendruoju formatu"@lt-t-en-t0-mtec , "Download dataset in SDMX-ML 2.1 generiek formaat"@nl-t-en-t0-mtec , "Ladda ner dataset i SDMX-ML 2.1 generiskt format"@sv-t-en-t0-mtec , "Download dataset in SDMX-ML 2.1 generic format"@en , "Download datasæt i SDMX-ML 2.1 generisk format"@da-t-en-t0-mtec , "Stiahnuť súbor dát vo všeobecnom formáte SDMX-ML 2.1"@sk-t-en-t0-mtec , "Λήψη συνόλου δεδομένων σε γενική μορφή SDMX-ML 2.1"@el-t-en-t0-mtec , "Завантажити набір даних у загальному форматі SDMX-ML 2.1"@uk-t-en-t0-mtec , "Lataa datasetti SDMX-ML 2.1 yleismuodossa"@fi-t-en-t0-mtec , "Pobierz zestaw danych w formacie ogólnym SDMX-ML 2.1"@pl-t-en-t0-mtec , "Lejupielādēt datu kopu SDMX-ML 2.1 vispārējā formātā"@lv-t-en-t0-mtec , "Stáhněte si datový soubor v SDMX-ML 2.1 generickém formátu"@cs-t-en-t0-mtec , "Datensatz im generischen SDMX-ML 2.1 herunterladen"@de-t-en-t0-mtec , "Изтегляне на набор от данни в SDMX-ML 2.1 генеричен формат"@bg-t-en-t0-mtec , "Íoslódáil tacar sonraí i bhformáid chineálach SDMX-ML 2.1"@ga-t-en-t0-mtec , "Prenos nabora podatkov v SDMX-ML 2.1 generični obliki"@sl-t-en-t0-mtec;
+        dct:type        <http://publications.europa.eu/resource/authority/distribution-type/DOWNLOADABLE_FILE>;
+        dcat:accessURL  <https://webgate.ec.europa.eu/empl/redisstat/api/dissemination/sdmx/2.1/data/lmp_expme$no?format=sdmx_2.1_generic&compressed=true>;
+        dcat:mediaType  <http://www.iana.org/assignments/media-types/application/zip> .
+
+<http://publications.europa.eu/resource/authority/corporate-body/EMPL>
+        rdf:type  foaf:Agent .
+
+<http://data.europa.eu/88u/distribution/7faf9130-3953-440f-8427-2719826000d7>
+        rdf:type        dcat:Distribution;
+        dct:format      <http://publications.europa.eu/resource/authority/file-type/OP_DATPRO>;
+        dct:identifier  "http://data.europa.eu/88u/distribution/affc8040-460f-4be6-9b74-5059b4c9fa02";
+        dct:license     <http://publications.europa.eu/resource/authority/licence/CC_BY_4_0>;
+        dct:rights      <http://publications.europa.eu/resource/authority/access-right/PUBLIC>;
+        dct:title       "Más información en el sitio web de la Dirección General de Empleo, Asuntos Sociales e Inclusión"@es-t-en-t0-mtec , "További információk a Foglalkoztatás, a Szociális Ügyek és a Társadalmi Befogadás Főigazgatóságának honlapján"@hu-t-en-t0-mtec , "Aktar informazzjoni dwar is-sit web tad-Direttorat Ġenerali tal-Impjiegi, l-Affarijiet Soċjali u l-Inklużjoni"@mt-t-en-t0-mtec , "Maggiori informazioni sul sito web della Direzione generale Occupazione, affari sociali e inclusione"@it-t-en-t0-mtec , "Viac informácií na webovej stránke Generálneho riaditeľstva pre zamestnanosť, sociálne záležitosti a začlenenie"@sk-t-en-t0-mtec , "Weitere Informationen auf der Website der Generaldirektion Beschäftigung, Soziales und Integration"@de-t-en-t0-mtec , "Περισσότερες πληροφορίες στον δικτυακό τόπο της Γενικής Διεύθυνσης Απασχόλησης, Κοινωνικών Υποθέσεων και Ένταξης"@el-t-en-t0-mtec , "Plus d’informations sur le site internet de la direction générale de l’emploi, des affaires sociales et de l’inclusion"@fr-t-en-t0-mtec , "Повече информация на уебсайта на Генерална дирекция „Трудова заетост, социални въпроси и приобщаване“"@bg-t-en-t0-mtec , "Meer informatie op de website van directoraat-generaal Werkgelegenheid, Sociale Zaken en Inclusie"@nl-t-en-t0-mtec , "Tuilleadh eolais ar shuíomh gréasáin na hArd-Stiúrthóireachta um Fhostaíocht, Gnóthaí Sóisialta agus Cuimsiú"@ga-t-en-t0-mtec , "Більше інформації на сайті Головного управління зайнятості, соціальних питань та інклюзії"@uk-t-en-t0-mtec , "Lisätietoa työllisyys-, sosiaali- ja osallisuusasioiden pääosaston verkkosivuilta"@fi-t-en-t0-mtec , "Više informacija na internetskim stranicama Glavne uprave za zapošljavanje, socijalna pitanja i uključivanje"@hr-t-en-t0-mtec , "Mai multe informații pe site-ul Direcției Generale Ocuparea Forței de Muncă, Afaceri Sociale și Incluziune"@ro-t-en-t0-mtec , "Mer information på webbplatsen för generaldirektoratet för sysselsättning, socialpolitik och inkludering"@sv-t-en-t0-mtec , "Więcej informacji na stronie internetowej Dyrekcji Generalnej ds. Zatrudnienia, Spraw Społecznych i Włączenia Społecznego"@pl-t-en-t0-mtec , "More information on the Website of Directorate-General of Employment, Social Affairs and Inclusion"@en , "Plašāka informācija Nodarbinātības, sociālo lietu un iekļautības ģenerāldirektorāta tīmekļa vietnē"@lv-t-en-t0-mtec , "Daugiau informacijos apie Užimtumo, socialinių reikalų ir įtraukties generalinio direktorato interneto svetainę"@lt-t-en-t0-mtec , "Mais informações no sítio Web da Direção-Geral do Emprego, dos Assuntos Sociais e da Inclusão"@pt-t-en-t0-mtec , "Yderligere oplysninger på webstedet for Generaldirektoratet for Beskæftigelse, Sociale Anliggender, Arbejdsmarkedsforhold og Inklusion"@da-t-en-t0-mtec , "Več informacij na spletišču Generalnega direktorata za zaposlovanje, socialne zadeve in vključevanje"@sl-t-en-t0-mtec , "Lisateave tööhõive, sotsiaalküsimuste ja sotsiaalse kaasatuse peadirektoraadi veebisaidilt"@et-t-en-t0-mtec , "Více informací na internetových stránkách Generálního ředitelství pro zaměstnanost, sociální věci a sociální začleňování"@cs-t-en-t0-mtec;
+        dct:type        <http://publications.europa.eu/resource/authority/distribution-type/VISUALIZATION>;
+        dcat:accessURL  <https://webgate.ec.europa.eu/empl/redisstat/databrowser/product/page/LMP_EXPME$NO> .
+
+<http://publications.europa.eu/resource/authority/data-theme/SOCI>
+        rdf:type  skos:Concept .
+
+<http://data.europa.eu/88u/voice/+3222991111>
+        rdf:type        vcard:Voice;
+        vcard:hasValue  <tel:+3222991111> .
+
+<http://publications.europa.eu/resource/authority/file-type/TSV>
+        rdf:type  dct:MediaTypeOrExtent .

@@ -1,0 +1,208 @@
+PREFIX adms:   <http://www.w3.org/ns/adms#>
+PREFIX dcat:   <http://www.w3.org/ns/dcat#>
+PREFIX dcatap: <http://data.europa.eu/r5r/>
+PREFIX dct:    <http://purl.org/dc/terms/>
+PREFIX dqv:    <http://www.w3.org/ns/dqv#>
+PREFIX edp:    <https://europeandataportal.eu/voc#>
+PREFIX foaf:   <http://xmlns.com/foaf/0.1/>
+PREFIX locn:   <http://www.w3.org/ns/locn#>
+PREFIX org:    <http://www.w3.org/ns/org#>
+PREFIX prov:   <http://www.w3.org/ns/prov#>
+PREFIX rdf:    <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs:   <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX skos:   <http://www.w3.org/2004/02/skos/core#>
+PREFIX spdx:   <http://spdx.org/rdf/terms#>
+PREFIX vcard:  <http://www.w3.org/2006/vcard/ns#>
+
+<https://www.sardegnasira.it/cartografia/rest/open/download?shpName=OPEN_MULTI_OST_ACQUEDOTTI>
+        rdf:type  foaf:Document .
+
+<http://publications.europa.eu/resource/authority/file-type/WFS_SRVC>
+        rdf:type  dct:MediaType .
+
+<http://data.europa.eu/88u/distribution/9c1c8cfe-bb81-4b30-b9cc-c4ea30733d97>
+        rdf:type                      dcat:Distribution;
+        dct:accessRights              <http://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess/noLimitations>;
+        dct:format                    <http://publications.europa.eu/resource/authority/file-type/WFS_SRVC>;
+        dct:identifier                "https://www.sardegnasira.it/arcgiswa/services/metadati/Metadati/MapServer/WFSServer?request=GetCapabilities&service=WFS";
+        dct:license                   <https://creativecommons.org/licenses/by/4.0/>;
+        dct:license                   [ rdf:type    dct:LicenseDocument;
+                                        rdfs:label  "Licenza Creative Commons - Attribuzione 2.5 Italia (Testo integrale http://webgis.arpa.piemonte.it/w-metadoc/Download/RETICOLO_WFD_licenzaCC25BY.pdf )"@it
+                                      ];
+        <http://www.w3.org/2011/content#characterEncoding>
+                "UTF-8";
+        adms:representationTechnique  <http://inspire.ec.europa.eu/metadata-codelist/SpatialRepresentationType/vector>;
+        dcat:accessService            [ rdf:type                  dcat:DataService;
+                                        dct:title                 "N/A"@it;
+                                        dcat:endpointDescription  <https://www.sardegnasira.it/arcgiswa/services/metadati/Metadati/MapServer/WFSServer?request=GetCapabilities&service=WFS>;
+                                        dcat:endpointURL          <https://www.sardegnasira.it/arcgiswa/services/metadati/Metadati/MapServer/WFSServer>
+                                      ];
+        dcat:accessURL                <https://www.sardegnasira.it/arcgiswa/services/metadati/Metadati/MapServer/WFSServer?request=GetCapabilities&service=WFS> .
+
+<http://data.europa.eu/88u/distribution/1149b9da-ec32-4fa8-8f7c-885445318068>
+        rdf:type                      dcat:Distribution;
+        dct:accessRights              <http://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess/noLimitations>;
+        dct:format                    <http://publications.europa.eu/resource/authority/file-type/WMS_SRVC>;
+        dct:identifier                "%09%09%09%09%09%09%09%09https://www.sardegnasira.it/arcgiswa/services/metadati/Metadati/MapServer/WMSServer?request=GetCapabilities&service=WMS";
+        dct:license                   <https://creativecommons.org/licenses/by/4.0/>;
+        dct:license                   [ rdf:type    dct:LicenseDocument;
+                                        rdfs:label  "Licenza Creative Commons - Attribuzione 2.5 Italia (Testo integrale http://webgis.arpa.piemonte.it/w-metadoc/Download/RETICOLO_WFD_licenzaCC25BY.pdf )"@it
+                                      ];
+        <http://www.w3.org/2011/content#characterEncoding>
+                "UTF-8";
+        adms:representationTechnique  <http://inspire.ec.europa.eu/metadata-codelist/SpatialRepresentationType/vector>;
+        dcat:accessService            [ rdf:type                  dcat:DataService;
+                                        dct:title                 "N/A"@it;
+                                        dcat:endpointDescription  <https://www.sardegnasira.it/arcgiswa/services/metadati/Metadati/MapServer/WMSServer?request=GetCapabilities&service=WMS>;
+                                        dcat:endpointURL          <https://www.sardegnasira.it/arcgiswa/services/metadati/Metadati/MapServer/WMSServer>
+                                      ];
+        dcat:accessURL                <http://data.europa.eu/88u/dataset/%09%09%09%09%09%09%09%09https://www.sardegnasira.it/arcgiswa/services/metadati/Metadati/MapServer/WMSServer?request=GetCapabilities&service=WMS> .
+
+<http://data.europa.eu/88u/dataset/r_sardeg-20200228-143324>
+        rdf:type                      dcat:Dataset;
+        <http://data.europa.eu/930/referenceSystem>
+                [ rdf:type        dct:Standard , skos:Concept;
+                  dct:type        <http://inspire.ec.europa.eu/metadata-codelist/SpatialReferenceSystem>;
+                  skos:prefLabel  "ROMA40/OVEST"@it
+                ];
+        <http://data.europa.eu/930/resourceType>
+                <http://inspire.ec.europa.eu/metadata-codelist/ResourceType/series>;
+        <http://data.europa.eu/930/topicCategory>
+                <http://inspire.ec.europa.eu/metadata-codelist/TopicCategory/structure> , <http://inspire.ec.europa.eu/metadata-codelist/TopicCategory/environment> , <http://inspire.ec.europa.eu/metadata-codelist/TopicCategory/inlandWaters>;
+        dcatap:applicableLegislation  <http://eur-lex.europa.eu/eli/dir/2007/2/2019-06-26>;
+        dct:accrualPeriodicity        <http://inspire.ec.europa.eu/metadata-codelist/MaintenanceFrequency/notPlanned>;
+        dct:conformsTo                [ rdf:type    dct:Standard;
+                                        dct:issued  "2010-12-08"^^<http://www.w3.org/2001/XMLSchema#date>;
+                                        dct:title   "REGOLAMENTO (UE) N. 1089/2010 DELLA COMMISSIONE del 23 novembre 2010 recante attuazione della direttiva 2007/2/CE del Parlamento europeo e del Consiglio per quanto riguarda l'interoperabilità dei set di dati territoriali e dei servizi di dati territoriali"@it
+                                      ];
+        dct:description               "Kataster annab skemaatilise ülevaate peamistest teenindatavatest aladest ja iga akvedukti peamistest põhitöödest (reservuaarid, sissevõtutööd, joogisüsteemid, magestamistehased, reservuaarid, peamised kasutajad, tõstetehased jne) ning igast kõrvaldamisvõrgustikust, täpsemalt nendest, kus sobivust tavaliselt kontrollitakse. Süsteem pakub antud lubade tehnilist/halduslikku kirjeldavat raamistikku.Allalaadimisteenuse kaudu on võimalik alla laadida SIRAs olevate andmetega seotud lihtsustatud fail, mis näitab valitud ja avalikustatavaid atribuute."@et-t-it-t0-mtec , "Le cadastre fournit une représentation schématique des principales zones desservies et des principaux travaux constitutifs de chaque aqueduc (réservoirs, ouvrages d'admission, systèmes d'abreuvement, usines de dessalement, réservoirs, principaux utilisateurs, installations de levage, etc.) et de chaque réseau d'élimination et, plus particulièrement, de ceux où les contrôles d'adéquation sont normalement effectués. Le système fournit le cadre descriptif technique / administratif des autorisations accordées.Grâce au service de téléchargement, il est possible de télécharger un fichier simplifié par rapport aux données présentes dans le SIRA, montrant un ensemble d'attributs sélectionnés et divulgués."@fr-t-it-t0-mtec , "Cadastrul oferă o reprezentare schematică a principalelor zone deservite și a principalelor lucrări constitutive ale fiecărui apeduct (rezervoare, lucrări de admisie, sisteme de adăpare, instalații de desalinizare, rezervoare, utilizatori principali, instalații de ridicare etc.) și ale fiecărei rețele de eliminare și, mai precis, ale celor la care se efectuează în mod normal verificările de adecvare. Sistemul oferă cadrul tehnic / administrativ descriptiv al permisiunilor acordate.Prin serviciul de descărcare este posibil să se descarce un fișier simplificat cu privire la datele prezente în SIRA, care prezintă un set de atribute selectate și divulgabile."@ro-t-it-t0-mtec , "Soláthraíonn an cadastre léiriú scéimreach ar na príomhlimistéir a bhfreastalaítear orthu agus ar phríomhoibreacha bunaitheacha gach uiscebhealaigh (taiscumair, oibreacha iontógála, córais óil, gléasraí díshalannaithe, taiscumair, príomhúsáideoirí, gléasraí ardaithe, etc.) agus ar gach líonra diúscartha agus, go sonrach, ar na cinn sin ina ndéantar na seiceálacha oiriúnachta de ghnáth. Soláthraíonn an córas creat tuairisciúil teicniúil / riaracháin na gceadanna a dheonaítear.Tríd an tseirbhís íoslódála is féidir comhad simplithe a íoslódáil maidir leis na sonraí atá i láthair in SIRA, ag taispeáint tacar tréithe roghnaithe agus inroinnte."@ga-t-it-t0-mtec , "Il-katast jipprovdi rappreżentazzjoni skematika taż-żoni ewlenin moqdija u x-xogħlijiet kostituttivi ewlenin ta’ kull akkwadott (riżervi, xogħlijiet ta’ teħid, sistemi tax-xorb, impjanti tad-desalinizzazzjoni, ġibjuni, utenti ewlenin, impjanti tal-irfigħ, eċċ.) u ta’ kull network tar-rimi u, b’mod aktar speċifiku, ta’ dawk li fihom normalment jitwettqu l-kontrolli tal-adegwatezza. Is-sistema tipprovdi l-qafas deskrittiv tekniku / amministrattiv tal-permessi mogħtija.Permezz tas-servizz ta’ tniżżil huwa possibbli li jitniżżel fajl simplifikat fir-rigward tad-data preżenti fis-SIRA, li juri sett ta’ attributi magħżula u divulgabbli."@mt-t-it-t0-mtec , "A kataszter vázlatosan ábrázolja az egyes vízvezetékek (víztározók, szívóművek, ivórendszerek, sótalanító üzemek, víztározók, fő felhasználók, emelőberendezések stb.) fő kiszolgált területeit és fő alkotómunkáit, valamint az egyes hulladékártalmatlanító hálózatokat, pontosabban azokat, amelyeknél az alkalmassági ellenőrzéseket rendszerint elvégzik. A rendszer biztosítja a megadott engedélyek technikai / adminisztratív leíró keretét.A letöltési szolgáltatáson keresztül a SIRA-ban szereplő adatok tekintetében egyszerűsített fájl letölthető, amely kiválasztott és közzétehető attribútumokat mutat."@hu-t-it-t0-mtec , "Το κτηματολόγιο παρέχει σχηματική αναπαράσταση των κύριων εξυπηρετούμενων περιοχών και των κύριων δομικών έργων κάθε υδραγωγείου (ταμιευτήρες, εργασίες εισαγωγής, συστήματα πόσης, μονάδες αφαλάτωσης, ταμιευτήρες, κύριοι χρήστες, ανυψωτικές μονάδες κ.λπ.) και κάθε δικτύου διάθεσης και, ειδικότερα, εκείνων στα οποία διενεργούνται κανονικά οι έλεγχοι καταλληλότητας. Το σύστημα παρέχει το τεχνικό/διοικητικό περιγραφικό πλαίσιο των χορηγούμενων αδειών.Μέσω της υπηρεσίας τηλεφόρτωσης είναι δυνατή η τηλεφόρτωση ενός απλοποιημένου αρχείου σε σχέση με τα δεδομένα που υπάρχουν στο SIRA, το οποίο εμφανίζει ένα σύνολο επιλεγμένων και γνωστοποιήσιμων χαρακτηριστικών."@el-t-it-t0-mtec , "Il catasto fornisce una rappresentazione schematica delle principali aree servite e delle principali opere costitutive di ciascun acquedotto (invasi, opere di presa, impianti di potabilizzazione, dissalatori, serbatoi, principali adduttrici, impianti di sollevamento, ecc) e di ciascuna rete di smaltimento e, più in particolare, di quelle in corrispondenza delle quali vengono normalmente effettuati i controlli di idoneità. Il sistema fornisce il quadro descrittivo tecnico/amministrativo delle autorizzazioni rilasciate.Tramite il servizio di download è possibile scaricare un file semplificato rispetto ai dati presenti nel SIRA, riportante un set di attributi selezionati e divulgabili."@it , "Kiinteistörekisterissä esitetään kaavamaisesti kunkin vesijohdon (säiliöt, vedenottotyöt, juomajärjestelmät, suolanpoistolaitokset, säiliöt, pääkäyttäjät, nostolaitokset jne.) ja kunkin loppusijoitusverkoston tärkeimmät rakennustyöt ja erityisesti ne, joissa soveltuvuustarkastukset tavallisesti tehdään. Järjestelmä tarjoaa myönnettyjen lupien teknisen / hallinnollisen kuvailevan kehyksen.Latauspalvelun kautta on mahdollista ladata yksinkertaistettu tiedosto SIRA: ssa olevista tiedoista, joissa on joukko valittuja ja luovutettavia attribuutteja."@fi-t-it-t0-mtec , "Кадастр забезпечує схематичне зображення основних територій, що обслуговуються, та основних складових робіт кожного акведука (резервуари, водозабірні роботи, питні системи, опріснювальні установки, резервуари, основні споживачі, підйомні установки тощо) та кожної мережі утилізації та, точніше, тих, на яких зазвичай проводяться перевірки придатності. Система надає технічну / адміністративну описову структуру наданих дозволів.За допомогою служби завантаження можна завантажити спрощений файл щодо даних, присутніх в SIRA, показуючи набір вибраних і розголошуваних атрибутів."@uk-t-it-t0-mtec , "The cadastre provides a schematic representation of the main areas served and the main constitutive works of each aqueduct (reservoirs, intake works, drinking systems, desalination plants, reservoirs, main users, lifting plants, etc.) and of each disposal network and, more specifically, of those at which the suitability checks are normally carried out. The system provides the technical / administrative descriptive framework of the permissions granted.Through the download service it is possible to download a simplified file with respect to the data present in the SIRA, showing a set of selected and divulgable attributes."@en-t-it-t0-mtec , "El catastro proporciona una representación esquemática de las principales áreas atendidas y de las principales obras constitutivas de cada acueducto (depósitos, obras de admisión, sistemas de bebida, plantas de desalinización, embalses, principales usuarios, plantas elevadoras, etc.) y de cada red de eliminación y, más concretamente, de aquellas en las que normalmente se realizan los controles de idoneidad. El sistema proporciona el marco descriptivo técnico / administrativo de los permisos otorgados.A través del servicio de descarga es posible descargar un archivo simplificado con respecto a los datos presentes en el SIRA, mostrando un conjunto de atributos seleccionados y divulgables."@es-t-it-t0-mtec , "Kataster zagotavlja shematski prikaz glavnih oskrbovanih površin in glavnih sestavnih delov vsakega vodovoda (rezervoarji, dovodna dela, sistemi za napajanje, obrati za razsoljevanje, rezervoarji, glavni uporabniki, dvižne naprave itd.) in vsakega odlagalnega omrežja ter, natančneje, tistih, pri katerih se običajno izvajajo preverjanja primernosti. Sistem zagotavlja tehnični / administrativni opisni okvir podeljenih dovoljenj.S storitvijo prenosa je mogoče prenesti poenostavljeno datoteko v zvezi s podatki, prisotnimi v SIRA, ki prikazuje nabor izbranih in razkritih atributov."@sl-t-it-t0-mtec , "Kataloget giver en skematisk fremstilling af de vigtigste områder, der betjenes, og de vigtigste konstituerende arbejder for hver akvædukt (reservoirer, indsugningsarbejder, drikkesystemer, afsaltningsanlæg, reservoirer, vigtigste brugere, løfteanlæg osv.) og for hvert bortskaffelsesnet og mere specifikt for dem, hvor egnethedskontrollen normalt udføres. Systemet giver den tekniske / administrative beskrivende ramme for de tilladelser, der gives.Gennem downloadtjenesten er det muligt at downloade en forenklet fil med hensyn til de data, der findes i SIRA, der viser et sæt valgte og røbelige attributter."@da-t-it-t0-mtec , "Katastr przedstawia schematyczną reprezentację głównych obsługiwanych obszarów i głównych prac konstytutywnych każdego akweduktu (zbiorniki, prace wlotowe, systemy pojenia, zakłady odsalania, zbiorniki, główni użytkownicy, podnośniki itp.) oraz każdej sieci unieszkodliwiania, a dokładniej tych, w których zwykle przeprowadza się kontrole przydatności. System zapewnia techniczne / administracyjne ramy opisowe udzielonych uprawnień.Dzięki usłudze pobierania możliwe jest pobranie uproszczonego pliku w odniesieniu do danych obecnych w SIRA, pokazującego zestaw wybranych i ujawnialnych atrybutów."@pl-t-it-t0-mtec , "Kadastrā ir shematiski attēlotas galvenās apkalpotās teritorijas un katra ūdensvada galvenie izveides darbi (rezervuāri, ieplūdes darbi, dzeramās sistēmas, atsāļošanas iekārtas, rezervuāri, galvenie lietotāji, pacelšanas iekārtas utt.), kā arī katrs likvidēšanas tīkls un, konkrētāk, tie, kuros parasti tiek veiktas piemērotības pārbaudes. Sistēma nodrošina piešķirto atļauju tehnisko/administratīvo aprakstošo satvaru.Ar lejupielādes pakalpojumu ir iespējams lejupielādēt vienkāršotu datni attiecībā uz SIRA esošajiem datiem, parādot atlasītu un izpaužamu atribūtu kopumu."@lv-t-it-t0-mtec , "Katastr poskytuje schematické znázornění hlavních obsluhovaných ploch a hlavních stavebních prací každého akvaduktu (nádrže, sací práce, napájecí systémy, odsolovací zařízení, nádrže, hlavní uživatelé, zvedací zařízení atd.) a každé sítě pro odstraňování, a konkrétněji těch, u nichž se obvykle provádějí kontroly vhodnosti. Systém poskytuje technický / administrativní popisný rámec udělených povolení.Prostřednictvím služby stahování je možné stáhnout zjednodušený soubor s ohledem na data obsažená v SIRA, který zobrazuje soubor vybraných a prozrazovatelných atributů."@cs-t-it-t0-mtec , "Katastar pruža shematski prikaz glavnih područja kojima se služi i glavnih konstitutivnih radova svakog vodovoda (akumulacije, usisni radovi, sustavi za piće, postrojenja za desalinizaciju, rezervoari, glavni korisnici, pogoni za dizanje itd.) te svake mreže za odlaganje i, konkretnije, onih na kojima se obično provode provjere prikladnosti. Sustav pruža tehnički / administrativni opisni okvir izdanih dopuštenja.Uslugom preuzimanja moguće je preuzeti pojednostavljenu datoteku s obzirom na podatke prisutne u SIRA-i, prikazujući skup odabranih i razotkrivih atributa."@hr-t-it-t0-mtec , "Het kadaster geeft een schematische weergave van de belangrijkste bediende gebieden en de belangrijkste constitutieve werken van elk aquaduct (reservoirs, inlaatwerken, drinksystemen, ontziltingsinstallaties, reservoirs, hoofdgebruikers, hijsinstallaties, enz.) en van elk verwijderingsnetwerk en meer in het bijzonder van die waar de geschiktheidscontroles gewoonlijk worden uitgevoerd. Het systeem biedt het technische / administratieve beschrijvende kader van de verleende machtigingen.Door de downloadservice is het mogelijk om een vereenvoudigd bestand te downloaden met betrekking tot de gegevens die aanwezig zijn in de SIRA, met een reeks geselecteerde en deelbare attributen."@nl-t-it-t0-mtec , "Kadastre schematiškai pavaizduotos pagrindinės aptarnaujamos teritorijos ir pagrindiniai kiekvieno akveduko (rezervuarai, įleidimo darbai, geriamojo vandens tiekimo sistemos, gėlinimo įrenginiai, rezervuarai, pagrindiniai naudotojai, kėlimo įrenginiai ir t. t.) ir kiekvieno šalinimo tinklo, o konkrečiau – tų, kuriuose paprastai atliekami tinkamumo patikrinimai, sudedamosios dalys. Sistema suteikia suteiktų leidimų techninę / administracinę aprašomąją sistemą.Per atsisiuntimo paslaugą galima atsisiųsti supaprastintą rinkmeną, susijusią su SIRA esančiais duomenimis, rodančią pasirinktų ir atskleidžiamų požymių rinkinį."@lt-t-it-t0-mtec , "Fastighetsregistret ger en schematisk representation av de huvudsakliga områden som betjänas och de viktigaste konstitutiva arbetena för varje akvedukt (reservoarer, intagsarbeten, dricksvattensystem, avsaltningsanläggningar, reservoarer, huvudanvändare, lyftanläggningar etc.) och för varje bortskaffningsnätverk och, mer specifikt, de där lämplighetskontrollerna normalt utförs. Systemet tillhandahåller den tekniska/administrativa beskrivande ramen för de tillstånd som beviljats.Genom nedladdningstjänsten är det möjligt att ladda ner en förenklad fil med avseende på de data som finns i SIRA, som visar en uppsättning utvalda och yppbara attribut."@sv-t-it-t0-mtec , "Kataster poskytuje schematické znázornenie hlavných obsluhovaných oblastí a hlavných konštitutívnych prác každého akvaduktu (zásobníky, sacie práce, napájacie systémy, odsoľovacie zariadenia, nádrže, hlavní používatelia, zdvíhacie zariadenia atď.) a každej siete zneškodňovania, a konkrétnejšie tých, v ktorých sa bežne vykonávajú kontroly vhodnosti. Systém poskytuje technický / administratívny opisný rámec udelených povolení.Prostredníctvom sťahovacej služby je možné stiahnuť zjednodušený súbor s ohľadom na údaje prítomné v SIRA, ktorý zobrazuje súbor vybraných a odhaliteľných atribútov."@sk-t-it-t0-mtec , "O cadastro fornece uma representação esquemática das principais áreas servidas e das principais obras constitutivas de cada aqueduto (reservatórios, instalações de admissão, sistemas de abeberamento, instalações de dessalinização, reservatórios, principais utilizadores, instalações de elevação, etc.) e de cada rede de eliminação e, mais especificamente, daquelas em que são normalmente realizados os controlos de adequação. O sistema fornece o quadro descritivo técnico/administrativo das permissões concedidas.Através do serviço de descarregamento é possível descarregar um ficheiro simplificado relativamente aos dados presentes na SIRA, mostrando um conjunto de atributos selecionados e divulgáveis."@pt-t-it-t0-mtec , "Das Kataster bietet eine schematische Darstellung der wichtigsten bedienten Bereiche und der wichtigsten konstitutiven Arbeiten jedes Aquädukts (Reservoirs, Einlassarbeiten, Trinksysteme, Entsalzungsanlagen, Reservoirs, Hauptnutzer, Hebeanlagen usw.) und jedes Entsorgungsnetzes und insbesondere derjenigen, bei denen die Eignungsprüfungen normalerweise durchgeführt werden. Das System bietet den technischen / administrativen beschreibenden Rahmen für die erteilten Berechtigungen.Durch den Download-Service ist es möglich, eine vereinfachte Datei in Bezug auf die in der SIRA vorhandenen Daten herunterzuladen, die eine Reihe ausgewählter und veröffentlichbarer Attribute zeigt."@de-t-it-t0-mtec , "Кадастърът представя схематично основните обслужвани площи и основните конститутивни работи на всеки акведукт (резервоари, всмукателни съоръжения, питейни системи, инсталации за обезсоляване, резервоари, основни потребители, подемни инсталации и т.н.) и на всяка мрежа за обезвреждане, и по-специално на тези, при които обикновено се извършват проверките за пригодност. Системата осигурява техническата / административната описателна рамка на предоставените разрешения.Чрез услугата за изтегляне е възможно да се изтегли опростен файл по отношение на данните, налични в SIRA, показващ набор от избрани и разгласими атрибути."@bg-t-it-t0-mtec;
+        dct:identifier                "r_sardeg:20200228:143324";
+        dct:isPartOf                  [ dct:identifier
+                          "r_sardeg:20200228:143324" ];
+        dct:issued                    "2020-02-18"^^<http://www.w3.org/2001/XMLSchema#date>;
+        dct:language                  <http://publications.europa.eu/resource/authority/language/ITA>;
+        dct:modified                  "2013-12-31"^^<http://www.w3.org/2001/XMLSchema#date>;
+        dct:provenance                [ rdf:type    dct:ProvenanceStatement;
+                                        rdfs:label  "Le Informazioni sono state  recuperate dal database e dalla documentazione cartacea presente negli archivi delle Province competenti"@it
+                                      ];
+        dct:spatial                   [ rdf:type   dct:Location;
+                                        dcat:bbox  "POLYGON((8.1821761109631 41.249912269738,9.7773200092568 41.249912269738,9.7773200092568 38.91002674383,8.1821761109631 38.91002674383,8.1821761109631 41.249912269738))"^^<http://www.opengis.net/ont/geosparql#wktLiteral>
+                                      ];
+        dct:title                     "Aqueduct works cadastre"@en-t-it-t0-mtec , "Kataster akvaduktových prác"@sk-t-it-t0-mtec , "Apeductul funcționează cadastru"@ro-t-it-t0-mtec , "Akveduko darbų kadastras"@lt-t-it-t0-mtec , "Vízvezeték művek kataszter"@hu-t-it-t0-mtec , "Aqueduc travaux cadastre"@fr-t-it-t0-mtec , "Акведукт работи кадастър"@bg-t-it-t0-mtec , "Vesijohtotyöt, maarekisteri"@fi-t-it-t0-mtec , "Akvedukt töötab kataster"@et-t-it-t0-mtec , "Aqueduto funciona cadastro"@pt-t-it-t0-mtec , "Katast tax-xogħlijiet tal-akkwedott"@mt-t-it-t0-mtec , "Katastr akvaduktových prací"@cs-t-it-t0-mtec , "Akvedukts darbojas kadastrā"@lv-t-it-t0-mtec , "Κτηματολόγιο υδραγωγείων"@el-t-it-t0-mtec , "Oibríonn an t-uisciú cadastar"@ga-t-it-t0-mtec , "Акведук працює кадастром"@uk-t-it-t0-mtec , "Akvadukt dela kataster"@sl-t-it-t0-mtec , "Het kadaster van de aquaductwerken"@nl-t-it-t0-mtec , "Akvædukt arbejder cadastre"@da-t-it-t0-mtec , "Catasto Opere acquedottistiche"@it , "Kataster der Aquäduktarbeiten"@de-t-it-t0-mtec , "Akvedukten arbetar cadastre"@sv-t-it-t0-mtec , "Catastro de obras de acueducto"@es-t-it-t0-mtec , "Katastar vodovodnih radova"@hr-t-it-t0-mtec , "Katastru robót akweduktowych"@pl-t-it-t0-mtec;
+        dcat:contactPoint             [ rdf:type                 vcard:Individual;
+                                        vcard:fn                 "Servizio S.V.A.S.I.";
+                                        vcard:hasAddress         [ rdf:type  vcard:Address ];
+                                        vcard:hasEmail           <mailto:difesa.ambiente@regione.sardegna.it>;
+                                        vcard:hasTelephone       <tel:+39070522516>;
+                                        vcard:hasURL             <http://www.regione.sardegna.it>;
+                                        vcard:organization-name  "Regione Autonoma della Sardegna"
+                                      ];
+        dcat:distribution             <http://data.europa.eu/88u/distribution/9c1c8cfe-bb81-4b30-b9cc-c4ea30733d97> , <http://data.europa.eu/88u/distribution/1149b9da-ec32-4fa8-8f7c-885445318068>;
+        dcat:keyword                  "EU"@it , "Hydrography"@it , "n.d."@it , "Utility and governmental services"@it;
+        dcat:landingPage              <https://www.sardegnasira.it/cartografia/rest/open/download?shpName=OPEN_MULTI_OST_ACQUEDOTTI> , <https://www.arcgis.com/home/webmap/viewer.html?url=https%3A%2F%2Fwww.sardegnasira.it%2Farcgiswa%2Frest%2Fservices%2Fmetadati%2FMetadati%2FMapServer%2F1145> , <https://www.sardegnasira.it/arcgiswa/rest/services/metadati/Metadati/MapServer>;
+        dcat:theme                    <http://publications.europa.eu/resource/authority/data-theme/ECON> , <http://publications.europa.eu/resource/authority/data-theme/ENVI>;
+        dcat:theme                    [ rdf:type        skos:Concept;
+                                        skos:inScheme   [ rdf:type    skos:ConceptScheme;
+                                                          dct:issued  "2010-01-13"^^<http://www.w3.org/2001/XMLSchema#date>;
+                                                          dct:title   "GEMET - Concepts, version 2.4"@it
+                                                        ];
+                                        skos:prefLabel  "EU"
+                                      ];
+        dcat:theme                    [ rdf:type        skos:Concept;
+                                        skos:inScheme   [ rdf:type    skos:ConceptScheme;
+                                                          dct:issued  "2010-01-13"^^<http://www.w3.org/2001/XMLSchema#date>;
+                                                          dct:title   "GEMET - Concepts, version 2.4"@it
+                                                        ];
+                                        skos:prefLabel  "acquedotto"
+                                      ];
+        dcat:theme                    [ rdf:type        skos:Concept;
+                                        skos:inScheme   [ rdf:type    skos:ConceptScheme;
+                                                          dct:issued  "2008-06-01"^^<http://www.w3.org/2001/XMLSchema#date>;
+                                                          dct:title   "GEMET - INSPIRE themes, version 1.0"@it
+                                                        ];
+                                        skos:prefLabel  "EU"
+                                      ];
+        dcat:theme                    [ rdf:type        skos:Concept;
+                                        skos:inScheme   [ rdf:type    skos:ConceptScheme;
+                                                          dct:issued  "2010-01-13"^^<http://www.w3.org/2001/XMLSchema#date>;
+                                                          dct:title   "GEMET - Concepts, version 2.4"@it
+                                                        ];
+                                        skos:prefLabel  "serbatoi"
+                                      ];
+        dcat:theme                    [ rdf:type        skos:Concept;
+                                        skos:inScheme   [ rdf:type    skos:ConceptScheme;
+                                                          dct:issued  "2010-01-13"^^<http://www.w3.org/2001/XMLSchema#date>;
+                                                          dct:title   "GEMET - Concepts, version 2.4"@it
+                                                        ];
+                                        skos:prefLabel  "open data"
+                                      ];
+        dcat:theme                    [ rdf:type        skos:Concept;
+                                        skos:inScheme   [ rdf:type    skos:ConceptScheme;
+                                                          dct:issued  "2010-01-13"^^<http://www.w3.org/2001/XMLSchema#date>;
+                                                          dct:title   "GEMET - Concepts, version 2.4"@it
+                                                        ];
+                                        skos:prefLabel  "opere di presa"
+                                      ];
+        dqv:hasQualityMeasurement     [ rdf:type             dqv:QualityMeasurement;
+                                        dqv:isMeasurementOf  <http://data.europa.eu/930/spatialResolutionAsScale>;
+                                        dqv:value            0.000100010001
+                                      ];
+        prov:qualifiedAttribution     [ rdf:type      prov:Attribution;
+                                        dcat:hadRole  <http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/pointOfContact>;
+                                        prov:agent    [ rdf:type       foaf:Person;
+                                                        locn:address   [ rdf:type  locn:Address ];
+                                                        org:memberOf   [ rdf:type   foaf:Organization;
+                                                                         foaf:name  "Regione Autonoma della Sardegna"
+                                                                       ];
+                                                        foaf:homepage  <http://www.regione.sardegna.it>;
+                                                        foaf:mbox      <mailto:difesa.ambiente@regione.sardegna.it>;
+                                                        foaf:name      "Servizio S.V.A.S.I.";
+                                                        foaf:phone     <tel:+%2B39%20070%20522516>
+                                                      ]
+                                      ];
+        prov:wasUsedBy                [ rdf:type                   prov:Activity;
+                                        prov:generated             [ rdf:type         prov:Entity;
+                                                                     dct:description  "Fare riferimento alle specifiche indicate"@it;
+                                                                     dct:type         <http://inspire.ec.europa.eu/metadata-codelist/DegreeOfConformity/conformant>
+                                                                   ];
+                                        prov:qualifiedAssociation  [ rdf:type      prov:Association;
+                                                                     prov:hadPlan  [ rdf:type             prov:Plan;
+                                                                                     prov:wasDerivedFrom  [ rdf:type    prov:Entity;
+                                                                                                            dct:issued  "2010-12-08"^^<http://www.w3.org/2001/XMLSchema#date>;
+                                                                                                            dct:title   "REGOLAMENTO (UE) N. 1089/2010 DELLA COMMISSIONE del 23 novembre 2010 recante attuazione della direttiva 2007/2/CE del Parlamento europeo e del Consiglio per quanto riguarda l'interoperabilità dei set di dati territoriali e dei servizi di dati territoriali"@it
+                                                                                                          ]
+                                                                                   ]
+                                                                   ]
+                                      ];
+        foaf:isPrimaryTopicOf         []  .
+
+<https://creativecommons.org/licenses/by/4.0/>
+        rdf:type  dct:LicenseDocument .
+
+<https://www.arcgis.com/home/webmap/viewer.html?url=https%3A%2F%2Fwww.sardegnasira.it%2Farcgiswa%2Frest%2Fservices%2Fmetadati%2FMetadati%2FMapServer%2F1145>
+        rdf:type  foaf:Document .
+
+<http://data.europa.eu/930/spatialResolutionAsScale>
+        rdf:type  dqv:Metric .
+
+<http://publications.europa.eu/resource/authority/file-type/WMS_SRVC>
+        rdf:type  dct:MediaType .
+
+<http://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess/noLimitations>
+        rdf:type  dct:RightsStatement .
+
+<https://www.sardegnasira.it/arcgiswa/rest/services/metadati/Metadati/MapServer>
+        rdf:type  foaf:Document .
+
+<http://inspire.ec.europa.eu/metadata-codelist/MaintenanceFrequency/notPlanned>
+        rdf:type  dct:Frequency .
+
+<http://data.europa.eu/88u/record/r_sardeg-20200228-143324>
+        dct:creator        <http://piveau.io>;
+        dct:modified       "2026-04-04T16:39:03Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+        spdx:checksum      [ rdf:type            spdx:Checksum;
+                             spdx:algorithm      spdx:checksumAlgorithm_md5;
+                             spdx:checksumValue  "9cea2ed7c8b70a9f2ce696e1a8adb368"
+                           ];
+        edp:transReceived  "2026-04-04T16:39:03Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+        edp:transStatus    edp:TransCompleted .

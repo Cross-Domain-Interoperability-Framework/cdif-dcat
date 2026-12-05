@@ -1,0 +1,53 @@
+@prefix dct:   <http://purl.org/dc/terms/> .
+@prefix rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xsd:   <http://www.w3.org/2001/XMLSchema#> .
+@prefix api:   <http://purl.org/linked-data/api/vocab#> .
+@prefix dcat:  <http://www.w3.org/ns/dcat#> .
+
+<https://datos.gob.es/catalogo/a13002908-vuelo-fotogrametrico-parcial-de-la-comunidad-de-madrid-del-ano-1961-a-20cm1>
+        a                       dcat:Dataset ;
+        dct:accrualPeriodicity  <http://publications.europa.eu/resource/authority/frequency/NEVER> ;
+        dct:description         "Vuelo fotogramétrico de Aranjuez, Ciempozuelos, Pelayos de la Presa, Rivas-Vaciamadrid, San Martín de Valdeiglesias, Madrid, Provincia de Toledo. Año:1961.Resolución: 0,2m. Productos disponibles: mosaico en formato ecw, tiff."@es ;
+        dct:identifier          "spacm_vuelo1961_20cm"^^xsd:string ;
+        dct:publisher           <http://datos.gob.es/recurso/sector-publico/org/Organismo/A13002908> ;
+        dct:spatial             <https://datos.comunidad.madrid/catalog/bnode/N239ce5168c00478280ac4cceb02c2209> ;
+        dct:temporal            <https://datos.comunidad.madrid/catalog/bnode/Ne45669b5379e46c59ed264ce61c9deae> ;
+        dct:title               "Vuelo fotogramétrico parcial de la Comunidad de Madrid del año 1961 a 20cm"@es ;
+        dcat:distribution       <https://datos.gob.es/catalogo/a13002908-vuelo-fotogrametrico-parcial-de-la-comunidad-de-madrid-del-ano-1961-a-20cm1/resource/08e1365a-e8bf-4274-bc6f-eec73fe6dbbb> , <https://datos.gob.es/catalogo/a13002908-vuelo-fotogrametrico-parcial-de-la-comunidad-de-madrid-del-ano-1961-a-20cm1/resource/21b8f070-0a82-49c4-94a4-8296148f3d84> ;
+        dcat:keyword            "IDEM"@es , "Centro Regional de Información Geográfica"@es , "Vuelo"@es , "Orthoimagery"@es , "Cobertura de la tierra con mapas básicos e imágenes"@es , "Earth observation and environment"@es , "High-value dataset"@es , "Ortoimágenes"@es , "Conjuntos de datos de alto valor"@es , "CETFA"@es , "Regionales"@es , "Comunidad de Madrid"@es ;
+        dcat:theme              <http://datos.gob.es/kos/sector-publico/sector/demografia> .
+
+<https://datos.gob.es/catalogo/a13002908-vuelo-fotogrametrico-parcial-de-la-comunidad-de-madrid-del-ano-1961-a-20cm1/resource/08e1365a-e8bf-4274-bc6f-eec73fe6dbbb>
+        a               dcat:Distribution ;
+        dct:format      <http://publications.europa.eu/resource/authority/file-type/XML> ;
+        dct:title       "Servicio de visualización WMTS"@es ;
+        dcat:accessURL  <https://idem.comunidad.madrid/visor/release/vgcm/statics/capabilities/produccion/srvimagenes2_visorcartografia2.xml> .
+
+<https://datos.gob.es/catalogo/a13002908-vuelo-fotogrametrico-parcial-de-la-comunidad-de-madrid-del-ano-1961-a-20cm1/resource/21b8f070-0a82-49c4-94a4-8296148f3d84>
+        a               dcat:Distribution ;
+        dct:format      <http://publications.europa.eu/resource/authority/file-type/HTML> ;
+        dct:title       "Visualizador Cartomadrid"@es ;
+        dcat:accessURL  <https://idem.comunidad.madrid/visor/?v=CartoMadrid&l=Callejero:Callejero2%2CfotosAereasHistoricas_1960-1969_Aranjuez%20%28vegas%20del%20Tajo%20y%20Jarama%29%201961%2CfotosAereasHistoricas_1960-1969_Embalse%20de%20San%20Juan%2CfotosAereasHistoricas_1960-1969_Madrid%20%28de%20Retiro%20a%20Rivas-Vaciamadrid%29%201961&share> .
+
+<http://datos.gob.es/apidata/catalog/dataset.ttl>
+        a               api:ListEndpoint ;
+        dct:hasPart     <http://datos.gob.es/apidata/catalog/dataset.ttl?_pageSize=1&_page=675> ;
+        api:definition  <http://datos.gob.es/apidata/catalog/meta/dataset.ttl> .
+
+<http://datos.gob.es/apidata/catalog/dataset.ttl?_pageSize=1&_page=675>
+        a                            api:Page ;
+        <http://a9.com/-/spec/opensearch/1.1/itemsPerPage>
+                "1"^^xsd:long ;
+        <http://a9.com/-/spec/opensearch/1.1/startIndex>
+                "676"^^xsd:long ;
+        dct:isPartOf                 <http://datos.gob.es/apidata/catalog/dataset.ttl> ;
+        api:definition               <http://datos.gob.es/apidata/catalog/meta/dataset.ttl> ;
+        api:extendedMetadataVersion  <http://datos.gob.es/apidata/catalog/dataset.ttl?_pageSize=1&_page=675&_metadata=all> ;
+        api:items                    ( <https://datos.gob.es/catalogo/a13002908-vuelo-fotogrametrico-parcial-de-la-comunidad-de-madrid-del-ano-1961-a-20cm1> ) ;
+        api:page                     "675"^^xsd:long ;
+        <http://www.w3.org/1999/xhtml/vocab#first>
+                <http://datos.gob.es/apidata/catalog/dataset.ttl?_page=0> ;
+        <http://www.w3.org/1999/xhtml/vocab#next>
+                <http://datos.gob.es/apidata/catalog/dataset.ttl?_page=676> ;
+        <http://www.w3.org/1999/xhtml/vocab#prev>
+                <http://datos.gob.es/apidata/catalog/dataset.ttl?_page=674> .

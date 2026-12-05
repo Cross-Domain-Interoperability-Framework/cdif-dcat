@@ -1,0 +1,65 @@
+{
+ "conformsTo": "https://project-open-data.cio.gov/v1.1/schema",
+ "describedBy": "https://project-open-data.cio.gov/v1.1/schema/catalog.json",
+ "@context": "https://project-open-data.cio.gov/v1.1/schema/catalog.jsonld",
+ "@type": "dcat:Catalog",
+ "dataset": [
+  {
+   "@type": "dcat:Dataset",
+   "title": "Coal Production by MSHA ID, Mine Operation, Union Status, and Employee Hours 1998",
+   "description": "Data on U.S mining operation (i.e., operation name, mailing address, telephone number, State and county of operation, etc.), annual coal production, code definitions, and union status. Annual time series extend back to 1983. Based on EIA Form-7A data.",
+   "modified": "2008-09-12",
+   "accessLevel": "public",
+   "identifier": "DOE-019-4841111111",
+   "dataQuality": true,
+   "describedBy": "http://www.eia.gov/survey/form/eia_7a/instructions.pdf",
+   "landingPage": "http://www.eia.gov/coal/data.cfm",
+   "license": "http://creativecommons.org/publicdomain/mark/1.0/other-pd",
+   "spatial": "State and County",
+   "temporal": "1998-01-01/1998-12-31",
+   "publisher": {
+    "@type": "org:Organization",
+    "name": "U.S. Energy Information Administration"
+   },
+   "isPartOf": "DOE-019-CPMSHAID-COLLECTION1",
+   "contactPoint": {
+    "@type": "vcard:Contact",
+    "fn": "William Jeffers",
+    "hasEmail": "mailto:data@eia.gov"
+   },
+   "distribution": [
+    {
+     "@type": "dcat:Distribution",
+     "mediaType": "application/vnd.ms-excel",
+     "title": "1998 Coal Production",
+     "downloadURL": "https://www.eia.gov/coal/data/public/xls/coalpublic1998.xls"
+    }
+   ],
+   "keyword": [
+    "coal data",
+    "coal data file",
+    "coal database",
+    "coal information",
+    "coal mine employment",
+    "coal production",
+    "coal production file",
+    "energy"
+   ],
+   "bureauCode": [
+    "019:20"
+   ],
+   "programCode": [
+    "019:022"
+   ],
+   "language": [
+    "en-US"
+   ],
+   "references": [
+    "http://www.eia.gov/survey/form/eia_7a/form.pdf"
+   ],
+   "theme": [
+    "energy"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "@context": {
+  "dcat": "http://www.w3.org/ns/dcat#",
+  "dct": "http://purl.org/dc/terms/",
+  "foaf": "http://xmlns.com/foaf/0.1/",
+  "vcard": "http://www.w3.org/2006/vcard/ns#",
+  "ftype": "http://publications.europa.eu/resource/authority/file-type/",
+  "lang": "http://publications.europa.eu/resource/authority/language/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "access": "http://publications.europa.eu/resource/authority/access-right/",
+  "xsd": "http://www.w3.org/2001/XMLSchema#"
+ },
+ "@id": "https://opendata.dc.gov",
+ "@type": "dcat:Catalog",
+ "dct:description": "<p>On this site the District of Columbia government shares opportunities to explore hundreds of datasets through direct downloads, interactive applications and developer resources through APIs. Engage with the District through government open data.</p><p><br /></p>\n\n<div style='text-align:center;'>\n<div>\n\t<a href='https://opendata.dc.gov/pages/apps-and-maps' style='color:transparent;' rel='nofollow ugc'>\n<img alt='Apps and Maps' src='https://dcgis.maps.arcgis.com/sharing/rest/content/items/815aa68f23314515814edd06e0355b9d/data' />\n</a>\n</div>\n\t<h2>Apps &amp; Maps</h2>\n\t<p style='font-size:17px;'>Discover data in DC's urban landscape with these web maps &amp; apps.</p><br />\n</div>\n\n<div style='text-align:center;'>\n<div>\n\t<a style='color:transparent;' href='https://opendata.dc.gov/pages/data-stories' rel='nofollow ugc'>\n<img src='https://dcgis.maps.arcgis.com/sharing/rest/content/items/4f00dbe21855487ebc076b330b5799c2/data' alt='Data Stories' />\n</a>\n</div>\n\t<h2>Data Stories</h2>\n\t<p style='font-size:17px;'>Opportunities for all learners to read how DC is using data for operations, education and encouraging civic participation.</p><br />\n</div>\n\n<div style='text-align:center;'>\n<div>\n\t<a style='color:transparent;' href='https://opendata.dc.gov/pages/dashboards' rel='nofollow ugc'>\n  <img src='https://dcgis.maps.arcgis.com/sharing/rest/content/items/6e1e36d509ec4dbe9499a55e31b23853/data' alt='Dashboards' />\n\t</a>\n\t</div>\n\t<h2>Dashboards</h2>\n\t<p style='font-size:17px;'>Link today's data with yesterday and see patterns with these interactive web visualizations.</p><br />\n</div>\n\n<div style='text-align:center;'>\n<div>\n<a style='color:transparent;' href='https://opendata.dc.gov/search' rel='nofollow ugc'>\n<img src='https://dcgis.maps.arcgis.com/sharing/rest/content/items/cc784bf6d13d4b41b560495a384c19d3/data' alt='Data Catalog' />\n</a>\n</div>\n\t<h2>Data Catalog</h2>\n\t<p style='font-size:17px;'>Browse the data, download it as a file, analyze it with your tools, or build apps using our APIs.<br /></p><br />\n</div>",
+ "dct:title": "Open Data DC",
+ "dct:publisher": {
+  "@type": "foaf:Agent",
+  "foaf:name": "City of Washington, DC"
+ },
+ "foaf:homepage": {
+  "foaf:Document": "https://opendata.dc.gov/search",
+  "@type": "foaf:Document"
+ },
+ "dct:language": {
+  "@id": "lang/ENG"
+ },
+ "dct:creator": {
+  "@id": "https://DCGIS.maps.arcgis.com",
+  "@type": "foaf:Agent",
+  "foaf:name": "City of Washington, DC"
+ },
+ "dcat:dataset": [
+  {
+   "@type": "dcat:Dataset",
+   "@id": "https://opendata.dc.gov/apps/231ae33aa3d74e1ea97a667a17c5d3a6",
+   "dct:title": "TOPS Map Viewer",
+   "dct:description": "<p>All home owners, tenants, and businesses alike must apply for the specific type of public space occupancy, construction, excavation, annual or rental permit required for use of public spaces within the District of Columbia. Whether they need to occupy metered and unmetered curbside parking, sidewalk, alley or travel lane areas for their activity or construction related work, a permit must be applied through the TOPS process. Developers in need of a zoning plan review through the Development Review Branch also must work though TOPS.</p><p>Use this application to locate a permit by address or use your device current location to find a permit nearby. The application will zoom to the location on the map and relevant information about the permit or pending permits will display.</p>",
+   "dcat:contactPoint": {
+    "@id": "https://DCGIS.maps.arcgis.com/sharing/rest/community/users/DCGISopendata?f=json",
+    "@type": "vcard:Kind",
+    "vcard:fn": "DCGISopendata",
+    "vcard:hasEmail": "mailto:gisgroup@dc.gov"
+   },
+   "dct:publisher": {
+    "@type": "foaf:Agent",
+    "foaf:name": "City of Washington, DC"
+   },
+   "dcat:theme": [
+    {
+     "@id": "transportation"
+    }
+   ],
+   "dct:accessRights": {
+    "@id": "access/PUBLIC"
+   },
+   "dct:identifier": "https://www.arcgis.com/home/item.html?id=231ae33aa3d74e1ea97a667a17c5d3a6",
+   "dcat:keyword": [
+    "District of Columbia",
+    "Washington DC",
+    "ddot",
+    "permit",
+    "public space",
+    "transportation",
+    "construction",
+    "occupancy",
+    "excavation"
+   ],
+   "dct:provenance": {
+    "@type": "dct:ProvenanceStatement",
+    "@label": {
+     "@value": "District Department of Transportation"
+    }
+   },
+   "dct:issued": {
+    "@value": "2015-02-25T00:00:00",
+    "@type": "xsd:dateTime"
+   },
+   "dct:modified": {
+    "@value": "2026-09-11T14:51:18.000Z",
+    "@type": "xsd:dateTime"
+   },
+   "dct:language": {
+    "@id": "lang/ENG"
+   },
+   "dct:spatial": {
+    "@type": "dct:Location",
+    "dct:bbox": [
+     {
+      "@value": "POLYGON((-77.175875,39.001,-76.893338,39.001,-76.893338,38.787,-77.175875,38.787,-77.175875,39.001))",
+      "@type": "opengis:wktLiteral"
+     }
+    ]
+   },
+   "dcat:distribution": [
+    {
+     "@type": "dcat:Distribution",
+     "dcat:accessURL": {
+      "@id": "https://opendata.dc.gov/apps/231ae33aa3d74e1ea97a667a17c5d3a6"
+     },
+     "dct:format": {
+      "@id": "ftype/HTML"
+     },
+     "dct:description": "Web Page",
+     "dct:title": "ArcGIS Hub Dataset"
+    },
+    {
+     "@type": "dcat:Distribution",
+     "dcat:accessURL": {
+      "@id": "https://experience.arcgis.com/experience/eaca4c128cb543ca9d47a3532b86623b"
+     },
+     "dct:format": {
+      "@id": "ftype/JSON"
+     },
+     "dct:description": "Esri REST",
+     "dct:title": "ArcGIS GeoService"
+    }
+   ]
+  }
+ ]
+}

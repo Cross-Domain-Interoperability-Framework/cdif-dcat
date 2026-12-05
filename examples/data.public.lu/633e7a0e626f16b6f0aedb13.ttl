@@ -1,0 +1,44 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix ns1: <http://spdx.org/rdf/terms#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://data.public.lu/datasets/633e7a0e626f16b6f0aedb13/> a dcat:Dataset ;
+    dct:accrualPeriodicity <http://publications.europa.eu/resource/authority/frequency/UNKNOWN> ;
+    dct:description "Rapport annuel 2021" ;
+    dct:identifier "633e7a0e626f16b6f0aedb13" ;
+    dct:issued "2022-10-06T08:47:42.604000"^^xsd:dateTime ;
+    dct:modified "2022-10-06T08:50:40.123000"^^xsd:dateTime ;
+    dct:publisher <https://data.public.lu/organizations/5d3581770f7fb02459e9bd52/> ;
+    dct:title "Rapport annuel 2021" ;
+    dcat:distribution <https://data.public.lu/datasets/633e7a0e626f16b6f0aedb13/#resource-1860c104-b125-48ff-a24a-fc0d261a7bfe> ;
+    dcat:keyword "annual-report",
+        "gouvernement",
+        "government",
+        "public-sector",
+        "rapport-annuel",
+        "secteur-public" .
+
+<https://data.public.lu/datasets/633e7a0e626f16b6f0aedb13/#resource-1860c104-b125-48ff-a24a-fc0d261a7bfe> a dcat:Distribution ;
+    dct:description "Rapport annuel 2021" ;
+    dct:format "pdf" ;
+    dct:identifier "1860c104-b125-48ff-a24a-fc0d261a7bfe" ;
+    dct:issued "2022-10-06T08:47:57.953000"^^xsd:dateTime ;
+    dct:modified "2022-10-06T08:50:40.109000"^^xsd:dateTime ;
+    dct:rights "License Not Specified" ;
+    dct:title "rapport-annuel-2021.pdf" ;
+    ns1:checksum [ a ns1:Checksum ;
+            ns1:algorithm ns1:checksumAlgorithm_sha1 ;
+            ns1:checksumValue "fe55c253549eecd7281449280719a48db3bf45a2" ] ;
+    dcat:accessURL <https://data.public.lu/fr/datasets/r/1860c104-b125-48ff-a24a-fc0d261a7bfe> ;
+    dcat:byteSize 39787922 ;
+    dcat:downloadURL <https://download.data.public.lu/resources/rapport-annuel-2021-1/20221006-084754/rapport-annuel-2021.pdf> ;
+    dcat:mediaType "application/pdf" .
+
+<https://data.public.lu/organizations/5d3581770f7fb02459e9bd52/> a foaf:Organization ;
+    rdfs:label "Inspection du Travail et des Mines" ;
+    foaf:homepage <https://itm.public.lu> ;
+    foaf:name "Inspection du Travail et des Mines" .
+

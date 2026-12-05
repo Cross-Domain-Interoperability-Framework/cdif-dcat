@@ -1,0 +1,53 @@
+{
+ "@context": "https://project-open-data.cio.gov/v1.1/schema/catalog.jsonld",
+ "@id": "https://healthdata.gov/data.json",
+ "@type": "dcat:Catalog",
+ "conformsTo": "https://project-open-data.cio.gov/v1.1/schema",
+ "describedBy": "https://project-open-data.cio.gov/v1.1/schema/catalog.json",
+ "dataset": [
+  {
+   "accessLevel": "public",
+   "landingPage": "https://healthdata.gov/d/se74-786c",
+   "bureauCode": [
+    "009:70"
+   ],
+   "issued": "2025-09-03",
+   "@type": "dcat:Dataset",
+   "modified": "2025-09-05",
+   "keyword": [
+    "policy",
+    "social",
+    "public",
+    "prevention",
+    "child"
+   ],
+   "contactPoint": {
+    "@type": "vcard:Contact",
+    "fn": "ACF Data Team",
+    "hasEmail": "mailto:ohsepr@acf.hhs.gov"
+   },
+   "publisher": {
+    "@type": "org:Organization",
+    "name": "Administration for Children and Families"
+   },
+   "identifier": "https://healthdata.gov/api/views/se74-786c",
+   "description": "This Child Welfare Information Gateway Podcast is available on Apple Podcasts\n  \n  \n\n, GooglePlay\n  \n  \n\n, Spotify\n  \n  \n\n, Stitcher\n  \n  \n\n, SoundCloud\n  \n  \n\n, and the Child Welfare Information Gateway\n  \n  \n\n website. Subscribe to receive new episodes as they are released.\n\nMetadata-only record linking to the original dataset. Open original dataset below.",
+   "title": "Prevention: Connections Matter",
+   "programCode": [
+    "009:045"
+   ],
+   "distribution": [
+    {
+     "mediaType": "text/html",
+     "downloadURL": "https://acf.gov/cb/podcast/prevention-connections-matter",
+     "description": "Access the complete Prevention: Connections Matter on the official website.",
+     "@type": "dcat:Distribution",
+     "title": "Official Data Source"
+    }
+   ],
+   "theme": [
+    "ACF"
+   ]
+  }
+ ]
+}

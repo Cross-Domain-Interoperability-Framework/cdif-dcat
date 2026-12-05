@@ -1,0 +1,56 @@
+{
+ "@context": "https://project-open-data.cio.gov/v1.1/schema/catalog.jsonld",
+ "@id": "https://data.transportation.gov/data.json",
+ "@type": "dcat:Catalog",
+ "conformsTo": "https://project-open-data.cio.gov/v1.1/schema",
+ "describedBy": "https://project-open-data.cio.gov/v1.1/schema/catalog.json",
+ "dataset": [
+  {
+   "accessLevel": "public",
+   "landingPage": "https://data.transportation.gov/d/6j26-pr32",
+   "issued": "2018-12-17",
+   "@type": "dcat:Dataset",
+   "collectionInstrument": "Metadata Registry",
+   "modified": "2026-09-02",
+   "keyword": [
+    "data",
+    "data tool",
+    "enterprise data inventory",
+    "public data listing",
+    "raw data",
+    "api",
+    "dataset"
+   ],
+   "contactPoint": {
+    "@type": "vcard:Contact",
+    "fn": "DOT DataHub (DoNotDelete)",
+    "hasEmail": "mailto:no-reply@data.transportation.gov"
+   },
+   "publisher": {
+    "@type": "org:Organization",
+    "name": "data.transportation.gov"
+   },
+   "identifier": "336.2",
+   "description": "United States Department of Transportation Public Data Listing. The file is formatted to comply with project open data common core metadata requirements (http://project-open-data.github.io/schema/) and conforms to schema version 1.1",
+   "title": "Department of Transportation Public Data Listing - Public Data Listing - harvested to data.gov",
+   "agencyProgramURL": "https://www.transportation.gov/data",
+   "distribution": [
+    {
+     "mediaType": "application/json",
+     "downloadURL": "https://www.transportation.gov/data-nonspatial-harvest.json",
+     "description": "This is the DOT Public Data Listing that gets harvested by data.gov",
+     "@type": "dcat:Distribution",
+     "title": "Public Data Listing - harvested to data.gov"
+    }
+   ],
+   "agencyDataSeriesURL": "http://www.dot.gov/data.json",
+   "theme": [
+    "Administrative"
+   ],
+   "accrualPeriodicity": "R/P3M",
+   "categoryDesignation": "Administrative",
+   "analysisUnit": "Dataset",
+   "phone": "202-366-4308"
+  }
+ ]
+}

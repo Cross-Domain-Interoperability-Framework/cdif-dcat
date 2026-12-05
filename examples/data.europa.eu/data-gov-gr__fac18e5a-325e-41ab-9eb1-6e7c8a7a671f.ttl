@@ -1,0 +1,66 @@
+PREFIX dcat: <http://www.w3.org/ns/dcat#>
+PREFIX dct:  <http://purl.org/dc/terms/>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX spdx: <http://spdx.org/rdf/terms#>
+
+<https://data.gov.gr/dataset/attoqaon-d1a0eons-dedouevwv-yp1346yzy5-0xo>
+        rdf:type  foaf:Document .
+
+<https://data.gov.gr/dataset/fac18e5a-325e-41ab-9eb1-6e7c8a7a671f/resource/8b2876f4-3e3d-4f86-9543-ad9ead2ce9c2/access-service>
+        rdf:type          dcat:DataService;
+        dct:description   "Υπηρεσία πρόσβασης στα δεδομένα του πόρου 8b2876f4-3e3d-4f86-9543-ad9ead2ce9c2 του συνόλου δεδομένων fac18e5a-325e-41ab-9eb1-6e7c8a7a671f μέσω του CKAN DataStore API. Σελίδα πόρου: https://data.gov.gr/dataset/attoqaon-d1a0eons-dedouevwv-yp1346yzy5-0xo/resource/8b2876f4-3e3d-4f86-9543-ad9ead2ce9c2";
+        dct:title         "Υπηρεσία διάθεσης δεδομένων πόρου 8b2876f4-3e3d-4f86-9543-ad9ead2ce9c2";
+        dcat:endpointURL  <https://data.gov.gr/api/action/datastore_search?resource_id=8b2876f4-3e3d-4f86-9543-ad9ead2ce9c2&limit=5> .
+
+<http://data.europa.eu/88u/dataset/fac18e5a-325e-41ab-9eb1-6e7c8a7a671f>
+        rdf:type           dcat:Dataset;
+        dct:description    "Zabeležijo se naslednji nabori podatkov, ki jih pripravi ali hrani javna osrednja knjižnica Eleftheroupoli. Evidentiranje se posodablja vsako leto ali ob pojavu novega ali bistveno spremenjenega nabora podatkov."@sl-t-el-t0-mtec , "Taifeadtar na tacair sonraí seo a leanas a tháirgeann nó a choinníonn Lárleabharlann Phoiblí Eleftheroupoli. Déanfar an taifeadadh a thabhairt cothrom le dáta go bliantúil nó nuair a thiocfaidh tacar sonraí nua nó tacar sonraí atá modhnaithe go substaintiúil chun cinn."@ga-t-el-t0-mtec , "Vengono registrati i seguenti set di dati prodotti o detenuti dalla Biblioteca Centrale Pubblica di Eleftheroupoli. La registrazione è aggiornata annualmente o quando emerge una serie di dati nuova o sostanzialmente modificata."@it-t-el-t0-mtec , "Følgende datasæt produceret eller opbevaret af det offentlige centralbibliotek i Eleftheroupoli registreres. Registreringen ajourføres årligt, eller når der fremkommer et nyt eller væsentligt ændret datasæt."@da-t-el-t0-mtec , "Zaznamenávají se následující soubory údajů vytvořené nebo uchovávané veřejnou ústřední knihovnou Eleftheroupoli. Záznam se každoročně aktualizuje nebo jakmile se objeví nový nebo podstatně změněný soubor údajů."@cs-t-el-t0-mtec , "Följande dataset som produceras eller innehas av det offentliga centralbiblioteket i Eleftheroupoli registreras. Registreringen ska uppdateras årligen eller när en ny eller väsentligt ändrad datamängd framkommer."@sv-t-el-t0-mtec , "Наведені нижче набори даних, створені або утримувані Публічною центральною бібліотекою Елефтероуполі, записуються. Запис оновлюється щорічно або при появі нового або суттєво зміненого набору даних."@uk-t-el-t0-mtec , "Se registran los siguientes conjuntos de datos producidos o mantenidos por la Biblioteca Central Pública de Eleftheroupoli. El registro se actualizará anualmente o cuando surja un conjunto de datos nuevo o sustancialmente modificado."@es-t-el-t0-mtec , "Zapisuje się następujące zbiory danych opracowane lub przechowywane przez Centralną Bibliotekę Publiczną w Eleftheroupoli. Rejestrację aktualizuje się co roku lub w przypadku pojawienia się nowego lub istotnie zmodyfikowanego zbioru danych."@pl-t-el-t0-mtec , "Snimaju se sljedeći skupovi podataka koje je izradila ili kojima raspolaže Središnja javna knjižnica u Eleftheroupoliju. Evidentiranje se ažurira svake godine ili kada se pojavi novi ili znatno izmijenjeni skup podataka."@hr-t-el-t0-mtec , "Sunt înregistrate următoarele seturi de date produse sau deținute de Biblioteca Centrală Publică din Eleftheroupoli. Înregistrarea se actualizează anual sau atunci când apare un set de date nou sau modificat substanțial."@ro-t-el-t0-mtec , "Zaznamenávajú sa tieto súbory údajov vytvorené alebo uchovávané Verejnou centrálnou knižnicou Eleftheroupoli. Záznam sa každoročne aktualizuje alebo keď sa objaví nový alebo podstatne zmenený súbor údajov."@sk-t-el-t0-mtec , "São registados os seguintes conjuntos de dados produzidos ou detidos pela Biblioteca Central Pública de Eleftheroupoli. O registo deve ser atualizado anualmente ou sempre que surja um conjunto de dados novo ou substancialmente modificado."@pt-t-el-t0-mtec , "The following datasets produced or held by the Public Central Library of Eleftheroupoli are recorded. The recording shall be updated annually or when a new or substantially modified data set emerges."@en-t-el-t0-mtec , "Seuraavat Eleftheroupolin julkisen keskuskirjaston tuottamat tai ylläpitämät tietoaineistot tallennetaan. Tallennus on saatettava ajan tasalle vuosittain tai kun ilmenee uusi tai merkittävästi muutettu tietokokonaisuus."@fi-t-el-t0-mtec , "Az Eleftheroupoli Állami Központi Könyvtár által előállított vagy tárolt alábbi adatkészleteket rögzítik. A nyilvántartást évente, illetve új vagy lényegesen módosított adatkészlet felmerülésekor frissíteni kell."@hu-t-el-t0-mtec , "Tiek reģistrētas šādas Eleftheroupoli Publiskās centrālās bibliotēkas sagatavotas vai glabātas datu kopas. Ierakstu atjaunina katru gadu vai tad, kad parādās jauna vai būtiski pārveidota datu kopa."@lv-t-el-t0-mtec , "Jiġu rreġistrati s-settijiet tad-data li ġejjin prodotti jew miżmuma mil-Librerija Ċentrali Pubblika ta’ Eleftheroupoli. Ir-reġistrazzjoni għandha tiġi aġġornata kull sena jew meta jitfaċċa sett ta’ data ġdid jew sostanzjalment modifikat."@mt-t-el-t0-mtec , "Registruojami šie Eleftheroupoli viešosios centrinės bibliotekos parengti arba turimi duomenų rinkiniai. Įrašas atnaujinamas kasmet arba atsiradus naujam ar iš esmės pakeistam duomenų rinkiniui."@lt-t-el-t0-mtec , "Die folgenden Datensätze, die von der öffentlichen Zentralbibliothek von Eleftheroupoli erstellt oder aufbewahrt werden, werden aufgezeichnet. Die Aufzeichnung wird jährlich aktualisiert oder wenn ein neuer oder wesentlich geänderter Datensatz entsteht."@de-t-el-t0-mtec , "De volgende datasets geproduceerd door of in het bezit van de Openbare Centrale Bibliotheek van Eleftheroupoli worden geregistreerd. De registratie wordt jaarlijks bijgewerkt of wanneer een nieuwe of ingrijpend gewijzigde gegevensreeks ontstaat."@nl-t-el-t0-mtec , "Salvestatakse järgmised Eleftheroupoli avaliku keskraamatukogu koostatud või hoitavad andmekogumid. Registreeringut ajakohastatakse igal aastal või uue või oluliselt muudetud andmekogumi ilmnemisel."@et-t-el-t0-mtec , "Les ensembles de données suivants produits ou détenus par la Bibliothèque centrale publique d'Eleftheroupoli sont enregistrés. L’enregistrement est mis à jour chaque année ou lorsqu’un ensemble de données nouveau ou substantiellement modifié apparaît."@fr-t-el-t0-mtec , "Καταγράφονται τα ακόλουθα σύνολα δεδομένων που παράγει ή κατέχει η Δημόσια Κεντρική Βιβλιοθήκη Ελευθερούπολης. Η καταγραφή επικαιροποιείται ετησίως ή όταν προκύπτει νέο ή ουσιωδώς τροποποιημένο σύνολο δεδομένων." , "Записват се следните набори от данни, създадени или съхранявани от Централната обществена библиотека на Елефтеруполи. Записването се актуализира ежегодно или когато се появи нов или съществено изменен набор от данни."@bg-t-el-t0-mtec;
+        dct:identifier     "fac18e5a-325e-41ab-9eb1-6e7c8a7a671f";
+        dct:issued         "2026-10-07T09:25:07.937364"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+        dct:modified       "2026-11-12T06:45:48.880193"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+        dct:publisher      <https://data.gov.gr/organization/439dbe17-d2db-48fd-bdc4-3b7a1def18d5>;
+        dct:title          "Απόφαση διάθεσης δεδομένων ΨΡ1346ΨΖΥ5-0ΧΩ" , "Döntés az adatok rendelkezésre bocsátásáról PS1346PSZY5-0XΩ"@hu-t-el-t0-mtec , "Decyzja o udostępnieniu danych PS1346PSZY5-0XΩ"@pl-t-el-t0-mtec , "Otsus teha andmed kättesaadavaks PS1346PSZY5-0XΩ"@et-t-el-t0-mtec , "Cinneadh sonraí a chur ar fáil PS1346PSZY5-0XΩ"@ga-t-el-t0-mtec , "Decisão de disponibilizar dados PS1346PSZY5-0XΩ"@pt-t-el-t0-mtec , "Decizia de punere la dispoziție a datelor PS1346PSZY5-0XΩ"@ro-t-el-t0-mtec , "Beslutning om at stille data til rådighed PS1346PSZY5-0XΩ"@da-t-el-t0-mtec , "Odločitev o dajanju podatkov na voljo PS1346PSZY5-0XΩ"@sl-t-el-t0-mtec , "Decision to make data available PS1346PSZY5-0XΩ"@en-t-el-t0-mtec , "Entscheidung, Daten zur Verfügung zu stellen PS1346PSZY5-0XΩ"@de-t-el-t0-mtec , "Décision de mettre les données à disposition PS1346PSZY5-0XΩ"@fr-t-el-t0-mtec , "Decisión de poner los datos a disposición PS1346PSZY5-0XΩ"@es-t-el-t0-mtec , "Lēmums darīt datus pieejamus PS1346PSZY5-0XΩ"@lv-t-el-t0-mtec , "Rozhodnutie sprístupniť údaje PS1346PSZY5-0XΩ"@sk-t-el-t0-mtec , "Рішення зробити дані доступними PS1346PSZY5-0XΩ"@uk-t-el-t0-mtec , "Deċiżjoni li d-data ssir disponibbli PS1346PSZY5-0XΩ"@mt-t-el-t0-mtec , "Решение за предоставяне на данни PS1346PSZY5-0XΩ"@bg-t-el-t0-mtec , "Decisione di rendere disponibili i dati PS1346PSZY5-0XΩ"@it-t-el-t0-mtec , "Sprendimas pateikti duomenis PS1346PSZY5-0XΩ"@lt-t-el-t0-mtec , "Rozhodnutí zpřístupnit data PS1346PSZY5-0XΩ"@cs-t-el-t0-mtec , "Besluit om gegevens beschikbaar te stellen PS1346PSZY5-0XΩ"@nl-t-el-t0-mtec , "Beslut om att göra data tillgängliga PS1346PSZY5-0XΩ"@sv-t-el-t0-mtec , "Odluka o stavljanju podataka na raspolaganje PS1346PSZY5-0XΩ"@hr-t-el-t0-mtec , "Päätös tietojen asettamisesta saataville PS1346PSZY5-0XΩ"@fi-t-el-t0-mtec;
+        dcat:distribution  <http://data.europa.eu/88u/distribution/a1cd07ff-7036-41c6-a4cb-526f943e0889> , <http://data.europa.eu/88u/distribution/778a9861-aac8-4cd4-a223-1a69307c76da>;
+        dcat:keyword       "καταγραφή και διάθεση συνόλων δεδομένων" , "Απόφαση διάθεσης συνόλων δεδομένων" , "ετήσιο σχέδιο δράσης 2027" , "Δημόσια Κεντρική Βιβλιοθήκη Ελευθερούπολης";
+        dcat:landingPage   <https://data.gov.gr/dataset/attoqaon-d1a0eons-dedouevwv-yp1346yzy5-0xo> .
+
+<http://data.europa.eu/88u/distribution/778a9861-aac8-4cd4-a223-1a69307c76da>
+        rdf:type          dcat:Distribution;
+        dct:format        <http://publications.europa.eu/resource/authority/file-type/PDF>;
+        dct:issued        "2026-10-07T09:27:00.073317"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+        dct:modified      "2026-10-07T09:29:27.626534"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+        dct:title         "Απόφαση διάθεσης δεδομένων";
+        dcat:accessURL    <https://data.gov.gr/el/dataset/attoqaon-d1a0eons-dedouevwv-yp1346yzy5-0xo>;
+        dcat:byteSize     "352058"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger>;
+        dcat:downloadURL  <https://data.gov.gr/el/dataset/attoqaon-d1a0eons-dedouevwv-yp1346yzy5-0xo> .
+
+<http://publications.europa.eu/resource/authority/file-type/PDF>
+        rdf:type  dct:MediaTypeOrExtent .
+
+<https://data.gov.gr/el/dataset/attoqaon-d1a0eons-dedouevwv-yp1346yzy5-0xo>
+        rdf:type  rdfs:Resource .
+
+<http://data.europa.eu/88u/distribution/a1cd07ff-7036-41c6-a4cb-526f943e0889>
+        rdf:type            dcat:Distribution;
+        dct:format          <http://publications.europa.eu/resource/authority/file-type/CSV>;
+        dct:issued          "2026-10-07T09:28:23.590203"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+        dct:modified        "2026-10-07T09:29:27.626655"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+        dct:title           "Καταγραφή και διάθεση δεδομένων";
+        spdx:checksum       [ rdf:type            spdx:Checksum;
+                              spdx:checksumValue  "4721f2df4bdc2b263dc580f01c2eac5d"^^<http://www.w3.org/2001/XMLSchema#hexBinary>
+                            ];
+        dcat:accessService  <https://data.gov.gr/dataset/fac18e5a-325e-41ab-9eb1-6e7c8a7a671f/resource/8b2876f4-3e3d-4f86-9543-ad9ead2ce9c2/access-service>;
+        dcat:accessURL      <https://data.gov.gr/el/dataset/attoqaon-d1a0eons-dedouevwv-yp1346yzy5-0xo>;
+        dcat:byteSize       "13686"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger>;
+        dcat:downloadURL    <https://data.gov.gr/el/dataset/attoqaon-d1a0eons-dedouevwv-yp1346yzy5-0xo> .
+
+<http://publications.europa.eu/resource/authority/file-type/CSV>
+        rdf:type  dct:MediaTypeOrExtent .
+
+<https://data.gov.gr/organization/439dbe17-d2db-48fd-bdc4-3b7a1def18d5>
+        rdf:type       foaf:Agent;
+        foaf:homepage  <https://vivl-elefth.gr/>;
+        foaf:mbox      <mailto:mail@vivl-elefth.kav.sch.gr>;
+        foaf:name      "Δημόσια Κεντρική Βιβλιοθήκη Ελευθερουπόλεως" .

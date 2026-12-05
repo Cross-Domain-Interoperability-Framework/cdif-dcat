@@ -1,0 +1,240 @@
+@prefix schema: <http://schema.org/> .
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix odrs: <http://schema.theodi.org/odrs#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
+@prefix store: <https://admin.dataportal.se/store/> .
+@prefix pubeu: <http://publications.europa.eu/resource/authority/> .
+@prefix es: <http://entrystore.org/terms/> .
+@prefix geosparql: <http://www.opengis.net/ont/geosparql#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+<https://opendata.umea.se/api/v2/catalog/datasets/fritidstoaletter> a dcat:Dataset,
+    <http://entryscape.com/terms/ServedByDataService>;
+  dcterms:modified "2026-12-01T03:02:10.874000+00:00"^^xsd:dateTime;
+  dcterms:title "Fritidstoaletter"@sv;
+  dcterms:description "Inom Umeå kommun finns ett antal så kallade fritidstoaletter som är till för allmänheten, förutom dessa finns det även fler så kallade offentliga toaletter. Denna data mängd listar endast fritidstoaletterna.Om du har frågor kring denna datamängd så kontakta [umea.fritid@umea.se](mailto:umea.fritid@umea.se)Denna datamängd uppdateras oregelbundet. Det kan finnas felaktigher i t.ex. positioner och det kan även vara så att toaletter har försvunnit eller tillkommit mellan uppdateringar."@sv;
+  dcterms:format "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "application/json", "text/csv", "text/plain", "application/zip", "application/rdf+xml",
+    "application/vnd.google-earth.kml+xml", "application/octet-stream", "application/gpx+xml",
+    "application/ld+json", "text/turtle", "text/n3", "application/vnd.apache.parquet";
+  dcterms:publisher <https://admin.dataportal.se/store/43/resource/7a00bd3796ed09a600646432cb321722>;
+  dcterms:license <http://creativecommons.org/publicdomain/zero/1.0/>;
+  dcterms:language <http://publications.europa.eu/resource/authority/language/SWE>;
+  dcterms:issued "2026-12-01T03:02:10.874000+00:00"^^xsd:dateTime;
+  dcat:distribution <https://opendata.umea.se/api/explore/v2.1/catalog/datasets/fritidstoaletter-API>,
+    <https://opendata.umea.se/api/explore/v2.1/catalog/datasets/fritidstoaletter-csv>,
+    <https://opendata.umea.se/api/explore/v2.1/catalog/datasets/fritidstoaletter-json>,
+    <https://opendata.umea.se/api/explore/v2.1/catalog/datasets/fritidstoaletter-fgb>,
+    <https://opendata.umea.se/api/explore/v2.1/catalog/datasets/fritidstoaletter-geojson>,
+    <https://opendata.umea.se/api/explore/v2.1/catalog/datasets/fritidstoaletter-gpx>,
+    <https://opendata.umea.se/api/explore/v2.1/catalog/datasets/fritidstoaletter-jsonl>,
+    <https://opendata.umea.se/api/explore/v2.1/catalog/datasets/fritidstoaletter-kml>,
+    <https://opendata.umea.se/api/explore/v2.1/catalog/datasets/fritidstoaletter-ov2>,
+    <https://opendata.umea.se/api/explore/v2.1/catalog/datasets/fritidstoaletter-parquet>,
+    <https://opendata.umea.se/api/explore/v2.1/catalog/datasets/fritidstoaletter-rdfxml>,
+    <https://opendata.umea.se/api/explore/v2.1/catalog/datasets/fritidstoaletter-jsonld>,
+    <https://opendata.umea.se/api/explore/v2.1/catalog/datasets/fritidstoaletter-turtle>,
+    <https://opendata.umea.se/api/explore/v2.1/catalog/datasets/fritidstoaletter-n3>,
+    <https://opendata.umea.se/api/explore/v2.1/catalog/datasets/fritidstoaletter-shp>,
+    <https://opendata.umea.se/api/explore/v2.1/catalog/datasets/fritidstoaletter-xlsx>;
+  dcat:keyword "Umeå kommun", "Fritidstoaletter"@sv, "Toaletter"@sv;
+  dcat:theme <http://publications.europa.eu/resource/authority/data-theme/EDUC>;
+  dcat:landingPage <https://opendata.umea.se/explore/dataset/fritidstoaletter/>;
+  dcat:contactPoint <https://opendata.umea.se/explore/?refine.dcat.contact_name=Fritid%2C+Ume%C3%A5+kommun&refine.dcat.contact_email=umea.fritid%40umea.se>;
+  dcterms:identifier "fritidstoaletter@http://dataportal.se/organisation/SE2120002627" .
+
+<https://admin.dataportal.se/store/43/resource/7a00bd3796ed09a600646432cb321722> a
+    foaf:Agent;
+  foaf:name "Umeå kommun";
+  dcterms:type <http://purl.org/adms/publishertype/LocalAuthority> .
+
+<https://opendata.umea.se/api/explore/v2.1/catalog/datasets/fritidstoaletter-gpx>
+  a dcat:Distribution;
+  dcterms:modified "2026-12-01T03:02:10.874000+00:00"^^xsd:dateTime;
+  dcterms:title "gpx"@sv;
+  dcterms:description "Fritidstoaletter (gpx)"@sv;
+  dcterms:format "application/gpx+xml";
+  dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/deed.sv>;
+  dcterms:language <http://publications.europa.eu/resource/authority/language/SWE>;
+  dcterms:issued "2026-12-01T03:02:10.874000+00:00"^^xsd:dateTime;
+  dcat:accessURL <https://opendata.umea.se/api/explore/v2.1/catalog/datasets/fritidstoaletter/exports/gpx> .
+
+<https://opendata.umea.se/api/explore/v2.1/catalog/datasets/fritidstoaletter-geojson>
+  a dcat:Distribution;
+  dcterms:modified "2026-12-01T03:02:10.874000+00:00"^^xsd:dateTime;
+  dcterms:title "geojson"@sv;
+  dcterms:description "Fritidstoaletter (geojson)"@sv;
+  dcterms:format "application/json";
+  dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/deed.sv>;
+  dcterms:language <http://publications.europa.eu/resource/authority/language/SWE>;
+  dcterms:issued "2026-12-01T03:02:10.874000+00:00"^^xsd:dateTime;
+  dcat:accessURL <https://opendata.umea.se/api/explore/v2.1/catalog/datasets/fritidstoaletter/exports/geojson> .
+
+<https://opendata.umea.se/api/explore/v2.1/catalog/datasets/fritidstoaletter-csv>
+  a dcat:Distribution;
+  dcterms:modified "2026-12-01T03:02:10.874000+00:00"^^xsd:dateTime;
+  dcterms:title "csv"@sv;
+  dcterms:description "Fritidstoaletter (csv)"@sv;
+  dcterms:format "text/csv";
+  dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/deed.sv>;
+  dcterms:language <http://publications.europa.eu/resource/authority/language/SWE>;
+  dcterms:issued "2026-12-01T03:02:10.874000+00:00"^^xsd:dateTime;
+  dcat:accessURL <https://opendata.umea.se/api/explore/v2.1/catalog/datasets/fritidstoaletter/exports/csv?use_labels=true> .
+
+<https://opendata.umea.se/api/explore/v2.1/catalog/datasets/fritidstoaletter-kml>
+  a dcat:Distribution;
+  dcterms:modified "2026-12-01T03:02:10.874000+00:00"^^xsd:dateTime;
+  dcterms:title "kml"@sv;
+  dcterms:description "Fritidstoaletter (kml)"@sv;
+  dcterms:format "application/vnd.google-earth.kml+xml";
+  dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/deed.sv>;
+  dcterms:language <http://publications.europa.eu/resource/authority/language/SWE>;
+  dcterms:issued "2026-12-01T03:02:10.874000+00:00"^^xsd:dateTime;
+  dcat:accessURL <https://opendata.umea.se/api/explore/v2.1/catalog/datasets/fritidstoaletter/exports/kml> .
+
+<https://opendata.umea.se/api/explore/v2.1/catalog/datasets/fritidstoaletter-jsonld>
+  a dcat:Distribution;
+  dcterms:modified "2026-12-01T03:02:10.874000+00:00"^^xsd:dateTime;
+  dcterms:title "jsonld"@sv;
+  dcterms:description "Fritidstoaletter (jsonld)"@sv;
+  dcterms:format "application/ld+json";
+  dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/deed.sv>;
+  dcterms:language <http://publications.europa.eu/resource/authority/language/SWE>;
+  dcterms:issued "2026-12-01T03:02:10.874000+00:00"^^xsd:dateTime;
+  dcat:accessURL <https://opendata.umea.se/api/explore/v2.1/catalog/datasets/fritidstoaletter/exports/jsonld> .
+
+<https://opendata.umea.se/api/explore/v2.1/catalog/datasets/fritidstoaletter-parquet>
+  a dcat:Distribution;
+  dcterms:modified "2026-12-01T03:02:10.874000+00:00"^^xsd:dateTime;
+  dcterms:title "parquet"@sv;
+  dcterms:description "Fritidstoaletter (parquet)"@sv;
+  dcterms:format "application/vnd.apache.parquet";
+  dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/deed.sv>;
+  dcterms:language <http://publications.europa.eu/resource/authority/language/SWE>;
+  dcterms:issued "2026-12-01T03:02:10.874000+00:00"^^xsd:dateTime;
+  dcat:accessURL <https://opendata.umea.se/api/explore/v2.1/catalog/datasets/fritidstoaletter/exports/parquet> .
+
+<https://opendata.umea.se/api/explore/v2.1/catalog/datasets/fritidstoaletter-ov2>
+  a dcat:Distribution;
+  dcterms:modified "2026-12-01T03:02:10.874000+00:00"^^xsd:dateTime;
+  dcterms:title "ov2"@sv;
+  dcterms:description "Fritidstoaletter (ov2)"@sv;
+  dcterms:format "text/plain";
+  dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/deed.sv>;
+  dcterms:language <http://publications.europa.eu/resource/authority/language/SWE>;
+  dcterms:issued "2026-12-01T03:02:10.874000+00:00"^^xsd:dateTime;
+  dcat:accessURL <https://opendata.umea.se/api/explore/v2.1/catalog/datasets/fritidstoaletter/exports/ov2> .
+
+<https://opendata.umea.se/api/explore/v2.1/catalog/datasets/fritidstoaletter-jsonl>
+  a dcat:Distribution;
+  dcterms:modified "2026-12-01T03:02:10.874000+00:00"^^xsd:dateTime;
+  dcterms:title "jsonl"@sv;
+  dcterms:description "Fritidstoaletter (jsonl)"@sv;
+  dcterms:format "application/json";
+  dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/deed.sv>;
+  dcterms:language <http://publications.europa.eu/resource/authority/language/SWE>;
+  dcterms:issued "2026-12-01T03:02:10.874000+00:00"^^xsd:dateTime;
+  dcat:accessURL <https://opendata.umea.se/api/explore/v2.1/catalog/datasets/fritidstoaletter/exports/jsonl> .
+
+<https://opendata.umea.se/api/explore/v2.1/catalog/datasets/fritidstoaletter-rdfxml>
+  a dcat:Distribution;
+  dcterms:modified "2026-12-01T03:02:10.874000+00:00"^^xsd:dateTime;
+  dcterms:title "rdfxml"@sv;
+  dcterms:description "Fritidstoaletter (rdfxml)"@sv;
+  dcterms:format "application/rdf+xml";
+  dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/deed.sv>;
+  dcterms:language <http://publications.europa.eu/resource/authority/language/SWE>;
+  dcterms:issued "2026-12-01T03:02:10.874000+00:00"^^xsd:dateTime;
+  dcat:accessURL <https://opendata.umea.se/api/explore/v2.1/catalog/datasets/fritidstoaletter/exports/rdfxml> .
+
+<https://opendata.umea.se/api/explore/v2.1/catalog/datasets/fritidstoaletter-n3> a
+    dcat:Distribution;
+  dcterms:modified "2026-12-01T03:02:10.874000+00:00"^^xsd:dateTime;
+  dcterms:title "n3"@sv;
+  dcterms:description "Fritidstoaletter (n3)"@sv;
+  dcterms:format "text/n3";
+  dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/deed.sv>;
+  dcterms:language <http://publications.europa.eu/resource/authority/language/SWE>;
+  dcterms:issued "2026-12-01T03:02:10.874000+00:00"^^xsd:dateTime;
+  dcat:accessURL <https://opendata.umea.se/api/explore/v2.1/catalog/datasets/fritidstoaletter/exports/n3> .
+
+<https://opendata.umea.se/explore/?refine.dcat.contact_name=Fritid%2C+Ume%C3%A5+kommun&refine.dcat.contact_email=umea.fritid%40umea.se>
+  a vcard:Organization;
+  vcard:fn "Fritid, Umeå kommun";
+  vcard:hasEmail <mailto:umea.fritid@umea.se> .
+
+<https://opendata.umea.se/api/explore/v2.1/catalog/datasets/fritidstoaletter-json>
+  a dcat:Distribution;
+  dcterms:modified "2026-12-01T03:02:10.874000+00:00"^^xsd:dateTime;
+  dcterms:title "json"@sv;
+  dcterms:description "Fritidstoaletter (json)"@sv;
+  dcterms:format "application/json";
+  dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/deed.sv>;
+  dcterms:language <http://publications.europa.eu/resource/authority/language/SWE>;
+  dcterms:issued "2026-12-01T03:02:10.874000+00:00"^^xsd:dateTime;
+  dcat:accessURL <https://opendata.umea.se/api/explore/v2.1/catalog/datasets/fritidstoaletter/exports/json> .
+
+<https://opendata.umea.se/api/explore/v2.1/catalog/datasets/fritidstoaletter-fgb>
+  a dcat:Distribution;
+  dcterms:modified "2026-12-01T03:02:10.874000+00:00"^^xsd:dateTime;
+  dcterms:title "fgb"@sv;
+  dcterms:description "Fritidstoaletter (fgb)"@sv;
+  dcterms:format "application/octet-stream";
+  dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/deed.sv>;
+  dcterms:language <http://publications.europa.eu/resource/authority/language/SWE>;
+  dcterms:issued "2026-12-01T03:02:10.874000+00:00"^^xsd:dateTime;
+  dcat:accessURL <https://opendata.umea.se/api/explore/v2.1/catalog/datasets/fritidstoaletter/exports/fgb> .
+
+<https://opendata.umea.se/api/explore/v2.1/catalog/datasets/fritidstoaletter-turtle>
+  a dcat:Distribution;
+  dcterms:modified "2026-12-01T03:02:10.874000+00:00"^^xsd:dateTime;
+  dcterms:title "turtle"@sv;
+  dcterms:description "Fritidstoaletter (turtle)"@sv;
+  dcterms:format "text/turtle";
+  dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/deed.sv>;
+  dcterms:language <http://publications.europa.eu/resource/authority/language/SWE>;
+  dcterms:issued "2026-12-01T03:02:10.874000+00:00"^^xsd:dateTime;
+  dcat:accessURL <https://opendata.umea.se/api/explore/v2.1/catalog/datasets/fritidstoaletter/exports/turtle> .
+
+<https://opendata.umea.se/api/explore/v2.1/catalog/datasets/fritidstoaletter-xlsx>
+  a dcat:Distribution;
+  dcterms:modified "2026-12-01T03:02:10.874000+00:00"^^xsd:dateTime;
+  dcterms:title "xlsx"@sv;
+  dcterms:description "Fritidstoaletter (xlsx)"@sv;
+  dcterms:format "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet";
+  dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/deed.sv>;
+  dcterms:language <http://publications.europa.eu/resource/authority/language/SWE>;
+  dcterms:issued "2026-12-01T03:02:10.874000+00:00"^^xsd:dateTime;
+  dcat:accessURL <https://opendata.umea.se/api/explore/v2.1/catalog/datasets/fritidstoaletter/exports/xlsx?use_labels=true> .
+
+<https://opendata.umea.se/api/explore/v2.1/catalog/datasets/fritidstoaletter-API>
+  a dcat:Distribution, <http://entryscape.com/terms/ServiceDistribution>;
+  dcterms:modified "2026-12-01T03:02:10.874000+00:00"^^xsd:dateTime;
+  dcterms:title "API"@sv;
+  dcterms:description "Fritidstoaletter (API)"@sv;
+  dcterms:format "application/json";
+  dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/deed.sv>;
+  dcterms:language <http://publications.europa.eu/resource/authority/language/SWE>;
+  dcterms:issued "2026-12-01T03:02:10.874000+00:00"^^xsd:dateTime;
+  dcat:accessURL <https://opendata.umea.se/api/explore/v2.1/catalog/datasets/fritidstoaletter/records>;
+  dcterms:conformsTo <https://opendata.umea.se/api-console/explore/v2.1/> .
+
+<https://opendata.umea.se/api/explore/v2.1/catalog/datasets/fritidstoaletter-shp>
+  a dcat:Distribution;
+  dcterms:modified "2026-12-01T03:02:10.874000+00:00"^^xsd:dateTime;
+  dcterms:title "shp"@sv;
+  dcterms:description "Fritidstoaletter (shp)"@sv;
+  dcterms:format "application/zip";
+  dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/deed.sv>;
+  dcterms:language <http://publications.europa.eu/resource/authority/language/SWE>;
+  dcterms:issued "2026-12-01T03:02:10.874000+00:00"^^xsd:dateTime;
+  dcat:accessURL <https://opendata.umea.se/api/explore/v2.1/catalog/datasets/fritidstoaletter/exports/shp> .

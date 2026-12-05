@@ -1,0 +1,1102 @@
+[
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/avaandmete-portaal__oai-andmed-eesti-ee-60145c1d-bd01-4231-a645-028c9934477c.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/oai-andmed-eesti-ee-60145c1d-bd01-4231-a645-028c9934477c.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/avaandmete-portaal__oai-andmed-eesti-ee-fee8fe45-5e4c-4641-83f4-9ea5a1143f25.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/oai-andmed-eesti-ee-fee8fe45-5e4c-4641-83f4-9ea5a1143f25.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/bev-at__3ebf4590-e670-448c-ac38-5a04c7d96307.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/3ebf4590-e670-448c-ac38-5a04c7d96307.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/bev-at__97f3f4a8-31ca-4e4e-af1f-068ffdbb4467.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/97f3f4a8-31ca-4e4e-af1f-068ffdbb4467.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/codsi__9d65177e-c2ae-4f15-b174-580b75fac1c2_1.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/9d65177e-c2ae-4f15-b174-580b75fac1c2~~1.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/codsi__6aedfe8d-8368-4899-a082-59ec759bcae2_1.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/6aedfe8d-8368-4899-a082-59ec759bcae2~~1.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/dane-gov-pl__https-dane-gov-pl-pl-dataset-4007-70e49ab3feec6f5ae3fce020078050198.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/https-dane-gov-pl-pl-dataset-4007-70e49ab3feec6f5ae3fce0200780501986fbf839f000f78a77b94ca4fdb1578b.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/dane-gov-pl__https-dane-gov-pl-pl-dataset-1834-dzialalnosc-regulowana-w-zakresie.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/https-dane-gov-pl-pl-dataset-1834-dzialalnosc-regulowana-w-zakresie-odbierania-odpadow-komunalnych-od-wlascicieli-nieruchomosci.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/data-gov-gr__fac18e5a-325e-41ab-9eb1-6e7c8a7a671f.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/fac18e5a-325e-41ab-9eb1-6e7c8a7a671f.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/data-gov-gr__c2fcd2b5-1fd0-487c-b2b1-19434d80dedd.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/c2fcd2b5-1fd0-487c-b2b1-19434d80dedd.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/data-gov-lv__9ef87876-4328-4236-a750-738ea236cc83.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/9ef87876-4328-4236-a750-738ea236cc83.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/data-gov-lv__a013a4df-6f32-4b21-a99a-bc32e6049e85.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/a013a4df-6f32-4b21-a99a-bc32e6049e85.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/data-gov-ua__b322ea74-4287-409c-a917-f94a71846f59.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/b322ea74-4287-409c-a917-f94a71846f59.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/data-gov-ua__48cfdc7a-fa9e-43a9-8d97-ea92f474fc06.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/48cfdc7a-fa9e-43a9-8d97-ea92f474fc06.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/dataportaal-van-de-nederlandse-overheid__1708-ict-gebruik-bij-bedrijven-naar-bed.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/1708-ict-gebruik-bij-bedrijven-naar-bedrijfstakken-branches-sbi2008-2009.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/dataportaal-van-de-nederlandse-overheid__1746-samenwerking-door-grote-bedrijven-.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/1746-samenwerking-door-grote-bedrijven-grootte-van-effecten-naar-bedrijfstak.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/data-gov-uk__cats-per-square-kilometre-upper-95th-percentile.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/cats-per-square-kilometre-upper-95th-percentile.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/data-gov-uk__cattle-deaths-january-to-march-2010.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/cattle-deaths-january-to-march-2010.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/data-gv-at__874d201d-0763-46c1-8c58-d56b8aaeb214.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/874d201d-0763-46c1-8c58-d56b8aaeb214.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/data-gv-at__93556b1d-9f9e-47fa-a4b1-217045a372b4.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/93556b1d-9f9e-47fa-a4b1-217045a372b4.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/eba__eu-wide-transparency-exercise-results-2017-sovereign-exposure.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/eu-wide-transparency-exercise-results-2017-sovereign-exposure.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/eba__stress-tt-hellenic-postbank-s-a-.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/stress-tt-hellenic-postbank-s-a-.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/empl__spya8r6zgoyz6iyrstjxdg.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/spya8r6zgoyz6iyrstjxdg.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/empl__585k0himwitjgrrqwg4w.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/585k0himwitjgrrqwg4w.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/efsa__occurrence-data-on-alternaria-toxins-in-food.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/occurrence-data-on-alternaria-toxins-in-food.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/efsa__honey-bee-seasonal-mortality-2012-2014-epilobee-analysis.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/honey-bee-seasonal-mortality-2012-2014-epilobee-analysis.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/fpi__european-commission-service-for-foreign-policy-instruments-fpi-projects-to-.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/european-commission-service-for-foreign-policy-instruments-fpi-projects-to-iran.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/fpi__european-commission-service-for-foreign-policy-instruments-ici-annual-actio.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/european-commission-service-for-foreign-policy-instruments-ici-annual-action-programme-2013.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/estat__hwfcjf5bsqkgeys5oezxda.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/hwfcjf5bsqkgeys5oezxda.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/estat__d0v5szgp4i09o8nrv20w.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/d0v5szgp4i09o8nrv20w.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/eurofound__eurofounds-covid-19-eu-policywatch-database.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/eurofounds-covid-19-eu-policywatch-database.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/eurofound__european-company-survey-2004.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/european-company-survey-2004.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/geocatalogue-fr__1a75116c-882d-4b01-9fb0-d8714f28a790.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/1a75116c-882d-4b01-9fb0-d8714f28a790.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/geocatalogue-fr__1a7d4fdc-45e3-446e-abd2-41bc634b8a16.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/1a7d4fdc-45e3-446e-abd2-41bc634b8a16.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/geology-cz__60f81936-4db8-4a02-9254-17f20a010833.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/60f81936-4db8-4a02-9254-17f20a010833.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/geology-cz__60893907-7aa4-4baa-9580-11bd0a010833.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/60893907-7aa4-4baa-9580-11bd0a010833.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/gdi-de__5b82972b-f650-4506-b213-f0ae984a275b.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/5b82972b-f650-4506-b213-f0ae984a275b.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/gdi-de__5b7c7c05-57b6-49fd-acbd-38e0a63ebcef.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/5b7c7c05-57b6-49fd-acbd-38e0a63ebcef.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/geoportal-lu__0c0b5f89-3e8f-42ce-8058-4d4e6052a8f3.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/0c0b5f89-3e8f-42ce-8058-4d4e6052a8f3.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/geoportal-lu__1099ec01-8498-4ef3-a256-09984793ef86.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/1099ec01-8498-4ef3-a256-09984793ef86.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/geoportal-lt__ad3b88cd-f9a9-45a2-a36d-35039956bf5a.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/ad3b88cd-f9a9-45a2-a36d-35039956bf5a.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/geoportal-lt__8b0a37bb-b68d-46c4-a43c-e93237c0f832.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/8b0a37bb-b68d-46c4-a43c-e93237c0f832.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/helcom-fi__a96a952a-1964-4b64-84ba-9c13193a03d4.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/a96a952a-1964-4b64-84ba-9c13193a03d4.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/helcom-fi__02c83f91-19df-46cd-b832-23e35f838620.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/02c83f91-19df-46cd-b832-23e35f838620.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/govdata__https-www-landesdatenbank-nrw-de-ldbnrwws-downloader-00-tables-22523-12.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/https-www-landesdatenbank-nrw-de-ldbnrwws-downloader-00-tables-22523-12i_00.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/govdata__https-www-landesdatenbank-nrw-de-ldbnrwws-downloader-00-tables-22523-15.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/https-www-landesdatenbank-nrw-de-ldbnrwws-downloader-00-tables-22523-15i_00.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/kozadatportal__90a26128-6153-4fce-93d8-6563b1364166.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/90a26128-6153-4fce-93d8-6563b1364166.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/kozadatportal__36dc6218-1cb7-4fb9-b44d-d5e7a7323e6c.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/36dc6218-1cb7-4fb9-b44d-d5e7a7323e6c.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/move__movepocketbook13.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/movepocketbook13.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/move__eafo.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/eafo.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/mita__c2596b4c-0296-415a-bdd5-6b88ccc719d2.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/c2596b4c-0296-415a-bdd5-6b88ccc719d2.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/mita__c5000116-6584-4e7e-939e-c8bbe2cb0133.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/c5000116-6584-4e7e-939e-c8bbe2cb0133.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/national-open-data-portal-cyprus__eac58c16-1e4c-4524-9800-aife0210013g.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/eac58c16-1e4c-4524-9800-aife0210013g.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/national-open-data-portal-cyprus__eac58c16-1e4c-4524-9800-aife1522013g.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/eac58c16-1e4c-4524-9800-aife1522013g.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/opendata-gov-al__oai-opendata-gov-al-dataset-cc16b689-81cb-43d9-9423-68f3e98ba2e.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/oai-opendata-gov-al-dataset-cc16b689-81cb-43d9-9423-68f3e98ba2ec.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/opendata-gov-al__oai-opendata-gov-al-dataset-22031a8c-ca44-4c16-98b2-494d7571641.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/oai-opendata-gov-al-dataset-22031a8c-ca44-4c16-98b2-494d75716416.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/opole__509ea90d-9d59-4431-93df-8a070e53d106.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/509ea90d-9d59-4431-93df-8a070e53d106.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/opole__5133d47d-5f67-4c62-b106-8ab4198e8fd6.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/5133d47d-5f67-4c62-b106-8ab4198e8fd6.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/podgik__dd1970b8-2d74-4778-b98a-497bbde7d9d8.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/dd1970b8-2d74-4778-b98a-497bbde7d9d8.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/podgik__d25fb94a-15da-471a-a7cc-e83c28ae9d8a.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/d25fb94a-15da-471a-a7cc-e83c28ae9d8a.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/portal-otvorenih-podataka__upu-gp-naselja-funtana-i-gp-ugost-tur-namjene-funtana.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/upu-gp-naselja-funtana-i-gp-ugost-tur-namjene-funtana-i-valkanela-i-gp-sportsko-rekr-namjene-r6.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/portal-otvorenih-podataka__evidencija-clanova-predstavnickog-tijela.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/evidencija-clanova-predstavnickog-tijela.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/rndt__r_sardeg-20200228-143324.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/r_sardeg-20200228-143324.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/rndt__r_sardeg-20230928-160803.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/r_sardeg-20230928-160803.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/salted__a69ff76e-e003-4dd7-a70f-0aaf0e5e15dc.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/a69ff76e-e003-4dd7-a70f-0aaf0e5e15dc.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/salted__2b3d441b-255a-4e38-b1a9-86f984526f3a.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/2b3d441b-255a-4e38-b1a9-86f984526f3a.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/nsip-cz__https-data-gov-cz-zdroj-datove-sady-inventa-rni-seznam-agendy-a1046-sub.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/https-data-gov-cz-zdroj-datove-sady-inventa-rni-seznam-agendy-a1046-subjekty-a-objekty-u-daju-1046-20.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/nsip-cz__https-data-gov-cz-zdroj-datove-sady-inventa-rni-seznam-agendy-a3685-sub.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/https-data-gov-cz-zdroj-datove-sady-inventa-rni-seznam-agendy-a3685-subjekty-a-objekty-u-daju-3685-9.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/nsip-nl__cbs-microdata-0b01e41080044775.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/cbs-microdata-0b01e41080044775.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/nsip-nl__cbs-microdata-0b01e41080043c23.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/cbs-microdata-0b01e41080043c23.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/nsip-lv__66518.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/66518.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/nsip-lv__66759.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/66759.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/nsip-no__http-resource-api-fellesdatakatalog-digdir-no-v1-union-graphs-3658f833-.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/http-resource-api-fellesdatakatalog-digdir-no-v1-union-graphs-3658f833-1ddf-4efc-85a0-844b53f64f3a-oai-pmh-records-4d989909-e5cd-3da8-971b-ccdbcae80477.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/nsip-no__http-resource-api-fellesdatakatalog-digdir-no-v1-union-graphs-3658f833-.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/http-resource-api-fellesdatakatalog-digdir-no-v1-union-graphs-3658f833-1ddf-4efc-85a0-844b53f64f3a-oai-pmh-records-4ac0af6f-f5a4-3b69-834a-1cd2e5c24c3c.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/nsip-ie__2b495b29-03a5-4100-a793-358f3423b743.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/2b495b29-03a5-4100-a793-358f3423b743.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/nsip-ie__721b05f6-ca1d-4519-be94-93b54cb43346.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/721b05f6-ca1d-4519-be94-93b54cb43346.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/yoda__6bf24310-72cf-470c-93fc-92a35b8be419.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/6bf24310-72cf-470c-93fc-92a35b8be419.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/yoda__cdef1268-06c2-4126-b46b-8fbbc6a2c7a9.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/cdef1268-06c2-4126-b46b-8fbbc6a2c7a9.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/geoportal-be__779f0a99-f02e-4af1-a26d-4125593ee2c8_1.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/779f0a99-f02e-4af1-a26d-4125593ee2c8~~1.ttl"
+ },
+ {
+  "source": "data.europa.eu",
+  "file": "data.europa.eu/geoportal-be__8e9bd831-3771-4a9d-b377-e694a869e7a9_1.ttl",
+  "url": "https://data.europa.eu/api/hub/repo/datasets/8e9bd831-3771-4a9d-b377-e694a869e7a9~~1.ttl"
+ },
+ {
+  "source": "zenodo.org",
+  "file": "zenodo.org/24868767.rdf",
+  "url": "https://zenodo.org/records/24868767/export/dcat-ap"
+ },
+ {
+  "source": "zenodo.org",
+  "file": "zenodo.org/24868618.rdf",
+  "url": "https://zenodo.org/records/24868618/export/dcat-ap"
+ },
+ {
+  "source": "zenodo.org",
+  "file": "zenodo.org/24868695.rdf",
+  "url": "https://zenodo.org/records/24868695/export/dcat-ap"
+ },
+ {
+  "source": "zenodo.org",
+  "file": "zenodo.org/24868610.rdf",
+  "url": "https://zenodo.org/records/24868610/export/dcat-ap"
+ },
+ {
+  "source": "zenodo.org",
+  "file": "zenodo.org/24868608.rdf",
+  "url": "https://zenodo.org/records/24868608/export/dcat-ap"
+ },
+ {
+  "source": "zenodo.org",
+  "file": "zenodo.org/24868472.rdf",
+  "url": "https://zenodo.org/records/24868472/export/dcat-ap"
+ },
+ {
+  "source": "zenodo.org",
+  "file": "zenodo.org/24868523.rdf",
+  "url": "https://zenodo.org/records/24868523/export/dcat-ap"
+ },
+ {
+  "source": "zenodo.org",
+  "file": "zenodo.org/24868600.rdf",
+  "url": "https://zenodo.org/records/24868600/export/dcat-ap"
+ },
+ {
+  "source": "zenodo.org",
+  "file": "zenodo.org/24868194.rdf",
+  "url": "https://zenodo.org/records/24868194/export/dcat-ap"
+ },
+ {
+  "source": "zenodo.org",
+  "file": "zenodo.org/24868522.rdf",
+  "url": "https://zenodo.org/records/24868522/export/dcat-ap"
+ },
+ {
+  "source": "dataportal.se",
+  "file": "dataportal.se/818_b870befe8db47e12513ba1aee90349f1.ttl",
+  "url": "https://admin.dataportal.se/store/818/metadata/b870befe8db47e12513ba1aee90349f1?recursive=dcat&format=text/turtle"
+ },
+ {
+  "source": "dataportal.se",
+  "file": "dataportal.se/91_139518.ttl",
+  "url": "https://admin.dataportal.se/store/91/metadata/139518?recursive=dcat&format=text/turtle"
+ },
+ {
+  "source": "dataportal.se",
+  "file": "dataportal.se/818_7c0ddbe3413d8cb9303a408c0775bcfb.ttl",
+  "url": "https://admin.dataportal.se/store/818/metadata/7c0ddbe3413d8cb9303a408c0775bcfb?recursive=dcat&format=text/turtle"
+ },
+ {
+  "source": "dataportal.se",
+  "file": "dataportal.se/818_8273838c5329f6b544c294233b4c2c58.ttl",
+  "url": "https://admin.dataportal.se/store/818/metadata/8273838c5329f6b544c294233b4c2c58?recursive=dcat&format=text/turtle"
+ },
+ {
+  "source": "dataportal.se",
+  "file": "dataportal.se/91_138766.ttl",
+  "url": "https://admin.dataportal.se/store/91/metadata/138766?recursive=dcat&format=text/turtle"
+ },
+ {
+  "source": "dataportal.se",
+  "file": "dataportal.se/91_152576.ttl",
+  "url": "https://admin.dataportal.se/store/91/metadata/152576?recursive=dcat&format=text/turtle"
+ },
+ {
+  "source": "dataportal.se",
+  "file": "dataportal.se/91_139886.ttl",
+  "url": "https://admin.dataportal.se/store/91/metadata/139886?recursive=dcat&format=text/turtle"
+ },
+ {
+  "source": "dataportal.se",
+  "file": "dataportal.se/818_43e54a2c03c5b6ee9b0fa92b075481b6.ttl",
+  "url": "https://admin.dataportal.se/store/818/metadata/43e54a2c03c5b6ee9b0fa92b075481b6?recursive=dcat&format=text/turtle"
+ },
+ {
+  "source": "dataportal.se",
+  "file": "dataportal.se/43_69954.ttl",
+  "url": "https://admin.dataportal.se/store/43/metadata/69954?recursive=dcat&format=text/turtle"
+ },
+ {
+  "source": "dataportal.se",
+  "file": "dataportal.se/677_29554.ttl",
+  "url": "https://admin.dataportal.se/store/677/metadata/29554?recursive=dcat&format=text/turtle"
+ },
+ {
+  "source": "datos.gob.es",
+  "file": "datos.gob.es/page2096.ttl",
+  "url": "https://datos.gob.es/apidata/catalog/dataset.ttl?_pageSize=1&_page=2096"
+ },
+ {
+  "source": "datos.gob.es",
+  "file": "datos.gob.es/page1712.ttl",
+  "url": "https://datos.gob.es/apidata/catalog/dataset.ttl?_pageSize=1&_page=1712"
+ },
+ {
+  "source": "datos.gob.es",
+  "file": "datos.gob.es/page675.ttl",
+  "url": "https://datos.gob.es/apidata/catalog/dataset.ttl?_pageSize=1&_page=675"
+ },
+ {
+  "source": "datos.gob.es",
+  "file": "datos.gob.es/page1401.ttl",
+  "url": "https://datos.gob.es/apidata/catalog/dataset.ttl?_pageSize=1&_page=1401"
+ },
+ {
+  "source": "datos.gob.es",
+  "file": "datos.gob.es/page622.ttl",
+  "url": "https://datos.gob.es/apidata/catalog/dataset.ttl?_pageSize=1&_page=622"
+ },
+ {
+  "source": "datos.gob.es",
+  "file": "datos.gob.es/page2002.ttl",
+  "url": "https://datos.gob.es/apidata/catalog/dataset.ttl?_pageSize=1&_page=2002"
+ },
+ {
+  "source": "datos.gob.es",
+  "file": "datos.gob.es/page1727.ttl",
+  "url": "https://datos.gob.es/apidata/catalog/dataset.ttl?_pageSize=1&_page=1727"
+ },
+ {
+  "source": "datos.gob.es",
+  "file": "datos.gob.es/page160.ttl",
+  "url": "https://datos.gob.es/apidata/catalog/dataset.ttl?_pageSize=1&_page=160"
+ },
+ {
+  "source": "datos.gob.es",
+  "file": "datos.gob.es/page2737.ttl",
+  "url": "https://datos.gob.es/apidata/catalog/dataset.ttl?_pageSize=1&_page=2737"
+ },
+ {
+  "source": "datos.gob.es",
+  "file": "datos.gob.es/page317.ttl",
+  "url": "https://datos.gob.es/apidata/catalog/dataset.ttl?_pageSize=1&_page=317"
+ },
+ {
+  "source": "data.gov.ie",
+  "file": "data.gov.ie/register-of-electors-statistics-1998-2026.ttl",
+  "url": "https://data.gov.ie/dataset/register-of-electors-statistics-1998-2026.ttl"
+ },
+ {
+  "source": "data.gov.ie",
+  "file": "data.gov.ie/s142-register-q2-2022-sdcc2.ttl",
+  "url": "https://data.gov.ie/dataset/s142-register-q2-2022-sdcc2.ttl"
+ },
+ {
+  "source": "data.gov.ie",
+  "file": "data.gov.ie/hfc13-household-financial-assets.ttl",
+  "url": "https://data.gov.ie/dataset/hfc13-household-financial-assets.ttl"
+ },
+ {
+  "source": "data.gov.ie",
+  "file": "data.gov.ie/hsm13-commencement-notices.ttl",
+  "url": "https://data.gov.ie/dataset/hsm13-commencement-notices.ttl"
+ },
+ {
+  "source": "data.gov.ie",
+  "file": "data.gov.ie/wba08-satisfaction-indicator-mean-score.ttl",
+  "url": "https://data.gov.ie/dataset/wba08-satisfaction-indicator-mean-score.ttl"
+ },
+ {
+  "source": "data.gov.ie",
+  "file": "data.gov.ie/ica124-of-individuals-aged-16-years-and-over-who-bought-or-ordered-goods-andor-s.ttl",
+  "url": "https://data.gov.ie/dataset/ica124-of-individuals-aged-16-years-and-over-who-bought-or-ordered-goods-andor-services-online-530c.ttl"
+ },
+ {
+  "source": "data.gov.ie",
+  "file": "data.gov.ie/sap2022t3t1cty-population-aged-3-years-and-over-by-ability-to-speak-irish.ttl",
+  "url": "https://data.gov.ie/dataset/sap2022t3t1cty-population-aged-3-years-and-over-by-ability-to-speak-irish.ttl"
+ },
+ {
+  "source": "data.gov.ie",
+  "file": "data.gov.ie/north-irish-sea-habitats.ttl",
+  "url": "https://data.gov.ie/dataset/north-irish-sea-habitats.ttl"
+ },
+ {
+  "source": "data.gov.ie",
+  "file": "data.gov.ie/sap2011t2t6prov-speakers-of-foreign-languages-by-ability-to-speak-english.ttl",
+  "url": "https://data.gov.ie/dataset/sap2011t2t6prov-speakers-of-foreign-languages-by-ability-to-speak-english.ttl"
+ },
+ {
+  "source": "data.gov.ie",
+  "file": "data.gov.ie/nia03-use-table-for-imports.ttl",
+  "url": "https://data.gov.ie/dataset/nia03-use-table-for-imports.ttl"
+ },
+ {
+  "source": "govdata.de",
+  "file": "govdata.de/automatische-zahlstellen-auf-der-bundesstrasse-b472-2008aa78f.ttl",
+  "url": "https://ckan.govdata.de/dataset/automatische-zahlstellen-auf-der-bundesstrasse-b472-2008aa78f.ttl"
+ },
+ {
+  "source": "govdata.de",
+  "file": "govdata.de/automatische-zahlstelle-melsdorf-2003.ttl",
+  "url": "https://ckan.govdata.de/dataset/automatische-zahlstelle-melsdorf-2003.ttl"
+ },
+ {
+  "source": "govdata.de",
+  "file": "govdata.de/gewerbegebiet-nienburger-strasse-ursprungsplan-1.ttl",
+  "url": "https://ckan.govdata.de/dataset/gewerbegebiet-nienburger-strasse-ursprungsplan-1.ttl"
+ },
+ {
+  "source": "govdata.de",
+  "file": "govdata.de/zeitreihen-des-luftdrucks-20019321c.ttl",
+  "url": "https://ckan.govdata.de/dataset/zeitreihen-des-luftdrucks-20019321c.ttl"
+ },
+ {
+  "source": "govdata.de",
+  "file": "govdata.de/topographische-karte-1-10-000-4052-sw-forst-peitz-2010.ttl",
+  "url": "https://ckan.govdata.de/dataset/topographische-karte-1-10-000-4052-sw-forst-peitz-2010.ttl"
+ },
+ {
+  "source": "govdata.de",
+  "file": "govdata.de/modelldaten-langfristiges-ertragspotenzial-offshore-windenergie-nordsee-szenario.ttl",
+  "url": "https://ckan.govdata.de/dataset/modelldaten-langfristiges-ertragspotenzial-offshore-windenergie-nordsee-szenario-7-2006-0916629.ttl"
+ },
+ {
+  "source": "govdata.de",
+  "file": "govdata.de/fuchstal-lebendgeborene.ttl",
+  "url": "https://ckan.govdata.de/dataset/fuchstal-lebendgeborene.ttl"
+ },
+ {
+  "source": "govdata.de",
+  "file": "govdata.de/kindergarten-martfeld-ursprungsplan-1.ttl",
+  "url": "https://ckan.govdata.de/dataset/kindergarten-martfeld-ursprungsplan-1.ttl"
+ },
+ {
+  "source": "govdata.de",
+  "file": "govdata.de/heimstrasse.ttl",
+  "url": "https://ckan.govdata.de/dataset/heimstrasse.ttl"
+ },
+ {
+  "source": "govdata.de",
+  "file": "govdata.de/alkis-daten-der-gemeinde-lichtenau76d9d.ttl",
+  "url": "https://ckan.govdata.de/dataset/alkis-daten-der-gemeinde-lichtenau76d9d.ttl"
+ },
+ {
+  "source": "open.canada.ca",
+  "file": "open.canada.ca/29586cde-7e90-45cc-983e-394421e762ba.ttl",
+  "url": "https://open.canada.ca/data/dataset/29586cde-7e90-45cc-983e-394421e762ba.ttl"
+ },
+ {
+  "source": "open.canada.ca",
+  "file": "open.canada.ca/ae1ea197-fe1a-5186-8056-8661bc3a7e02.ttl",
+  "url": "https://open.canada.ca/data/dataset/ae1ea197-fe1a-5186-8056-8661bc3a7e02.ttl"
+ },
+ {
+  "source": "open.canada.ca",
+  "file": "open.canada.ca/14c97c9a-c9bf-4726-81b1-beda5614c788.ttl",
+  "url": "https://open.canada.ca/data/dataset/14c97c9a-c9bf-4726-81b1-beda5614c788.ttl"
+ },
+ {
+  "source": "open.canada.ca",
+  "file": "open.canada.ca/4c9f997a-e68d-488f-897c-0ca654f848d2.ttl",
+  "url": "https://open.canada.ca/data/dataset/4c9f997a-e68d-488f-897c-0ca654f848d2.ttl"
+ },
+ {
+  "source": "open.canada.ca",
+  "file": "open.canada.ca/64f6b4b2-7832-47ef-b073-3c7c55b26469.ttl",
+  "url": "https://open.canada.ca/data/dataset/64f6b4b2-7832-47ef-b073-3c7c55b26469.ttl"
+ },
+ {
+  "source": "open.canada.ca",
+  "file": "open.canada.ca/2dab2fca-8f3f-4a0c-bb4d-a1a967267c9e.ttl",
+  "url": "https://open.canada.ca/data/dataset/2dab2fca-8f3f-4a0c-bb4d-a1a967267c9e.ttl"
+ },
+ {
+  "source": "open.canada.ca",
+  "file": "open.canada.ca/ff5736fb-94e4-4bde-953a-34f43d0d47f8.ttl",
+  "url": "https://open.canada.ca/data/dataset/ff5736fb-94e4-4bde-953a-34f43d0d47f8.ttl"
+ },
+ {
+  "source": "open.canada.ca",
+  "file": "open.canada.ca/56fd3fb4-61d2-51a8-9cbd-496f88056fd4.ttl",
+  "url": "https://open.canada.ca/data/dataset/56fd3fb4-61d2-51a8-9cbd-496f88056fd4.ttl"
+ },
+ {
+  "source": "open.canada.ca",
+  "file": "open.canada.ca/8c108ee7-608e-4873-867d-116298fbada5.ttl",
+  "url": "https://open.canada.ca/data/dataset/8c108ee7-608e-4873-867d-116298fbada5.ttl"
+ },
+ {
+  "source": "open.canada.ca",
+  "file": "open.canada.ca/89aabb4b-93c8-429b-ae48-bc5fcaf9652a.ttl",
+  "url": "https://open.canada.ca/data/dataset/89aabb4b-93c8-429b-ae48-bc5fcaf9652a.ttl"
+ },
+ {
+  "source": "data.gov.au",
+  "file": "data.gov.au/portsea-hole-port-phillip-bay-bathymetry-2018-4895-20180003s18.ttl",
+  "url": "https://data.gov.au/data/dataset/portsea-hole-port-phillip-bay-bathymetry-2018-4895-20180003s18.ttl"
+ },
+ {
+  "source": "data.gov.au",
+  "file": "data.gov.au/mount-whelan-1-250-000-r502-historical-topographic-map.ttl",
+  "url": "https://data.gov.au/data/dataset/mount-whelan-1-250-000-r502-historical-topographic-map.ttl"
+ },
+ {
+  "source": "data.gov.au",
+  "file": "data.gov.au/determining-the-grainsize-of-sediment-with-increasing-depth-in-core-gc13-located.ttl",
+  "url": "https://data.gov.au/data/dataset/determining-the-grainsize-of-sediment-with-increasing-depth-in-core-gc13-located-in-the-caprico1.ttl"
+ },
+ {
+  "source": "data.gov.au",
+  "file": "data.gov.au/rv-investigator-voyage-in2016_v04-em710-mkii-multibeam-echosounder-data.ttl",
+  "url": "https://data.gov.au/data/dataset/rv-investigator-voyage-in2016_v04-em710-mkii-multibeam-echosounder-data.ttl"
+ },
+ {
+  "source": "data.gov.au",
+  "file": "data.gov.au/mrtas-sw-tasmania-tmi-grid-geodetic2.ttl",
+  "url": "https://data.gov.au/data/dataset/mrtas-sw-tasmania-tmi-grid-geodetic2.ttl"
+ },
+ {
+  "source": "data.gov.au",
+  "file": "data.gov.au/rates-of-shoreline-progradation-during-the-last-1700-years-at-beachmere-southeas.ttl",
+  "url": "https://data.gov.au/data/dataset/rates-of-shoreline-progradation-during-the-last-1700-years-at-beachmere-southeastern-queensland16.ttl"
+ },
+ {
+  "source": "data.gov.au",
+  "file": "data.gov.au/nsw-fis_00017.ttl",
+  "url": "https://data.gov.au/data/dataset/nsw-fis_00017.ttl"
+ },
+ {
+  "source": "data.gov.au",
+  "file": "data.gov.au/onion-creek-1-50-000-topographic-map.ttl",
+  "url": "https://data.gov.au/data/dataset/onion-creek-1-50-000-topographic-map.ttl"
+ },
+ {
+  "source": "data.gov.au",
+  "file": "data.gov.au/imos-soop-underway-data-from-aims-vessel-rv-cape-ferguson-trip-5704-from-11-jun-.ttl",
+  "url": "https://data.gov.au/data/dataset/imos-soop-underway-data-from-aims-vessel-rv-cape-ferguson-trip-5704-from-11-jun-2013-to-24-2013.ttl"
+ },
+ {
+  "source": "data.gov.au",
+  "file": "data.gov.au/epa-victoria-groundwater-quality-restriction-use-zones-gqruz-location-points.ttl",
+  "url": "https://data.gov.au/data/dataset/epa-victoria-groundwater-quality-restriction-use-zones-gqruz-location-points.ttl"
+ },
+ {
+  "source": "data.gouv.fr",
+  "file": "data.gouv.fr/6ad14459cac4f7a2c370adc2.ttl",
+  "url": "https://www.data.gouv.fr/api/1/datasets/6ad14459cac4f7a2c370adc2/rdf.ttl"
+ },
+ {
+  "source": "data.gouv.fr",
+  "file": "data.gouv.fr/6b10b14b5b2c9f6bd670a804.ttl",
+  "url": "https://www.data.gouv.fr/api/1/datasets/6b10b14b5b2c9f6bd670a804/rdf.ttl"
+ },
+ {
+  "source": "data.gouv.fr",
+  "file": "data.gouv.fr/6a8cdd239e510879eb06cf9e.ttl",
+  "url": "https://www.data.gouv.fr/api/1/datasets/6a8cdd239e510879eb06cf9e/rdf.ttl"
+ },
+ {
+  "source": "data.gouv.fr",
+  "file": "data.gouv.fr/6a5de6bfdd8d2d3a2c58656d.ttl",
+  "url": "https://www.data.gouv.fr/api/1/datasets/6a5de6bfdd8d2d3a2c58656d/rdf.ttl"
+ },
+ {
+  "source": "data.gouv.fr",
+  "file": "data.gouv.fr/6ae1edde7b9a2cc2925be8b7.ttl",
+  "url": "https://www.data.gouv.fr/api/1/datasets/6ae1edde7b9a2cc2925be8b7/rdf.ttl"
+ },
+ {
+  "source": "data.gouv.fr",
+  "file": "data.gouv.fr/6ac8ae58bb78fbc6efe8a492.ttl",
+  "url": "https://www.data.gouv.fr/api/1/datasets/6ac8ae58bb78fbc6efe8a492/rdf.ttl"
+ },
+ {
+  "source": "data.gouv.fr",
+  "file": "data.gouv.fr/6ac36594d0a6680e6053025f.ttl",
+  "url": "https://www.data.gouv.fr/api/1/datasets/6ac36594d0a6680e6053025f/rdf.ttl"
+ },
+ {
+  "source": "data.gouv.fr",
+  "file": "data.gouv.fr/6b1236c021e4c64583d5161b.ttl",
+  "url": "https://www.data.gouv.fr/api/1/datasets/6b1236c021e4c64583d5161b/rdf.ttl"
+ },
+ {
+  "source": "data.gouv.fr",
+  "file": "data.gouv.fr/6aea907e722c66a76c450d6f.ttl",
+  "url": "https://www.data.gouv.fr/api/1/datasets/6aea907e722c66a76c450d6f/rdf.ttl"
+ },
+ {
+  "source": "data.gouv.fr",
+  "file": "data.gouv.fr/6aa851cabcb8ded10bde097a.ttl",
+  "url": "https://www.data.gouv.fr/api/1/datasets/6aa851cabcb8ded10bde097a/rdf.ttl"
+ },
+ {
+  "source": "data.public.lu",
+  "file": "data.public.lu/63cfd9cdf4b7b2980bd61137.ttl",
+  "url": "https://data.public.lu/api/1/datasets/63cfd9cdf4b7b2980bd61137/rdf.ttl"
+ },
+ {
+  "source": "data.public.lu",
+  "file": "data.public.lu/6a26a94f0646e468b74ededb.ttl",
+  "url": "https://data.public.lu/api/1/datasets/6a26a94f0646e468b74ededb/rdf.ttl"
+ },
+ {
+  "source": "data.public.lu",
+  "file": "data.public.lu/633e7a0e626f16b6f0aedb13.ttl",
+  "url": "https://data.public.lu/api/1/datasets/633e7a0e626f16b6f0aedb13/rdf.ttl"
+ },
+ {
+  "source": "data.public.lu",
+  "file": "data.public.lu/66a3859681326c7444d4370e.ttl",
+  "url": "https://data.public.lu/api/1/datasets/66a3859681326c7444d4370e/rdf.ttl"
+ },
+ {
+  "source": "data.public.lu",
+  "file": "data.public.lu/64e7133f8f6fe9356f20ac6f.ttl",
+  "url": "https://data.public.lu/api/1/datasets/64e7133f8f6fe9356f20ac6f/rdf.ttl"
+ },
+ {
+  "source": "data.public.lu",
+  "file": "data.public.lu/63b2c075cd62d66bf82ac3d1.ttl",
+  "url": "https://data.public.lu/api/1/datasets/63b2c075cd62d66bf82ac3d1/rdf.ttl"
+ },
+ {
+  "source": "data.public.lu",
+  "file": "data.public.lu/5f71dd2e14f8d794b73aa62a.ttl",
+  "url": "https://data.public.lu/api/1/datasets/5f71dd2e14f8d794b73aa62a/rdf.ttl"
+ },
+ {
+  "source": "data.public.lu",
+  "file": "data.public.lu/5bed88e528c4b27a25206613.ttl",
+  "url": "https://data.public.lu/api/1/datasets/5bed88e528c4b27a25206613/rdf.ttl"
+ },
+ {
+  "source": "data.public.lu",
+  "file": "data.public.lu/6a26a990aca75b4777068c82.ttl",
+  "url": "https://data.public.lu/api/1/datasets/6a26a990aca75b4777068c82/rdf.ttl"
+ },
+ {
+  "source": "data.public.lu",
+  "file": "data.public.lu/591d6b8b111e9b64e334e172.ttl",
+  "url": "https://data.public.lu/api/1/datasets/591d6b8b111e9b64e334e172/rdf.ttl"
+ },
+ {
+  "source": "dados.gov.pt",
+  "file": "dados.gov.pt/687086168c1cd0da866330fe.ttl",
+  "url": "https://dados.gov.pt/api/1/datasets/687086168c1cd0da866330fe/rdf.ttl"
+ },
+ {
+  "source": "dados.gov.pt",
+  "file": "dados.gov.pt/687085fc8c1cd0da866330f6.ttl",
+  "url": "https://dados.gov.pt/api/1/datasets/687085fc8c1cd0da866330f6/rdf.ttl"
+ },
+ {
+  "source": "dados.gov.pt",
+  "file": "dados.gov.pt/687086728c1cd0da8663311e.ttl",
+  "url": "https://dados.gov.pt/api/1/datasets/687086728c1cd0da8663311e/rdf.ttl"
+ },
+ {
+  "source": "dados.gov.pt",
+  "file": "dados.gov.pt/69a6ec486a846050ae84d5b9.ttl",
+  "url": "https://dados.gov.pt/api/1/datasets/69a6ec486a846050ae84d5b9/rdf.ttl"
+ },
+ {
+  "source": "dados.gov.pt",
+  "file": "dados.gov.pt/68707e0b8c1cd0da86632e4f.ttl",
+  "url": "https://dados.gov.pt/api/1/datasets/68707e0b8c1cd0da86632e4f/rdf.ttl"
+ },
+ {
+  "source": "dados.gov.pt",
+  "file": "dados.gov.pt/687085d88c1cd0da866330ea.ttl",
+  "url": "https://dados.gov.pt/api/1/datasets/687085d88c1cd0da866330ea/rdf.ttl"
+ },
+ {
+  "source": "dados.gov.pt",
+  "file": "dados.gov.pt/69af4d8416fbfee6d0108de9.ttl",
+  "url": "https://dados.gov.pt/api/1/datasets/69af4d8416fbfee6d0108de9/rdf.ttl"
+ },
+ {
+  "source": "dados.gov.pt",
+  "file": "dados.gov.pt/68df2e3d7597c5082b60a012.ttl",
+  "url": "https://dados.gov.pt/api/1/datasets/68df2e3d7597c5082b60a012/rdf.ttl"
+ },
+ {
+  "source": "dados.gov.pt",
+  "file": "dados.gov.pt/6a20ea41ae4ce232bbf3000b.ttl",
+  "url": "https://dados.gov.pt/api/1/datasets/6a20ea41ae4ce232bbf3000b/rdf.ttl"
+ },
+ {
+  "source": "dados.gov.pt",
+  "file": "dados.gov.pt/687854730c307ce88cc8e65c.ttl",
+  "url": "https://dados.gov.pt/api/1/datasets/687854730c307ce88cc8e65c/rdf.ttl"
+ },
+ {
+  "source": "energy.gov",
+  "file": "energy.gov/00_DOE-019-540445753.json",
+  "url": "https://www.energy.gov/data.json"
+ },
+ {
+  "source": "energy.gov",
+  "file": "energy.gov/01_DOE-019-NP-10002.json",
+  "url": "https://www.energy.gov/data.json"
+ },
+ {
+  "source": "energy.gov",
+  "file": "energy.gov/02_DOE-LM-0000001.json",
+  "url": "https://www.energy.gov/data.json"
+ },
+ {
+  "source": "energy.gov",
+  "file": "energy.gov/03_DOE-019-4381227569.json",
+  "url": "https://www.energy.gov/data.json"
+ },
+ {
+  "source": "energy.gov",
+  "file": "energy.gov/04_DOE-019-540445794.json",
+  "url": "https://www.energy.gov/data.json"
+ },
+ {
+  "source": "energy.gov",
+  "file": "energy.gov/05_DOE-019-6358888819.json",
+  "url": "https://www.energy.gov/data.json"
+ },
+ {
+  "source": "energy.gov",
+  "file": "energy.gov/06_DOE-019-540445791.json",
+  "url": "https://www.energy.gov/data.json"
+ },
+ {
+  "source": "energy.gov",
+  "file": "energy.gov/07_DOE-019-6547658899.json",
+  "url": "https://www.energy.gov/data.json"
+ },
+ {
+  "source": "energy.gov",
+  "file": "energy.gov/08_SRNL-STI-2022-00133.json",
+  "url": "https://www.energy.gov/data.json"
+ },
+ {
+  "source": "energy.gov",
+  "file": "energy.gov/09_DOE-019-4841111111.json",
+  "url": "https://www.energy.gov/data.json"
+ },
+ {
+  "source": "healthdata.gov",
+  "file": "healthdata.gov/00_https_data.cdc.gov_api_views_7nbz-eajm.json",
+  "url": "https://healthdata.gov/data.json"
+ },
+ {
+  "source": "healthdata.gov",
+  "file": "healthdata.gov/01_ANDA214088.json",
+  "url": "https://healthdata.gov/data.json"
+ },
+ {
+  "source": "healthdata.gov",
+  "file": "healthdata.gov/02_https_healthdata.gov_api_views_cr27-gunc.json",
+  "url": "https://healthdata.gov/data.json"
+ },
+ {
+  "source": "healthdata.gov",
+  "file": "healthdata.gov/03_https_healthdata.gov_api_views_m9ik-wnpp.json",
+  "url": "https://healthdata.gov/data.json"
+ },
+ {
+  "source": "healthdata.gov",
+  "file": "healthdata.gov/04_https_healthdata.gov_api_views_9t29-3nxg.json",
+  "url": "https://healthdata.gov/data.json"
+ },
+ {
+  "source": "healthdata.gov",
+  "file": "healthdata.gov/05_https_healthdata.gov_api_views_ez9q-5fny.json",
+  "url": "https://healthdata.gov/data.json"
+ },
+ {
+  "source": "healthdata.gov",
+  "file": "healthdata.gov/06_https_healthdata.gov_api_views_jr3n-cnt9.json",
+  "url": "https://healthdata.gov/data.json"
+ },
+ {
+  "source": "healthdata.gov",
+  "file": "healthdata.gov/07_https_data.cdc.gov_api_views_w76m-r924.json",
+  "url": "https://healthdata.gov/data.json"
+ },
+ {
+  "source": "healthdata.gov",
+  "file": "healthdata.gov/08_https_healthdata.gov_api_views_se74-786c.json",
+  "url": "https://healthdata.gov/data.json"
+ },
+ {
+  "source": "healthdata.gov",
+  "file": "healthdata.gov/09_https_healthdata.gov_api_views_8dwd-knb9.json",
+  "url": "https://healthdata.gov/data.json"
+ },
+ {
+  "source": "data.transportation.gov",
+  "file": "data.transportation.gov/00_336.2.json",
+  "url": "https://data.transportation.gov/data.json"
+ },
+ {
+  "source": "data.transportation.gov",
+  "file": "data.transportation.gov/01_https_data.transportation.gov_api_views_kbii-m57p.json",
+  "url": "https://data.transportation.gov/data.json"
+ },
+ {
+  "source": "data.transportation.gov",
+  "file": "data.transportation.gov/02_https_data.transportation.gov_api_views_jixs-h7uw.json",
+  "url": "https://data.transportation.gov/data.json"
+ },
+ {
+  "source": "data.transportation.gov",
+  "file": "data.transportation.gov/03_https_data.transportation.gov_api_views_k3id-nynu.json",
+  "url": "https://data.transportation.gov/data.json"
+ },
+ {
+  "source": "data.transportation.gov",
+  "file": "data.transportation.gov/04_https_data.transportation.gov_api_views_k798-qm7g.json",
+  "url": "https://data.transportation.gov/data.json"
+ },
+ {
+  "source": "data.transportation.gov",
+  "file": "data.transportation.gov/05_https_data.transportation.gov_api_views_dsuf-xcni.json",
+  "url": "https://data.transportation.gov/data.json"
+ },
+ {
+  "source": "data.transportation.gov",
+  "file": "data.transportation.gov/06_https_data.transportation.gov_api_views_5g3r-xnzv.json",
+  "url": "https://data.transportation.gov/data.json"
+ },
+ {
+  "source": "data.transportation.gov",
+  "file": "data.transportation.gov/07_678.156.json",
+  "url": "https://data.transportation.gov/data.json"
+ },
+ {
+  "source": "data.transportation.gov",
+  "file": "data.transportation.gov/08_https_data.transportation.gov_api_views_65pp-nswq.json",
+  "url": "https://data.transportation.gov/data.json"
+ },
+ {
+  "source": "data.transportation.gov",
+  "file": "data.transportation.gov/09_https_data.transportation.gov_api_views_xfkb-3bxx.json",
+  "url": "https://data.transportation.gov/data.json"
+ },
+ {
+  "source": "opendata.dc.gov",
+  "file": "opendata.dc.gov/00_https_www.arcgis.com_home_item.html_id_c07b6b2053ed4ba8b939b581e3288a4d_subla.jsonld",
+  "url": "https://opendata.dc.gov/api/feed/dcat-ap/2.1.1.json"
+ },
+ {
+  "source": "opendata.dc.gov",
+  "file": "opendata.dc.gov/01_https_www.arcgis.com_home_item.html_id_9e32b6bea7af491cb65796144e061d51_subla.jsonld",
+  "url": "https://opendata.dc.gov/api/feed/dcat-ap/2.1.1.json"
+ },
+ {
+  "source": "opendata.dc.gov",
+  "file": "opendata.dc.gov/02_https_www.arcgis.com_home_item.html_id_33b8f63f52904f538ccaccf92de7a7e7.jsonld",
+  "url": "https://opendata.dc.gov/api/feed/dcat-ap/2.1.1.json"
+ },
+ {
+  "source": "opendata.dc.gov",
+  "file": "opendata.dc.gov/03_https_www.arcgis.com_home_item.html_id_10c45e9593b2435db6c5d0bbacd45932.jsonld",
+  "url": "https://opendata.dc.gov/api/feed/dcat-ap/2.1.1.json"
+ },
+ {
+  "source": "opendata.dc.gov",
+  "file": "opendata.dc.gov/04_https_www.arcgis.com_home_item.html_id_a1f7acf65795451d89f0a38565a975b3_subla.jsonld",
+  "url": "https://opendata.dc.gov/api/feed/dcat-ap/2.1.1.json"
+ },
+ {
+  "source": "opendata.dc.gov",
+  "file": "opendata.dc.gov/05_https_www.arcgis.com_home_item.html_id_83119e20a2c448cfb0f87e08971c69cf.jsonld",
+  "url": "https://opendata.dc.gov/api/feed/dcat-ap/2.1.1.json"
+ },
+ {
+  "source": "opendata.dc.gov",
+  "file": "opendata.dc.gov/06_https_www.arcgis.com_home_item.html_id_231ae33aa3d74e1ea97a667a17c5d3a6.jsonld",
+  "url": "https://opendata.dc.gov/api/feed/dcat-ap/2.1.1.json"
+ },
+ {
+  "source": "opendata.dc.gov",
+  "file": "opendata.dc.gov/07_https_www.arcgis.com_home_item.html_id_375c05f26cda408ca87447e82b49e518.jsonld",
+  "url": "https://opendata.dc.gov/api/feed/dcat-ap/2.1.1.json"
+ },
+ {
+  "source": "opendata.dc.gov",
+  "file": "opendata.dc.gov/08_https_www.arcgis.com_home_item.html_id_fbe3461a0b074948940fb6fe1a09d598_subla.jsonld",
+  "url": "https://opendata.dc.gov/api/feed/dcat-ap/2.1.1.json"
+ },
+ {
+  "source": "opendata.dc.gov",
+  "file": "opendata.dc.gov/09_https_www.arcgis.com_home_item.html_id_f454a3c756fc4813976b5affcfef5f98_subla.jsonld",
+  "url": "https://opendata.dc.gov/api/feed/dcat-ap/2.1.1.json"
+ }
+]

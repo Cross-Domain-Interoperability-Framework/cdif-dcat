@@ -1,0 +1,87 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcatde: <http://dcat-ap.de/def/dcatde/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix gsp: <http://www.opengis.net/ont/geosparql#> .
+@prefix locn: <http://www.w3.org/ns/locn#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://gdk.gdi-de.org/inspire/srv/eng/xml_iso19139?uuid=ed206d33-8fb5-4a3b-b918-763dd8bf52d6> a dcat:Dataset ;
+    dcatde:contributorID <http://dcat-ap.de/def/contributors/gdiDE> ;
+    dct:accessRights <http://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess/noLimitations> ;
+    dct:description "Gewerbegebiet Nienburger Straße (Ursprungsplan) im Datenformat XPlanGML Version 5.1.2" ;
+    dct:identifier "ed206d33-8fb5-4a3b-b918-763dd8bf52d6" ;
+    dct:issued "2022-09-01"^^xsd:date ;
+    dct:language <http://publications.europa.eu/resource/authority/language/DEU> ;
+    dct:modified "2026-09-16"^^xsd:date ;
+    dct:publisher [ a foaf:Agent ;
+            foaf:homepage <http://www.sulingen.de/bauen-wohnen/bauleitplanung/> ;
+            foaf:mbox "stadt@sulingen.de" ;
+            foaf:name "Stadt Sulingen" ] ;
+    dct:spatial [ a dct:Location ;
+            locn:geometry "POLYGON ((8.8386 52.6845, 8.8454 52.6845, 8.8454 52.6820, 8.8386 52.6820, 8.8386 52.6845))"^^gsp:wktLiteral ] ;
+    dct:title "Gewerbegebiet Nienburger Straße (Ursprungsplan)" ;
+    dct:type <http://inspire.ec.europa.eu/metadata-codelist/ResourceType/dataset> ;
+    adms:identifier "ed206d33-8fb5-4a3b-b918-763dd8bf52d6" ;
+    dcat:contactPoint [ a vcard:Organization ;
+            vcard:fn "Stadt Sulingen" ;
+            vcard:hasCountryName "Deutschland" ;
+            vcard:hasEmail <mailto:stadt@sulingen.de> ;
+            vcard:hasLocality "Sulingen" ;
+            vcard:hasPostalCode "27232" ;
+            vcard:hasStreetAddress "Galtener Straße 12" ;
+            vcard:hasTelephone <tel:+49427188-60> ;
+            vcard:hasURL <http://www.sulingen.de/bauen-wohnen/bauleitplanung/> ] ;
+    dcat:distribution <https://inspire.govconnect.de/services/bsp/org.72.1699fe5b-64b2-43e9-a77e-2c30ac3754ad/service/atom/id_predefined_dataset#distribution>,
+        <https://inspire.govconnect.de/store/data/buckets/org/72/1699fe5b-64b2-43e9-a77e-2c30ac3754ad/zip#distribution> ;
+    dcat:keyword "b-plan",
+        "landkreis-diepholz",
+        "opendata",
+        "pminspireharvestlkdh",
+        "sulingen",
+        "xplanung" ;
+    dcat:theme <http://publications.europa.eu/resource/authority/data-theme/GOVE>,
+        <http://publications.europa.eu/resource/authority/data-theme/REGI> .
+
+<http://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess/noLimitations> a dct:RightsStatement .
+
+<http://publications.europa.eu/resource/authority/language/DEU> a dct:LinguisticSystem .
+
+<https://inspire.govconnect.de/services/bsp/org.72.1699fe5b-64b2-43e9-a77e-2c30ac3754ad/service/atom/id_predefined_dataset#distribution> a dcat:Distribution ;
+    dct:description "Gewerbegebiet Nienburger Straße (Ursprungsplan)" ;
+    dct:format "onLine" ;
+    dct:issued "2026-11-18T00:31:10.578617"^^xsd:dateTime ;
+    dct:license <http://dcat-ap.de/def/licenses/dl-zero-de/2.0> ;
+    dct:modified "2026-11-18T00:31:10.569030"^^xsd:dateTime ;
+    dct:title "Gewerbegebiet Nienburger Straße (Ursprungsplan)" ;
+    dcat:accessURL <https://inspire.govconnect.de/services/bsp/org.72.1699fe5b-64b2-43e9-a77e-2c30ac3754ad/service/atom/id_predefined_dataset> ;
+    dcat:downloadURL <https://inspire.govconnect.de/services/bsp/org.72.1699fe5b-64b2-43e9-a77e-2c30ac3754ad/service/atom/id_predefined_dataset> ;
+    foaf:page <https://inspire.govconnect.de/ows/services/org.72.1fc32047-cfcb-49ba-a053-6164ffa8d449_wfs/org.72.1699fe5b-64b2-43e9-a77e-2c30ac3754ad?SERVICE=WFS&Request=GetCapabilities>,
+        <https://inspire.govconnect.de/ows/services/org.72.1fc32047-cfcb-49ba-a053-6164ffa8d449_wms/org.72.1699fe5b-64b2-43e9-a77e-2c30ac3754ad?SERVICE=WMS&Request=GetCapabilities> .
+
+<https://inspire.govconnect.de/store/data/buckets/org/72/1699fe5b-64b2-43e9-a77e-2c30ac3754ad/zip#distribution> a dcat:Distribution ;
+    dct:description "Gewerbegebiet Nienburger Straße (Ursprungsplan)" ;
+    dct:format "onLine" ;
+    dct:issued "2026-11-18T00:31:10.578621"^^xsd:dateTime ;
+    dct:license <http://dcat-ap.de/def/licenses/dl-zero-de/2.0> ;
+    dct:modified "2026-11-18T00:31:10.569148"^^xsd:dateTime ;
+    dct:title "Gewerbegebiet Nienburger Straße (Ursprungsplan)" ;
+    dcat:accessURL <https://inspire.govconnect.de/store/data/buckets/org/72/1699fe5b-64b2-43e9-a77e-2c30ac3754ad/zip> ;
+    dcat:downloadURL <https://inspire.govconnect.de/store/data/buckets/org/72/1699fe5b-64b2-43e9-a77e-2c30ac3754ad/zip> ;
+    foaf:page <https://inspire.govconnect.de/ows/services/org.72.1fc32047-cfcb-49ba-a053-6164ffa8d449_wfs/org.72.1699fe5b-64b2-43e9-a77e-2c30ac3754ad?SERVICE=WFS&Request=GetCapabilities>,
+        <https://inspire.govconnect.de/ows/services/org.72.1fc32047-cfcb-49ba-a053-6164ffa8d449_wms/org.72.1699fe5b-64b2-43e9-a77e-2c30ac3754ad?SERVICE=WMS&Request=GetCapabilities> .
+
+<http://dcat-ap.de/def/licenses/dl-zero-de/2.0> a dct:LicenseDocument ;
+    dct:type <http://purl.org/adms/licencetype/UnknownIPR> .
+
+<https://inspire.govconnect.de/ows/services/org.72.1fc32047-cfcb-49ba-a053-6164ffa8d449_wfs/org.72.1699fe5b-64b2-43e9-a77e-2c30ac3754ad?SERVICE=WFS&Request=GetCapabilities> a foaf:Document .
+
+<https://inspire.govconnect.de/ows/services/org.72.1fc32047-cfcb-49ba-a053-6164ffa8d449_wms/org.72.1699fe5b-64b2-43e9-a77e-2c30ac3754ad?SERVICE=WMS&Request=GetCapabilities> a foaf:Document .
+
+<https://inspire.govconnect.de/services/bsp/org.72.1699fe5b-64b2-43e9-a77e-2c30ac3754ad/service/atom/id_predefined_dataset> a rdfs:Resource .
+
+<https://inspire.govconnect.de/store/data/buckets/org/72/1699fe5b-64b2-43e9-a77e-2c30ac3754ad/zip> a rdfs:Resource .
+

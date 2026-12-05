@@ -1,0 +1,93 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix ns1: <http://spdx.org/rdf/terms#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://data.public.lu/datasets/6a26a94f0646e468b74ededb/> a dcat:Dataset ;
+    dct:accrualPeriodicity <http://publications.europa.eu/resource/authority/frequency/WEEKLY> ;
+    dct:description """Au sein des justices de paix, le tribunal de paix est compétent pour les affaires civiles et commerciales, dont les ordonnances de paiement, les saisies-arrêts et les affaires de bail à loyer. Le tribunal de police est compétent pour les affaires pénales. Les juridictions du travail, compétentes pour les affaires de travail, sont intégrées aux justices de paix,\r
+La justice de paix de Diekirch comprend les cantons de Diekirch, Clervaux, Echternach, Redange, Vianden et Wiltz. Elle est composée d’un juge de paix directeur, d’un juge de paix directeur adjoint et de trois juges de paix.
+Les décisions juridiques contenues dans ce jeu de données sont publiées sous les termes de la licence [Creative Commons Attribution - pas de modification (CC BY-ND)](https://creativecommons.org/licenses/by-nd/4.0/deed). La source officielle de recherche de la jurisprudence nationale reste le [portail de la justice](https://justice.public.lu/fr/jurisprudence.html).""" ;
+    dct:identifier "6a26a94f0646e468b74ededb" ;
+    dct:issued "2026-06-08T11:36:47.663000"^^xsd:dateTime ;
+    dct:modified "2026-11-09T00:03:40.896000"^^xsd:dateTime ;
+    dct:publisher <https://data.public.lu/organizations/656ed2c324e7ba9489a8025f/> ;
+    dct:title "Justice de Paix Diekirch - IPA RPL" ;
+    dcat:distribution <https://data.public.lu/datasets/6a26a94f0646e468b74ededb/#resource-11b069ad-e521-4e69-abb4-c07752dc5d6c>,
+        <https://data.public.lu/datasets/6a26a94f0646e468b74ededb/#resource-813f3991-6669-4651-86bc-cbc9a7dd4637>,
+        <https://data.public.lu/datasets/6a26a94f0646e468b74ededb/#resource-e9c76808-8ce9-420a-be43-89cc2615edb0>,
+        <https://data.public.lu/datasets/6a26a94f0646e468b74ededb/#resource-f4d4426f-1b2d-4887-8ed5-eb6941769736> ;
+    dcat:keyword "ipa-rpl",
+        "justice-de-paix-diekirch" .
+
+<https://data.public.lu/datasets/6a26a94f0646e468b74ededb/#resource-11b069ad-e521-4e69-abb4-c07752dc5d6c> a dcat:Distribution ;
+    dct:description "None" ;
+    dct:format "zip" ;
+    dct:identifier "11b069ad-e521-4e69-abb4-c07752dc5d6c" ;
+    dct:issued "2026-06-08T12:00:13.621000"^^xsd:dateTime ;
+    dct:modified "2026-06-08T12:00:14"^^xsd:dateTime ;
+    dct:rights "Other (Open)" ;
+    dct:title "2023.zip" ;
+    ns1:checksum [ a ns1:Checksum ;
+            ns1:algorithm ns1:checksumAlgorithm_md5 ;
+            ns1:checksumValue "769c8d5f7c157e1bd990a04b9b88dd44" ] ;
+    dcat:accessURL <https://data.public.lu/fr/datasets/r/11b069ad-e521-4e69-abb4-c07752dc5d6c> ;
+    dcat:byteSize 380240 ;
+    dcat:downloadURL <https://download.data.public.lu/resources/justice-de-paix-diekirch-ipa-rpl/20260608-120013/2023.zip> ;
+    dcat:mediaType "application/zip" .
+
+<https://data.public.lu/datasets/6a26a94f0646e468b74ededb/#resource-813f3991-6669-4651-86bc-cbc9a7dd4637> a dcat:Distribution ;
+    dct:description "None" ;
+    dct:format "zip" ;
+    dct:identifier "813f3991-6669-4651-86bc-cbc9a7dd4637" ;
+    dct:issued "2026-06-08T12:00:15.599000"^^xsd:dateTime ;
+    dct:modified "2026-06-08T12:00:16"^^xsd:dateTime ;
+    dct:rights "Other (Open)" ;
+    dct:title "2025.zip" ;
+    ns1:checksum [ a ns1:Checksum ;
+            ns1:algorithm ns1:checksumAlgorithm_md5 ;
+            ns1:checksumValue "d70982347faf876f849b0d7dc76f8c3a" ] ;
+    dcat:accessURL <https://data.public.lu/fr/datasets/r/813f3991-6669-4651-86bc-cbc9a7dd4637> ;
+    dcat:byteSize 798569 ;
+    dcat:downloadURL <https://download.data.public.lu/resources/justice-de-paix-diekirch-ipa-rpl/20260608-120015/2025.zip> ;
+    dcat:mediaType "application/zip" .
+
+<https://data.public.lu/datasets/6a26a94f0646e468b74ededb/#resource-e9c76808-8ce9-420a-be43-89cc2615edb0> a dcat:Distribution ;
+    dct:description "None" ;
+    dct:format "zip" ;
+    dct:identifier "e9c76808-8ce9-420a-be43-89cc2615edb0" ;
+    dct:issued "2026-06-08T12:00:14.592000"^^xsd:dateTime ;
+    dct:modified "2026-06-08T12:00:15"^^xsd:dateTime ;
+    dct:rights "Other (Open)" ;
+    dct:title "2024.zip" ;
+    ns1:checksum [ a ns1:Checksum ;
+            ns1:algorithm ns1:checksumAlgorithm_md5 ;
+            ns1:checksumValue "0a49000a696ee2fe74e9a6b624d8d7e8" ] ;
+    dcat:accessURL <https://data.public.lu/fr/datasets/r/e9c76808-8ce9-420a-be43-89cc2615edb0> ;
+    dcat:byteSize 682807 ;
+    dcat:downloadURL <https://download.data.public.lu/resources/justice-de-paix-diekirch-ipa-rpl/20260608-120014/2024.zip> ;
+    dcat:mediaType "application/zip" .
+
+<https://data.public.lu/datasets/6a26a94f0646e468b74ededb/#resource-f4d4426f-1b2d-4887-8ed5-eb6941769736> a dcat:Distribution ;
+    dct:description "None" ;
+    dct:format "zip" ;
+    dct:identifier "f4d4426f-1b2d-4887-8ed5-eb6941769736" ;
+    dct:issued "2026-06-08T12:00:16.594000"^^xsd:dateTime ;
+    dct:modified "2026-11-09T00:03:40.888000"^^xsd:dateTime ;
+    dct:rights "Other (Open)" ;
+    dct:title "2026.zip" ;
+    ns1:checksum [ a ns1:Checksum ;
+            ns1:algorithm ns1:checksumAlgorithm_md5 ;
+            ns1:checksumValue "80aab46bb67c5e8030abb2a8d0392341" ] ;
+    dcat:accessURL <https://data.public.lu/fr/datasets/r/f4d4426f-1b2d-4887-8ed5-eb6941769736> ;
+    dcat:byteSize 1245349 ;
+    dcat:downloadURL <https://download.data.public.lu/resources/justice-de-paix-diekirch-ipa-rpl/20261109-000339/2026.zip> ;
+    dcat:mediaType "application/zip" .
+
+<https://data.public.lu/organizations/656ed2c324e7ba9489a8025f/> a foaf:Organization ;
+    rdfs:label "Administration judiciaire" ;
+    foaf:homepage <https://justice.public.lu/fr.html> ;
+    foaf:name "Administration judiciaire" .
+

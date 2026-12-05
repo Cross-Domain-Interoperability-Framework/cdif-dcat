@@ -1,0 +1,61 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix ns1: <http://www.w3.org/ns/adms#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://publications.europa.eu/resource/authority/access-right/PUBLIC> a dcterms:RightsStatement .
+
+<https://dados.gov.pt/datasets/687085d88c1cd0da866330ea?resource_id=9b5e7b24-b05a-475c-99fd-d34938089cfe> a dcat:Distribution ;
+    dcterms:description "Dataset em formato json" ;
+    dcterms:format "json" ;
+    dcterms:identifier "9b5e7b24-b05a-475c-99fd-d34938089cfe" ;
+    dcterms:issued "2026-06-01T13:09:21.111000"^^xsd:dateTime ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-06-01T13:09:21.111000"^^xsd:dateTime ;
+    dcterms:title "Dados (JSON)" ;
+    dcat:accessURL <https://dados.gov.pt/api/1/datasets/r/9b5e7b24-b05a-475c-99fd-d34938089cfe> ;
+    dcat:downloadURL <https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0003904&lang=PT> .
+
+<https://dados.gov.pt/datasets/687085d88c1cd0da866330ea?resource_id=b8bd4982-0d5a-413c-a13e-ec4433581737> a dcat:Distribution ;
+    dcterms:description "Metainfo em formato json" ;
+    dcterms:format "json" ;
+    dcterms:identifier "b8bd4982-0d5a-413c-a13e-ec4433581737" ;
+    dcterms:issued "2026-06-01T13:09:21.111000"^^xsd:dateTime ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-06-01T13:09:21.111000"^^xsd:dateTime ;
+    dcterms:title "Metainfo (JSON)" ;
+    dcat:accessURL <https://dados.gov.pt/api/1/datasets/r/b8bd4982-0d5a-413c-a13e-ec4433581737> ;
+    dcat:downloadURL <https://www.ine.pt/ine/json_indicador/pindicaMeta.jsp?varcd=0003904&lang=PT> .
+
+<https://dados.gov.pt/organizations/5ae97fa2c8d8c915d5faa3c0> a foaf:Organization ;
+    rdfs:label "Instituto Nacional de Estatística" ;
+    foaf:homepage <https://www.ine.pt> ;
+    foaf:name "Instituto Nacional de Estatística" .
+
+<https://www.ine.pt/xurl/indx/0003904> a dcat:Dataset ;
+    dcterms:accessRights <http://publications.europa.eu/resource/authority/access-right/PUBLIC> ;
+    dcterms:accrualPeriodicity <http://purl.org/cld/freq/annual> ;
+    dcterms:created "2026-02-11T10:21:27.756000"^^xsd:dateTime ;
+    dcterms:description """População servida por estações de tratamento de águas residuais (Série 2006-2009 - %) por Localização geográfica (NUTS - 2001); Anual - INE, Inventário nacional de sistemas de abastecimento de água e de águas residuais / vertente física e de funcionamento
+https://www.ine.pt/xurl/indx/0003904""" ;
+    dcterms:identifier "ine:0003904" ;
+    dcterms:modified "2012-02-29T00:00:00"^^xsd:dateTime ;
+    dcterms:publisher <https://dados.gov.pt/organizations/5ae97fa2c8d8c915d5faa3c0> ;
+    dcterms:title "População servida por estações de tratamento de águas residuais (Série 2006-2009 - %)" ;
+    ns1:identifier [ a ns1:Identifier ;
+            dcterms:creator "dados.gov - Plataforma aberta de dados abertos da Administração Pública" ;
+            skos:notation "https://dados.gov.pt/datasets/687085d88c1cd0da866330ea" ] ;
+    dcat:distribution <https://dados.gov.pt/datasets/687085d88c1cd0da866330ea?resource_id=9b5e7b24-b05a-475c-99fd-d34938089cfe>,
+        <https://dados.gov.pt/datasets/687085d88c1cd0da866330ea?resource_id=b8bd4982-0d5a-413c-a13e-ec4433581737> ;
+    dcat:keyword "agua",
+        "ambiente",
+        "funcionamento",
+        "ine",
+        "populacao",
+        "por",
+        "www-ine-pt" ;
+    dcat:landingPage <https://www.ine.pt/xurl/indx/0003904> .
+

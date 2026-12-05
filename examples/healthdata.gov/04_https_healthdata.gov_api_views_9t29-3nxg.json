@@ -1,0 +1,53 @@
+{
+ "@context": "https://project-open-data.cio.gov/v1.1/schema/catalog.jsonld",
+ "@id": "https://healthdata.gov/data.json",
+ "@type": "dcat:Catalog",
+ "conformsTo": "https://project-open-data.cio.gov/v1.1/schema",
+ "describedBy": "https://project-open-data.cio.gov/v1.1/schema/catalog.json",
+ "dataset": [
+  {
+   "accessLevel": "public",
+   "landingPage": "https://healthdata.gov/d/9t29-3nxg",
+   "bureauCode": [
+    "009:70"
+   ],
+   "issued": "2025-09-03",
+   "@type": "dcat:Dataset",
+   "modified": "2025-09-06",
+   "keyword": [
+    "acf",
+    "social",
+    "childr",
+    "service",
+    "child"
+   ],
+   "contactPoint": {
+    "@type": "vcard:Contact",
+    "fn": "ACF Data Team",
+    "hasEmail": "mailto:ohsepr@acf.hhs.gov"
+   },
+   "publisher": {
+    "@type": "org:Organization",
+    "name": "Administration for Children and Families"
+   },
+   "identifier": "https://healthdata.gov/api/views/9t29-3nxg",
+   "description": "ACF Agency Wide resource\n\nMetadata-only record linking to the original dataset. Open original dataset below.",
+   "title": "Abstinence Education Program",
+   "programCode": [
+    "009:045"
+   ],
+   "distribution": [
+    {
+     "mediaType": "text/html",
+     "downloadURL": "https://acf.gov/media/14319",
+     "description": "Access the complete Abstinence Education Program on the official website.",
+     "@type": "dcat:Distribution",
+     "title": "Official Data Source"
+    }
+   ],
+   "theme": [
+    "ACF"
+   ]
+  }
+ ]
+}

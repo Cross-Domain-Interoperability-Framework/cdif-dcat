@@ -1,0 +1,82 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://open.canada.ca/dataset/89aabb4b-93c8-429b-ae48-bc5fcaf9652a> a dcat:Dataset ;
+    dct:accrualPeriodicity "P1Y" ;
+    dct:description "Number of employed persons by usual hours worked, class of worker, National Occupational Classification for Statistics (NOC-S), and sex, last 5 years."@en,
+        "Nombre de personnes occupées selon les heures habituellement travaillées, la catégorie de travailleur, la Classification nationale des professions pour statistiques (CNP-S) et le sexe, 5 dernières années."@fr ;
+    dct:identifier "89aabb4b-93c8-429b-ae48-bc5fcaf9652a" ;
+    dct:issued "2018-06-27T15:02:36.933970"^^xsd:dateTime ;
+    dct:modified "2023-01-17T22:35:56.844433"^^xsd:dateTime ;
+    dct:publisher <https://open.canada.ca/organization/A0F0FCFC-BC3B-4696-8B6D-E7E411D55BAC> ;
+    dct:title "Labour force survey estimates (LFS), by usual hours worked, class of worker, National Occupational Classification for Statistics (NOC-S) and sex, annual"@en,
+        "Enquête sur la population active (EPA), estimations selon les heures habituellement travaillées, la catégorie de travailleur, la Classification nationale des professions pour statistiques (CNP-S) et le sexe, annuel"@fr ;
+    dcat:contactPoint [ a vcard:Organization ;
+            vcard:hasEmail <mailto:infostats@statcan.gc.ca> ] ;
+    dcat:distribution <https://open.canada.ca/dataset/89aabb4b-93c8-429b-ae48-bc5fcaf9652a/resource/133fb428-ee48-4ccb-9e26-0150accb16c2>,
+        <https://open.canada.ca/dataset/89aabb4b-93c8-429b-ae48-bc5fcaf9652a/resource/146762f3-1c0c-4a0f-8a7e-86e00c666d95>,
+        <https://open.canada.ca/dataset/89aabb4b-93c8-429b-ae48-bc5fcaf9652a/resource/5f79e1c3-7500-4797-b00f-afd6a6c5a16a>,
+        <https://open.canada.ca/dataset/89aabb4b-93c8-429b-ae48-bc5fcaf9652a/resource/6d919f7e-70ce-4c9b-9b73-4fd88568d307>,
+        <https://open.canada.ca/dataset/89aabb4b-93c8-429b-ae48-bc5fcaf9652a/resource/fc1e0e32-8dfb-42a6-b309-230c893a47b3> ;
+    dcat:keyword "hours of work"@en,
+        "hours of work and work arrangements"@en,
+        "labour"@en,
+        "table"@en,
+        "heures de travail"@fr,
+        "heures de travail et conditions de travail"@fr,
+        "tableau"@fr,
+        "travail"@fr .
+
+<https://open.canada.ca/dataset/89aabb4b-93c8-429b-ae48-bc5fcaf9652a/resource/133fb428-ee48-4ccb-9e26-0150accb16c2> a dcat:Distribution ;
+    dct:format "HTML" ;
+    dct:issued "2023-01-17T22:35:57.012751"^^xsd:dateTime ;
+    dct:language "en" ;
+    dct:modified "2023-01-17T22:35:57.012751"^^xsd:dateTime ;
+    dct:title "Supporting Document"@en,
+        "Document connexe"@fr ;
+    dcat:accessURL <https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410003901> .
+
+<https://open.canada.ca/dataset/89aabb4b-93c8-429b-ae48-bc5fcaf9652a/resource/146762f3-1c0c-4a0f-8a7e-86e00c666d95> a dcat:Distribution ;
+    dct:format "XML" ;
+    dct:issued "2023-01-17T22:35:57.012746"^^xsd:dateTime ;
+    dct:language "en",
+        "fr" ;
+    dct:modified "2023-01-17T22:35:57.012746"^^xsd:dateTime ;
+    dct:title "Dataset"@en,
+        "Ensembles de données"@fr ;
+    dcat:accessURL <https://www150.statcan.gc.ca/n1/tbl/sdmx/14100039-SDMX.zip> .
+
+<https://open.canada.ca/dataset/89aabb4b-93c8-429b-ae48-bc5fcaf9652a/resource/5f79e1c3-7500-4797-b00f-afd6a6c5a16a> a dcat:Distribution ;
+    dct:format "CSV" ;
+    dct:issued "2023-01-17T22:35:57.012742"^^xsd:dateTime ;
+    dct:language "en" ;
+    dct:modified "2023-01-17T22:35:57.012742"^^xsd:dateTime ;
+    dct:title "Dataset"@en,
+        "Ensembles de données"@fr ;
+    dcat:accessURL <https://www150.statcan.gc.ca/n1/tbl/csv/14100039-eng.zip> .
+
+<https://open.canada.ca/dataset/89aabb4b-93c8-429b-ae48-bc5fcaf9652a/resource/6d919f7e-70ce-4c9b-9b73-4fd88568d307> a dcat:Distribution ;
+    dct:format "HTML" ;
+    dct:issued "2023-01-17T22:35:57.012748"^^xsd:dateTime ;
+    dct:language "fr" ;
+    dct:modified "2023-01-17T22:35:57.012748"^^xsd:dateTime ;
+    dct:title "Supporting Document"@en,
+        "Document connexe"@fr ;
+    dcat:accessURL <https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1410003901> .
+
+<https://open.canada.ca/dataset/89aabb4b-93c8-429b-ae48-bc5fcaf9652a/resource/fc1e0e32-8dfb-42a6-b309-230c893a47b3> a dcat:Distribution ;
+    dct:format "CSV" ;
+    dct:issued "2023-01-17T22:35:57.012731"^^xsd:dateTime ;
+    dct:language "fr" ;
+    dct:modified "2023-01-17T22:35:57.012731"^^xsd:dateTime ;
+    dct:title "Dataset"@en,
+        "Ensembles de données"@fr ;
+    dcat:accessURL <https://www150.statcan.gc.ca/n1/tbl/csv/14100039-fra.zip> .
+
+<https://open.canada.ca/organization/A0F0FCFC-BC3B-4696-8B6D-E7E411D55BAC> a foaf:Organization ;
+    foaf:name "Statistics Canada"@en,
+        "Statistique Canada"@fr .
+

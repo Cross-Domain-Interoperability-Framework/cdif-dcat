@@ -1,0 +1,124 @@
+{
+ "conformsTo": "https://project-open-data.cio.gov/v1.1/schema",
+ "describedBy": "https://project-open-data.cio.gov/v1.1/schema/catalog.json",
+ "@context": "https://project-open-data.cio.gov/v1.1/schema/catalog.jsonld",
+ "@type": "dcat:Catalog",
+ "dataset": [
+  {
+   "@type": "dcat:Dataset",
+   "title": "DOE Legacy Management Sites",
+   "description": "Each point is a representation of an U.S. Department of Energy Office of Legacy Management (LM) site. The coordinates of each site point are either the location of a site monument, the centroid of the site boundary, or a general location of the site. This dataset is automatic synchronized with the LM environmental database on a weekly basis. The location and attributes of each site are maintained within the LM environmental database.",
+   "modified": "2026-09-22T19:49:12.302Z",
+   "accessLevel": "public",
+   "identifier": "DOE-LM-0000001",
+   "dataQuality": true,
+   "describedBy": "https://gems.lm.doe.gov/arcgis/rest/services/Site_Features/MapServer/11/metadata",
+   "describedByType": "application/xml",
+   "issued": "2026-01-05",
+   "landingPage": "https://gems.lm.doe.gov/arcgis/rest/services/Site_Features/MapServer/11",
+   "license": "https://creativecommons.org/licenses/by/4.0",
+   "rights": "true",
+   "spatial": "CONUS plus Alaska and PR",
+   "publisher": {
+    "@type": "org:Organization",
+    "name": "Department of Energy Office of Legacy Management, Technical Data Manager"
+   },
+   "accrualPeriodicity": "R/PT1S",
+   "isPartOf": "DOE-019-6657386541",
+   "contactPoint": {
+    "@type": "vcard:Contact",
+    "fn": "Annette Moore (Technical Data Manager)",
+    "hasEmail": "mailto:gis@lm.doe.gov"
+   },
+   "distribution": [
+    {
+     "@type": "dcat:Distribution",
+     "accessURL": "https://gems.lm.doe.gov/arcgis/rest/services/Site_Features/MapServer",
+     "format": "API",
+     "title": "REST API",
+     "description": "REST API to allow querying of LM data"
+    },
+    {
+     "@type": "dcat:Distribution",
+     "accessURL": "https://gems.lm.doe.gov",
+     "format": "HTML",
+     "title": "Website",
+     "description": "Graphical interface for viewing LM spatial data"
+    },
+    {
+     "@type": "dcat:Distribution",
+     "mediaType": "application/json",
+     "format": "json",
+     "title": "download json",
+     "description": "Legacy Management Site points information in json format",
+     "downloadURL": "https://gems.lm.doe.gov/arcgis/rest/services/Site_Features/MapServer/11/query?where=1=1&outFields=*&returnGeometry=true&f=pjson"
+    },
+    {
+     "@type": "dcat:Distribution",
+     "accessURL": "https://gems.lm.doe.gov/arcgis/rest/services/Site_Features/MapServer/11",
+     "title": "Legacy Management Site Pins"
+    }
+   ],
+   "keyword": [
+    "Blue Book",
+    "CERCLA",
+    "Category I",
+    "Category II",
+    "Category III",
+    "Cold War",
+    "Compensation and Liability",
+    "Comprehensive Environmental Response",
+    "D and D",
+    "DOE",
+    "Decontamination and Decommissioning",
+    "Disposal Site",
+    "EM",
+    "Environmental",
+    "FUSRAP",
+    "Fact Sheet",
+    "Formerly Utilized Sites Remedial Action Program",
+    "GEMS",
+    "Geospatial Environment Mappings System",
+    "Human Health",
+    "ICs",
+    "Institutional Controls",
+    "LM",
+    "LM Sites",
+    "LM Sites Map",
+    "LTS and M",
+    "Legacy Management",
+    "Long-term surveillance and maintenance",
+    "NRC",
+    "Office of Environmental Management",
+    "Post Closure",
+    "Processing Site",
+    "RCRA",
+    "Regulatory Drivers",
+    "Resource Conservation and Recovery Act",
+    "Site Management Guide",
+    "Site Transition",
+    "Sites",
+    "Title I",
+    "Title II",
+    "U.S. Army Corps of Engineers",
+    "U.S. Department of Energy",
+    "U.S. Nuclear Regulatory Commission",
+    "UMTRCA",
+    "USACE",
+    "Uranium Mill Tailings Radiation Control Act"
+   ],
+   "bureauCode": [
+    "000:00"
+   ],
+   "programCode": [
+    "000:000"
+   ],
+   "language": [
+    "en-US"
+   ],
+   "theme": [
+    "geospatial"
+   ]
+  }
+ ]
+}

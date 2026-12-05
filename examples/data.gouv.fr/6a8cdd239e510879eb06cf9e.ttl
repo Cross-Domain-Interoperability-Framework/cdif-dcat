@@ -1,0 +1,44 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://www.data.gouv.fr/datasets/6a8cdd239e510879eb06cf9e> a dcat:Dataset ;
+    dcterms:accessRights <http://publications.europa.eu/resource/authority/access-right/PUBLIC> ;
+    dcterms:created "2026-08-20T00:00:00"^^xsd:dateTime ;
+    dcterms:description """Dans la continuité d’une longue tradition d’intervention publique sur son centre-ville, la ville de Digne-les-Bains s’est appuyée sur des études de centralité et du commerce pour candidater au programme « Action cœur de ville », via la Communauté d’Agglomération Provence Alpes Agglomération, lancé en 2018 par le CGET.  
+  
+Axé autour de 4 thèmes principaux (l’habitat, les espaces publics, le commerce et les déplacements), le projet est l’occasion pour la ville de pousser la réflexion sur un périmètre relativement délaissé en matière d’intervention publique : l’axe médiéval sud.  
+**Quelle place pour l’axe médiéval sud dans le projet de redynamisation du cœur de ville ?**  
+Durant l'année universitaire 2018-2019, un groupe d’étudiants du Master 2 Urbanisme et Aménagement parcours Politiques et Projets d’habitat et de renouvellement urbain a saisi ce sujet d'étude de mise en situation professionnelle pour valoriser le secteur Sud de la ville historique de Digne-les-Bains en favorisant la qualité urbaine et paysagère du périmètre, en accord avec les besoins des différents usagers et les orientations définies par la collectivité (développement de l’attractivité touristique, amélioration de l’habitat, requalification des espaces publics, revalorisation des commerces…).""" ;
+    dcterms:identifier "6a8cdd239e510879eb06cf9e" ;
+    dcterms:publisher <https://www.data.gouv.fr/organizations/534fffa8a3a7292c64a780d2> ;
+    dcterms:title "Diagnostique territorial à Digne les Bains_habitat, espaces publics, commerce et déplacements" ;
+    dcat:distribution <https://www.data.gouv.fr/datasets/6a8cdd239e510879eb06cf9e?resource_id=1736b72f-8a33-4cd4-9938-de343939fed9> ;
+    dcat:keyword "centre-ville",
+        "commerce",
+        "dynamique-commerciale",
+        "fabco",
+        "mobilite" ;
+    dcat:landingPage <https://www.datasud.fr/explorer/fr/jeux-de-donnees/diagnostique-territorial-a-digne-les-bains-habitat--espaces-publics--commerce-et-deplacements> .
+
+<http://publications.europa.eu/resource/authority/access-right/PUBLIC> a dcterms:RightsStatement .
+
+<https://www.data.gouv.fr/datasets/6a8cdd239e510879eb06cf9e?resource_id=1736b72f-8a33-4cd4-9938-de343939fed9> a dcat:Distribution ;
+    dcterms:description "Poids du fichier 99,4 Mo" ;
+    dcterms:format "pdf" ;
+    dcterms:identifier "1736b72f-8a33-4cd4-9938-de343939fed9" ;
+    dcterms:issued "2026-08-20T00:00:00"^^xsd:dateTime ;
+    dcterms:license <http://www.opendefinition.org/licenses/cc-by-sa> ;
+    dcterms:modified "2019-06-10T00:00:00"^^xsd:dateTime ;
+    dcterms:title "Diagnostique_territorial_Digne les Bains_062019.pdf" ;
+    dcat:accessURL <https://www.data.gouv.fr/api/1/datasets/r/1736b72f-8a33-4cd4-9938-de343939fed9> ;
+    dcat:downloadURL <https://www.datasud.fr/fr/dataset/datasets/4917/resource/7152/download/> ;
+    dcat:mediaType "application/pdf" .
+
+<https://www.data.gouv.fr/organizations/534fffa8a3a7292c64a780d2> a foaf:Organization ;
+    rdfs:label "Région Provence-Alpes-Côte-d'Azur" ;
+    foaf:homepage <https://www.datasud.fr/> ;
+    foaf:name "Région Provence-Alpes-Côte-d'Azur" .
+

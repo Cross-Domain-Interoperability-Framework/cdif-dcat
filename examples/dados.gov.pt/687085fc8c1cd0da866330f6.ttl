@@ -1,0 +1,61 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix ns1: <http://www.w3.org/ns/adms#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://publications.europa.eu/resource/authority/access-right/PUBLIC> a dcterms:RightsStatement .
+
+<https://dados.gov.pt/datasets/687085fc8c1cd0da866330f6?resource_id=7cc4d29e-e13d-4cf9-bea8-c5905d8460ed> a dcat:Distribution ;
+    dcterms:description "Metainfo em formato json" ;
+    dcterms:format "json" ;
+    dcterms:identifier "7cc4d29e-e13d-4cf9-bea8-c5905d8460ed" ;
+    dcterms:issued "2026-07-16T21:32:14.021000"^^xsd:dateTime ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-07-16T21:32:14.021000"^^xsd:dateTime ;
+    dcterms:title "Metainfo (JSON)" ;
+    dcat:accessURL <https://dados.gov.pt/api/1/datasets/r/7cc4d29e-e13d-4cf9-bea8-c5905d8460ed> ;
+    dcat:downloadURL <https://www.ine.pt/ine/json_indicador/pindicaMeta.jsp?varcd=0006635&lang=PT> .
+
+<https://dados.gov.pt/datasets/687085fc8c1cd0da866330f6?resource_id=99bd094d-2137-4442-af5e-e55e854a732b> a dcat:Distribution ;
+    dcterms:description "Dataset em formato json" ;
+    dcterms:format "json" ;
+    dcterms:identifier "99bd094d-2137-4442-af5e-e55e854a732b" ;
+    dcterms:issued "2026-07-16T21:32:14.021000"^^xsd:dateTime ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-07-16T21:32:14.021000"^^xsd:dateTime ;
+    dcterms:title "Dados (JSON)" ;
+    dcat:accessURL <https://dados.gov.pt/api/1/datasets/r/99bd094d-2137-4442-af5e-e55e854a732b> ;
+    dcat:downloadURL <https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0006635&lang=PT> .
+
+<https://dados.gov.pt/organizations/5ae97fa2c8d8c915d5faa3c0> a foaf:Organization ;
+    rdfs:label "Instituto Nacional de Estatística" ;
+    foaf:homepage <https://www.ine.pt> ;
+    foaf:name "Instituto Nacional de Estatística" .
+
+<https://www.ine.pt/xurl/indx/0006635> a dcat:Dataset ;
+    dcterms:accessRights <http://publications.europa.eu/resource/authority/access-right/PUBLIC> ;
+    dcterms:accrualPeriodicity <http://purl.org/cld/freq/annual> ;
+    dcterms:created "2026-02-11T10:20:03.607000"^^xsd:dateTime ;
+    dcterms:description """Passageiros desembarcados na rede ferroviária nacional (N.º) por Local de desembarque (NUTS - 2013); Anual - INE, Inquérito ao tráfego por caminho de ferro
+https://www.ine.pt/xurl/indx/0006635""" ;
+    dcterms:identifier "ine:0006635" ;
+    dcterms:modified "2024-09-30T00:00:00"^^xsd:dateTime ;
+    dcterms:publisher <https://dados.gov.pt/organizations/5ae97fa2c8d8c915d5faa3c0> ;
+    dcterms:title "Passageiros desembarcados na rede ferroviária nacional (N.º)" ;
+    ns1:identifier [ a ns1:Identifier ;
+            dcterms:creator "dados.gov - Plataforma aberta de dados abertos da Administração Pública" ;
+            skos:notation "https://dados.gov.pt/datasets/687085fc8c1cd0da866330f6" ] ;
+    dcat:distribution <https://dados.gov.pt/datasets/687085fc8c1cd0da866330f6?resource_id=7cc4d29e-e13d-4cf9-bea8-c5905d8460ed>,
+        <https://dados.gov.pt/datasets/687085fc8c1cd0da866330f6?resource_id=99bd094d-2137-4442-af5e-e55e854a732b> ;
+    dcat:keyword "ferro",
+        "ine",
+        "na",
+        "passageiros",
+        "transportes-e-comunicacoes",
+        "transportes-terrestres",
+        "www-ine-pt" ;
+    dcat:landingPage <https://www.ine.pt/xurl/indx/0006635> .
+

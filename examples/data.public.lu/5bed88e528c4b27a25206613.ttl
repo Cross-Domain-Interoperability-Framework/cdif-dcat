@@ -1,0 +1,52 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix ns1: <http://spdx.org/rdf/terms#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://data.public.lu/datasets/5bed88e528c4b27a25206613/> a dcat:Dataset ;
+    dct:accrualPeriodicity <http://publications.europa.eu/resource/authority/frequency/ANNUAL_2> ;
+    dct:description """Document audiovisuel consacré à la célébration du centenaire de la paroisse St Matthieu à Pfaffenthal le 6 juillet 1947. M. Emile HAMILIUS arrive à l'église, devant laquelle la foule des fidèles s'est massée. Puis il accueille les Princesses. Parmi les personnalités qui attendent à l'extérieur on peut remarquer MM Emile REUTER et Pierre DUPONG. De nombreux visiteurs se sont rendus à l'exposition liturgique. Venant de la Porte de Siechenhof, un cortège, ouvert par les scouts suivis de la fanfare municipale, est composé de chars préparés par les associations. Il se rend au cimetière où la tombe d'Antonius Koecher a été fleurie. Puis le curé de la paroisse bénit les tombes et les fidèles présents. L'après-midi la fanfare donne un concert devant l'église. Le sujet se termine par des vues de la vallée et des remparts.
+
+La deuxième partie présente la Primizféier d'un jeune curé (Emile Schaefers) nommé à St Matthieu.
+""" ;
+    dct:identifier "5bed88e528c4b27a25206613" ;
+    dct:issued "2018-11-15T15:55:33.078000"^^xsd:dateTime ;
+    dct:modified "2021-09-01T15:27:31.553000"^^xsd:dateTime ;
+    dct:publisher <https://data.public.lu/organizations/5b1a3dcfa30b1b48575845ce/> ;
+    dct:title "Centenaire de la Paroisse St Matthieu" ;
+    dcat:distribution <https://data.public.lu/datasets/5bed88e528c4b27a25206613/#resource-77c3384c-6141-4c81-ae59-cc4dac16e6ed> ;
+    dcat:keyword "antonius-koecher",
+        "centenaire-luxembourg",
+        "centenaire-paroisse",
+        "culture",
+        "emile-hamilius",
+        "emile-reuter",
+        "emile-schaefers",
+        "film",
+        "pierre-dupong",
+        "religion" .
+
+<https://data.public.lu/datasets/5bed88e528c4b27a25206613/#resource-77c3384c-6141-4c81-ae59-cc4dac16e6ed> a dcat:Distribution ;
+    dct:description "None" ;
+    dct:format "mp4" ;
+    dct:identifier "77c3384c-6141-4c81-ae59-cc4dac16e6ed" ;
+    dct:issued "2018-11-15T16:02:32.567000"^^xsd:dateTime ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:modified "2018-11-15T16:03:03.867000"^^xsd:dateTime ;
+    dct:rights "Creative Commons Attribution 4.0" ;
+    dct:title "Centenaire de la Paroisse St Matthieu_ia0006i9" ;
+    ns1:checksum [ a ns1:Checksum ;
+            ns1:algorithm ns1:checksumAlgorithm_sha1 ;
+            ns1:checksumValue "80be305158fdb3aacf6ca172f00df2ae24c57a76" ] ;
+    dcat:accessURL <https://data.public.lu/fr/datasets/r/77c3384c-6141-4c81-ae59-cc4dac16e6ed> ;
+    dcat:byteSize 324975996 ;
+    dcat:downloadURL <https://download.data.public.lu/resources/centenaire-de-la-paroisse-st-matthieu/20181115-160206/ia0006i9-mp4sd.mp4> ;
+    dcat:mediaType "video/mp4" .
+
+<https://data.public.lu/organizations/5b1a3dcfa30b1b48575845ce/> a foaf:Organization ;
+    rdfs:label "Centre national de l'audiovisuel" ;
+    foaf:homepage <http://www.cna.public.lu> ;
+    foaf:name "Centre national de l'audiovisuel" .
+

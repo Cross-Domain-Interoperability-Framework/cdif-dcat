@@ -1,0 +1,286 @@
+PREFIX adms:   <http://www.w3.org/ns/adms#>
+PREFIX dcat:   <http://www.w3.org/ns/dcat#>
+PREFIX dcatap: <http://data.europa.eu/r5r/>
+PREFIX dct:    <http://purl.org/dc/terms/>
+PREFIX dqv:    <http://www.w3.org/ns/dqv#>
+PREFIX foaf:   <http://xmlns.com/foaf/0.1/>
+PREFIX rdf:    <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX skos:   <http://www.w3.org/2004/02/skos/core#>
+PREFIX vcard:  <http://www.w3.org/2006/vcard/ns#>
+
+<https://www.dov.vlaanderen.be/geoserver/h3d/wfs?SERVICE=WFS&version=2.0.0&request=GetFeature&count=1&typeName=h3d_A1031_b_br>
+        rdf:type  foaf:Document .
+
+<http://data.gov.be/.well-known/genid/rights/86de69f118fb705a399bcbdfbf62b061e3ddaa29>
+        rdf:type   dct:RightsStatement;
+        dct:title  "La référence obligatoire à utiliser est la suivante: «Deckers J., De Koninck R., Bos S., Broothaers M., Dirix K., Hambsch L., Lagrou, D., Lanckacker T., Matthijs, J., Rombaut B., Van Baelen K. et Van Haren T., 2019. Modèle de couche 3D géologique (G3Dv3) et hydrogéologique (H3D) de la Flandre. Étude commandée par: Vlaams Planbureau voor Omgeving (département de l’environnement) et Vlaamse Milieumaatschappij 2018/RMA/R/1569, 286p. + annexes\""@fr-t-nl , "Verplicht te gebruiken referentie luidt: \"Deckers J., De Koninck R., Bos S., Broothaers M., Dirix K., Hambsch L., Lagrou, D., Lanckacker T., Matthijs, J., Rombaut B., Van Baelen K. & Van Haren T., 2019. Geologisch (G3Dv3) en hydrogeologisch (H3D) 3D-lagenmodel van Vlaanderen. Studie uitgevoerd in opdracht van: Vlaams Planbureau voor Omgeving (Departement Omgeving) en Vlaamse Milieumaatschappij  2018/RMA/R/1569, 286p. + bijlagen\""@nl , "Verbindliche Angabe: \"Deckers J., De Koninck R., Bos S., Broothaers M., Dirix K., Hambsch L., Lagrou, D., Lanckacker T., Matthijs, J., Rombaut B., Van Baelen K. & Van Haren T., 2019. Geologisches (G3Dv3) und hydrogeologisches (H3D) 3D-Schichtmodell von Flandern. Studie im Auftrag von: Vlaams Planbureau voor Omgeving (Umweltministerium) und Vlaamse Milieumaatschappij 2018/RMA/R/1569, 286p. + Anlagen“"@de-t-nl , "Mandatory reference to be used is as follows: \"Deckers J., De Koninck R., Bos S., Broothaers M., Dirix K., Hambsch L., Lagrou, D., Lanckacker T., Matthijs, J., Rombaut B., Van Baelen K. & Van Haren T., 2019. Geological (G3Dv3) and hydrogeological (H3D) 3D layer model of Flanders. Study commissioned by: Vlaams Planbureau voor Omgeving (Department of Environment) and Vlaamse Milieumaatschappij 2018/RMA/R/1569, 286p. + annexes\""@en-t-nl .
+
+<https://codex.vlaanderen.be/PrintDocument.ashx?id=1019561>
+        rdf:type   dct:RightsStatement;
+        dct:title  "Toegang\n                                en\n                                gebruik voor het uitvoeren van taken van algemeen belang, op niveau van Vlaamse\n                                overheidsinstanties is geregeld door het Besluit van de Vlaamse Regering met de regels\n                                voor\n                                toegang en gebruik van geografische gegevensbronnen toegevoegd aan de GDI, door\n                                deelnemers\n                                GDI-Vlaanderen. Dit gebruik is kosteloos."@nl , "Accès\net\nutilisation pour l'exécution de tâches d'intérêt général, au niveau flamand\nles autorités publiques sont régies par le décret du gouvernement flamand avec les règles\npour\nl'accès et l'utilisation des sources de données géographiques ajoutées à l'IDG, par\nparticipants\nGDI-Flandre. Cette utilisation est gratuite."@fr-t-nl , "Toegang en gebruik voor het uitvoeren van taken van algemeen belang, op niveau van Vlaamse overheidsinstanties is geregeld door het Besluit van de Vlaamse Regering met de regels voor toegang en gebruik van geografische gegevensbronnen toegevoegd aan de GDI, door deelnemers GDI-Vlaanderen. Dit gebruik is kosteloos."@nl , "Toegang en gebruik voor het uitvoeren van taken van algemeen belang, op niveau van Vlaamseoverheidsinstanties is geregeld door het Besluit van de Vlaamse Regering met de regels\nvoor toegang en gebruik van geografische gegevensbronnen toegevoegd aan de GDI, door deelnemers GDI-Vlaanderen. Dit gebruik is kosteloos."@nl , "Toegang\n                        en\n                        gebruik voor het uitvoeren van taken van algemeen belang, op niveau van Vlaamse\n                        overheidsinstanties is geregeld door het Besluit van de Vlaamse Regering met de regels\n                        voor\n                        toegang en gebruik van geografische gegevensbronnen toegevoegd aan de GDI, door\n                        deelnemers\n                        GDI-Vlaanderen. Dit gebruik is kosteloos."@nl , "Toegang en\n                            gebruik voor het uitvoeren van taken van algemeen belang, op niveau van Vlaamse\n                            overheidsinstanties is geregeld door het Besluit van de Vlaamse Regering met de regels voor\n                            toegang en gebruik van geografische gegevensbronnen toegevoegd aan de GDI, door deelnemers\n                            GDI-Vlaanderen. Dit gebruik is kosteloos."@nl , "Zugang\nund\nVerwendung zur Erfüllung von Aufgaben von allgemeinem Interesse auf flämischer Ebene\nBehörden werden durch das Dekret der flämischen Regierung mit den Regeln geregelt\nfür\nZugang zu und Nutzung geografischer Datenquellen, die der GDI hinzugefügt wurden, durch\nTeilnehmer\nGDI-Flandern. Diese Nutzung ist kostenlos."@de-t-nl , "Access\nand\nuse for the performance of tasks of general interest, at Flemish level\npublic authorities is regulated by the Decree of the Flemish Government with the rules\nfor\naccess and use of geographical data sources added to the GDI, by\nparticipants\nGDI-Flanders. This use is free of charge."@en-t-nl , "Toegang\n                            en\n                            gebruik voor het uitvoeren van taken van algemeen belang, op niveau van Vlaamse\n                            overheidsinstanties is geregeld door het Besluit van de Vlaamse Regering met de regels\n                            voor\n                            toegang en gebruik van geografische gegevensbronnen toegevoegd aan de GDI, door\n                            deelnemers\n                            GDI-Vlaanderen. Dit gebruik is kosteloos."@nl .
+
+<https://www.vlaanderen.be/DataCatalogRecord/d26054e3-2304-4811-921d-e952a20c4a81>
+        rdf:type  foaf:Document .
+
+<https://www.iana.org/assignments/media-types/application/vnd.google-earth.kml+xml>
+        rdf:type        skos:Concept , dct:MediaType;
+        skos:prefLabel  "application/vnd.google-earth.kml+xml" .
+
+<http://data.europa.eu/88u/distribution/1e937c0f-ab3b-463f-8914-e14585d1e123>
+        rdf:type             dcat:Distribution;
+        dcatap:availability  <http://publications.europa.eu/resource/authority/planned-availability/AVAILABLE>;
+        dct:conformsTo       <https://data.vlaanderen.be/id/concept/dataserviceprotocol/GLG:KML-2.0-http-get-map>;
+        dct:description      "KML H3Dv2 A1031, roturas en las margas de arcilla base de Maaseik (El accessURL se refiere a un conjunto limitado de datos, según los acuerdos de INSPIRE)"@es-t-nl-t0-mtec , "KML H3Dv2 A1031, quebras em margas de argila de base de Maaseik (O accessURL refere-se a um conjunto limitado de dados, de acordo com os acordos INSPIRE)"@pt-t-nl-t0-mtec , "KML H3Dv2 A1031, розриви в базі Clay marls з Maaseik (ДоступURL відноситься до обмеженого набору даних, відповідно до угод INSPIRE)"@uk-t-nl-t0-mtec , "KML H3Dv2 A1031, прекъсвания в базовите глинени мергели на Maaseik (URL адресът за достъп се отнася до ограничен набор от данни, съгласно споразуменията INSPIRE)"@bg-t-nl-t0-mtec , "KML H3Dv2 A1031, breuken in basis Kleiige mergels van Maaseik (De accessURL verwijst naar een gelimiteerde set van data, volgens de INSPIRE afspraken)"@nl , "KML H3Dv2 A1031, tauot Maaseikin savipohjassa (AccessURL viittaa rajoitettuun tietojoukkoon INSPIRE-sopimusten mukaan)"@fi-t-nl-t0-mtec , "KML H3Dv2 A1031, διαλείμματα σε πήλινες μάργες βάσης του Maaseik (Το accessURL αναφέρεται σε περιορισμένο σύνολο δεδομένων, σύμφωνα με τις συμφωνίες INSPIRE)"@el-t-nl-t0-mtec , "KML H3Dv2 A1031, break in base Marne di argilla di Maaseik (L'accessURL si riferisce a un insieme limitato di dati, secondo gli accordi INSPIRE)"@it-t-nl-t0-mtec , "KML H3Dv2 A1031, törések a Maaseik Clay alapmárgáiban (Az accessURL korlátozott adatkészletre utal, az INSPIRE megállapodások szerint)"@hu-t-nl-t0-mtec , "KML H3Dv2 A1031, Bazinių Maseiko molinių mergelių lūžiai (prieigaURL reiškia ribotą duomenų rinkinį pagal INSPIRE susitarimus)"@lt-t-nl-t0-mtec , "KML H3Dv2 A1031, lomovi u baznim glinenim laporima Maaseika (AccessURL se odnosi na ograničeni skup podataka, prema INSPIRE ugovorima)"@hr-t-nl-t0-mtec , "KML H3Dv2 A1031, přestávky v základních jílových slínech Maaseiku (přístupové URL odkazuje na omezený soubor dat podle dohod INSPIRE)"@cs-t-nl-t0-mtec , "KML H3Dv2 A1031, raster i Maaseiks baslera (accessURL hänvisar till en begränsad uppsättning data, enligt Inspire-avtalen)"@sv-t-nl-t0-mtec , "KML H3Dv2 A1031, pārtraukumi Maaseik bāzes māla merģeļos (AccessURL attiecas uz ierobežotu datu kopu saskaņā ar INSPIRE līgumiem)"@lv-t-nl-t0-mtec , "KML H3Dv2 A1031, breaks in base Clay marls of Maaseik (The accessURL refers to a limited set of data, according to the INSPIRE agreements)"@en-t-nl-t0-mtec , "KML H3Dv2 A1031, katkestused Maaseik'i savi merglite baasis (AccessURL viitab piiratud hulgale andmetele vastavalt INSPIRE lepingutele)"@et-t-nl-t0-mtec , "KML H3Dv2 A1031, Brüche in Basis Clay marls von Maaseik (Die accessURL bezieht sich auf einen begrenzten Datensatz, gemäß den INSPIRE-Vereinbarungen)"@de-t-nl-t0-mtec , "KML H3Dv2 A1031, pawżi fil-bażi tal-lom tat-tafal ta’ Maaseik (L-aċċessURL jirreferi għal sett limitat ta’ data, skont il-ftehimiet INSPIRE)"@mt-t-nl-t0-mtec , "KML H3Dv2 A1031, briseann sé i mbun-mharlaí cré Maaseik (Tagraíonn an accessURL do thacar teoranta sonraí, de réir chomhaontuithe INSPIRE)"@ga-t-nl-t0-mtec , "KML H3Dv2 A1031, pauze în marnele de bază Clay din Maaseik (AccessURL se referă la un set limitat de date, conform acordurilor INSPIRE)"@ro-t-nl-t0-mtec , "KML H3Dv2 A1031, prestávky v základni Clay marls of Maaseik (PrístupURL sa vzťahuje na obmedzený súbor údajov podľa dohôd INSPIRE)"@sk-t-nl-t0-mtec , "KML H3Dv2 A1031, prelomi baznih glinenih laporjev Maaseika (DostopURL se nanaša na omejen nabor podatkov v skladu s sporazumi INSPIRE)"@sl-t-nl-t0-mtec , "KML H3Dv2 A1031, brud i basen Clay marls af Maaseik (accessURL henviser til et begrænset sæt data i henhold til Inspire-aftalerne)"@da-t-nl-t0-mtec , "KML H3Dv2 A1031, przerwy w bazowych marls Clay Maaseik (DostępURL odnosi się do ograniczonego zestawu danych, zgodnie z umowami INSPIRE)"@pl-t-nl-t0-mtec , "KML H3Dv2 A1031, ruptures dans les marnes d'argile de base de Maaseik (L'accessURL se réfère à un ensemble limité de données, selon les accords INSPIRE)"@fr-t-nl-t0-mtec;
+        dct:format           <http://publications.europa.eu/resource/authority/file-type/KML>;
+        dct:identifier       "0d7bb470-a2eb-3f36-8b62-8682659fec8e";
+        dct:license          <http://data.vlaanderen.be/id/licentie/modellicentie-gratis-hergebruik/v1.0>;
+        dct:rights           <http://data.gov.be/.well-known/genid/rights/2bb89575e52efc0cea1e386319eadcf3d7480c86> , <https://codex.vlaanderen.be/PrintDocument.ashx?id=1019561> , <http://data.gov.be/.well-known/genid/rights/e7e752b73cc084d95754ba222e0032b385a880ac> , <https://codex.vlaanderen.be/PrintDocument.ashx?id=1020931> , <https://www.dov.vlaanderen.be/page/disclaimer> , <http://data.gov.be/.well-known/genid/rights/86de69f118fb705a399bcbdfbf62b061e3ddaa29>;
+        dct:title            "h3d_A1031_b_br"@bg-t-nl-t0-mtec , "h3d_A1031_b_br"@lv-t-nl-t0-mtec , "h3d_A1031_b_br"@fi-t-nl-t0-mtec , "h3d_A1031_b_br"@pl-t-nl-t0-mtec , "h3d_A1031_b_br"@fr-t-nl-t0-mtec , "h3d_A1031_b_br"@ga-t-nl-t0-mtec , "h3d_A1031_b_br"@et-t-nl-t0-mtec , "h3d_A1031_b_br"@hr-t-nl-t0-mtec , "h3d_A1031_b_br"@hu-t-nl-t0-mtec , "h3d_A1031_b_br"@mt-t-nl-t0-mtec , "h3d_A1031_b_br"@de-t-nl-t0-mtec , "h3d_A1031_b_br"@ro-t-nl-t0-mtec , "h3d_A1031_b_br"@da-t-nl-t0-mtec , "h3d_A1031_b_br"@sv-t-nl-t0-mtec , "h3d_A1031_b_br"@nl , "h3δ_A1031_b_br"@el-t-nl-t0-mtec , "h3d_A1031_b_br"@sl-t-nl-t0-mtec , "h3d_A1031_b_br"@en-t-nl-t0-mtec , "h3d_A1031_b_br"@it-t-nl-t0-mtec , "h3d_A1031_b_br"@sk-t-nl-t0-mtec , "h3d_A1031_b_br"@uk-t-nl-t0-mtec , "h3d_A1031_b_br"@es-t-nl-t0-mtec , "h3d_A1031_b_br"@cs-t-nl-t0-mtec , "h3d_A1031_b_br"@lt-t-nl-t0-mtec , "h3d_A1031_b_br"@pt-t-nl-t0-mtec;
+        adms:identifier      [ rdf:type       adms:Identifier;
+                               skos:notation  "h3d_A1031_b_br"
+                             ];
+        adms:identifier      [ rdf:type       adms:Identifier;
+                               skos:notation  "h3d_A1031_b_br"
+                             ];
+        dcat:accessURL       <https://metadata.vlaanderen.be/srv/dut/catalog.search#/metadata/d26054e3-2304-4811-921d-e952a20c4a81>;
+        dcat:downloadURL     <https://www.dov.vlaanderen.be/geoserver/h3d/wms/kml?layers=h3d_A1031_b_br>;
+        dcat:mediaType       <https://www.iana.org/assignments/media-types/application/vnd.google-earth.kml+xml> .
+
+<http://data.gov.be/.well-known/genid/rights/e7e752b73cc084d95754ba222e0032b385a880ac>
+        rdf:type   dct:RightsStatement;
+        dct:title  "Lors de l'utilisation des informations fournies par DOV, la référence standard suivante doit toujours être utilisée: Substrat Flanders database - (indication de l’administrateur et des données spécifiques consultées) - Consulté le jj/mm/aaaa, à l’adresse https://www.dov.vlaanderen.be"@fr-t-nl , "When using the information offered by DOV, the following standard reference should always be used: Substrate Flanders database - (indication of the administrator and the specific data consulted) - Accessed on dd/mm/yyyy, at https://www.dov.vlaanderen.be"@en-t-nl , "Bei der Verwendung der von DOV angebotenen Informationen sollte immer die folgende Standardreferenz verwendet werden: Datenbank Substrate Flanders - (Angabe des Administrators und der konsultierten spezifischen Daten) - Zugriff am TT/MM/JJJJ, https://www.dov.vlaanderen.be"@de-t-nl , "Bij het gebruik van de informatie die DOV aanbiedt, dient steeds volgende standaardreferentie gebruikt te worden: Databank Ondergrond Vlaanderen - (vermelding van de beheerder en de specifieke geraadpleegde gegevens) - Geraadpleegd op dd/mm/jjjj, op https://www.dov.vlaanderen.be"@nl .
+
+<https://www.dov.vlaanderen.be/geoserver/h3d/wms/kml?layers=h3d_A1031_b_br>
+        rdf:type  foaf:Document .
+
+<http://publications.europa.eu/resource/authority/access-right/PUBLIC>
+        rdf:type  dct:RightsStatement , skos:Concept .
+
+<http://publications.europa.eu/resource/authority/file-type/WFS_SRVC>
+        rdf:type        skos:Concept , dct:MediaTypeOrExtent;
+        skos:inScheme   <http://publications.europa.eu/resource/authority/file-type>;
+        skos:prefLabel  "WFS"@de , "WFS"@nl , "WFS" , "WFS"@en , "WFS"@fr .
+
+<https://codex.vlaanderen.be/PrintDocument.ashx?id=1020931>
+        rdf:type   dct:RightsStatement;
+        dct:title  "Der Zugang und die Nutzung für die Wahrnehmung von Aufgaben von allgemeinem Interesse durch nichtflämische Behörden wird durch das Dekret der flämischen Regierung mit den Regeln für den Zugang und die Nutzung geografischer Datenquellen geregelt, die dem GDI von Behörden hinzugefügt werden, die nicht an GDI-Flandern teilnehmen. Diese Nutzung ist kostenlos."@de-t-nl , "L’accès et l’utilisation pour l’exécution de tâches d’intérêt général par des autorités publiques non flamandes sont régis par le décret du gouvernement flamand, les règles d’accès et d’utilisation des sources de données géographiques étant ajoutées au GDI, par des autorités publiques qui ne participent pas au GDI-Flandre. Cette utilisation est gratuite."@fr-t-nl , "Toegang en gebruik voor het uitvoeren van taken van algemeen belang door niet-Vlaamse overheidsinstanties is geregeld door het Besluit van de Vlaamse Regering met de regels\nvoor toegang en gebruik van geografische gegevensbronnen toegevoegd aan de GDI, door overheidsdiensten die geen deelnemer zijn aan GDI-Vlaanderen. Dit gebruik is kosteloos."@nl , "Toegang\n                                en\n                                gebruik voor het uitvoeren van taken van algemeen belang door niet-Vlaamse\n                                overheidsinstanties is geregeld door het Besluit van de Vlaamse Regering met de regels\n                                voor\n                                toegang en gebruik van geografische gegevensbronnen toegevoegd aan de GDI, door\n                                overheidsdiensten die geen deelnemer zijn aan GDI-Vlaanderen. Dit gebruik is kosteloos."@nl , "Toegang en\n                            gebruik voor het uitvoeren van taken van algemeen belang door niet-Vlaamse\n                            overheidsinstanties is geregeld door het Besluit van de Vlaamse Regering met de regels voor\n                            toegang en gebruik van geografische gegevensbronnen toegevoegd aan de GDI, door\n                            overheidsdiensten die geen deelnemer zijn aan GDI-Vlaanderen. Dit gebruik is kosteloos."@nl , "Access and use for the performance of tasks of general interest by non-Flemish public authorities is regulated by the Decree of the Flemish Government with the rules for access and use of geographical data sources added to the GDI, by public authorities that are not participants in GDI-Flanders. This use is free of charge."@en-t-nl , "Toegang\n                        en\n                        gebruik voor het uitvoeren van taken van algemeen belang door niet-Vlaamse\n                        overheidsinstanties is geregeld door het Besluit van de Vlaamse Regering met de regels\n                        voor\n                        toegang en gebruik van geografische gegevensbronnen toegevoegd aan de GDI, door\n                        overheidsdiensten die geen deelnemer zijn aan GDI-Vlaanderen. Dit gebruik is kosteloos."@nl , "Toegang en gebruik voor het uitvoeren van taken van algemeen belang door niet-Vlaamse overheidsinstanties is geregeld door het Besluit van de Vlaamse Regering met de regels voor toegang en gebruik van geografische gegevensbronnen toegevoegd aan de GDI, door overheidsdiensten die geen deelnemer zijn aan GDI-Vlaanderen. Dit gebruik is kosteloos."@nl , "Toegang\n                            en\n                            gebruik voor het uitvoeren van taken van algemeen belang door niet-Vlaamse\n                            overheidsinstanties is geregeld door het Besluit van de Vlaamse Regering met de regels\n                            voor\n                            toegang en gebruik van geografische gegevensbronnen toegevoegd aan de GDI, door\n                            overheidsdiensten die geen deelnemer zijn aan GDI-Vlaanderen. Dit gebruik is kosteloos."@nl .
+
+<https://www.dov.vlaanderen.be/geoserver/h3d/wms?SERVICE=WMS&version=1.3.0&request=GetMap>
+        rdf:type  foaf:Document .
+
+<https://data.vlaanderen.be/id/concept/dataserviceprotocol/GLG:KML-2.0-http-get-map>
+        rdf:type  dct:Standard .
+
+<http://publications.europa.eu/resource/authority/data-theme/TECH>
+        rdf:type  skos:Concept .
+
+<http://publications.europa.eu/resource/authority/file-type/PNG>
+        rdf:type        dct:MediaTypeOrExtent , skos:Concept;
+        skos:inScheme   <http://publications.europa.eu/resource/authority/file-type>;
+        skos:prefLabel  "PNG"@nl , "PNG" .
+
+<https://data.vlaanderen.be/id/concept/dataserviceprotocol/OGC:WMS-1.3.0-http-get-map>
+        rdf:type  dct:Standard .
+
+<http://inspire.ec.europa.eu/theme/ge>
+        rdf:type  skos:Concept .
+
+<http://publications.europa.eu/resource/authority/frequency/IRREG>
+        rdf:type  dct:Frequency , skos:Concept .
+
+<http://data.gov.be/.well-known/genid/rights/2bb89575e52efc0cea1e386319eadcf3d7480c86>
+        rdf:type   dct:RightsStatement;
+        dct:title  "Obwohl hier nicht angegeben, kann es Bedingungen für den Zugriff auf und die Nutzung dieses Webdienstes / API geben, die es Ihnen ermöglichen, auf die Daten aus diesem Datensatz zuzugreifen. \nBitte konsultieren Sie die Metadaten des jeweiligen Dienstes/API oder wenden Sie sich an den Anbieter der Datenquelle oder des Dienstes/API."@de-t-nl , "Bien que cela ne soit pas spécifié ici, il peut y avoir des conditions attachées à l'accès et à l'utilisation de ce service Web / API qui vous permettent d'accéder aux données de cet ensemble de données. \nVeuillez consulter les métadonnées du service/API concerné ou contacter le fournisseur de la source de données ou du service/API."@fr-t-nl , "Hoewel deze hier niet zijn opgegeven, kunnen er voorwaarden verbonden zijn aan de toegang tot en het gebruik van deze webservice/API waarmee u toegang kunt krijgen tot de gegevens van deze dataset.\nGelieve de metadata van de betreffende service/API te raadplegen, of contact op te nemen met de aanbieder van de de gegevensbron of de service/API."@nl , "Although not specified here, there may be conditions attached to accessing and using this web service/API that allow you to access the data from this dataset. \nPlease consult the metadata of the relevant service/API, or contact the provider of the data source or service/API."@en-t-nl .
+
+<http://data.europa.eu/88u/dataset/8e9bd831-3771-4a9d-b377-e694a869e7a9~~1>
+        rdf:type                      dcat:Dataset;
+        <http://data.europa.eu/930/referenceSystem>
+                <http://www.opengis.net/def/crs/EPSG/0/31370>;
+        <http://data.europa.eu/930/resourceType>
+                <http://inspire.ec.europa.eu/metadata-codelist/ResourceType/dataset>;
+        <http://data.europa.eu/930/topicCategory>
+                <http://inspire.ec.europa.eu/metadata-codelist/TopicCategory/geoscientificInformation>;
+        dct:accessRights              <http://publications.europa.eu/resource/authority/access-right/PUBLIC>;
+        dct:accrualPeriodicity        <http://publications.europa.eu/resource/authority/frequency/IRREG>;
+        dct:conformsTo                <http://inspire.ec.europa.eu/id/citation/ir/reg-1089-2010>;
+        dct:created                   "2019-11-26"^^<http://www.w3.org/2001/XMLSchema#date>;
+        dct:creator                   <https://org.belgif.be/id/CbeRegisteredEntity/0244195916>;
+        dct:description               "Cette couche donne les fractures à travers la base de l'A1031, telle que définie dans le modèle hydrogéologique 3D du sous-sol flamand. Le modèle hydrogéologique 3D a été élaboré dans le cadre de l'accord de gestion du gouvernement flamand avec VITO, sous le nom de VLAKO, pour le compte de l'Agence flamande de l'environnement."@fr-t-nl , "Deze laag geeft de breuken doorheen de basis van A1031, zoals gedefinieerd in het Hydrogeologische 3D model van de Vlaamse ondergrond. Het Hydrogeologisch 3D model is opgemaakt in het kader van de beheersovereenkomst van de Vlaamse overheid met VITO, onder de noemer VLAKO, in opdracht van de Vlaamse Milieumaatschappij"@nl , "Diese Schicht gibt die Frakturen durch die Basis von A1031, wie im hydrogeologischen 3D-Modell des flämischen Untergrunds definiert. Das hydrogeologische 3D-Modell wurde im Rahmen der Verwaltungsvereinbarung der flämischen Regierung mit VITO unter dem Namen VLAKO im Namen der flämischen Umweltbehörde erstellt."@de-t-nl , "This layer gives the fractures through the base of A1031, as defined in the Hydrogeological 3D model of the Flemish subsurface. The Hydrogeological 3D model was drawn up in the framework of the management agreement of the Flemish government with VITO, under the name VLAKO, on behalf of the Flemish Environment Agency."@en-t-nl;
+        dct:identifier                "8e9bd831-3771-4a9d-b377-e694a869e7a9";
+        dct:issued                    "2019-12-10"^^<http://www.w3.org/2001/XMLSchema#date>;
+        dct:language                  <http://publications.europa.eu/resource/authority/language/NLD>;
+        dct:modified                  "2021-05-10"^^<http://www.w3.org/2001/XMLSchema#date>;
+        dct:provenance                <http://data.gov.be/.well-known/genid/prov/175901405153e18bf8c3586aa8a14c622f0ff7c5>;
+        dct:publisher                 <https://org.belgif.be/id/CbeEstablishmentUnit/2143719695>;
+        dct:relation                  <https://www.dov.vlaanderen.be/geonetwork/srv/resources/services/08698081-b578-34d3-81e5-4d7eb845083a> , <https://www.dov.vlaanderen.be/geonetwork/srv/resources/services/a87ac2bd-b062-3f0c-87b1-292a573ac514>;
+        dct:rightsHolder              <https://org.belgif.be/id/CbeRegisteredEntity/0887290276>;
+        dct:spatial                   <https://sws.geonames.org/3337388/>;
+        dct:subject                   <http://inspire.ec.europa.eu/metadata-codelist/SpatialScope/regional> , <http://inspire.ec.europa.eu/theme/ge>;
+        dct:temporal                  [ rdf:type        dct:PeriodOfTime;
+                                        dcat:endDate    "2019-11-26"^^<http://www.w3.org/2001/XMLSchema#date>;
+                                        dcat:startDate  "2013-01-01"^^<http://www.w3.org/2001/XMLSchema#date>
+                                      ];
+        dct:title                     "H3Dv2 A1031, breuken in basis Kleiige mergels van Maaseik"@nl , "H3Dv2 A1031, frakturer i baslera märgel av Maaseik"@sv-t-nl-t0-mtec , "H3Dv2 A1031, fracturi în marne de lut de bază din Maaseik"@ro-t-nl-t0-mtec , "H3Dv2 A1031, prijelomi u baznim glinenim laporima Maaseika"@hr-t-nl-t0-mtec , "H3Dv2 A1031, bristeacha i mbun-mharlaí cré Maaseik"@ga-t-nl-t0-mtec , "H3Dv2 A1031, Bazinių Maseiko molinių mergelių lūžiai"@lt-t-nl-t0-mtec , "H3Dv2 A1031, murtumat Maaseikin savimarlleissa"@fi-t-nl-t0-mtec , "H3Dv2 A1031, frakturer i basen Clay marls af Maaseik"@da-t-nl-t0-mtec , "H3Dv2 A1031, ksur fil-bażi Lom tat-tafal ta’ Maaseik"@mt-t-nl-t0-mtec , "H3Dv2 A1031, lūzumi Maaseik bāzes māla merģeļos"@lv-t-nl-t0-mtec , "H3Dv2 A1031, złamania w bazowych marglach glinianych Maaseika"@pl-t-nl-t0-mtec , "H3Dv2 A1031, переломи основи Глиняні мергелі Маасейка"@uk-t-nl-t0-mtec , "H3Dv2 A1031, fractures dans les marnes d'argile de base de Maaseik"@fr-t-nl-t0-mtec , "H3Dv2 A1031, Frakturen in Base Clay Mergel von Maaseik"@de-t-nl-t0-mtec , "H3Dv2 A1031, Frakturen in Grundtonmerlen von Maaseik"@de-t-nl , "H3Dv2 A1031, fratture nella base Marne di argilla di Maaseik"@it-t-nl-t0-mtec , "H3Dv2 A1031, fractures dans les marnes d'argile de base de Maaseik"@fr-t-nl , "H3Dv2 A1031, fracturas en las margas de arcilla base de Maaseik"@es-t-nl-t0-mtec , "H3Dv2 A1031, luumurrud Maaseiki savi merglites"@et-t-nl-t0-mtec , "H3Dv2 A1031, törések a maaseiki agyag márgában"@hu-t-nl-t0-mtec , "H3Dv2 A1031, fractures in base Clay marls of Maaseik"@en-t-nl-t0-mtec , "H3Dv2 A1031, zlomi v baznih glinenih laporjih Maaseika"@sl-t-nl-t0-mtec , "H3Dv2 A1031, fracturas em margas de argila de base de Maaseik"@pt-t-nl-t0-mtec , "H3Dv2 A1031, zlomeniny v základni Clay marls of Maaseik"@sk-t-nl-t0-mtec , "H3Dv2 A1031, fractures in base Clay marls from Maaseik"@en-t-nl , "H3Dv2 A1031, фрактури в база Глинени мергели на Maaseik"@bg-t-nl-t0-mtec , "H3Dv2 A1031, κατάγματα σε πήλινες μάργες βάσης του Maaseik"@el-t-nl-t0-mtec , "H3Dv2 A1031, zlomeniny v základně Clay slíny Maaseik"@cs-t-nl-t0-mtec;
+        adms:identifier               [ rdf:type       adms:Identifier;
+                                        skos:notation  "https://www.dov.vlaanderen.be/geonetwork/srv/resources/datasets/8e9bd831-3771-4a9d-b377-e694a869e7a9"
+                                      ];
+        adms:representationTechnique  <http://inspire.ec.europa.eu/metadata-codelist/SpatialRepresentationType/vector>;
+        adms:sample                   <http://data.gov.be/.well-known/genid/0d22a5eb0aad4df7aa842a78a87c77a5380-16afb22471f57eff>;
+        dcat:contactPoint             [ rdf:type        vcard:Kind;
+                                        vcard:fn        "Vlaamse overheid - Vlaamse MilieuMaatschappij"@nl , "Vlaamse Milieumaatschappij"@nl , "Vlaamse overheid - Vlaamse Milieumaatschappij"@nl , "VLAAMSE MILIEUMAATSCHAPPIJ"@nl;
+                                        vcard:hasEmail  <mailto:info@vmm.be>;
+                                        vcard:hasURL    <https://www.vmm.be/contact/een-vraag-voor-de-vmm/neem-contact-met-ons-op> , <https://www.vmm.be> , <https://vmm.vlaanderen.be>
+                                      ];
+        dcat:distribution             <http://data.europa.eu/88u/distribution/4cdc4c5c-3f83-4303-b9ff-b83d64432fba> , <http://data.europa.eu/88u/distribution/2b68fc8d-52ff-4778-a5d6-cf6820a6d656> , <http://data.europa.eu/88u/distribution/83d2f20f-907a-4b56-9d59-852f453c75e0> , <http://data.europa.eu/88u/distribution/1e937c0f-ab3b-463f-8914-e14585d1e123>;
+        dcat:keyword                  "ondergrond"@nl , "Ondergrond"@nl , "model"@nl , "H3Dv2"@nl , "H3D"@nl , "G3Dv3"@nl , "DOV"@nl , "HCOV"@nl , "Databank Ondergrond Vlaanderen"@nl , "VMM"@nl , "3D"@nl , "Vlaanderen"@nl;
+        dcat:landingPage              <https://www.vlaanderen.be/DataCatalogRecord/d26054e3-2304-4811-921d-e952a20c4a81>;
+        dcat:theme                    <http://publications.europa.eu/resource/authority/data-theme/REGI> , <http://publications.europa.eu/resource/authority/data-theme/TECH>;
+        dqv:hasQualityMeasurement     [ rdf:type             dqv:QualityMeasurement;
+                                        dqv:isMeasurementOf  <http://data.europa.eu/930/spatialResolutionAsScale>;
+                                        dqv:value            0.00002
+                                      ] .
+
+<http://www.opengis.net/def/crs/EPSG/0/31370>
+        rdf:type  dct:Standard .
+
+<http://data.gov.be/.well-known/genid/0d22a5eb0aad4df7aa842a78a87c77a5380-16afb22471f57eff>
+        rdf:type             dcat:Distribution;
+        dcatap:availability  <http://publications.europa.eu/resource/authority/planned-availability/AVAILABLE>;
+        dct:format           <http://publications.europa.eu/resource/authority/file-type/PNG>;
+        dcat:accessURL       <https://metadata.vlaanderen.be/srv/dut/catalog.search#/metadata/d26054e3-2304-4811-921d-e952a20c4a81>;
+        dcat:downloadURL     <https://www.dov.vlaanderen.be/geoserver/h3d/wms?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&FORMAT=image%2Fpng&TRANSPARENT=false&STYLES&LAYERS=h3d_A1031_b_br&SRS=EPSG%3A31370&WIDTH=858&HEIGHT=330&BBOX=9518%2C148173%2C271455%2C248855>;
+        dcat:mediaType       <https://www.iana.org/assignments/media-types/image/png> .
+
+<http://publications.europa.eu/resource/authority/data-theme/REGI>
+        rdf:type  skos:Concept .
+
+<http://data.vlaanderen.be/id/licentie/modellicentie-gratis-hergebruik/v1.0>
+        rdf:type  dct:LicenseDocument .
+
+<https://data.vlaanderen.be/id/concept/dataserviceprotocol/OGC:WFS-2.0.0-http-get-feature>
+        rdf:type  dct:Standard .
+
+<https://www.iana.org/assignments/media-types/image/png>
+        rdf:type        skos:Concept , dct:MediaType;
+        skos:inScheme   <https://www.iana.org/assignments/media-types>;
+        skos:prefLabel  "image/png"@nl , "image/png"@de , "image/png"@en , "image/png"@fr , "image/png" .
+
+<http://data.gov.be/.well-known/genid/prov/175901405153e18bf8c3586aa8a14c622f0ff7c5>
+        rdf:type   dct:ProvenanceStatement;
+        dct:title  "Zie Geologisch (G3Dv3) en hydrogeologisch (H3D) 3D-lagenmodel van Vlaanderen (https://www.dov.vlaanderen.be/page/geologisch-3d-model-g3dv3 en https://www.dov.vlaanderen.be/page/hydrogeologisch-3d-model-h3dv20) Deckers J., De Koninck R., Bos S., Broothaers M., Dirix K., Hambsch L., Lagrou, D., Lanckacker T., Matthijs, J., Rombaut B., Van Baelen K. & Van Haren T., 2019. Studie uitgevoerd in opdracht van: Vlaams Planbureau voor Omgeving (Departement Omgeving) en Vlaamse Milieumaatschappij 2018/RMA/R/1569, 286p + bijlagen."@nl .
+
+<http://inspire.ec.europa.eu/metadata-codelist/TopicCategory/geoscientificInformation>
+        rdf:type  skos:Concept .
+
+<https://data.vlaanderen.be/id/concept/dataserviceprotocol/OGC:OGC-API-Features>
+        rdf:type  dct:Standard .
+
+<https://www.dov.vlaanderen.be/page/disclaimer>
+        rdf:type   dct:RightsStatement;
+        dct:title  "Les dispositions suivantes en matière de responsabilité s'appliquent:"@fr-t-nl , "Volgende aansprakelijkheidsbepalingen gelden"@nl , "The following liability provisions apply"@en-t-nl , "Volgende aansprakelijkheidsbepalingen gelden."@nl , "Es gelten folgende Haftungsbestimmungen:"@de-t-nl .
+
+<http://publications.europa.eu/resource/authority/file-type/WMS_SRVC>
+        rdf:type        dct:MediaTypeOrExtent , skos:Concept;
+        skos:inScheme   <http://publications.europa.eu/resource/authority/file-type>;
+        skos:prefLabel  "WMS" , "WMS"@de , "WMS"@en , "WMS"@fr , "WMS"@nl .
+
+<http://publications.europa.eu/resource/authority/file-type/KML>
+        rdf:type        dct:MediaTypeOrExtent , skos:Concept;
+        skos:inScheme   <http://publications.europa.eu/resource/authority/file-type>;
+        skos:prefLabel  "KML"@nl , "KML"@fr , "KML"@en , "KML"@de , "KML" .
+
+<http://publications.europa.eu/resource/authority/language/NLD>
+        rdf:type  dct:LinguisticSystem , skos:Concept .
+
+<http://inspire.ec.europa.eu/id/citation/ir/reg-1089-2010>
+        rdf:type  dct:Standard .
+
+<http://data.europa.eu/88u/distribution/83d2f20f-907a-4b56-9d59-852f453c75e0>
+        rdf:type             dcat:Distribution;
+        dcatap:availability  <http://publications.europa.eu/resource/authority/planned-availability/AVAILABLE>;
+        dct:conformsTo       <https://data.vlaanderen.be/id/concept/dataserviceprotocol/OGC:WMS-1.3.0-http-get-map>;
+        dct:description      "WMS mape H3Dv2 A1031, pārtraukumi Maaseik pamata māla merģeļos (AccessURL attiecas uz ierobežotu datu kopu, saskaņā ar INSPIRE līgumiem)"@lv-t-nl-t0-mtec , "Priečinok WMS H3Dv2 A1031, prestávky v základných hlinených sliepkach Maaseik (prístupURL sa vzťahuje na obmedzený súbor údajov podľa dohôd INSPIRE)"@sk-t-nl-t0-mtec , "Folder WMS H3Dv2 A1031, przerwy w podstawowych marls Clay Maaseik (DostępURL odnosi się do ograniczonego zestawu danych, zgodnie z umowami INSPIRE)"@pl-t-nl-t0-mtec , "Mapa WMS H3Dv2 A1031, prelomi osnovnih laporjev iz gline Maaseika (AccessURL se nanaša na omejen nabor podatkov, v skladu s sporazumi INSPIRE)"@sl-t-nl-t0-mtec , "WMS folder H3Dv2 A1031, breaks in basic Clay marls of Maaseik (The accessURL refers to a limited set of data, according to the INSPIRE agreements)"@en-t-nl-t0-mtec , "WMS-kansio H3Dv2 A1031, tauot Maaseikin perussavimerkeissä (AccessURL viittaa rajoitettuun tietojoukkoon INSPIRE-sopimusten mukaisesti)"@fi-t-nl-t0-mtec , "WMS-map H3Dv2 A1031, breuken in basis Kleiige mergels van Maaseik (De accessURL verwijst naar een gelimiteerde set van data, volgens de INSPIRE afspraken)"@nl , "WMS-mappe H3Dv2 A1031, pauser i grundlæggende Clay marls af Maaseik (accessURL henviser til et begrænset sæt data i henhold til Inspire-aftalerne)"@da-t-nl-t0-mtec , "φάκελος WMS H3Dv2 A1031, διαλείμματα σε βασικές πήλινες μάργες του Maaseik (Το accessURL αναφέρεται σε ένα περιορισμένο σύνολο δεδομένων, σύμφωνα με τις συμφωνίες INSPIRE)"@el-t-nl-t0-mtec , "WMS-Ordner H3Dv2 A1031, bricht in einfachen Clay-Marls von Maaseik (Die accessURL bezieht sich auf einen begrenzten Datensatz gemäß den INSPIRE-Vereinbarungen)"@de-t-nl-t0-mtec , "WMS mapa H3Dv2 A1031, prekidi u osnovnim glinenim laporima Maaseika (AccessURL se odnosi na ograničeni skup podataka, prema INSPIRE ugovorima)"@hr-t-nl-t0-mtec , "WMS folder H3Dv2 A1031, break in basic Clay marls of Maaseik (L'accessURL si riferisce ad un insieme limitato di dati, secondo gli accordi INSPIRE)"@it-t-nl-t0-mtec , "WMS mapp H3Dv2 A1031, raster i grundläggande Clay marls av Maaseik (AccessURL hänvisar till en begränsad uppsättning data, enligt Inspire-avtalen)"@sv-t-nl-t0-mtec , "WMS aplankas H3Dv2 A1031, pertraukos pagrindiniuose Maseiko moliniuose mergeliuose (prieigaURL reiškia ribotą duomenų rinkinį pagal INSPIRE susitarimus)"@lt-t-nl-t0-mtec , "Složka WMS H3Dv2 A1031, přestávky v základních jílových slínech Maaseiku (přístupové URL odkazuje na omezený soubor dat, podle dohod INSPIRE)"@cs-t-nl-t0-mtec , "Fillteán WMS H3Dv2 A1031, bristeann sé i mbun-mharlaí cré Maaseik (Tagraíonn an accessURL do thacar teoranta sonraí, de réir chomhaontuithe INSPIRE)"@ga-t-nl-t0-mtec , "Carpeta WMS H3Dv2 A1031, roturas en margas de arcilla básicas de Maaseik (El accessURL se refiere a un conjunto limitado de datos, según los acuerdos INSPIRE)"@es-t-nl-t0-mtec , "WMS папка H3Dv2 A1031, розриви в основній глини Marls Maaseik (ДоступURL відноситься до обмеженого набору даних, відповідно до угод INSPIRE)"@uk-t-nl-t0-mtec , "WMS папка H3Dv2 A1031, прекъсвания в основните глинени мергели на Maaseik (URL адресът за достъп се отнася до ограничен набор от данни, съгласно споразуменията INSPIRE)"@bg-t-nl-t0-mtec , "Dossier WMS H3Dv2 A1031, ruptures dans les marnes d'argile de base de Maaseik (L'accessURL fait référence à un ensemble limité de données, selon les accords INSPIRE)"@fr-t-nl-t0-mtec , "WMS mappa H3Dv2 A1031, törések a Maaseik alapvető agyagmárláiban (Az accessURL korlátozott adatkészletre utal, az INSPIRE megállapodások szerint)"@hu-t-nl-t0-mtec , "WMS-i kaust H3Dv2 A1031, puruneb Maaseiki põhilistes savi merglites (AccessURL viitab piiratud hulgale andmetele vastavalt INSPIRE lepingutele)"@et-t-nl-t0-mtec , "Fowlder tad-WMS H3Dv2 A1031, pawżi fil-lom tat-tafal bażiku ta’ Maaseik (L-aċċessURL jirreferi għal sett limitat ta’ data, skont il-ftehimiet INSPIRE)"@mt-t-nl-t0-mtec , "Dosarul WMS H3Dv2 A1031, pauze în marls Clay de bază de Maaseik (AccessURL se referă la un set limitat de date, în conformitate cu acordurile INSPIRE)"@ro-t-nl-t0-mtec , "Pasta WMS H3Dv2 A1031, quebra em margas de argila básicas de Maaseik (O accessURL refere-se a um conjunto limitado de dados, de acordo com os acordos INSPIRE)"@pt-t-nl-t0-mtec;
+        dct:format           <http://publications.europa.eu/resource/authority/file-type/WMS_SRVC>;
+        dct:identifier       "f5f8fe62-d8b5-31db-8fd7-20af3765bce4";
+        dct:license          <http://data.vlaanderen.be/id/licentie/modellicentie-gratis-hergebruik/v1.0>;
+        dct:rights           <https://codex.vlaanderen.be/PrintDocument.ashx?id=1019561> , <http://data.gov.be/.well-known/genid/rights/86de69f118fb705a399bcbdfbf62b061e3ddaa29> , <http://data.gov.be/.well-known/genid/rights/e7e752b73cc084d95754ba222e0032b385a880ac> , <http://data.gov.be/.well-known/genid/rights/2bb89575e52efc0cea1e386319eadcf3d7480c86> , <https://codex.vlaanderen.be/PrintDocument.ashx?id=1020931> , <https://www.dov.vlaanderen.be/page/disclaimer>;
+        dct:title            "h3d_A1031_b_br"@sv-t-nl-t0-mtec , "h3d_A1031_b_br"@ro-t-nl-t0-mtec , "h3d_A1031_b_br"@sk-t-nl-t0-mtec , "h3d_A1031_b_br"@mt-t-nl-t0-mtec , "h3d_A1031_b_br"@fr-t-nl-t0-mtec , "h3d_A1031_b_br"@bg-t-nl-t0-mtec , "h3d_A1031_b_br"@fi-t-nl-t0-mtec , "h3d_A1031_b_br"@pl-t-nl-t0-mtec , "h3d_A1031_b_br"@it-t-nl-t0-mtec , "h3d_A1031_b_br"@es-t-nl-t0-mtec , "h3δ_A1031_b_br"@el-t-nl-t0-mtec , "h3d_A1031_b_br"@en-t-nl-t0-mtec , "h3d_A1031_b_br"@cs-t-nl-t0-mtec , "h3d_A1031_b_br"@pt-t-nl-t0-mtec , "h3d_A1031_b_br"@de-t-nl-t0-mtec , "h3d_A1031_b_br"@ga-t-nl-t0-mtec , "h3d_A1031_b_br"@lt-t-nl-t0-mtec , "h3d_A1031_b_br"@sl-t-nl-t0-mtec , "h3d_A1031_b_br"@lv-t-nl-t0-mtec , "h3d_A1031_b_br"@da-t-nl-t0-mtec , "h3d_A1031_b_br"@uk-t-nl-t0-mtec , "h3d_A1031_b_br"@hu-t-nl-t0-mtec , "h3d_A1031_b_br"@et-t-nl-t0-mtec , "h3d_A1031_b_br"@hr-t-nl-t0-mtec , "h3d_A1031_b_br"@nl;
+        adms:identifier      [ rdf:type       adms:Identifier;
+                               skos:notation  "h3d_A1031_b_br"^^<http://www.opengis.net/wms#Layer>
+                             ];
+        adms:identifier      [ rdf:type       adms:Identifier;
+                               skos:notation  "h3d_A1031_b_br"^^<http://www.opengis.net/wms#Layer>
+                             ];
+        dcat:accessURL       <https://metadata.vlaanderen.be/srv/dut/catalog.search#/metadata/d26054e3-2304-4811-921d-e952a20c4a81>;
+        dcat:downloadURL     <https://www.dov.vlaanderen.be/geoserver/h3d/wms?SERVICE=WMS&version=1.3.0&request=GetMap>;
+        dcat:mediaType       <https://www.iana.org/assignments/media-types/application/xml> .
+
+<http://data.europa.eu/88u/distribution/2b68fc8d-52ff-4778-a5d6-cf6820a6d656>
+        rdf:type             dcat:Distribution;
+        dcatap:availability  <http://publications.europa.eu/resource/authority/planned-availability/AVAILABLE>;
+        dct:conformsTo       <https://data.vlaanderen.be/id/concept/dataserviceprotocol/OGC:WFS-2.0.0-http-get-feature>;
+        dct:description      "WFS-funktsioon H3Dv2 A1031, katkestused Maaseiki põhilistes savi merglites (AccessURL viitab piiratud hulgale andmetele vastavalt INSPIRE lepingutele)"@et-t-nl-t0-mtec , "WFS funkcija H3Dv2 A1031, pagrindinių Maseiko molinių mergelių pertraukos (prieigaURL reiškia ribotą duomenų rinkinį pagal INSPIRE susitarimus)"@lt-t-nl-t0-mtec , "WFS-feature H3Dv2 A1031, pawżi fil-lom tat-tafal bażiku ta’ Maaseik (L-aċċessURL jirreferi għal sett limitat ta’ data, skont il-ftehimiet INSPIRE)"@mt-t-nl-t0-mtec , "WFS-funkcia H3Dv2 A1031, prestávky v základných hlinených slieňach Maaseik (prístupURL sa vzťahuje na obmedzený súbor údajov podľa dohôd INSPIRE)"@sk-t-nl-t0-mtec , "WFS-funktion H3Dv2 A1031, brott i grundläggande Clay marls av Maaseik (AccessURL hänvisar till en begränsad uppsättning data, enligt Inspire-avtalen)"@sv-t-nl-t0-mtec , "WFS-fonction H3Dv2 A1031, ruptures dans les marnes d'argile de base de Maaseik (L'accessURL se réfère à un ensemble limité de données, selon les accords INSPIRE)"@fr-t-nl-t0-mtec , "Функция WFS H3Dv2 A1031, прекъсвания в основните глинени мергели на Maaseik (URL адресът за достъп се отнася до ограничен набор от данни, съгласно споразуменията INSPIRE)"@bg-t-nl-t0-mtec , "WFS-característica H3Dv2 A1031, quebras em margas de argila de base de Maaseik (O accessURL refere-se a um conjunto limitado de dados, de acordo com os acordos INSPIRE)"@pt-t-nl-t0-mtec , "WFS-funkció H3Dv2 A1031, törések Maaseik alapvető agyagmárgáiban (Az accessURL korlátozott adatkészletre utal, az INSPIRE megállapodások szerint)"@hu-t-nl-t0-mtec , "WFS-funkce H3Dv2 A1031, přestávky v základních jílových slínech Maaseik (přístupové URL odkazuje na omezený soubor dat, podle dohod INSPIRE)"@cs-t-nl-t0-mtec , "Funzionalità WFS H3Dv2 A1031, interruzioni nelle marne di argilla di base di Maaseik (L'accessoURL si riferisce a un insieme limitato di dati, secondo gli accordi INSPIRE)"@it-t-nl-t0-mtec , "WFS-feature H3Dv2 A1031, breaks in basic Clay marls of Maaseik (The accessURL refers to a limited set of data, according to the INSPIRE agreements)"@en-t-nl-t0-mtec , "WFS-funktion H3Dv2 A1031, pauser i grundlæggende Clay marls af Maaseik (accessURL henviser til et begrænset sæt data i henhold til Inspire-aftalerne)"@da-t-nl-t0-mtec , "WFS-Feature H3Dv2 A1031, Pausen in einfachen Clay-Marls von Maaseik (Die accessURL bezieht sich auf einen begrenzten Datensatz gemäß den INSPIRE-Vereinbarungen)"@de-t-nl-t0-mtec , "WFS-feature H3Dv2 A1031, breuken in basis Kleiige mergels van Maaseik (De accessURL verwijst naar een gelimiteerde set van data, volgens de INSPIRE afspraken)"@nl , "WFS-funkcija H3Dv2 A1031, prelomi osnovnih glinenih laporjev Maaseika (AccessURL se nanaša na omejen nabor podatkov v skladu s sporazumi INSPIRE)"@sl-t-nl-t0-mtec , "WFS-функція H3Dv2 A1031, розриви в основних Clay marls з Maaseik (ДоступURL відноситься до обмеженого набору даних, відповідно до угод INSPIRE)"@uk-t-nl-t0-mtec , "WFS-funkcja H3Dv2 A1031, przerwy w podstawowych marls Clay Maaseik (DostępURL odnosi się do ograniczonego zestawu danych, zgodnie z umowami INSPIRE)"@pl-t-nl-t0-mtec , "WFS-caracteristica H3Dv2 A1031, pauze în marne de argilă de bază de Maaseik (AccessURL se referă la un set limitat de date, în conformitate cu acordurile INSPIRE)"@ro-t-nl-t0-mtec , "WFS-característica H3Dv2 A1031, roturas en margas de arcilla básicas de Maaseik (El accessURL se refiere a un conjunto limitado de datos, de acuerdo con los acuerdos INSPIRE)"@es-t-nl-t0-mtec , "Briseann gné WFS H3Dv2 A1031, i marlaí bunúsacha cré Maaseik (Tagraíonn an accessURL do thacar teoranta sonraí, de réir chomhaontuithe INSPIRE)"@ga-t-nl-t0-mtec , "WFS iezīme H3Dv2 A1031, pārtraukumi Maaseik pamata māla merģeļos (AccessURL attiecas uz ierobežotu datu kopu saskaņā ar INSPIRE nolīgumiem)"@lv-t-nl-t0-mtec , "WFS-ominaisuus H3Dv2 A1031, tauot Maaseikin perussavimerkeissä (AccessURL viittaa rajoitettuun tietojoukkoon INSPIRE-sopimusten mukaan)"@fi-t-nl-t0-mtec , "WFS-značajka H3Dv2 A1031, prekidi u osnovnim glinenim laporima Maaseika (AccessURL se odnosi na ograničeni skup podataka, prema INSPIRE ugovorima)"@hr-t-nl-t0-mtec , "WFS-χαρακτηριστικό H3Dv2 A1031, διαλείμματα σε βασικές πήλινες μάργες του Maaseik (Το accessURL αναφέρεται σε ένα περιορισμένο σύνολο δεδομένων, σύμφωνα με τις συμφωνίες INSPIRE)"@el-t-nl-t0-mtec;
+        dct:format           <http://publications.europa.eu/resource/authority/file-type/WFS_SRVC>;
+        dct:identifier       "60118c7d-b7d8-3f85-8d8e-4f36f5792f93";
+        dct:license          <http://data.vlaanderen.be/id/licentie/modellicentie-gratis-hergebruik/v1.0>;
+        dct:rights           <https://codex.vlaanderen.be/PrintDocument.ashx?id=1019561> , <https://www.dov.vlaanderen.be/page/disclaimer> , <http://data.gov.be/.well-known/genid/rights/e7e752b73cc084d95754ba222e0032b385a880ac> , <http://data.gov.be/.well-known/genid/rights/2bb89575e52efc0cea1e386319eadcf3d7480c86> , <http://data.gov.be/.well-known/genid/rights/86de69f118fb705a399bcbdfbf62b061e3ddaa29> , <https://codex.vlaanderen.be/PrintDocument.ashx?id=1020931>;
+        dct:title            "h3d:h3d_A1031_b_br"@hr-t-nl-t0-mtec , "h3d:h3d_A1031_b_br"@fi-t-nl-t0-mtec , "h3d:h3d_A1031_b_br"@de-t-nl-t0-mtec , "h3d:h3d_A1031_b_br"@el-t-nl-t0-mtec , "h3d:h3d_A1031_b_br"@bg-t-nl-t0-mtec , "h3d:h3d_A1031_b_br"@sv-t-nl-t0-mtec , "h3d:h3d_A1031_b_br"@sl-t-nl-t0-mtec , "h3d:h3d_A1031_b_br"@uk-t-nl-t0-mtec , "h3d:h3d_A1031_b_br"@ro-t-nl-t0-mtec , "h3d:h3d_A1031_b_br"@fr-t-nl-t0-mtec , "h3d:h3d_A1031_b_br"@pl-t-nl-t0-mtec , "h3d:h3d_A1031_b_br"@et-t-nl-t0-mtec , "h3d:h3d_A1031_b_br"@lv-t-nl-t0-mtec , "h3d:h3d_A1031_b_br"@mt-t-nl-t0-mtec , "h3d:h3d_A1031_b_br"@cs-t-nl-t0-mtec , "h3d:h3d_A1031_b_br"@nl , "h3d:h3d_A1031_b_br"@sk-t-nl-t0-mtec , "h3d:h3d_A1031_b_br"@en-t-nl-t0-mtec , "h3d:h3d_A1031_b_br"@da-t-nl-t0-mtec , "h3d:h3d_A1031_b_br"@es-t-nl-t0-mtec , "h3d:h3d_A1031_b_br"@pt-t-nl-t0-mtec , "h3d:h3d_A1031_b_br"@it-t-nl-t0-mtec , "h3d:h3d_A1031_b_br"@hu-t-nl-t0-mtec , "h3d:h3d_A1031_b_br"@ga-t-nl-t0-mtec , "h3d:h3d_A1031_b_br"@lt-t-nl-t0-mtec;
+        adms:identifier      [ rdf:type       adms:Identifier;
+                               skos:notation  "h3d:h3d_A1031_b_br"^^<http://www.opengis.net/wfs#FeatureType>
+                             ];
+        adms:identifier      [ rdf:type       adms:Identifier;
+                               skos:notation  "h3d:h3d_A1031_b_br"^^<http://www.opengis.net/wfs#FeatureType>
+                             ];
+        dcat:accessURL       <https://metadata.vlaanderen.be/srv/dut/catalog.search#/metadata/d26054e3-2304-4811-921d-e952a20c4a81>;
+        dcat:downloadURL     <https://www.dov.vlaanderen.be/geoserver/h3d/wfs?SERVICE=WFS&version=2.0.0&request=GetFeature&count=1&typeName=h3d_A1031_b_br>;
+        dcat:mediaType       <https://www.iana.org/assignments/media-types/application/xml> .
+
+<https://org.belgif.be/id/CbeEstablishmentUnit/2143719695>
+        rdf:type   foaf:Agent , foaf:Organization;
+        dct:type   <http://purl.org/adms/publishertype/RegionalAuthority>;
+        foaf:name  "Databank Ondergrond Vlaanderen (DOV)"@nl .
+
+<http://inspire.ec.europa.eu/metadata-codelist/SpatialScope/regional>
+        rdf:type  skos:Concept .
+
+<https://www.dov.vlaanderen.be/geoserver/h3d/wms?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&FORMAT=image%2Fpng&TRANSPARENT=false&STYLES&LAYERS=h3d_A1031_b_br&SRS=EPSG%3A31370&WIDTH=858&HEIGHT=330&BBOX=9518%2C148173%2C271455%2C248855>
+        rdf:type  foaf:Document .
+
+<https://www.iana.org/assignments/media-types/application/xml>
+        rdf:type        dct:MediaType , skos:Concept;
+        skos:inScheme   <https://www.iana.org/assignments/media-types>;
+        skos:prefLabel  "application/xml" , "application/xml"@nl .
+
+<http://purl.org/adms/publishertype/RegionalAuthority>
+        rdf:type        skos:Concept;
+        skos:inScheme   <http://purl.org/adms/publishertype/1.0>;
+        skos:prefLabel  "Regionaal bestuur"@nl , "Regional Authority"@en .
+
+<https://www.dov.vlaanderen.be/geoserver/ogc/features/v1/collections/h3d:h3d_A1031_b_br>
+        rdf:type  foaf:Document .
+
+<http://data.europa.eu/88u/distribution/4cdc4c5c-3f83-4303-b9ff-b83d64432fba>
+        rdf:type             dcat:Distribution;
+        dcatap:availability  <http://publications.europa.eu/resource/authority/planned-availability/AVAILABLE>;
+        dct:conformsTo       <https://data.vlaanderen.be/id/concept/dataserviceprotocol/OGC:OGC-API-Features>;
+        dct:description      "API H3Dv2 A1031, ruptures dans les marnes d'argile de base de Maaseik (L'accessURL fait référence à un ensemble limité de données, selon les accords INSPIRE)"@fr-t-nl-t0-mtec , "Gnéithe OGC API H3Dv2 A1031, briseann sé i mbun-mharlaí cré Maaseik (Tagraíonn an accessURL do thacar teoranta sonraí, de réir chomhaontuithe INSPIRE)"@ga-t-nl-t0-mtec , "API H3Dv2 A1031, прекъсвания в базови глинени мергели на Maaseik (URL адресът за достъп се отнася до ограничен набор от данни, съгласно споразуменията INSPIRE)"@bg-t-nl-t0-mtec , "API H3Dv2 A1031, quebras nas margas de argila de base de Maaseik (O accessURL refere-se a um conjunto limitado de dados, de acordo com os acordos INSPIRE)"@pt-t-nl-t0-mtec , "OGC funkcijos API H3Dv2 A1031, baziniai Maseiko moliniai mergeliai (prieigaURL reiškia ribotą duomenų rinkinį pagal INSPIRE susitarimus)"@lt-t-nl-t0-mtec , "Funkcie OGC API H3Dv2 A1031, prestávky v základni Clay marls of Maaseik (PrístupURL sa vzťahuje na obmedzený súbor údajov podľa dohôd INSPIRE)"@sk-t-nl-t0-mtec , "OGC Ominaisuudet API H3Dv2 A1031, tauot Maaseikin Clay-pohjassa (AccessURL viittaa rajoitettuun tietojoukkoon INSPIRE-sopimusten mukaan)"@fi-t-nl-t0-mtec , "Caracteristici OGC API H3Dv2 A1031, pauze în Marls de bază Clay de Maaseik (AccessURL se referă la un set limitat de date, în conformitate cu acordurile INSPIRE)"@ro-t-nl-t0-mtec , "OGC Features API H3Dv2 A1031, break in base Marne di argilla di Maaseik (L'accessURL si riferisce a un insieme limitato di dati, secondo gli accordi INSPIRE)"@it-t-nl-t0-mtec , "OGC Funktioner API H3Dv2 A1031, raster i bas Clay marls av Maaseik (AccessURL hänvisar till en begränsad uppsättning data, enligt Inspire-avtalen)"@sv-t-nl-t0-mtec , "OGC Features API H3Dv2 A1031, breaks in base Clay marls of Maaseik (El accessURL se refiere a un conjunto limitado de datos, según los acuerdos de INSPIRE)"@es-t-nl-t0-mtec , "Χαρακτηριστικά OGC API H3Dv2 A1031, διαλείμματα στις μάργες βάσης πηλού του Maaseik (Το accessURL αναφέρεται σε ένα περιορισμένο σύνολο δεδομένων, σύμφωνα με τις συμφωνίες INSPIRE)"@el-t-nl-t0-mtec , "OGC Features API H3Dv2 A1031, breuken in basis Kleiige mergels van Maaseik (De accessURL verwijst naar een gelimiteerde set van data, volgens de INSPIRE afspraken)"@nl , "OGC Features API H3Dv2 A1031, přestávky v základních jílových slínech Maaseik (přístupové URL odkazuje na omezený soubor dat, podle dohod INSPIRE)"@cs-t-nl-t0-mtec , "OGC Features API H3Dv2 A1031, pārtraukumi bāzes Māla merģeļi Maaseik (AccessURL attiecas uz ierobežotu datu kopu, saskaņā ar INSPIRE līgumiem)"@lv-t-nl-t0-mtec , "OGC Features API H3Dv2 A1031, breaks in base Clay marls of Maaseik (The accessURL refers to a limited set of data, according to the INSPIRE agreements)"@en-t-nl-t0-mtec , "OGC Features API H3Dv2 A1031, bricht in Basis Clay Marls von Maaseik (Die accessURL bezieht sich auf einen begrenzten Datensatz, gemäß den INSPIRE-Vereinbarungen)"@de-t-nl-t0-mtec , "Lastnosti OGC API H3Dv2 A1031, prelomi baznih laporjev iz gline Maaseika (AccessURL se nanaša na omejen nabor podatkov, v skladu s sporazumi INSPIRE)"@sl-t-nl-t0-mtec , "OGC Jellemzők API H3Dv2 A1031, törések a Maaseik Clay alapmárgáiban (Az accessURL korlátozott adatkészletre utal, az INSPIRE megállapodások szerint)"@hu-t-nl-t0-mtec , "Karatteristiċi OGC API H3Dv2 A1031, pawżi fil-bażi tal-lom tat-tafal ta’ Maaseik (L-aċċessURL jirreferi għal sett limitat ta’ data, skont il-ftehimiet INSPIRE)"@mt-t-nl-t0-mtec , "OGC Features API H3Dv2 A1031, pauser i basen Clay marls af Maaseik (accessURL henviser til et begrænset sæt data, i henhold til Inspire-aftalerne)"@da-t-nl-t0-mtec , "OGC Особливості API H3Dv2 A1031, розриви в базі Clay marls з Maaseik (ДоступURL відноситься до обмеженого набору даних, відповідно до угод INSPIRE)"@uk-t-nl-t0-mtec , "OGC funktsioonid API H3Dv2 A1031, katkestused Maaseiki baasis Clay marls (AccessURL viitab piiratud hulgale andmetele vastavalt INSPIRE lepingutele)"@et-t-nl-t0-mtec , "API H3Dv2 A1031, przerwy w bazowych marls Clay Maaseik (DostępURL odnosi się do ograniczonego zestawu danych, zgodnie z umowami INSPIRE)"@pl-t-nl-t0-mtec , "OGC Značajke API H3Dv2 A1031, lomovi u baznim glinenim ladicama Maaseika (AccessURL se odnosi na ograničeni skup podataka, prema INSPIRE ugovorima)"@hr-t-nl-t0-mtec;
+        dct:identifier       "e30e5d16-ebc5-3687-acda-e0bcbd66047a";
+        dct:license          <http://data.vlaanderen.be/id/licentie/modellicentie-gratis-hergebruik/v1.0>;
+        dct:rights           <http://data.gov.be/.well-known/genid/rights/2bb89575e52efc0cea1e386319eadcf3d7480c86> , <https://codex.vlaanderen.be/PrintDocument.ashx?id=1019561> , <https://www.dov.vlaanderen.be/page/disclaimer> , <https://codex.vlaanderen.be/PrintDocument.ashx?id=1020931> , <http://data.gov.be/.well-known/genid/rights/86de69f118fb705a399bcbdfbf62b061e3ddaa29> , <http://data.gov.be/.well-known/genid/rights/e7e752b73cc084d95754ba222e0032b385a880ac>;
+        dct:title            "h3d:h3d_A1031_b_br"@fi-t-nl-t0-mtec , "h3d:h3d_A1031_b_br"@it-t-nl-t0-mtec , "h3d:h3d_A1031_b_br"@ga-t-nl-t0-mtec , "h3d:h3d_A1031_b_br"@en-t-nl-t0-mtec , "h3d:h3d_A1031_b_br"@bg-t-nl-t0-mtec , "h3d:h3d_A1031_b_br"@nl , "h3d:h3d_A1031_b_br"@lv-t-nl-t0-mtec , "h3d:h3d_A1031_b_br"@sk-t-nl-t0-mtec , "h3d:h3d_A1031_b_br"@de-t-nl-t0-mtec , "h3d:h3d_A1031_b_br"@ro-t-nl-t0-mtec , "h3d:h3d_A1031_b_br"@el-t-nl-t0-mtec , "h3d:h3d_A1031_b_br"@sl-t-nl-t0-mtec , "h3d:h3d_A1031_b_br"@mt-t-nl-t0-mtec , "h3d:h3d_A1031_b_br"@fr-t-nl-t0-mtec , "h3d:h3d_A1031_b_br"@hu-t-nl-t0-mtec , "h3d:h3d_A1031_b_br"@lt-t-nl-t0-mtec , "h3d:h3d_A1031_b_br"@pl-t-nl-t0-mtec , "h3d:h3d_A1031_b_br"@et-t-nl-t0-mtec , "h3d:h3d_A1031_b_br"@da-t-nl-t0-mtec , "h3d:h3d_A1031_b_br"@uk-t-nl-t0-mtec , "h3d:h3d_A1031_b_br"@hr-t-nl-t0-mtec , "h3d:h3d_A1031_b_br"@cs-t-nl-t0-mtec , "h3d:h3d_A1031_b_br"@sv-t-nl-t0-mtec , "h3d:h3d_A1031_b_br"@pt-t-nl-t0-mtec , "h3d:h3d_A1031_b_br"@es-t-nl-t0-mtec;
+        adms:identifier      [ rdf:type       adms:Identifier;
+                               skos:notation  "h3d:h3d_A1031_b_br"^^<http://www.opengis.net/ogcapi-features-1/1.0#Collection>
+                             ];
+        adms:identifier      [ rdf:type       adms:Identifier;
+                               skos:notation  "h3d:h3d_A1031_b_br"^^<http://www.opengis.net/ogcapi-features-1/1.0#Collection>
+                             ];
+        dcat:accessURL       <https://metadata.vlaanderen.be/srv/dut/catalog.search#/metadata/d26054e3-2304-4811-921d-e952a20c4a81>;
+        dcat:downloadURL     <https://www.dov.vlaanderen.be/geoserver/ogc/features/v1/collections/h3d:h3d_A1031_b_br> .
+
+<https://org.belgif.be/id/CbeRegisteredEntity/0244195916>
+        rdf:type   foaf:Organization , foaf:Agent;
+        dct:type   <http://purl.org/adms/publishertype/RegionalAuthority>;
+        foaf:name  "VITO"@nl .
+
+<https://metadata.vlaanderen.be/srv/dut/catalog.search#/metadata/d26054e3-2304-4811-921d-e952a20c4a81>
+        rdf:type  foaf:Document .

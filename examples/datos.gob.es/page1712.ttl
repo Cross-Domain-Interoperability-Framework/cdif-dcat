@@ -1,0 +1,101 @@
+@prefix dct:   <http://purl.org/dc/terms/> .
+@prefix rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xsd:   <http://www.w3.org/2001/XMLSchema#> .
+@prefix api:   <http://purl.org/linked-data/api/vocab#> .
+@prefix dcat:  <http://www.w3.org/ns/dcat#> .
+
+<https://datos.gob.es/catalogo/a05003423-clasificacion-de-fuentes-de-informacion-antes-de-comprar-por-internet-istac-cl_encuestas_fuentes_compra_internet/resource/b7dc3e07-785a-4583-9d26-5a89d3ec0a21>
+        a               dcat:Distribution ;
+        dct:format      <https://datos.gob.es/catalogo/a05003423-clasificacion-de-fuentes-de-informacion-antes-de-comprar-por-internet-istac-cl_encuestas_fuentes_compra_internet/resource/b7dc3e07-785a-4583-9d26-5a89d3ec0a21/format> ;
+        dct:title       "Clasificación. ISTAC:CL_ENCUESTAS_FUENTES_COMPRA_INTERNET (TSV)"@es ;
+        dcat:accessURL  <https://datos.canarias.es/api/estadisticas/structural-resources/v1.0/codelists/ISTAC/CL_ENCUESTAS_FUENTES_COMPRA_INTERNET/01.000/codes.tsv?fields=+description> .
+
+<https://datos.gob.es/catalogo/a05003423-clasificacion-de-fuentes-de-informacion-antes-de-comprar-por-internet-istac-cl_encuestas_fuentes_compra_internet/resource/cf89f294-39c4-4476-9cbd-10188779bacc>
+        a               dcat:Distribution ;
+        dct:format      <https://datos.gob.es/catalogo/a05003423-clasificacion-de-fuentes-de-informacion-antes-de-comprar-por-internet-istac-cl_encuestas_fuentes_compra_internet/resource/cf89f294-39c4-4476-9cbd-10188779bacc/format> ;
+        dct:title       "Clasificación. ISTAC:CL_ENCUESTAS_FUENTES_COMPRA_INTERNET (XLSX)"@es ;
+        dcat:accessURL  <https://datos.canarias.es/api/estadisticas/structural-resources/v1.0/codelists/ISTAC/CL_ENCUESTAS_FUENTES_COMPRA_INTERNET/01.000/codes.xlsx?fields=+description> .
+
+<https://datos.gob.es/catalogo/a05003423-clasificacion-de-fuentes-de-informacion-antes-de-comprar-por-internet-istac-cl_encuestas_fuentes_compra_internet/resource/3b12c49f-c846-4359-a920-ef85fc701efc>
+        a               dcat:Distribution ;
+        dct:format      <https://datos.gob.es/catalogo/a05003423-clasificacion-de-fuentes-de-informacion-antes-de-comprar-por-internet-istac-cl_encuestas_fuentes_compra_internet/resource/3b12c49f-c846-4359-a920-ef85fc701efc/format> ;
+        dct:title       "Clasificación. ISTAC:CL_ENCUESTAS_FUENTES_COMPRA_INTERNET (JSON)"@es ;
+        dcat:accessURL  <https://datos.canarias.es/api/estadisticas/structural-resources/v1.0/codelists/ISTAC/CL_ENCUESTAS_FUENTES_COMPRA_INTERNET/01.000/codes.json?fields=+description> .
+
+<https://datos.gob.es/catalogo/a05003423-clasificacion-de-fuentes-de-informacion-antes-de-comprar-por-internet-istac-cl_encuestas_fuentes_compra_internet/resource/b7dc3e07-785a-4583-9d26-5a89d3ec0a21/format>
+        a          dct:IMT ;
+        rdf:value  "text/tab-separated-values" .
+
+<https://datos.gob.es/catalogo/a05003423-clasificacion-de-fuentes-de-informacion-antes-de-comprar-por-internet-istac-cl_encuestas_fuentes_compra_internet/resource/52d6eb50-2be6-4700-a103-10bae20b4fd2/format>
+        a          dct:IMT ;
+        rdf:value  "text/html" .
+
+<https://datos.gob.es/catalogo/a05003423-clasificacion-de-fuentes-de-informacion-antes-de-comprar-por-internet-istac-cl_encuestas_fuentes_compra_internet/resource/52d6eb50-2be6-4700-a103-10bae20b4fd2>
+        a               dcat:Distribution ;
+        dct:format      <https://datos.gob.es/catalogo/a05003423-clasificacion-de-fuentes-de-informacion-antes-de-comprar-por-internet-istac-cl_encuestas_fuentes_compra_internet/resource/52d6eb50-2be6-4700-a103-10bae20b4fd2/format> ;
+        dct:title       "Clasificación. ISTAC:CL_ENCUESTAS_FUENTES_COMPRA_INTERNET (HTML)"@es ;
+        dcat:accessURL  <https://www3.gobiernodecanarias.org/aplicaciones/appsistac/activos-semanticos/codelists/codelists/ISTAC/CL_ENCUESTAS_FUENTES_COMPRA_INTERNET/01.000/detail> .
+
+<https://datos.gob.es/catalogo/a05003423-clasificacion-de-fuentes-de-informacion-antes-de-comprar-por-internet-istac-cl_encuestas_fuentes_compra_internet/resource/e4529dff-d55c-4cbd-889a-5b68f7ab79e1/format>
+        a          dct:IMT ;
+        rdf:value  "application/xml" .
+
+<https://datos.gob.es/catalogo/a05003423-clasificacion-de-fuentes-de-informacion-antes-de-comprar-por-internet-istac-cl_encuestas_fuentes_compra_internet/resource/e4529dff-d55c-4cbd-889a-5b68f7ab79e1>
+        a               dcat:Distribution ;
+        dct:format      <https://datos.gob.es/catalogo/a05003423-clasificacion-de-fuentes-de-informacion-antes-de-comprar-por-internet-istac-cl_encuestas_fuentes_compra_internet/resource/e4529dff-d55c-4cbd-889a-5b68f7ab79e1/format> ;
+        dct:title       "Clasificación. ISTAC:CL_ENCUESTAS_FUENTES_COMPRA_INTERNET (XML)"@es ;
+        dcat:accessURL  <https://datos.canarias.es/api/estadisticas/structural-resources/v1.0/codelists/ISTAC/CL_ENCUESTAS_FUENTES_COMPRA_INTERNET/01.000/codes.xml?fields=+description> .
+
+<https://datos.gob.es/catalogo/a05003423-clasificacion-de-fuentes-de-informacion-antes-de-comprar-por-internet-istac-cl_encuestas_fuentes_compra_internet/resource/cf89f294-39c4-4476-9cbd-10188779bacc/format>
+        a          dct:IMT ;
+        rdf:value  "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" .
+
+<https://datos.gob.es/catalogo/a05003423-clasificacion-de-fuentes-de-informacion-antes-de-comprar-por-internet-istac-cl_encuestas_fuentes_compra_internet/resource/20a252fa-72b8-45ae-a0ef-b4443637104c/format>
+        a          dct:IMT ;
+        rdf:value  "text/csv" .
+
+<https://datos.gob.es/catalogo/a05003423-clasificacion-de-fuentes-de-informacion-antes-de-comprar-por-internet-istac-cl_encuestas_fuentes_compra_internet/resource/3b12c49f-c846-4359-a920-ef85fc701efc/format>
+        a          dct:IMT ;
+        rdf:value  "application/json" .
+
+<https://datos.gob.es/catalogo/a05003423-clasificacion-de-fuentes-de-informacion-antes-de-comprar-por-internet-istac-cl_encuestas_fuentes_compra_internet/resource/20a252fa-72b8-45ae-a0ef-b4443637104c>
+        a               dcat:Distribution ;
+        dct:format      <https://datos.gob.es/catalogo/a05003423-clasificacion-de-fuentes-de-informacion-antes-de-comprar-por-internet-istac-cl_encuestas_fuentes_compra_internet/resource/20a252fa-72b8-45ae-a0ef-b4443637104c/format> ;
+        dct:title       "Clasificación. ISTAC:CL_ENCUESTAS_FUENTES_COMPRA_INTERNET (CSV)"@es ;
+        dcat:accessURL  <https://datos.canarias.es/api/estadisticas/structural-resources/v1.0/codelists/ISTAC/CL_ENCUESTAS_FUENTES_COMPRA_INTERNET/01.000/codes.csv?fields=+description> .
+
+<https://datos.gob.es/catalogo/a05003423-clasificacion-de-fuentes-de-informacion-antes-de-comprar-por-internet-istac-cl_encuestas_fuentes_compra_internet>
+        a                  dcat:Dataset ;
+        dct:description    "Esta clasificación incluye las fuentes de información que se tienen en cuenta antes de comprar un producto o servicio por Internet."@es ;
+        dct:identifier     "https://datos.canarias.es/catalogos/estadisticas/dataset/urn-sdmx-org-sdmx-infomodel-codelist-codelist-istac-cl_encuestas_fuentes_compra_internet" ;
+        dct:issued         "2023-09-21T20:00:48+02:00"^^xsd:dateTime ;
+        dct:language       <http://publications.europa.eu/resource/authority/language/ENG> , <http://publications.europa.eu/resource/authority/language/SPA> ;
+        dct:modified       "2026-11-04T16:04:19+01:00"^^xsd:dateTime ;
+        dct:publisher      <http://datos.gob.es/recurso/sector-publico/org/Organismo/A05003423> ;
+        dct:title          "Clasificación de fuentes de información antes de comprar por Internet (ISTAC: CL_ENCUESTAS_FUENTES_COMPRA_INTERNET)"@es ;
+        dcat:distribution  <https://datos.gob.es/catalogo/a05003423-clasificacion-de-fuentes-de-informacion-antes-de-comprar-por-internet-istac-cl_encuestas_fuentes_compra_internet/resource/b7dc3e07-785a-4583-9d26-5a89d3ec0a21> , <https://datos.gob.es/catalogo/a05003423-clasificacion-de-fuentes-de-informacion-antes-de-comprar-por-internet-istac-cl_encuestas_fuentes_compra_internet/resource/20a252fa-72b8-45ae-a0ef-b4443637104c> , <https://datos.gob.es/catalogo/a05003423-clasificacion-de-fuentes-de-informacion-antes-de-comprar-por-internet-istac-cl_encuestas_fuentes_compra_internet/resource/cf89f294-39c4-4476-9cbd-10188779bacc> , <https://datos.gob.es/catalogo/a05003423-clasificacion-de-fuentes-de-informacion-antes-de-comprar-por-internet-istac-cl_encuestas_fuentes_compra_internet/resource/52d6eb50-2be6-4700-a103-10bae20b4fd2> , <https://datos.gob.es/catalogo/a05003423-clasificacion-de-fuentes-de-informacion-antes-de-comprar-por-internet-istac-cl_encuestas_fuentes_compra_internet/resource/3b12c49f-c846-4359-a920-ef85fc701efc> , <https://datos.gob.es/catalogo/a05003423-clasificacion-de-fuentes-de-informacion-antes-de-comprar-por-internet-istac-cl_encuestas_fuentes_compra_internet/resource/e4529dff-d55c-4cbd-889a-5b68f7ab79e1> ;
+        dcat:keyword       "Codelist"@es , "Clasificación"@es ;
+        dcat:theme         <http://datos.gob.es/kos/sector-publico/sector/transporte> , <http://datos.gob.es/kos/sector-publico/sector/comercio> , <http://datos.gob.es/kos/sector-publico/sector/turismo> , <http://datos.gob.es/kos/sector-publico/sector/medio-rural-pesca> , <http://datos.gob.es/kos/sector-publico/sector/demografia> , <http://datos.gob.es/kos/sector-publico/sector/medio-ambiente> , <http://datos.gob.es/kos/sector-publico/sector/ciencia-tecnologia> , <http://datos.gob.es/kos/sector-publico/sector/energia> , <http://datos.gob.es/kos/sector-publico/sector/empleo> , <http://datos.gob.es/kos/sector-publico/sector/sociedad-bienestar> , <http://datos.gob.es/kos/sector-publico/sector/educacion> , <http://datos.gob.es/kos/sector-publico/sector/vivienda> , <http://datos.gob.es/kos/sector-publico/sector/cultura-ocio> , <http://datos.gob.es/kos/sector-publico/sector/seguridad> , <http://datos.gob.es/kos/sector-publico/sector/salud> , <http://datos.gob.es/kos/sector-publico/sector/deporte> , <http://datos.gob.es/kos/sector-publico/sector/urbanismo-infraestructuras> , <http://datos.gob.es/kos/sector-publico/sector/hacienda> , <http://datos.gob.es/kos/sector-publico/sector/economia> , <http://datos.gob.es/kos/sector-publico/sector/industria> , <http://datos.gob.es/kos/sector-publico/sector/sector-publico> , <http://datos.gob.es/kos/sector-publico/sector/legislacion-justicia> .
+
+<http://datos.gob.es/apidata/catalog/dataset.ttl>
+        a               api:ListEndpoint ;
+        dct:hasPart     <http://datos.gob.es/apidata/catalog/dataset.ttl?_pageSize=1&_page=1712> ;
+        api:definition  <http://datos.gob.es/apidata/catalog/meta/dataset.ttl> .
+
+<http://datos.gob.es/apidata/catalog/dataset.ttl?_pageSize=1&_page=1712>
+        a                            api:Page ;
+        <http://a9.com/-/spec/opensearch/1.1/itemsPerPage>
+                "1"^^xsd:long ;
+        <http://a9.com/-/spec/opensearch/1.1/startIndex>
+                "1713"^^xsd:long ;
+        dct:isPartOf                 <http://datos.gob.es/apidata/catalog/dataset.ttl> ;
+        api:definition               <http://datos.gob.es/apidata/catalog/meta/dataset.ttl> ;
+        api:extendedMetadataVersion  <http://datos.gob.es/apidata/catalog/dataset.ttl?_pageSize=1&_page=1712&_metadata=all> ;
+        api:items                    ( <https://datos.gob.es/catalogo/a05003423-clasificacion-de-fuentes-de-informacion-antes-de-comprar-por-internet-istac-cl_encuestas_fuentes_compra_internet> ) ;
+        api:page                     "1712"^^xsd:long ;
+        <http://www.w3.org/1999/xhtml/vocab#first>
+                <http://datos.gob.es/apidata/catalog/dataset.ttl?_page=0> ;
+        <http://www.w3.org/1999/xhtml/vocab#next>
+                <http://datos.gob.es/apidata/catalog/dataset.ttl?_page=1713> ;
+        <http://www.w3.org/1999/xhtml/vocab#prev>
+                <http://datos.gob.es/apidata/catalog/dataset.ttl?_page=1711> .

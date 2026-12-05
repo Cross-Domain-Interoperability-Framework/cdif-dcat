@@ -1,0 +1,73 @@
+PREFIX dcat:   <http://www.w3.org/ns/dcat#>
+PREFIX dcatap: <http://data.europa.eu/r5r/>
+PREFIX dct:    <http://purl.org/dc/terms/>
+PREFIX foaf:   <http://xmlns.com/foaf/0.1/>
+PREFIX owl:    <http://www.w3.org/2002/07/owl#>
+PREFIX rdf:    <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX skos:   <http://www.w3.org/2004/02/skos/core#>
+PREFIX vcard:  <http://www.w3.org/2006/vcard/ns#>
+
+<http://data.europa.eu/88u/distribution/7a682b59-9ca1-492d-8073-0d75c26b1e4c>
+        rdf:type             dcat:Distribution;
+        dcatap:availability  <http://data.europa.eu/r5r/availability/available>;
+        dct:description      "Estado de ocupación de la plaza santander:parking-byda-059 del parking localizado en Avenida del Faro Pintor Eduardo Sanz (Santander)";
+        dct:format           <http://publications.europa.eu/resource/authority/file-type/JSON_LD>;
+        dct:issued           "2022-11-15T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+        dct:license          <http://publications.europa.eu/resource/authority/licence/CC_BY_4_0>;
+        dct:modified         "2026-11-29T00:00:05.587343"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+        dct:rights           <http://publications.europa.eu/resource/authority/access-right/PUBLIC>;
+        dct:title            "urn:ngsi-ld:ParkingSpot:santander:parking-byda-059";
+        dcat:accessURL       <https://broker-yoda.dit.upm.es/ngsi-ld/v1/entities/urn:ngsi-ld:ParkingSpot:santander:parking-byda-059>;
+        dcat:byteSize        "2200"^^<http://www.w3.org/2001/XMLSchema#decimal>;
+        dcat:downloadURL     <https://broker-yoda.dit.upm.es/ngsi-ld/v1/entities/urn:ngsi-ld:ParkingSpot:santander:parking-byda-059>;
+        dcat:mediaType       <https://www.iana.org/assignments/media-types/application/ld+json> .
+
+<http://publications.europa.eu/resource/authority/file-type/JSON_LD>
+        rdf:type  dct:MediaTypeOrExtent .
+
+<https://dih.smartsantander.eu/contact/>
+        rdf:type  vcard:Kind;
+        vcard:fn  "Smart Santander" .
+
+<http://purl.org/adms/publishertype/Academia-ScientificOrganisation>
+        rdf:type  skos:Concept .
+
+<http://publications.europa.eu/resource/authority/data-theme/TRAN>
+        rdf:type  skos:Concept .
+
+<http://publications.europa.eu/resource/authority/place/ESP_SDR>
+        rdf:type  dct:Location .
+
+<http://data.europa.eu/88u/dataset/cdef1268-06c2-4126-b46b-8fbbc6a2c7a9>
+        rdf:type           dcat:Dataset;
+        dct:accessRights   <http://publications.europa.eu/resource/authority/access-right/PUBLIC>;
+        dct:description    "Starea de ocupare a senzorului plaza santander: parcare-byda-059 a parcării situate în Avenida del Faro Pintor Eduardo Sanz (Santander)"@ro-t-es-t0-mtec , "Besættelsestilstand sensor plaza santander:parkering-byda-059 af parkeringspladsen beliggende i Avenida del Faro Pintor Eduardo Sanz (Santander)"@da-t-es-t0-mtec , "Czujnik stanu zajęcia plac santander:parking-byda-059 parkingu znajdującego się w Avenida del Faro Pintor Eduardo Sanz (Santander)"@pl-t-es-t0-mtec , "A használat helye szerinti állam szenzor plaza santander:parking-byda-059 az Avenida del Faro Pintor Eduardo Sanz (Santander) területén található parkolóból"@hu-t-es-t0-mtec , "State of occupation sensor plaza santander:parking-byda-059 of the parking located in Avenida del Faro Pintor Eduardo Sanz (Santander)"@en-t-es-t0-mtec , "Stav obsazení senzor plaza santander:parkování-byda-059 z parkoviště se nachází v Avenida del Faro Pintor Eduardo Sanz (Santander)"@cs-t-es-t0-mtec , "Avenida del Faro Pintor Eduardo Sanzis (Santander) asuva parkimise okupatsiooniala sensor plaza santander:parking-byda-059"@et-t-es-t0-mtec , "Staat van bewoning sensor plaza santander:parking-byda-059 van de parkeerplaats gelegen in Avenida del Faro Pintor Eduardo Sanz (Santander)"@nl-t-es-t0-mtec , "L-istat tal-okkupazzjoni tas-sensur plaza santander:parking-byda-059 tal-parkeġġ li jinsab f’Avenida del Faro Pintor Eduardo Sanz (Santander)"@mt-t-es-t0-mtec , "Tillstånd för ockupation sensor plaza santander:parking-byda-059 av parkeringen ligger i Avenida del Faro Pintor Eduardo Sanz (Santander)"@sv-t-es-t0-mtec , "Avenida del Faro Pintor Eduardo Sanz (Santander) automobilių stovėjimo aikštelė: stovėjimo aikštelė-byda-059"@lt-t-es-t0-mtec , "Zustand der Belegung sensor plaza santander:parking-byda-059 des Parkplatzes in der Avenida del Faro Pintor Eduardo Sanz (Santander)"@de-t-es-t0-mtec , "Състояние на обитаване на сензора Plaza santander:parking-byda-059 на паркинга, разположен в Avenida del Faro Pintor Eduardo Sanz (Santander)"@bg-t-es-t0-mtec , "Stanje zasedenosti senzor plaza santander:parking-byda-059 parkirišča, ki se nahaja v Avenida del Faro Pintor Eduardo Sanz (Santander)"@sl-t-es-t0-mtec , "State of occupation sensor plaza santander:parking-byda-059 pysäköinti sijaitsee Avenida del Faro Pintor Eduardo Sanz (Santander)"@fi-t-es-t0-mtec , "Stāvoklis sensors plaza santander: autostāvvieta-byda-059 no autostāvvietas, kas atrodas Avenida del Faro Pintor Eduardo Sanz (Santander)"@lv-t-es-t0-mtec , "Stav obsadenia senzora plaza santander:parking-byda-059 parkoviska nachádzajúceho sa v Avenida del Faro Pintor Eduardo Sanz (Santander)"@sk-t-es-t0-mtec , "An braiteoir staid áitíochta plasa santander: páirceáil-byda-059 den pháirceáil atá lonnaithe in Avenida del Faro Pintor Eduardo Sanz (Santander)"@ga-t-es-t0-mtec , "Estado de ocupación sensor plaza santander:parking-byda-059 del parking localizado en Avenida del Faro Pintor Eduardo Sanz (Santander)" , "Stanje zanimanja senzor plaza santander:parking-byda-059 parkirališta koje se nalazi u Avenida del Faro Pintor Eduardo Sanz (Santander)"@hr-t-es-t0-mtec , "État d'occupation capteur plaza santander:parking-byda-059 du parking situé à Avenida del Faro Pintor Eduardo Sanz (Santander)"@fr-t-es-t0-mtec , "Κατάσταση του αισθητήρα κατοχής plaza santander:parking-byda-059 του χώρου στάθμευσης που βρίσκεται στην Avenida del Faro Pintor Eduardo Sanz (Santander)"@el-t-es-t0-mtec , "Стан датчика окупації plaza santander:parking-byda-059 парковки, розташованої в Авеніда-дель-Фаро Pintor Едуардо Санц (Сантандер)"@uk-t-es-t0-mtec , "Stato di occupazione sensore piazza santander:parcheggio-byda-059 del parcheggio situato in Avenida del Faro Pintor Eduardo Sanz (Santander)"@it-t-es-t0-mtec , "Estado de ocupação sensor plaza santander:parking-byda-059 do estacionamento situado na Avenida del Faro Pintor Eduardo Sanz (Santander)"@pt-t-es-t0-mtec;
+        dct:identifier     "cdef1268-06c2-4126-b46b-8fbbc6a2c7a9";
+        dct:issued         "2023-01-09T12:18:59.942077"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+        dct:modified       "2023-01-09T12:19:00.514335"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+        dct:publisher      <https://portal-yoda.dit.upm.es/organization/17e019a5-ddf1-4dc9-9d93-db4280253965>;
+        dct:spatial        <http://publications.europa.eu/resource/authority/place/ESP_SDR>;
+        dct:temporal       [ rdf:type        dct:PeriodOfTime;
+                             dcat:endDate    "2025-12-31T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+                             dcat:startDate  "2022-11-15T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>
+                           ];
+        dct:title          "santander_parking-byda-059"@de-t-es-t0-mtec , "santander_parking-byda-059" , "santander_parking-byda-059"@fi-t-es-t0-mtec , "santander_parking-byda-059"@uk-t-es-t0-mtec , "santander_parking-byda-059"@da-t-es-t0-mtec , "santander_parking-byda-059"@hu-t-es-t0-mtec , "santander_паркинг-byda-059"@bg-t-es-t0-mtec , "Santander _parcheggio-byda-059"@it-t-es-t0-mtec , "santander_parking-byda-059"@et-t-es-t0-mtec , "santander_parking-byda-059"@lt-t-es-t0-mtec , "santander_parking-byda-059"@pt-t-es-t0-mtec , "santander_parking-byda-059"@mt-t-es-t0-mtec , "santander_parking-byda-059"@ro-t-es-t0-mtec , "santander_parking-byda-059"@ga-t-es-t0-mtec , "santander_parking-byda-059"@fr-t-es-t0-mtec , "santander_parking-byda-059"@nl-t-es-t0-mtec , "santander_parking-byda-059"@sk-t-es-t0-mtec , "santander_parking-byda-059"@cs-t-es-t0-mtec , "santander_parking-byda-059"@hr-t-es-t0-mtec , "santander_parking-byda-059"@sv-t-es-t0-mtec , "santander_parking-byda-059"@lv-t-es-t0-mtec , "santander_parking-byda-059"@en-t-es-t0-mtec , "santander_parking-byda-059"@sl-t-es-t0-mtec , "santander_parking-byda-059"@pl-t-es-t0-mtec , "σαντάντερ_parking-byda-059"@el-t-es-t0-mtec;
+        owl:versionInfo    "1.0";
+        dcat:contactPoint  <https://dih.smartsantander.eu/contact/>;
+        dcat:distribution  <http://data.europa.eu/88u/distribution/7a682b59-9ca1-492d-8073-0d75c26b1e4c>;
+        dcat:keyword       "transporte";
+        dcat:theme         <http://publications.europa.eu/resource/authority/data-theme/TRAN> .
+
+<http://publications.europa.eu/resource/authority/licence/CC_BY_4_0>
+        rdf:type  dct:LicenseDocument .
+
+<https://www.iana.org/assignments/media-types/application/ld+json>
+        rdf:type  dct:MediaType .
+
+<http://publications.europa.eu/resource/authority/access-right/PUBLIC>
+        rdf:type  dct:RightsStatement .
+
+<https://portal-yoda.dit.upm.es/organization/17e019a5-ddf1-4dc9-9d93-db4280253965>
+        rdf:type   foaf:Agent;
+        dct:type   <http://purl.org/adms/publishertype/Academia-ScientificOrganisation>;
+        foaf:name  "smartsantander" .

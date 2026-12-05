@@ -1,0 +1,89 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcatde: <http://dcat-ap.de/def/dcatde/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix gsp: <http://www.opengis.net/ont/geosparql#> .
+@prefix locn: <http://www.w3.org/ns/locn#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://gdk.gdi-de.org/inspire/srv/eng/xml_iso19139?uuid=d92883cb-853c-4891-8b68-e6fb3574a044> a dcat:Dataset ;
+    dcatde:contributorID <http://dcat-ap.de/def/contributors/gdiDE> ;
+    dct:accessRights <http://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess/noLimitations> ;
+    dct:description "Heimstraße" ;
+    dct:identifier "d92883cb-853c-4891-8b68-e6fb3574a044" ;
+    dct:issued "2025-01-20"^^xsd:date ;
+    dct:language <http://publications.europa.eu/resource/authority/language/DEU> ;
+    dct:modified "2025-01-20"^^xsd:date ;
+    dct:publisher [ a foaf:Agent ;
+            foaf:homepage <https://www.osterholz-scharmbeck.de/wirtschaft-bauen/stadtplanung/> ;
+            foaf:mbox "person-13@example.org" ;
+            foaf:name "Stadt Osterholz-Scharmbeck" ] ;
+    dct:spatial [ a dct:Location ;
+            locn:geometry "POLYGON ((8.7921 53.2302, 8.7981 53.2302, 8.7981 53.2261, 8.7921 53.2261, 8.7921 53.2302))"^^gsp:wktLiteral ] ;
+    dct:title "Heimstraße" ;
+    dct:type <http://inspire.ec.europa.eu/metadata-codelist/ResourceType/dataset> ;
+    adms:identifier "d92883cb-853c-4891-8b68-e6fb3574a044" ;
+    dcat:contactPoint [ a vcard:Organization ;
+            vcard:fn "Stadt Osterholz-Scharmbeck" ;
+            vcard:hasCountryName "Deutschland" ;
+            vcard:hasEmail <mailto:person-13@example.org> ;
+            vcard:hasLocality "Osterholz-Scharmbeck" ;
+            vcard:hasPostalCode "27711" ;
+            vcard:hasStreetAddress "Rathhausstraße 1" ;
+            vcard:hasTelephone <tel:+0479117317> ;
+            vcard:hasURL <https://www.osterholz-scharmbeck.de/wirtschaft-bauen/stadtplanung/> ] ;
+    dcat:distribution <https://inspire.govconnect.de/services/bsp/org.95.d7cb6656-2a6e-4917-a33d-077e93a8c0f3/service/atom/id_predefined_dataset#distribution>,
+        <https://inspire.govconnect.de/store/data/buckets/org/95/d7cb6656-2a6e-4917-a33d-077e93a8c0f3/zip#distribution> ;
+    dcat:keyword "b-plan",
+        "bauleitplanung",
+        "harvestinglkohz",
+        "landkreis-osterholz",
+        "opendata",
+        "satzung",
+        "stadt-osterholz-scharmbeck",
+        "xplanung" ;
+    dcat:theme <http://publications.europa.eu/resource/authority/data-theme/GOVE>,
+        <http://publications.europa.eu/resource/authority/data-theme/REGI> .
+
+<http://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess/noLimitations> a dct:RightsStatement .
+
+<http://publications.europa.eu/resource/authority/language/DEU> a dct:LinguisticSystem .
+
+<https://inspire.govconnect.de/services/bsp/org.95.d7cb6656-2a6e-4917-a33d-077e93a8c0f3/service/atom/id_predefined_dataset#distribution> a dcat:Distribution ;
+    dct:description "Heimstraße" ;
+    dct:format "onLine" ;
+    dct:issued "2026-11-04T15:52:01.176200"^^xsd:dateTime ;
+    dct:license <http://dcat-ap.de/def/licenses/dl-by-de/2.0> ;
+    dct:modified "2026-11-04T15:52:01.127770"^^xsd:dateTime ;
+    dct:title "Heimstraße" ;
+    dcat:accessURL <https://inspire.govconnect.de/services/bsp/org.95.d7cb6656-2a6e-4917-a33d-077e93a8c0f3/service/atom/id_predefined_dataset> ;
+    dcat:downloadURL <https://inspire.govconnect.de/services/bsp/org.95.d7cb6656-2a6e-4917-a33d-077e93a8c0f3/service/atom/id_predefined_dataset> ;
+    foaf:page <https://inspire.govconnect.de/ows/services/org.95.eb3e3a5c-0b84-4203-8561-5dfb8f6d03e9_wfs/org.95.d7cb6656-2a6e-4917-a33d-077e93a8c0f3?SERVICE=WFS&Request=GetCapabilities>,
+        <https://inspire.govconnect.de/ows/services/org.95.eb3e3a5c-0b84-4203-8561-5dfb8f6d03e9_wms/org.95.d7cb6656-2a6e-4917-a33d-077e93a8c0f3?SERVICE=WMS&Request=GetCapabilities> .
+
+<https://inspire.govconnect.de/store/data/buckets/org/95/d7cb6656-2a6e-4917-a33d-077e93a8c0f3/zip#distribution> a dcat:Distribution ;
+    dct:description "Heimstraße" ;
+    dct:format "onLine" ;
+    dct:issued "2026-11-04T15:52:01.176202"^^xsd:dateTime ;
+    dct:license <http://dcat-ap.de/def/licenses/dl-by-de/2.0> ;
+    dct:modified "2026-11-04T15:52:01.127908"^^xsd:dateTime ;
+    dct:title "Heimstraße" ;
+    dcat:accessURL <https://inspire.govconnect.de/store/data/buckets/org/95/d7cb6656-2a6e-4917-a33d-077e93a8c0f3/zip> ;
+    dcat:downloadURL <https://inspire.govconnect.de/store/data/buckets/org/95/d7cb6656-2a6e-4917-a33d-077e93a8c0f3/zip> ;
+    foaf:page <https://inspire.govconnect.de/ows/services/org.95.eb3e3a5c-0b84-4203-8561-5dfb8f6d03e9_wfs/org.95.d7cb6656-2a6e-4917-a33d-077e93a8c0f3?SERVICE=WFS&Request=GetCapabilities>,
+        <https://inspire.govconnect.de/ows/services/org.95.eb3e3a5c-0b84-4203-8561-5dfb8f6d03e9_wms/org.95.d7cb6656-2a6e-4917-a33d-077e93a8c0f3?SERVICE=WMS&Request=GetCapabilities> .
+
+<http://dcat-ap.de/def/licenses/dl-by-de/2.0> a dct:LicenseDocument ;
+    dct:type <http://purl.org/adms/licencetype/UnknownIPR> .
+
+<https://inspire.govconnect.de/ows/services/org.95.eb3e3a5c-0b84-4203-8561-5dfb8f6d03e9_wfs/org.95.d7cb6656-2a6e-4917-a33d-077e93a8c0f3?SERVICE=WFS&Request=GetCapabilities> a foaf:Document .
+
+<https://inspire.govconnect.de/ows/services/org.95.eb3e3a5c-0b84-4203-8561-5dfb8f6d03e9_wms/org.95.d7cb6656-2a6e-4917-a33d-077e93a8c0f3?SERVICE=WMS&Request=GetCapabilities> a foaf:Document .
+
+<https://inspire.govconnect.de/services/bsp/org.95.d7cb6656-2a6e-4917-a33d-077e93a8c0f3/service/atom/id_predefined_dataset> a rdfs:Resource .
+
+<https://inspire.govconnect.de/store/data/buckets/org/95/d7cb6656-2a6e-4917-a33d-077e93a8c0f3/zip> a rdfs:Resource .
+

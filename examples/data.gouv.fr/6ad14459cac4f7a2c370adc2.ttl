@@ -1,0 +1,76 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix ns1: <http://spdx.org/rdf/terms#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://www.data.gouv.fr/datasets/6ad14459cac4f7a2c370adc2> a dcat:Dataset ;
+    dcterms:accessRights <http://publications.europa.eu/resource/authority/access-right/PUBLIC> ;
+    dcterms:accrualPeriodicity <http://purl.org/cld/freq/quarterly> ;
+    dcterms:created "2026-10-15T21:23:37.898000"^^xsd:dateTime ;
+    dcterms:description """Jeu de données contenant les questions officielles de l'examen civique, mention carte de séjour pluriannuelle (CSP), publiées par le ministère de l'Intérieur, sans les réponses. Elles correspondent au programme défini par le décret n° 2025-647 et par l'arrêté du 10 octobre 2025.
+
+Les questions sont organisées selon les 5 thématiques officielles du programme :
+
+1. Principes et valeurs de la République
+2. Système institutionnel et politique
+3. Droits et devoirs des résidents
+4. Histoire, géographie et culture
+5. Vivre dans la société française
+
+## Format des données
+
+Fichier JSON. Chaque entrée contient :
+
+* **id** : identifiant unique de la question (ex. CSP-001)
+* **mention** : démarche concernée (CSP pour carte de séjour pluriannuelle)
+* **thematique** : thématique officielle du programme
+* **question** : intitulé officiel de la question
+
+## Source et mise à jour
+
+Les questions proviennent de la liste officielle publiée par le ministère de l'Intérieur sur <https://formation-civique.interieur.gouv.fr>. Ce jeu de données est à jour au 15/10/2026 et sera mis à jour lorsque la liste officielle est modifiée. Il n'est pas affilié à l'administration française et ne contient ni réponses ni propositions de réponses.
+
+## Licence et réutilisation
+
+Licence Ouverte 2.0 (Etalab). Réutilisation libre, y compris commerciale. Merci de mentionner la source : « Source : qcmexamencivique.fr » avec un lien vers <https://qcmexamencivique.fr>.
+
+## Ressources associées
+
+* Entraînement gratuit par QCM, avec correction : <https://qcmexamencivique.fr>
+""" ;
+    dcterms:identifier "6ad14459cac4f7a2c370adc2" ;
+    dcterms:issued "2026-10-15T21:23:37.898000"^^xsd:dateTime ;
+    dcterms:modified "2026-10-15T21:34:29.059000"^^xsd:dateTime ;
+    dcterms:publisher <https://www.data.gouv.fr/users/6aceaae29d37b231481d162c> ;
+    dcterms:title "Examen civique - CSP" ;
+    dcat:distribution <https://www.data.gouv.fr/datasets/6ad14459cac4f7a2c370adc2?resource_id=14a64f1d-ef17-4060-ae66-208b13062367> ;
+    dcat:landingPage <https://www.data.gouv.fr/datasets/examen-civique-csp> .
+
+<http://publications.europa.eu/resource/authority/access-right/PUBLIC> a dcterms:RightsStatement .
+
+<https://www.data.gouv.fr/datasets/6ad14459cac4f7a2c370adc2?resource_id=14a64f1d-ef17-4060-ae66-208b13062367> a dcat:Distribution ;
+    dcterms:description """`190 questions officielles de l'examen civique (carte de séjour pluriannuelle) avec réponses suggérées par leqcmcivique.fr (Licence Ouverte 2.0). Brouillon privé : distracteurs et explications à ajouter.`
+
+**Version plus courte encore (pour un champ limité) :**
+
+""" ;
+    dcterms:format "json" ;
+    dcterms:identifier "14a64f1d-ef17-4060-ae66-208b13062367" ;
+    dcterms:issued "2026-10-15T21:23:38.810000"^^xsd:dateTime ;
+    dcterms:license <https://www.etalab.gouv.fr/licence-ouverte-open-licence> ;
+    dcterms:modified "2026-10-15T21:34:29.059000"^^xsd:dateTime ;
+    dcterms:title "examencivique-csp.json" ;
+    ns1:checksum [ a ns1:Checksum ;
+            ns1:algorithm ns1:checksumAlgorithm_sha1 ;
+            ns1:checksumValue "ef353f7c0face83253d7fd98fb80830858a79786" ] ;
+    dcat:accessURL <https://www.data.gouv.fr/api/1/datasets/r/14a64f1d-ef17-4060-ae66-208b13062367> ;
+    dcat:byteSize 64291 ;
+    dcat:downloadURL <https://static.data.gouv.fr/resources/examen-civique-csp/20261015-212338/examencivique-csp.json> ;
+    dcat:mediaType "application/json" .
+
+<https://www.data.gouv.fr/users/6aceaae29d37b231481d162c> a foaf:Person ;
+    rdfs:label "Admin civique" ;
+    foaf:name "Admin civique" .
+

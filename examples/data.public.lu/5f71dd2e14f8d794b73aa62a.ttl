@@ -1,0 +1,93 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix ns1: <http://spdx.org/rdf/terms#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://data.public.lu/datasets/5f71dd2e14f8d794b73aa62a/> a dcat:Dataset ;
+    dct:accrualPeriodicity <http://publications.europa.eu/resource/authority/frequency/UNKNOWN> ;
+    dct:description """Share of road traffic accidents involving injury with young car drivers (aged 18-24 years) 2015-2019
+
+- Source: Sub-Working Group on Road Safety of the Summit of the Greater Region 2020
+
+- Base map: © ACT Luxembourg 2017, IGN France 2017, GeoBasis-DE / BKG 2017, NGI-Belgium 2017""" ;
+    dct:identifier "5f71dd2e14f8d794b73aa62a" ;
+    dct:issued "2020-09-28T14:55:10.584000"^^xsd:dateTime ;
+    dct:modified "2022-10-13T11:17:19.175000"^^xsd:dateTime ;
+    dct:publisher <https://data.public.lu/organizations/5e3d6ce5f176a138049e892b/> ;
+    dct:title "Road traffic accidents 2015-2019 involving young drivers" ;
+    dcat:distribution <https://data.public.lu/datasets/5f71dd2e14f8d794b73aa62a/#resource-4ef449d6-76af-4753-a3ef-63dc8a44e54e>,
+        <https://data.public.lu/datasets/5f71dd2e14f8d794b73aa62a/#resource-829fb022-b66b-4020-a14f-c2772589528a>,
+        <https://data.public.lu/datasets/5f71dd2e14f8d794b73aa62a/#resource-a2c6f26d-2e33-4454-b009-d9b5ef036ea9>,
+        <https://data.public.lu/datasets/5f71dd2e14f8d794b73aa62a/#resource-ada07c64-b129-4c96-8e60-b44a030ee440> ;
+    dcat:keyword "health",
+        "mobility",
+        "population",
+        "security",
+        "society",
+        "transport-mobilite" .
+
+<https://data.public.lu/datasets/5f71dd2e14f8d794b73aa62a/#resource-4ef449d6-76af-4753-a3ef-63dc8a44e54e> a dcat:Distribution ;
+    dct:description "None" ;
+    dct:format "shp.zip" ;
+    dct:identifier "4ef449d6-76af-4753-a3ef-63dc8a44e54e" ;
+    dct:issued "2020-09-28T14:55:29.935000"^^xsd:dateTime ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:modified "2020-09-28T14:55:29"^^xsd:dateTime ;
+    dct:rights "Creative Commons Attribution 4.0" ;
+    dct:title "road-traffic-accidents-2015-2019-involving-young-drivers-2003-road-safety-2015-2019-young-adults-0.shp.zip" ;
+    ns1:checksum [ a ns1:Checksum ;
+            ns1:algorithm ns1:checksumAlgorithm_sha1 ;
+            ns1:checksumValue "4e733641c1efde3675fb867b77cf197dcfb32b0b" ] ;
+    dcat:accessURL <https://data.public.lu/fr/datasets/r/4ef449d6-76af-4753-a3ef-63dc8a44e54e> ;
+    dcat:byteSize 851142 ;
+    dcat:downloadURL <https://download.data.public.lu/resources/road-traffic-accidents-2015-2019-involving-young-drivers/20200928-145529/road-traffic-accidents-2015-2019-involving-young-drivers-2003-road-safety-2015-2019-young-adults-0.shp.zip> ;
+    dcat:mediaType "application/zip" .
+
+<https://data.public.lu/datasets/5f71dd2e14f8d794b73aa62a/#resource-829fb022-b66b-4020-a14f-c2772589528a> a dcat:Distribution ;
+    dct:description "None" ;
+    dct:format "geojson" ;
+    dct:identifier "829fb022-b66b-4020-a14f-c2772589528a" ;
+    dct:issued "2020-09-28T14:55:31.243000"^^xsd:dateTime ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:modified "2020-09-28T14:55:31"^^xsd:dateTime ;
+    dct:rights "Creative Commons Attribution 4.0" ;
+    dct:title "road-traffic-accidents-2015-2019-involving-young-drivers-2003-road-safety-2015-2019-young-adults-0.geojson" ;
+    ns1:checksum [ a ns1:Checksum ;
+            ns1:algorithm ns1:checksumAlgorithm_sha1 ;
+            ns1:checksumValue "c9b24bba338986a11e165ebbfc988e043c6f4771" ] ;
+    dcat:accessURL <https://data.public.lu/fr/datasets/r/829fb022-b66b-4020-a14f-c2772589528a> ;
+    dcat:byteSize 2959277 ;
+    dcat:downloadURL <https://download.data.public.lu/resources/road-traffic-accidents-2015-2019-involving-young-drivers/20200928-145530/road-traffic-accidents-2015-2019-involving-young-drivers-2003-road-safety-2015-2019-young-adults-0.geojson> ;
+    dcat:mediaType "application/octet-stream" .
+
+<https://data.public.lu/datasets/5f71dd2e14f8d794b73aa62a/#resource-a2c6f26d-2e33-4454-b009-d9b5ef036ea9> a dcat:Distribution ;
+    dct:description "None" ;
+    dct:format "wms" ;
+    dct:identifier "a2c6f26d-2e33-4454-b009-d9b5ef036ea9" ;
+    dct:issued "2020-09-28T14:55:31.499000"^^xsd:dateTime ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:modified "2022-10-03T15:11:03.549000"^^xsd:dateTime ;
+    dct:rights "Creative Commons Attribution 4.0" ;
+    dct:title "Link to the WMS Service serving this data" ;
+    dcat:accessURL <https://data.public.lu/fr/datasets/r/a2c6f26d-2e33-4454-b009-d9b5ef036ea9> ;
+    dcat:downloadURL <https://wms.gis-gr.eu/service> .
+
+<https://data.public.lu/datasets/5f71dd2e14f8d794b73aa62a/#resource-ada07c64-b129-4c96-8e60-b44a030ee440> a dcat:Distribution ;
+    dct:description "None" ;
+    dct:format "http" ;
+    dct:identifier "ada07c64-b129-4c96-8e60-b44a030ee440" ;
+    dct:issued "2020-09-28T14:55:31.775000"^^xsd:dateTime ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:modified "2026-02-03T21:41:35.772975"^^xsd:dateTime ;
+    dct:rights "Creative Commons Attribution 4.0" ;
+    dct:title "Link to the layer in the webviewer" ;
+    dcat:accessURL <https://data.public.lu/fr/datasets/r/ada07c64-b129-4c96-8e60-b44a030ee440> ;
+    dcat:downloadURL <https://map.gis-gr.eu/theme/transport?opacities=1&bgLayer=orthogr_2013_global&version=3&layers=2003> .
+
+<https://data.public.lu/organizations/5e3d6ce5f176a138049e892b/> a foaf:Organization ;
+    rdfs:label "SIG-GR @ Ministère du Logement et de l'Aménagement du territoire - Département de l’aménagement du territoire" ;
+    foaf:homepage <https://www.sig-gr.eu> ;
+    foaf:name "SIG-GR @ Ministère du Logement et de l'Aménagement du territoire - Département de l’aménagement du territoire" .
+

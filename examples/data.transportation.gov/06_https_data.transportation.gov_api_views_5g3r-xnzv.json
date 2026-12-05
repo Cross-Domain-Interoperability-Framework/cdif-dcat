@@ -1,0 +1,58 @@
+{
+ "@context": "https://project-open-data.cio.gov/v1.1/schema/catalog.jsonld",
+ "@id": "https://data.transportation.gov/data.json",
+ "@type": "dcat:Catalog",
+ "conformsTo": "https://project-open-data.cio.gov/v1.1/schema",
+ "describedBy": "https://project-open-data.cio.gov/v1.1/schema/catalog.json",
+ "dataset": [
+  {
+   "accessLevel": "public",
+   "landingPage": "https://data.transportation.gov/d/5g3r-xnzv",
+   "issued": "2024-10-01",
+   "@type": "dcat:Dataset",
+   "modified": "2026-09-29",
+   "keyword": [
+    "exports",
+    "containerized",
+    "ports"
+   ],
+   "contactPoint": {
+    "@type": "vcard:Contact",
+    "fn": "BTS Port Performance Freight Statistics Program",
+    "hasEmail": "mailto:no-reply@data.bts.gov"
+   },
+   "publisher": {
+    "@type": "org:Organization",
+    "name": "data.transportation.gov"
+   },
+   "identifier": "https://data.transportation.gov/api/views/5g3r-xnzv",
+   "description": "Source: U.S. Department of Transportation, Bureau of Transportation Statistics, based upon U.S. Department of Commerce, U.S. Census Bureau, Foreign Trade Division, USA Trade Online, 'HS Port-level Data', available at https://usatrade.census.gov/ as of Oct 2024.",
+   "title": "Top 10 Containerized Export Commodities in Short Tons by Coast, 2023",
+   "distribution": [
+    {
+     "@type": "dcat:Distribution",
+     "downloadURL": "https://data.transportation.gov/api/v3/views/5g3r-xnzv/export.csv?accessType=DOWNLOAD",
+     "mediaType": "text/csv"
+    },
+    {
+     "mediaType": "application/json",
+     "downloadURL": "https://data.transportation.gov/api/v3/views/5g3r-xnzv/query.json?accessType=DOWNLOAD",
+     "describedBy": "https://data.transportation.gov/api/views/5g3r-xnzv/columns.json",
+     "describedByType": "application/json",
+     "@type": "dcat:Distribution"
+    },
+    {
+     "mediaType": "application/xml",
+     "downloadURL": "https://data.transportation.gov/api/v3/views/5g3r-xnzv/query.xml?accessType=DOWNLOAD",
+     "describedBy": "https://data.transportation.gov/api/views/5g3r-xnzv/columns.xml",
+     "describedByType": "application/xml",
+     "@type": "dcat:Distribution"
+    }
+   ],
+   "license": "https://www.usa.gov/government-works",
+   "theme": [
+    "Maritime and Waterways"
+   ]
+  }
+ ]
+}

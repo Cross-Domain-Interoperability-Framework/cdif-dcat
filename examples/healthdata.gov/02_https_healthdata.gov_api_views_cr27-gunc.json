@@ -1,0 +1,53 @@
+{
+ "@context": "https://project-open-data.cio.gov/v1.1/schema/catalog.jsonld",
+ "@id": "https://healthdata.gov/data.json",
+ "@type": "dcat:Catalog",
+ "conformsTo": "https://project-open-data.cio.gov/v1.1/schema",
+ "describedBy": "https://project-open-data.cio.gov/v1.1/schema/catalog.json",
+ "dataset": [
+  {
+   "accessLevel": "public",
+   "landingPage": "https://healthdata.gov/d/cr27-gunc",
+   "bureauCode": [
+    "009:70"
+   ],
+   "issued": "2025-09-03",
+   "@type": "dcat:Dataset",
+   "modified": "2025-09-05",
+   "keyword": [
+    "affair",
+    "policy",
+    "fiscal",
+    "social",
+    "data"
+   ],
+   "contactPoint": {
+    "@type": "vcard:Contact",
+    "fn": "ACF Data Team",
+    "hasEmail": "mailto:ohsepr@acf.hhs.gov"
+   },
+   "publisher": {
+    "@type": "org:Organization",
+    "name": "Administration for Children and Families"
+   },
+   "identifier": "https://healthdata.gov/api/views/cr27-gunc",
+   "description": "This report provides information for determining tribes’ Federal Medical Assistance Percentages (FMAPs) for fiscal year 2018.\n\nMetadata-only record linking to the original dataset. Open original dataset below.",
+   "title": "Tribal Federal Medical Assistance Percentage Look-Up Table for FY 2018",
+   "programCode": [
+    "009:045"
+   ],
+   "distribution": [
+    {
+     "mediaType": "text/html",
+     "downloadURL": "https://acf.gov/cb/report/tribal-federal-medical-assistance-percentage-look-table-fy-2018",
+     "description": "Access the complete Tribal Federal Medical Assistance Percentage Look-Up Table for FY 2018 on the official website.",
+     "@type": "dcat:Distribution",
+     "title": "Official Data Source"
+    }
+   ],
+   "theme": [
+    "ACF"
+   ]
+  }
+ ]
+}

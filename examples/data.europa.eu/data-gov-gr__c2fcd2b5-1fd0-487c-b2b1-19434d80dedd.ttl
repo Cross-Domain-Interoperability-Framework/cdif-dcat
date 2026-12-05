@@ -1,0 +1,63 @@
+PREFIX dcat: <http://www.w3.org/ns/dcat#>
+PREFIX dct:  <http://purl.org/dc/terms/>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX spdx: <http://spdx.org/rdf/terms#>
+
+<http://data.europa.eu/88u/dataset/c2fcd2b5-1fd0-487c-b2b1-19434d80dedd>
+        rdf:type           dcat:Dataset;
+        dct:description    "Με την Υπουργική Απόφαση ορίζονται τα σύνολα δεδομένων που παράγει/κατέχει το Υπουργείο Τουρισμού, τα οποία διατίθενται ανοικτά μέσω της καταγραφής α) συνόλων εγγράφων, πληροφοριών και δεδομένων που κατέχει το Υπουργείο Τουρισμού, β) συνόλων εγγράφων, πληροφοριών και δεδομένων που θα\r\nδιατεθούν σε ανοικτό και μηχαναγνώσιμο μορφότυπο, εφαρμόζοντας την αρχή της ανοικτής διάθεσης\r\nτης δημόσιας πληροφορίας, γ) συνόλων εγγράφων, πληροφοριών και δεδομένων που θα διατεθούν\r\nμε επιβολή όρων μέσω αδειοδότησης ή τελών, σύμφωνα με τα άρθρα 64 έως και 70 του ν. 4727/2020\r\nκαι δ) συνόλων εγγράφων, πληροφοριών και δεδομένων που υπόκεινται σε άλλους περιορισμούς και\r\nδεν διατίθενται για περαιτέρω αξιοποίηση και χρήση, σύμφωνα με την παρ. 4 του άρθρου 59 του\r\nν.4727/2020.";
+        dct:identifier     "c2fcd2b5-1fd0-487c-b2b1-19434d80dedd";
+        dct:issued         "2026-11-12T08:55:54.181031"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+        dct:modified       "2026-11-12T08:59:19.056259"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+        dct:publisher      <https://data.gov.gr/organization/49b1784f-e3e6-4826-bb82-dc005c75860d>;
+        dct:title          "Απόφαση διάθεσης δεδομένων Υπουργείου Τουρισμού";
+        dcat:distribution  <http://data.europa.eu/88u/distribution/4465410b-b6b3-4ff5-8188-fc90a6720842> , <http://data.europa.eu/88u/distribution/676a840a-8387-44b9-9183-7a8f91a6e98b>;
+        dcat:keyword       "τουρισμός";
+        dcat:landingPage   <https://data.gov.gr/dataset/attoqaon-d1a0eons-dedouevwv-yttoupyeiou-toup1ouou> .
+
+<http://publications.europa.eu/resource/authority/file-type/PDF>
+        rdf:type  dct:MediaTypeOrExtent .
+
+<http://data.europa.eu/88u/distribution/676a840a-8387-44b9-9183-7a8f91a6e98b>
+        rdf:type          dcat:Distribution;
+        dct:format        <http://publications.europa.eu/resource/authority/file-type/PDF>;
+        dct:issued        "2026-11-12T08:58:55.170044"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+        dct:modified      "2026-11-12T08:59:14.007464"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+        dct:title         "ΕΞΕ - 21242 - 2026 - ΔΙΑΘΕΣΗ ΔΕΔΟΜΕΝΩΝ ΤΟΥ ΥΠΟΥΡΓΕΙΟΥ ΤΟΥΡΙΣΜΟΥ-ΕΡ8Θ465ΧΘΟ-ΧΥ3.pdf";
+        dcat:accessURL    <https://data.gov.gr/dataset/attoqaon-d1a0eons-dedouevwv-yttoupyeiou-toup1ouou>;
+        dcat:byteSize     "934095"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger>;
+        dcat:downloadURL  <https://data.gov.gr/dataset/attoqaon-d1a0eons-dedouevwv-yttoupyeiou-toup1ouou> .
+
+<https://data.gov.gr/organization/49b1784f-e3e6-4826-bb82-dc005c75860d>
+        rdf:type       foaf:Agent;
+        foaf:homepage  <https://mintour.gov.gr/>;
+        foaf:mbox      <mailto:mailbox@mintour.gr>;
+        foaf:name      "Υπουργείο Τουρισμού" .
+
+<http://data.europa.eu/88u/distribution/4465410b-b6b3-4ff5-8188-fc90a6720842>
+        rdf:type            dcat:Distribution;
+        dct:format          <http://publications.europa.eu/resource/authority/file-type/CSV>;
+        dct:issued          "2026-11-12T08:59:14.015672"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+        dct:modified        "2026-11-12T08:59:19.064466"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+        dct:title           "OPEN DATA ΥΠΟΥΡΓΕΙΟΥ ΤΟΥΡΙΣΜΟΥ.csv";
+        spdx:checksum       [ rdf:type            spdx:Checksum;
+                              spdx:checksumValue  "0324746c948074c3527edb2a259868d7"^^<http://www.w3.org/2001/XMLSchema#hexBinary>
+                            ];
+        dcat:accessService  <https://data.gov.gr/dataset/c2fcd2b5-1fd0-487c-b2b1-19434d80dedd/resource/47a2ce70-c7d2-4573-85bd-e191b9a452f9/access-service>;
+        dcat:accessURL      <https://data.gov.gr/dataset/attoqaon-d1a0eons-dedouevwv-yttoupyeiou-toup1ouou>;
+        dcat:byteSize       "94583"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger>;
+        dcat:downloadURL    <https://data.gov.gr/dataset/attoqaon-d1a0eons-dedouevwv-yttoupyeiou-toup1ouou> .
+
+<https://data.gov.gr/dataset/attoqaon-d1a0eons-dedouevwv-yttoupyeiou-toup1ouou>
+        rdf:type  foaf:Document , rdfs:Resource .
+
+<http://publications.europa.eu/resource/authority/file-type/CSV>
+        rdf:type  dct:MediaTypeOrExtent .
+
+<https://data.gov.gr/dataset/c2fcd2b5-1fd0-487c-b2b1-19434d80dedd/resource/47a2ce70-c7d2-4573-85bd-e191b9a452f9/access-service>
+        rdf:type          dcat:DataService;
+        dct:description   "Υπηρεσία πρόσβασης στα δεδομένα του πόρου 47a2ce70-c7d2-4573-85bd-e191b9a452f9 του συνόλου δεδομένων c2fcd2b5-1fd0-487c-b2b1-19434d80dedd μέσω του CKAN DataStore API. Σελίδα πόρου: https://data.gov.gr/dataset/attoqaon-d1a0eons-dedouevwv-yttoupyeiou-toup1ouou/resource/47a2ce70-c7d2-4573-85bd-e191b9a452f9";
+        dct:title         "Υπηρεσία διάθεσης δεδομένων πόρου 47a2ce70-c7d2-4573-85bd-e191b9a452f9";
+        dcat:endpointURL  <https://data.gov.gr/api/action/datastore_search?resource_id=47a2ce70-c7d2-4573-85bd-e191b9a452f9&limit=5> .

@@ -1,0 +1,53 @@
+{
+ "@context": "https://project-open-data.cio.gov/v1.1/schema/catalog.jsonld",
+ "@id": "https://healthdata.gov/data.json",
+ "@type": "dcat:Catalog",
+ "conformsTo": "https://project-open-data.cio.gov/v1.1/schema",
+ "describedBy": "https://project-open-data.cio.gov/v1.1/schema/catalog.json",
+ "dataset": [
+  {
+   "accessLevel": "public",
+   "landingPage": "https://healthdata.gov/d/jr3n-cnt9",
+   "bureauCode": [
+    "009:25"
+   ],
+   "issued": "2025-09-05",
+   "@type": "dcat:Dataset",
+   "modified": "2025-09-06",
+   "keyword": [
+    "chemistry",
+    "science",
+    "research",
+    "pubchem",
+    "compound"
+   ],
+   "contactPoint": {
+    "@type": "vcard:Contact",
+    "fn": "NIH/NCBI Data Team",
+    "hasEmail": "mailto:info@ncbi.nlm.nih.gov"
+   },
+   "publisher": {
+    "@type": "org:Organization",
+    "name": "National Center for Biotechnology Information (NCBI)"
+   },
+   "identifier": "https://healthdata.gov/api/views/jr3n-cnt9",
+   "description": "Chemical compound data from PubChem database. IUPAC Name: 2,4-dibromo-1,6-dichlorodibenzo-p-dioxin. Molecular Formula: C12H4Br2Cl2O2. Molecular Weight: 410.9. This dataset contains comprehensive chemical information including structural data, physical properties, and biological activities. Useful for drug discovery, chemical research, and educational purposes.",
+   "title": "Compound 526383: 1,3-Dibromo,4,9-dichloro-dibenzo-dioxin",
+   "programCode": [
+    "009:066"
+   ],
+   "distribution": [
+    {
+     "mediaType": "text/html",
+     "downloadURL": "https://pubchem.ncbi.nlm.nih.gov/compound/526383",
+     "description": "Access the complete Compound 526383: 1,3-Dibromo,4,9-dichloro-dibenzo-dioxin on the official website.",
+     "@type": "dcat:Distribution",
+     "title": "Official Data Source"
+    }
+   ],
+   "theme": [
+    "NIH"
+   ]
+  }
+ ]
+}

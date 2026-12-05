@@ -1,0 +1,192 @@
+PREFIX adms:   <http://www.w3.org/ns/adms#>
+PREFIX dcat:   <http://www.w3.org/ns/dcat#>
+PREFIX dcatap: <http://data.europa.eu/r5r/>
+PREFIX dct:    <http://purl.org/dc/terms/>
+PREFIX dqv:    <http://www.w3.org/ns/dqv#>
+PREFIX foaf:   <http://xmlns.com/foaf/0.1/>
+PREFIX locn:   <http://www.w3.org/ns/locn#>
+PREFIX prov:   <http://www.w3.org/ns/prov#>
+PREFIX rdf:    <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs:   <http://www.w3.org/2000/01/rdf-schema#>
+
+<http://www.opengis.net/def/crs/EPSG/0/3035>
+        rdf:type  dct:Standard;
+        dct:type  <http://inspire.ec.europa.eu/metadata-codelist/SpatialReferenceSystem> .
+
+<http://data.europa.eu/eli/reg/2010/1089>
+        rdf:type  prov:Entity .
+
+<http://data.europa.eu/88u/distribution/bee377d1-0263-4852-8369-1d15fae25981>
+        rdf:type                      dcat:Distribution;
+        dct:accessRights              <http://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess/noLimitations>;
+        dct:description               "Location of major roads sections designated by the Republic of Lithuania"@en , "Locatie van belangrijke door de Republiek Litouwen aangewezen weggedeelten"@nl-t-en-t0-mtec , "Lage der von der Republik Litauen bezeichneten Hauptverkehrsstraßenabschnitte"@de-t-en-t0-mtec , "Lokacija glavnih dionica cesta koje je odredila Republika Litva"@hr-t-en-t0-mtec , "Liettuan tasavallan nimeämien pääteiden sijainti"@fi-t-en-t0-mtec , "Lokalizacja głównych odcinków dróg wyznaczonych przez Republikę Litewską"@pl-t-en-t0-mtec , "Lietuvas Republikas noteikto galveno ceļu posmu atrašanās vieta"@lv-t-en-t0-mtec , "Placering av större vägsträckor som utsetts av Republiken Litauen"@sv-t-en-t0-mtec , "Placering af større vejstrækninger udpeget af Republikken Litauen"@da-t-en-t0-mtec , "Местоположение на главните пътни участъци, определени от Република Литва"@bg-t-en-t0-mtec , "Amplasarea tronsoanelor principale de drumuri desemnate de Republica Lituania"@ro-t-en-t0-mtec , "Umístění hlavních silničních úseků určených Litevskou republikou"@cs-t-en-t0-mtec , "A Litván Köztársaság által kijelölt főbb útszakaszok elhelyezkedése"@hu-t-en-t0-mtec , "Umiestnenie hlavných úsekov ciest určených Litovskou republikou"@sk-t-en-t0-mtec , "Suíomh na gcodanna mórbhóithre arna n-ainmniú ag Poblacht na Liotuáine"@ga-t-en-t0-mtec , "Lietuvos Respublikos nustatytų pagrindinių kelių ruožų vieta"@lt-t-en-t0-mtec , "Розташування основних ділянок доріг, визначених Литовською Республікою"@uk-t-en-t0-mtec , "Localização dos principais troços rodoviários designados pela República da Lituânia"@pt-t-en-t0-mtec , "Ubicación de los principales tramos de carreteras designados por la República de Lituania"@es-t-en-t0-mtec , "Θέση των μεγάλων οδικών τμημάτων που ορίζονται από τη Δημοκρατία της Λιθουανίας"@el-t-en-t0-mtec , "Ubicazione dei tratti stradali principali designati dalla Repubblica di Lituania"@it-t-en-t0-mtec , "Il-post fejn jinsabu s-sezzjonijiet ewlenin tat-toroq indikati mir-Repubblika tal-Litwanja"@mt-t-en-t0-mtec , "Lokacija glavnih cestnih odsekov, ki jih določi Republika Litva"@sl-t-en-t0-mtec , "Leedu Vabariigi määratud põhimaanteede lõikude asukoht"@et-t-en-t0-mtec , "Localisation des grands tronçons routiers désignés par la République de Lituanie"@fr-t-en-t0-mtec;
+        dct:format                    <http://publications.europa.eu/resource/authority/file-type/SHP>;
+        dct:issued                    "2022-10-12"^^<http://www.w3.org/2001/XMLSchema#date>;
+        dct:license                   <https://creativecommons.org/licenses/by/4.0/>;
+        dct:license                   [ rdf:type    dct:LicenseDocument;
+                                        rdfs:label  "License"@en
+                                      ];
+        dct:title                     "Έκθεση για όλους τους μεγάλους οδικούς άξονες, τους σιδηροδρόμους, τους αερολιμένες και τα πολεοδομικά συγκροτήματα"@el-t-en-t0-mtec , "Raport privind toate drumurile principale, căile ferate, aeroporturile și aglomerările"@ro-t-en-t0-mtec , "Rapport sur toutes les grandes routes, voies ferrées, aéroports et agglomérations"@fr-t-en-t0-mtec , "Bericht über alle wichtigen Straßen, Eisenbahnen, Flughäfen und Ballungsräume"@de-t-en-t0-mtec , "Verslag over alle belangrijke wegen, spoorwegen, luchthavens en agglomeraties"@nl-t-en-t0-mtec , "Sprawozdanie dotyczące wszystkich głównych dróg, linii kolejowych, lotnisk i aglomeracji"@pl-t-en-t0-mtec , "Rapport dwar it-toroq, il-ferroviji, l-ajruporti u l-agglomerazzjonijiet ewlenin kollha"@mt-t-en-t0-mtec , "Ataskaita apie visus pagrindinius kelius, geležinkelius, oro uostus ir aglomeracijas"@lt-t-en-t0-mtec , "Jelentés valamennyi fontosabb közútról, vasútról, repülőtérről és agglomerációról"@hu-t-en-t0-mtec , "Relazione su tutte le principali strade, ferrovie, aeroporti e agglomerati"@it-t-en-t0-mtec , "Report on all major roads, railways, airports and agglomerations"@en , "Aruanne kõigi põhimaanteede, -raudteede, -lennujaamade ja linnastute kohta"@et-t-en-t0-mtec , "Rapport om alla större vägar, järnvägar, flygplatser och tätbebyggelser"@sv-t-en-t0-mtec , "Звіт про всі основні дороги, залізниці, аеропорти та агломерації"@uk-t-en-t0-mtec , "Ziņojums par visiem galvenajiem autoceļiem, dzelzceļiem, lidostām un aglomerācijām"@lv-t-en-t0-mtec , "Poročilo o vseh glavnih cestah, železnicah, letališčih in strnjenih naseljih"@sl-t-en-t0-mtec , "Rapport om alle større veje, jernbaner, lufthavne og byområder"@da-t-en-t0-mtec , "Доклад за всички главни пътища, железопътни линии, летища и агломерации"@bg-t-en-t0-mtec , "Izvješće o svim glavnim cestama, željeznicama, zračnim lukama i aglomeracijama"@hr-t-en-t0-mtec , "Zpráva o všech hlavních silnicích, železnicích, letištích a aglomeracích"@cs-t-en-t0-mtec , "Tuarascáil maidir leis na mórbhóithre, na hiarnróid, na haerfoirt agus na ceirtleáin uile"@ga-t-en-t0-mtec , "Informe sobre las principales carreteras, ferrocarriles, aeropuertos y aglomeraciones"@es-t-en-t0-mtec , "Správa o všetkých hlavných cestách, železniciach, letiskách a aglomeráciách"@sk-t-en-t0-mtec , "Raportti kaikista tärkeimmistä teistä, rautateistä, lentoasemista ja taajamista"@fi-t-en-t0-mtec , "Relatório sobre todos os grandes eixos rodoviários, ferroviários, aeroportos e aglomerações"@pt-t-en-t0-mtec;
+        adms:representationTechnique  <http://inspire.ec.europa.eu/metadata-codelist/SpatialRepresentationType/vector>;
+        dcat:accessURL                <https://cdr.eionet.europa.eu/lt/eu/noise/columjnqq/2020/envxuyqsg/envelope_zip> .
+
+<http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/custodian>
+        rdf:type  dcat:Role .
+
+<https://www.inspire-geoportal.lt/geonetwork/srv/atom/describe/service?uuid=f398faeb-7ba8-4f8c-8308-0be38925c4ba>
+        rdf:type         foaf:Document;
+        dct:description  "INSPIRE ATOM Download Service (as-is predefined datasets) of Lithuania"@en;
+        dct:title        "INSPIRE ATOM Download Service (as-is predefined datasets) of Lithuania"@en .
+
+<https://creativecommons.org/licenses/by/4.0/>
+        rdf:type  dct:LicenseDocument .
+
+<http://data.europa.eu/930/spatialResolutionAsScale>
+        rdf:type  dqv:Metric .
+
+<http://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess/noLimitations>
+        rdf:type  dct:RightsStatement .
+
+<http://publications.europa.eu/resource/authority/language/ENG>
+        rdf:type  dct:LinguisticSystem .
+
+<http://publications.europa.eu/resource/authority/file-type/SHP>
+        rdf:type  dct:MediaType .
+
+<http://inspire.ec.europa.eu/metadata-codelist/MaintenanceFrequency/notPlanned>
+        rdf:type  dct:Frequency .
+
+<http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/owner>
+        rdf:type  dcat:Role .
+
+<http://data.europa.eu/88u/dataset/ad3b88cd-f9a9-45a2-a36d-35039956bf5a>
+        rdf:type                      dcat:Dataset;
+        <http://data.europa.eu/930/custodian>
+                [ rdf:type      foaf:Organization;
+                  locn:address  [ rdf:type  locn:Address ];
+                  foaf:mbox     <mailto:ministerija@sam.lt>;
+                  foaf:name     "Ministry of Health"
+                ];
+        <http://data.europa.eu/930/referenceSystem>
+                <http://www.opengis.net/def/crs/EPSG/0/3035>;
+        <http://data.europa.eu/930/resourceType>
+                <http://inspire.ec.europa.eu/metadata-codelist/ResourceType/dataset>;
+        <http://data.europa.eu/930/topicCategory>
+                <http://inspire.ec.europa.eu/metadata-codelist/TopicCategory/health>;
+        dcatap:applicableLegislation  <http://data.europa.eu/eli/dir/2007/2/oj>;
+        dct:accrualPeriodicity        <http://inspire.ec.europa.eu/metadata-codelist/MaintenanceFrequency/notPlanned>;
+        dct:conformsTo                <http://data.europa.eu/eli/reg/2010/1089>;
+        dct:description               "Principales routes, grands chemins de fer, grands aéroports et agglomérations désignés par les États membres\n• Par agglomération ≥ 100 000 habitants\n• Pour l'ensemble des grands axes routiers ≥ 3 millions de véhicules par an\n• Pour l'ensemble des grands chemins de fer ≥ 30 000 trains par an\n• Pour les grands aéroports ≥ 50 000 mouvements de trafic aérien par an\n\nLe processus de livraison est géré par l'AEE.\n Année de référence: 2020"@fr-t-en-t0-mtec , "Større veje, større jernbaner, større lufthavne og byområder udpeget af medlemsstaterne\n• Pr. byområde ≥ 100.000 indbyggere\n• For større veje som helhed ≥ 3 mio. køretøjer pr. år\n• For større jernbaner som helhed ≥ 30.000 tog pr. år\n• For større lufthavne ≥ 50 000 flybevægelser om året\n\nLeveringsprocessen styres af EEA.\n Referenceår: 2020"@da-t-en-t0-mtec , "Drumuri principale, căi ferate principale, aeroporturi majore și aglomerări desemnate de SM\n• per aglomerare ≥ 100 000 de locuitori\n• Pentru drumurile principale totale ≥ 3 milioane de vehicule pe an\n• Pentru ansamblul căilor ferate principale ≥ 30 000 de trenuri pe an\n• Pentru aeroporturile principale ≥ 50 000 de mișcări de trafic aerian pe an\n\nProcesul de livrare este gestionat de AEM.\n Anul de referință: 2020"@ro-t-en-t0-mtec , "Door de lidstaten aangewezen belangrijke wegen, belangrijke spoorwegen, grote luchthavens en agglomeraties\n• Per agglomeratie ≥ 100.000 inwoners\n• Voor algemene hoofdwegen ≥ 3 miljoen voertuigen per jaar\n• Voor alle grote spoorwegen ≥ 30.000 treinen per jaar\n• Voor grote luchthavens ≥ 50.000 vliegbewegingen per jaar\n\nHet leveringsproces wordt beheerd door EEA.\n Referentiejaar: 2020"@nl-t-en-t0-mtec , "Von den Mitgliedstaaten bezeichnete Hauptverkehrsstraßen, Haupteisenbahnstrecken, große Flughäfen und Ballungsräume\n• Pro Gemeinde ≥ 100.000 Einwohner\n• Für die Hauptverkehrsstraßen ≥ insgesamt 3 Millionen Fahrzeuge pro Jahr\n• Für die Haupteisenbahnen ≥ insgesamt 30.000 Züge pro Jahr\n• Für Großflughäfen ≥ 50.000 Flugbewegungen pro Jahr\n\nDer Lieferprozess wird vom EWR verwaltet.\n Bezugsjahr: 2020"@de-t-en-t0-mtec , "Glavne ceste, glavne železnice, glavna letališča in strnjena naselja, ki jih določijo države članice\n• na aglomeracijo ≥ 100.000 prebivalcev\n• za vse glavne ceste ≥ 3 milijone vozil na leto\n• za vse glavne železnice ≥ 30.000 vlakov na leto\n• za večja letališča ≥ 50 000 premikov zračnega prometa na leto\n\nPostopek dostave upravlja agencija EEA.\n Referenčno leto: 2020"@sl-t-en-t0-mtec , "Pagrindiniai keliai, pagrindiniai geležinkeliai, pagrindiniai oro uostai ir valstybių narių nustatytos aglomeracijos\n• Vienai aglomeracijai ≥ 100 000 gyventojų\n• Iš viso pagrindiniuose keliuose – ≥ 3 mln. transporto priemonių per metus\n• Pagrindiniams geležinkeliams iš viso ≥ 30 000 traukinių per metus\n• Didžiuosiuose oro uostuose – ≥ 50 000 skrydžių per metus\n\nPristatymo procesą valdo EAA.\n Ataskaitiniai metai: 2020"@lt-t-en-t0-mtec , "A tagállamok által kijelölt fontosabb közutak, fontosabb vasutak, fontosabb repülőterek és agglomerációk\n• ≥ 100 000 lakosú agglomerációnként\n• A főbb közutakon évente legalább 3 millió jármű közlekedik\n• A főbb vasutak összessége esetében ≥ 30 000 vonat évente\n• A nagyobb repülőterek esetében ≥ 50 000 légiforgalmi mozgás évente\n\nA szállítási folyamatot az EEA irányítja.\n Referenciaév: 2020"@hu-t-en-t0-mtec , "Päätiet, päärautatiet,päälentoasemat ja jäsenvaltioiden nimeämät taajamat\n• Taajamaa kohti ≥ 100 000 asukasta\n• Pääteillä yhteensä ≥ 3 miljoonaa ajoneuvoa vuodessa\n• Päärautatiet yhteensä ≥ 30 000 junaa vuodessa\n• Suurilla lentoasemilla ≥ 50 000 ilmaliikennetapahtumaa vuodessa\n\nToimitusprosessia hallinnoi EEA.\n Viitevuosi: 2020"@fi-t-en-t0-mtec , "Hlavní silnice, hlavní železnice, hlavní letiště a aglomerace určené členskými státy\n• Na aglomeraci ≥ 100 000 obyvatel\n• Pro celkové hlavní silnice ≥ 3 miliony vozidel ročně\n• Pro celkové hlavní železnice ≥ 30 000 vlaků ročně\n• U velkých letišť ≥ 50 000 pohybů letového provozu ročně\n\nProces doručení řídí agentura EEA.\n Referenční rok: 2020"@cs-t-en-t0-mtec , "Glavne ceste, glavne željezničke pruge, velike zračne luke i aglomeracije koje su imenovale države članice\n• Po aglomeraciji ≥ 100 000 stanovnika\n• Za ukupne glavne ceste ≥ 3 milijuna vozila godišnje\n• Za ukupne glavne željezničke pruge ≥ 30 000 vlakova godišnje\n• Za velike zračne luke ≥ 50 000 kretanja zračnog prometa godišnje\n\nProcesom isporuke upravlja EEA.\n Referentna godina: 2020"@hr-t-en-t0-mtec , "Основні дороги, основні залізниці, основні аеропорти та агломерації, визначені MS\n* За агломерацію ≥ 100 000 жителів\n* Для загальних великих доріг ≥ 3 млн транспортних засобів на рік\n* Для великих залізниць ≥ 30 000 поїздів на рік\n* Для великих аеропортів ≥ 50000 рух повітряного руху на рік\n\nПроцесом доставки керує ЄЕЗ.\n Довідковий рік: 2020"@uk-t-en-t0-mtec , "Principais estradas, grandes caminhos de ferro, grandes aeroportos e aglomerações designados pelos Estados-Membros\n• Por aglomeração ≥ 100 000 habitantes\n• Para estradas principais em geral ≥ 3 milhões de veículos por ano\n• Para o conjunto dos grandes eixos ferroviários ≥ 30 000 comboios por ano\n• Para os grandes aeroportos ≥ 50 000 movimentos de tráfego aéreo por ano\n\nO processo de entrega é gerido pela AEA.\n Ano de referência: 2020"@pt-t-en-t0-mtec , "Major roads, major railways,major airports and agglomerations designated by MS\n• Per agglomeration ≥ 100,000 inhabitants\n• For overall major roads ≥ 3 million vehicles per year\n• For overall major railways ≥ 30,000 trains per year\n• For major airports ≥ 50,000 air traffic movements per year\n\nDelivery process is managed by EEA.\n Reference year: 2020"@en , "Galvenie ceļi, galvenās dzelzceļa līnijas, galvenās lidostas un aglomerācijas, ko izraudzījušās dalībvalstis\n• Uz aglomerāciju ≥ 100 000 iedzīvotāju\n• Uz galvenajiem autoceļiem kopumā ≥ 3 miljoni transportlīdzekļu gadā\n• Galvenajiem dzelzceļiem kopumā ≥ 30 000 vilcienu gadā\n• Galvenajām lidostām ≥ 50 000 gaisa satiksmes kustību gadā\n\nĪstenošanas procesu pārvalda EVA.\n Pārskata gads: 2020"@lv-t-en-t0-mtec , "Strade principali, grandi ferrovie, grandi aeroporti e agglomerati designati dagli Stati membri\n• Per agglomerato ≥ 100.000 abitanti\n• Per le strade principali complessive ≥ 3 milioni di veicoli all'anno\n• Per le principali ferrovie complessive ≥ 30 000 treni all'anno\n• Per i principali aeroporti ≥ 50.000 movimenti di traffico aereo all'anno\n\nIl processo di consegna è gestito dall'AEA.\n Anno di riferimento: 2020"@it-t-en-t0-mtec , "Μεγάλοι οδικοί άξονες, μεγάλοι σιδηρόδρομοι, μεγάλοι αερολιμένες και πολεοδομικά συγκροτήματα που ορίζονται από τα κράτη μέλη\n• Ανά οικισμό ≥ 100.000 κατοίκων\n• Για μεγάλους οδικούς άξονες συνολικά ≥ 3 εκατομμύρια οχήματα ετησίως\n• Για μεγάλους σιδηροδρόμους συνολικά ≥ 30 000 αμαξοστοιχίες ετησίως\n• Για μεγάλους αερολιμένες ≥ 50 000 κινήσεις εναέριας κυκλοφορίας ετησίως\n\nΗ διαδικασία παράδοσης τελεί υπό τη διαχείριση του ΕΟΠ.\n Έτος αναφοράς: 2020"@el-t-en-t0-mtec , "Hlavné cesty, hlavné železnice, veľké letiská a aglomerácie určené členskými štátmi\n• Na aglomeráciu ≥ 100 000 obyvateľov\n• Na hlavných cestách celkovo ≥ 3 milióny vozidiel ročne\n• Pre všetky väčšie železnice ≥ 30 000 vlakov ročne\n• Na veľkých letiskách ≥ 50 000 pohybov letovej prevádzky ročne\n\nProces doručovania riadi agentúra EEA.\n Referenčný rok: 2020"@sk-t-en-t0-mtec , "Toroq ewlenin, linji ferrovjarji ewlenin, ajruporti ewlenin u agglomerazzjonijiet deżinjati mill-Istati Membri\n• Għal kull agglomerazzjoni ≥ 100,000 abitant\n• Għat-toroq ewlenin globali ≥ 3 miljun vettura fis-sena\n• Għal ferroviji ewlenin globali ≥ 30,000 ferrovija fis-sena\n• Għal ajruporti ewlenin ≥ 50 000 moviment tat-traffiku tal-ajru fis-sena\n\nIl-proċess tat-twassil huwa ġestit mill-EEA.\n Sena ta' referenza: 2020"@mt-t-en-t0-mtec , "Större vägar, större järnvägar, större flygplatser och tätbebyggelse som utsetts av medlemsstaterna\n• Per tätort ≥ 100 000 invånare\n• För större vägar totalt ≥ 3 miljoner fordon per år\n• För större järnvägar totalt ≥ 30 000 tåg per år\n• För större flygplatser ≥ 50 000 flygtrafikrörelser per år\n\nLeveransprocessen sköts av EEA.\n Referensår: 2020"@sv-t-en-t0-mtec , "Главни пътища, главни железопътни линии, големи летища и агломерации, определени от държавите членки\n• За агломерация ≥ 100 000 жители\n• За главни пътища като цяло ≥ 3 милиона превозни средства годишно\n• За всички основни железопътни линии ≥ 30 000 влака годишно\n• За големи летища ≥ 50 000 движения на въздушното движение годишно\n\nПроцесът на доставка се управлява от ЕАОС.\n Референтна година: 2020"@bg-t-en-t0-mtec , "Główne drogi, główne linie kolejowe, główne porty lotnicze i aglomeracje wyznaczone przez państwa członkowskie\n• na aglomerację ≥ 100 000 mieszkańców\n• Dla wszystkich głównych dróg ≥ 3 mln pojazdów rocznie\n• Dla głównych linii kolejowych ≥ 30 000 pociągów rocznie\n• W przypadku głównych portów lotniczych ≥ 50 000 ruchów ruchu lotniczego rocznie\n\nProces dostawy jest zarządzany przez EEA.\n Rok referencyjny: 2020"@pl-t-en-t0-mtec , "Grandes carreteras, grandes vías férreas, grandes aeropuertos y aglomeraciones designadas por los Estados miembros\n• Por aglomeración ≥ 100.000 habitantes\n• Para el conjunto de las grandes carreteras ≥ 3 millones de vehículos al año\n• Para el conjunto de los grandes ferrocarriles ≥ 30.000 trenes al año\n• Para los principales aeropuertos ≥ 50.000 movimientos de tráfico aéreo al año\n\nEl proceso de entrega es gestionado por la AEMA.\n Año de referencia: 2020"@es-t-en-t0-mtec , "Liikmesriigi määratud põhimaanteed, põhiraudteed, põhilennujaamad ja linnastud\n• Linnastu kohta ≥ 100 000 elanikku\n• Põhimaanteedel kokku ≥ 3 miljonit sõidukit aastas\n• Põhiraudteede puhul kokku ≥ 30 000 rongi aastas\n• Suuremates lennujaamades ≥ 50 000 lennuliiklust aastas\n\nTarneprotsessi haldab EEA.\n Vaatlusaasta: 2020"@et-t-en-t0-mtec , "Mórbhóithre, mór-iarnróid, mór-aerfoirt agus ceirtleáin arna n-ainmniú ag na Ballstáit\n• In aghaidh an cheirtleáin ≥ 100,000 áitritheoir\n• I gcás mórbhóithre foriomlána ≥ 3 mhilliún feithicil in aghaidh na bliana\n• Maidir le mór-iarnróid fhoriomlána ≥ 30,000 traein in aghaidh na bliana\n• I gcás aerfoirt mhóra ≥ 50,000 gluaiseacht aerthráchta in aghaidh na bliana\n\nTá an próiseas seachadta á bhainistiú ag EEA.\n An bhliain tagartha: 2020"@ga-t-en-t0-mtec;
+        dct:identifier                "ad3b88cd-f9a9-45a2-a36d-35039956bf5a" , "LT.SAM.NOISE/Noise_agglomerations";
+        dct:issued                    "2022-10-12"^^<http://www.w3.org/2001/XMLSchema#date>;
+        dct:language                  <http://publications.europa.eu/resource/authority/language/ENG>;
+        dct:provenance                [ rdf:type    dct:ProvenanceStatement;
+                                        rdfs:label  "Data set comprise spatial information major roads, railways, airports and agglomerations sections (as defined in Directive 2002/49/EC) supplied by competent noise mapping authorities to the Ministry of Health of The Republic of Lithuania"@en
+                                      ];
+        dct:rightsHolder              [ rdf:type      foaf:Organization;
+                                        locn:address  [ rdf:type  locn:Address ];
+                                        foaf:mbox     <mailto:info@idvilnius.lt>;
+                                        foaf:name     "ID Vilnius"
+                                      ];
+        dct:rightsHolder              [ rdf:type      foaf:Organization;
+                                        locn:address  [ rdf:type  locn:Address ];
+                                        foaf:mbox     <mailto:lakd@lakd.lt>;
+                                        foaf:name     "Lithuanian Road Administration"
+                                      ];
+        dct:rightsHolder              [ rdf:type      foaf:Organization;
+                                        locn:address  [ rdf:type  locn:Address ];
+                                        foaf:mbox     <mailto:info@kaunas.lt>;
+                                        foaf:name     "Kaunas City Municipality Administration"
+                                      ];
+        dct:rightsHolder              [ rdf:type      foaf:Organization;
+                                        locn:address  [ rdf:type  locn:Address ];
+                                        foaf:mbox     <mailto:info@siauliai.lt>;
+                                        foaf:name     "Siauliai City Municipality Administration"
+                                      ];
+        dct:rightsHolder              [ rdf:type      foaf:Organization;
+                                        locn:address  [ rdf:type  locn:Address ];
+                                        foaf:mbox     <mailto:info@klaipeda.lt>;
+                                        foaf:name     "Klaipeda City Municipality Administration"
+                                      ];
+        dct:spatial                   [ rdf:type   dct:Location;
+                                        dcat:bbox  "POLYGON((20.5912 56.4511,26.8328 56.4511,26.8328 53.8484,20.5912 53.8484,20.5912 56.4511))"^^<http://www.opengis.net/ont/geosparql#wktLiteral>
+                                      ];
+        dct:title                     "Setul de date prioritare INSPIRE (ca atare) – Amplasarea tronsoanelor principale de drumuri, căi ferate, aeroporturi și aglomerări desemnate de Republica Lituania"@ro-t-en-t0-mtec , "Σύνολο δεδομένων προτεραιότητας INSPIRE (ως έχει) - Θέση μεγάλων οδικών, σιδηροδρομικών, αεροδρομίων και τμημάτων πολεοδομικών συγκροτημάτων που έχει ορίσει η Δημοκρατία της Λιθουανίας"@el-t-en-t0-mtec , "Conjunto de datos prioritarios INSPIRE (tal cual) - Ubicación de los principales tramos de carreteras, ferrocarriles, aeropuertos y aglomeraciones designados por la República de Lituania"@es-t-en-t0-mtec , "INSPIRE Priority Data Set (as-is) - Lokalizacja głównych odcinków dróg, linii kolejowych, lotnisk i aglomeracji wyznaczonych przez Republikę Litewską"@pl-t-en-t0-mtec , "INSPIRE Priority Data Set (as-is) - Location of major roads, railways, airports and agglomerations sections designated by the Republic of Lithuania"@en , "Набор от приоритетни данни по INSPIRE (както е) — местоположение на участъците от главните пътища, железопътните линии, летищата и агломерациите, определени от Република Литва"@bg-t-en-t0-mtec , "Soubor prioritních údajů INSPIRE (v aktuálním stavu) – umístění hlavních úseků silnic, železnic, letišť a aglomerací určených Litevskou republikou"@cs-t-en-t0-mtec , "INSPIRE Priority Data Set (as-is) - Lage der von der Republik Litauen bezeichneten Hauptverkehrsstraßen, Eisenbahnstrecken, Flughäfen und Ballungsräume"@de-t-en-t0-mtec , "INSPIRE Priority Data Set (as-is) - Locatie van belangrijke wegen, spoorwegen, luchthavens en agglomeraties die door de Republiek Litouwen zijn aangewezen"@nl-t-en-t0-mtec , "INSPIRE prioriteetne andmestu (as-is) – Leedu Vabariigi määratud põhimaanteede, -raudteede, -lennujaamade ja linnastute lõikude asukoht"@et-t-en-t0-mtec , "INSPIRE Priority Data Set (as-is) - A Litván Köztársaság által kijelölt fontosabb közutak, vasutak, repülőterek és agglomerációk szakaszainak elhelyezkedése"@hu-t-en-t0-mtec , "Inspire-prioriteret datasæt (som det er) — Placering af større veje, jernbaner, lufthavne og strækninger i byområder udpeget af Republikken Litauen"@da-t-en-t0-mtec , "INSPIRE Priority Data Set (as-is) - Розташування основних доріг, залізниць, аеропортів та агломерацій, визначених Литовською Республікою"@uk-t-en-t0-mtec , "INSPIRE prioritetinių duomenų rinkinys (as-is) - Lietuvos Respublikos nustatytų pagrindinių kelių, geležinkelių, oro uostų ir aglomeracijų ruožų vieta"@lt-t-en-t0-mtec , "INSPIRE Prioritāro datu kopa (as-is) - Lietuvas Republikas noteikto galveno autoceļu, dzelzceļu, lidostu un aglomerāciju posmu atrašanās vieta"@lv-t-en-t0-mtec , "INSPIRE Priority Data Set (as-is) - Ubicazione delle principali sezioni stradali, ferroviarie, aeroportuali e degli agglomerati designate dalla Repubblica di Lituania"@it-t-en-t0-mtec , "- Post tas-sezzjonijiet ewlenin tat-toroq, tal-ferroviji, tal-ajruporti u tal-agglomerazzjonijiet deżinjati mir-Repubblika tal-Litwanja"@mt-t-en-t0-mtec , "Súbor prioritných údajov INSPIRE (ako je) – umiestnenie úsekov väčších ciest, železníc, letísk a aglomerácií určených Litovskou republikou"@sk-t-en-t0-mtec , "Conjunto de dados prioritários INSPIRE (tal como se encontra) — Localização dos principais troços rodoviários, ferroviários, aeroportuários e aglomerações designados pela República da Lituânia"@pt-t-en-t0-mtec , "INSPIRE Priority Data Set (as-is) – Lokacija glavnih cest, železnic, letališč in strnjenih naselij, ki jih je določila Republika Litva"@sl-t-en-t0-mtec , "INSPIRE Priority Data Set (as-is) – Placering av större vägar, järnvägar, flygplatser och tätbebyggelseavsnitt som utsetts av Republiken Litauen"@sv-t-en-t0-mtec , "INSPIRE-ensisijainen tietokokonaisuus (sellaisenaan) – Liettuan tasavallan nimeämien pääteiden, rautateiden, lentoasemien ja taajamien osuuksien sijainti"@fi-t-en-t0-mtec , "Tacar Sonraí Tosaíochta INSPIRE (mar atá) - Suíomh na gcodanna de mhórbhóithre, d’iarnróid, d’aerfoirt agus de cheirtleáin arna n-ainmniú ag Poblacht na Liotuáine"@ga-t-en-t0-mtec , "INSPIRE – skup prioritetnih podataka (kao takav) – lokacija glavnih dionica cesta, željeznica, zračnih luka i aglomeracija koje je odredila Republika Litva"@hr-t-en-t0-mtec , "Ensemble de données prioritaires INSPIRE (tel quel) - Emplacement des principaux tronçons de routes, de chemins de fer, d'aéroports et d'agglomérations désignés par la République de Lituanie"@fr-t-en-t0-mtec;
+        dcat:distribution             <http://data.europa.eu/88u/distribution/bee377d1-0263-4852-8369-1d15fae25981>;
+        dcat:landingPage              <https://www.inspire-geoportal.lt/geonetwork/srv/atom/describe/service?uuid=f398faeb-7ba8-4f8c-8308-0be38925c4ba>;
+        dcat:theme                    <http://inspire.ec.europa.eu/theme/tn> , <http://inspire.ec.europa.eu/metadata-codelist/PriorityDataset/MajorRoads-dir-2002-49> , <http://inspire.ec.europa.eu/metadata-codelist/SpatialScope/national> , <http://inspire.ec.europa.eu/metadata-codelist/PriorityDataset/dir-2002-49> , <http://inspire.ec.europa.eu/metadata-codelist/PriorityDataset/MajorRoadsRailwaysAndAirTransportNetwork-dir-2002-49> , <http://www.naturalearthdata.com/ne_admin#Country/LTU> , <http://inspire.ec.europa.eu/metadata-codelist/PriorityDataset/MajorRailways-dir-2002-49> , <http://inspire.ec.europa.eu/theme/am> , <http://inspire.ec.europa.eu/metadata-codelist/PriorityDataset/Agglomerations-dir-2002-49>;
+        dqv:hasQualityMeasurement     [ rdf:type             dqv:QualityMeasurement;
+                                        dqv:isMeasurementOf  <http://data.europa.eu/930/spatialResolutionAsScale>;
+                                        dqv:value            0.0001
+                                      ];
+        prov:qualifiedAttribution     [ rdf:type      prov:Attribution;
+                                        dcat:hadRole  <http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/owner>;
+                                        prov:agent    [ rdf:type      foaf:Organization;
+                                                        locn:address  [ rdf:type  locn:Address ];
+                                                        foaf:mbox     <mailto:info@kaunas.lt>;
+                                                        foaf:name     "Kaunas City Municipality Administration"
+                                                      ]
+                                      ];
+        prov:qualifiedAttribution     [ rdf:type      prov:Attribution;
+                                        dcat:hadRole  <http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/owner>;
+                                        prov:agent    [ rdf:type      foaf:Organization;
+                                                        locn:address  [ rdf:type  locn:Address ];
+                                                        foaf:mbox     <mailto:lakd@lakd.lt>;
+                                                        foaf:name     "Lithuanian Road Administration"
+                                                      ]
+                                      ];
+        prov:qualifiedAttribution     [ rdf:type      prov:Attribution;
+                                        dcat:hadRole  <http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/custodian>;
+                                        prov:agent    [ rdf:type      foaf:Organization;
+                                                        locn:address  [ rdf:type  locn:Address ];
+                                                        foaf:mbox     <mailto:ministerija@sam.lt>;
+                                                        foaf:name     "Ministry of Health"
+                                                      ]
+                                      ];
+        prov:qualifiedAttribution     [ rdf:type      prov:Attribution;
+                                        dcat:hadRole  <http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/owner>;
+                                        prov:agent    [ rdf:type      foaf:Organization;
+                                                        locn:address  [ rdf:type  locn:Address ];
+                                                        foaf:mbox     <mailto:info@siauliai.lt>;
+                                                        foaf:name     "Siauliai City Municipality Administration"
+                                                      ]
+                                      ];
+        prov:qualifiedAttribution     [ rdf:type      prov:Attribution;
+                                        dcat:hadRole  <http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/owner>;
+                                        prov:agent    [ rdf:type      foaf:Organization;
+                                                        locn:address  [ rdf:type  locn:Address ];
+                                                        foaf:mbox     <mailto:info@idvilnius.lt>;
+                                                        foaf:name     "ID Vilnius"
+                                                      ]
+                                      ];
+        prov:qualifiedAttribution     [ rdf:type      prov:Attribution;
+                                        dcat:hadRole  <http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/owner>;
+                                        prov:agent    [ rdf:type      foaf:Organization;
+                                                        locn:address  [ rdf:type  locn:Address ];
+                                                        foaf:mbox     <mailto:info@klaipeda.lt>;
+                                                        foaf:name     "Klaipeda City Municipality Administration"
+                                                      ]
+                                      ];
+        prov:wasUsedBy                [ rdf:type                   prov:Activity;
+                                        prov:generated             [ rdf:type         prov:Entity;
+                                                                     dct:description  "Conformant to the cited regulation."@en;
+                                                                     dct:type         <http://inspire.ec.europa.eu/metadata-codelist/DegreeOfConformity/notConformant>
+                                                                   ];
+                                        prov:qualifiedAssociation  [ rdf:type      prov:Association;
+                                                                     prov:hadPlan  [ rdf:type             prov:Plan;
+                                                                                     prov:wasDerivedFrom  <http://data.europa.eu/eli/reg/2010/1089>
+                                                                                   ]
+                                                                   ]
+                                      ];
+        prov:wasUsedBy                [ rdf:type                   prov:Activity;
+                                        prov:generated             [ rdf:type         prov:Entity;
+                                                                     dct:description  "Conformant to the cited regulation."@en;
+                                                                     dct:type         <http://inspire.ec.europa.eu/metadata-codelist/DegreeOfConformity/conformant>
+                                                                   ];
+                                        prov:qualifiedAssociation  [ rdf:type      prov:Association;
+                                                                     prov:hadPlan  [ rdf:type             prov:Plan;
+                                                                                     prov:wasDerivedFrom  <http://data.europa.eu/eli/reg/2010/1089>
+                                                                                   ]
+                                                                   ]
+                                      ];
+        foaf:isPrimaryTopicOf         []  .

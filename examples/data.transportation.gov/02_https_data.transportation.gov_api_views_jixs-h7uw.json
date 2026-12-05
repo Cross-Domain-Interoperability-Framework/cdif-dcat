@@ -1,0 +1,54 @@
+{
+ "@context": "https://project-open-data.cio.gov/v1.1/schema/catalog.jsonld",
+ "@id": "https://data.transportation.gov/data.json",
+ "@type": "dcat:Catalog",
+ "conformsTo": "https://project-open-data.cio.gov/v1.1/schema",
+ "describedBy": "https://project-open-data.cio.gov/v1.1/schema/catalog.json",
+ "dataset": [
+  {
+   "accessLevel": "public",
+   "landingPage": "https://data.transportation.gov/d/jixs-h7uw",
+   "issued": "2019-12-16",
+   "@type": "dcat:Dataset",
+   "modified": "2026-03-27",
+   "keyword": [
+    "work zone data exchange (wzdx)",
+    "freight",
+    "multi-modal intelligent traffic signal system (mmitss)",
+    "public transit",
+    "road conditions",
+    "road maintenance",
+    "roadway & bridges",
+    "transit",
+    "trucking & motorcoaches",
+    "wzdx",
+    "bicycles & pedestrians",
+    "automobiles",
+    "arterial",
+    "freeway",
+    "data story",
+    "construction feeds",
+    "construction",
+    "lane restrictions",
+    "intelligent transportation systems (its)",
+    "its joint program office (jpo)"
+   ],
+   "contactPoint": {
+    "@type": "vcard:Contact",
+    "fn": "ITS-JPO",
+    "hasEmail": "mailto:no-reply@data.transportation.gov"
+   },
+   "publisher": {
+    "@type": "org:Organization",
+    "name": "data.transportation.gov"
+   },
+   "identifier": "https://data.transportation.gov/api/views/jixs-h7uw",
+   "description": "ITS DataHub has partnered with the work zone data community, Federal Highway Administration's (FHWA) Work Zone Data Initiative (WZDI), and the broader Work Zone Data Working Group to create the following suite of proof-of-concept tools for work zone feeds compliant with the Work Zone Data Exchange (WZDx) specification. This data story describes those tools, focusing on the WZDx Feed Registry and the WZDx Data Archive.",
+   "title": "Work Zone Data Initiative Partnership",
+   "license": "https://www.usa.gov/government-works",
+   "theme": [
+    "Roadways and Bridges"
+   ]
+  }
+ ]
+}

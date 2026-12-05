@@ -1,0 +1,50 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://open.canada.ca/dataset/4c9f997a-e68d-488f-897c-0ca654f848d2> a dcat:Dataset ;
+    dct:accrualPeriodicity "as_needed" ;
+    dct:description "This Summary describes the key points of the evaluation, while the Science Evaluation of Proposed Registration Decision PRD2022-08, cis-Jasmone and Trunemco provides detailed technical information on the human health, environmental and value assessments of cis-jasmone and Trunemco."@en,
+        "Ce résumé décrit les principaux points de l’évaluation, tandis que l’Évaluation scientifique du Projet de décision d’homologation PRD2022-08, cis jasmone et produit Trunemco qui suit fournit des renseignements techniques détaillés sur les évaluations des risques pour la santé humaine et l’environnement ainsi que sur la valeur de la cis‑jasmone et du produit Trunemco."@fr ;
+    dct:identifier "4c9f997a-e68d-488f-897c-0ca654f848d2" ;
+    dct:issued "2023-05-26T13:33:50.515173"^^xsd:dateTime ;
+    dct:modified "2023-05-26T13:33:50.515180"^^xsd:dateTime ;
+    dct:publisher <https://open.canada.ca/organization/BD26DB5E-82D2-42C1-99BB-08FCF6068FEE> ;
+    dct:title "Proposed Registration Decision PRD2022-08, cis-Jasmone and Trunemco"@en,
+        "Projet de décision d’homologation PRD2022-08, cis-jasmone et produit Trunemco"@fr ;
+    dcat:distribution <https://open.canada.ca/dataset/4c9f997a-e68d-488f-897c-0ca654f848d2/resource/cf4348d0-9a5f-4cfd-9af5-b8312a3239b5>,
+        <https://open.canada.ca/dataset/4c9f997a-e68d-488f-897c-0ca654f848d2/resource/e166facc-c0f7-439f-8850-2c6b1e855bdf> ;
+    dcat:keyword "PRD2022-08"@en,
+        "Trunemco"@en,
+        "cis-Jasmone"@en,
+        "pesticide safet"@en,
+        "registration decision"@en,
+        "PRD2022-08"@fr,
+        "Trunemco"@fr,
+        "cis-Jasmone"@fr,
+        "décision d'homologation"@fr,
+        "sécurité des pesticides"@fr .
+
+<https://open.canada.ca/dataset/4c9f997a-e68d-488f-897c-0ca654f848d2/resource/cf4348d0-9a5f-4cfd-9af5-b8312a3239b5> a dcat:Distribution ;
+    dct:format "HTML" ;
+    dct:issued "2023-05-26T13:33:50.643909"^^xsd:dateTime ;
+    dct:language "fr" ;
+    dct:modified "2023-05-26T13:33:50.643909"^^xsd:dateTime ;
+    dct:title "Proposed Registration Decision PRD2022-08, cis-Jasmone and Trunemco"@en,
+        "Projet de décision d’homologation PRD2022-08, cis-jasmone et produit Trunemco"@fr ;
+    dcat:accessURL <https://www.canada.ca/fr/sante-canada/services/securite-produits-consommation/pesticides-lutte-antiparasitaire/public/consultations/projets-decision-homologation/2022/cis-jasmone-produit-trunemco/document.html> .
+
+<https://open.canada.ca/dataset/4c9f997a-e68d-488f-897c-0ca654f848d2/resource/e166facc-c0f7-439f-8850-2c6b1e855bdf> a dcat:Distribution ;
+    dct:format "HTML" ;
+    dct:issued "2023-05-26T13:33:50.643864"^^xsd:dateTime ;
+    dct:language "en" ;
+    dct:modified "2023-05-26T13:33:50.643864"^^xsd:dateTime ;
+    dct:title "Proposed Registration Decision PRD2022-08, cis-Jasmone and Trunemco"@en,
+        "Projet de décision d’homologation PRD2022-08, cis-jasmone et produit Trunemco"@fr ;
+    dcat:accessURL <https://www.canada.ca/en/health-canada/services/consumer-product-safety/pesticides-pest-management/public/consultations/proposed-registration-decisions/2022/cis-jasmone-trunemco/document.html> .
+
+<https://open.canada.ca/organization/BD26DB5E-82D2-42C1-99BB-08FCF6068FEE> a foaf:Organization ;
+    foaf:name "Health Canada"@en,
+        "Santé Canada"@fr .
+

@@ -1,0 +1,28 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://data.gov.au/dataset/bbdee6c9-5b58-4a7b-88ac-d36b42395b56> a dcat:Dataset ;
+    dct:description "Rosebank rural residential estate at Wallalong stages 3 and 4" ;
+    dct:identifier "bbdee6c9-5b58-4a7b-88ac-d36b42395b56" ;
+    dct:issued "2025-06-24T13:48:07.555109"^^xsd:dateTime ;
+    dct:modified "2025-10-19T14:08:43.771629"^^xsd:dateTime ;
+    dct:publisher <https://data.gov.au/organization/9f679b02-a5d3-4fdd-a3b0-afbb1a8f8fa6> ;
+    dct:spatial [ a dct:Location ] ;
+    dct:title "Rosebank rural residential estate at Wallalong stages 3 and 4" ;
+    dcat:distribution <https://data.gov.au/dataset/bbdee6c9-5b58-4a7b-88ac-d36b42395b56/resource/847abed0-3da1-4ba2-a9de-9cd5c820b944> ;
+    dcat:keyword "FIS" .
+
+<https://data.gov.au/dataset/bbdee6c9-5b58-4a7b-88ac-d36b42395b56/resource/847abed0-3da1-4ba2-a9de-9cd5c820b944> a dcat:Distribution ;
+    dct:format "PDF" ;
+    dct:issued "2025-10-10T00:56:24.091516"^^xsd:dateTime ;
+    dct:modified "2025-10-19T14:08:32.210844"^^xsd:dateTime ;
+    dct:title "FIS00017" ;
+    dcat:accessURL <https://datasets.seed.nsw.gov.au/dataset/e2990289-1b50-467d-b8c0-50c62273a97c/resource/aada6db0-3565-46ae-a42c-6157baa16ea1/download/rosebank-rural-residential-estate-at-wallalong-stages-3-and-4.pdf> ;
+    dcat:mediaType "application/pdf" .
+
+<https://data.gov.au/organization/9f679b02-a5d3-4fdd-a3b0-afbb1a8f8fa6> a foaf:Agent ;
+    foaf:mbox "?datansw@customerservice.nsw.gov.au" ;
+    foaf:name "NSW Department of Climate Change, Energy, the Environment and Water" .
+

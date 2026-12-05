@@ -1,0 +1,53 @@
+{
+ "conformsTo": "https://project-open-data.cio.gov/v1.1/schema",
+ "describedBy": "https://project-open-data.cio.gov/v1.1/schema/catalog.json",
+ "@context": "https://project-open-data.cio.gov/v1.1/schema/catalog.jsonld",
+ "@type": "dcat:Catalog",
+ "dataset": [
+  {
+   "@type": "dcat:Dataset",
+   "title": "Technology Transitions",
+   "description": "The Office of Technology Transitions (OTT) serves as the central hub for the technology transfer activities across the Department of Energy’s extensive R&D enterprise. At OTT, we work to ensure groundbreaking scientific discoveries achieve their maximum public return and impact, advancing the economic, energy, and national security interests of the United States. Getting that done means streamlining access to our user facilities at our 17 National Labs and sites, our world-class scientific researchers, and our sprawling portfolio of intellectual property – fostering strong internal and external partnerships that guide innovations from the lab toward the marketplace.\n\nTechnology transfer is a complex and dynamic process, and OTT is here to help you connect with DOE-powered innovation to advance discoveries and commercialize transformative, impactful technologies.",
+   "modified": "2022-09-26T19:23:11.648Z",
+   "accessLevel": "public",
+   "identifier": "DOE-019-6547658899",
+   "dataQuality": true,
+   "issued": "2022-09-26",
+   "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "rights": "true",
+   "publisher": {
+    "@type": "org:Organization",
+    "name": "Office of Technology Transitions",
+    "subOrganizationOf": {
+     "@type": "org:Organization",
+     "name": "Department of Energy"
+    }
+   },
+   "accrualPeriodicity": "irregular",
+   "contactPoint": {
+    "@type": "vcard:Contact",
+    "fn": "Robert Bectel",
+    "hasEmail": "mailto:person-10@example.org"
+   },
+   "distribution": [
+    {
+     "@type": "dcat:Distribution",
+     "accessURL": "https://www.energy.gov/technologytransitions/office-technology-transitions",
+     "title": "TT Webpage"
+    }
+   ],
+   "keyword": [
+    "technology transitions"
+   ],
+   "bureauCode": [
+    "000:00"
+   ],
+   "programCode": [
+    "000:000"
+   ],
+   "language": [
+    "en-US"
+   ]
+  }
+ ]
+}

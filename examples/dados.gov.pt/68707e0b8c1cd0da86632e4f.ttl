@@ -1,0 +1,61 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix ns1: <http://www.w3.org/ns/adms#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://publications.europa.eu/resource/authority/access-right/PUBLIC> a dcterms:RightsStatement .
+
+<https://dados.gov.pt/datasets/68707e0b8c1cd0da86632e4f?resource_id=2d54d4b0-4044-4d9d-aec2-d090b6a5e9f1> a dcat:Distribution ;
+    dcterms:description "Metainfo em formato json" ;
+    dcterms:format "json" ;
+    dcterms:identifier "2d54d4b0-4044-4d9d-aec2-d090b6a5e9f1" ;
+    dcterms:issued "2026-07-16T21:32:10.724000"^^xsd:dateTime ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-07-16T21:32:10.724000"^^xsd:dateTime ;
+    dcterms:title "Metainfo (JSON)" ;
+    dcat:accessURL <https://dados.gov.pt/api/1/datasets/r/2d54d4b0-4044-4d9d-aec2-d090b6a5e9f1> ;
+    dcat:downloadURL <https://www.ine.pt/ine/json_indicador/pindicaMeta.jsp?varcd=0012109&lang=PT> .
+
+<https://dados.gov.pt/datasets/68707e0b8c1cd0da86632e4f?resource_id=e7bdf761-7631-4364-8c9c-78ba4d830ad0> a dcat:Distribution ;
+    dcterms:description "Dataset em formato json" ;
+    dcterms:format "json" ;
+    dcterms:identifier "e7bdf761-7631-4364-8c9c-78ba4d830ad0" ;
+    dcterms:issued "2026-07-16T21:32:10.724000"^^xsd:dateTime ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-07-16T21:32:10.724000"^^xsd:dateTime ;
+    dcterms:title "Dados (JSON)" ;
+    dcat:accessURL <https://dados.gov.pt/api/1/datasets/r/e7bdf761-7631-4364-8c9c-78ba4d830ad0> ;
+    dcat:downloadURL <https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012109&lang=PT> .
+
+<https://dados.gov.pt/organizations/5ae97fa2c8d8c915d5faa3c0> a foaf:Organization ;
+    rdfs:label "Instituto Nacional de Estatística" ;
+    foaf:homepage <https://www.ine.pt> ;
+    foaf:name "Instituto Nacional de Estatística" .
+
+<https://www.ine.pt/xurl/indx/0012109> a dcat:Dataset ;
+    dcterms:accessRights <http://publications.europa.eu/resource/authority/access-right/PUBLIC> ;
+    dcterms:accrualPeriodicity <http://purl.org/cld/freq/quarterly> ;
+    dcterms:created "2026-02-11T10:18:54.732000"^^xsd:dateTime ;
+    dcterms:description """Jovens com idade entre 16 e 34 anos não empregados que não estão em educação ou formação (Série 2021 - N.º) por Local de residência (NUTS - 2024) e Grupo etário; Trimestral - INE, Inquérito ao emprego (Série - 2021)
+https://www.ine.pt/xurl/indx/0012109""" ;
+    dcterms:identifier "ine:0012109" ;
+    dcterms:modified "2026-11-04T00:00:00"^^xsd:dateTime ;
+    dcterms:publisher <https://dados.gov.pt/organizations/5ae97fa2c8d8c915d5faa3c0> ;
+    dcterms:title "Jovens com idade entre 16 e 34 anos não empregados que não estão em educação ou formação (Série 2021 - N.º)" ;
+    ns1:identifier [ a ns1:Identifier ;
+            dcterms:creator "dados.gov - Plataforma aberta de dados abertos da Administração Pública" ;
+            skos:notation "https://dados.gov.pt/datasets/68707e0b8c1cd0da86632e4f" ] ;
+    dcat:distribution <https://dados.gov.pt/datasets/68707e0b8c1cd0da86632e4f?resource_id=2d54d4b0-4044-4d9d-aec2-d090b6a5e9f1>,
+        <https://dados.gov.pt/datasets/68707e0b8c1cd0da86632e4f?resource_id=e7bdf761-7631-4364-8c9c-78ba4d830ad0> ;
+    dcat:keyword "2021",
+        "idade",
+        "ine",
+        "jovens",
+        "jovens-nao-empregados-que-nao-estao-em-educacao-ou-formacao",
+        "mercado-de-trabalho",
+        "www-ine-pt" ;
+    dcat:landingPage <https://www.ine.pt/xurl/indx/0012109> .
+

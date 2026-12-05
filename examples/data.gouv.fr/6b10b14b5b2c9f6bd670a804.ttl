@@ -1,0 +1,116 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix ns1: <http://www.w3.org/2006/vcard/ns#> .
+@prefix ns2: <http://www.w3.org/ns/adms#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://www.data.gouv.fr/datasets/6b10b14b5b2c9f6bd670a804> a dcat:Dataset ;
+    dcterms:accessRights <http://publications.europa.eu/resource/authority/access-right/PUBLIC> ;
+    dcterms:accrualPeriodicity <http://publications.europa.eu/resource/authority/frequency/CONT> ;
+    dcterms:created "2026-11-27T00:00:00"^^xsd:dateTime ;
+    dcterms:description """Répartition, par territoire, des classes d'état quantitatif des masses d'eau souterraine définies dans le cadre de la Directive Cadre sur l’Eau (DCE 2000/60/CE) et déclinées en deux classes (bon, médiocre), évaluées à partir de l’équilibre entre les prélèvements et la… Ce jeu de données regroupe 2 indicateurs complémentaires, décrits ci-dessous.  
+  
+**Noms des tables et utilisation**  
+  
+**Nom de la table** : ind_etat_quanti_meso_epsg2154 — Données géographiques (cartographie)  
+**Nom de la table** : ind_etat_quanti_meso_nogeom — Données chiffrées sans géométrie  
+  
+Les champs et les filtres à utiliser sont indiqués pour chaque indicateur. Une table peut contenir plusieurs indicateurs : il convient donc de sélectionner le champ et, le cas échéant, la catégorie correspondant au résultat recherché.  
+  
+**Indicateurs disponibles**  
+  
+**1. Répartition des classes d'état quantitatif des masses d'eau souterraine par territoire**  
+  
+**Nom de la table** : ind_etat_quanti_meso_epsg2154  
+**Description** : Répartition, par territoire, des classes d'état quantitatif des masses d'eau souterraine définies dans le cadre de la Directive Cadre sur l’Eau (DCE 2000/60/CE) et déclinées en deux classes (bon, médiocre), évaluées à partir de l’équilibre entre les prélèvements et la recharge des nappes phréatiques  
+  
+**Champ à utiliser / filtre éventuel** : geom avec symbologie sur etat_quanti selon la nomenclature : https://www.sandre.eaufrance.fr/?urn=urn:sandre:donnees:650::::::referentiel:3.1:html  
+**Unité** : Autre  
+**Périodicité de calcul** : Annuelle  
+  
+**Interprétation et limites** : Permet de caractériser l’état quantitatif des masses d’eau souterraine présentes sur les territoires étudiés, d’identifier la répartition des masses d’eau selon leur niveau de disponibilité et d’équilibre quantitatif. La classe d’état quantitatif est attribuée à l’échelle de la masse d’eau et ne caractérise pas nécessairement de manière homogène la disponibilité de la ressource sur l’ensemble du territoire qu’elle traverse. Un état quantitatif ne permet pas, à lui seul, d’identifier la cause des déséquilibres observés ni de distinguer précisément la contribution des prélèvements, de la recharge ou des conditions climatiques.  
+  
+**2. Pourcentage de classes d'état quantitatif des masses d'eau souterraine par classe d'état**  
+  
+**Nom de la table** : ind_etat_quanti_meso_nogeom  
+**Description** : Pourcentage de classes d'état quantitatif des masses d'eau souterraine par classe d'état définie dans le cadre de la Directive Cadre sur l’Eau (DCE 2000/60/CE) et déclinées en deux classes (bon, médiocre), évaluées à partir de l’équilibre entre les prélèvements et la recharge des nappes phréatiques  
+  
+**Champ à utiliser / filtre éventuel** : ratio avec champ « categorie » ≠ « total »  
+**Unité** : %  
+**Périodicité de calcul** : Annuelle  
+  
+**Interprétation et limites** : Permet de caractériser l’état quantitatif des masses d’eau souterraine présentes sur les territoires étudiés, d’identifier la répartition des masses d’eau selon leur niveau de disponibilité et d’équilibre quantitatif. La classe d’état quantitatif est attribuée à l’échelle de la masse d’eau et ne caractérise pas nécessairement de manière homogène la disponibilité de la ressource sur l’ensemble du territoire qu’elle traverse. Un état quantitatif ne permet pas, à lui seul, d’identifier la cause des déséquilibres observés ni de distinguer précisément la contribution des prélèvements, de la recharge ou des conditions climatiques.""" ;
+    dcterms:identifier "FR-200052264-A0316-0000" ;
+    dcterms:publisher <https://www.data.gouv.fr/organizations/55df259f88ee386e57a46ec2> ;
+    dcterms:title "DONNEE - Classes d'état quantitatif des masses d'eau souterraine - Grand Est" ;
+    ns2:identifier [ a ns2:Identifier ;
+            dcterms:creator "data.gouv.fr" ;
+            skos:notation "https://www.data.gouv.fr/datasets/6b10b14b5b2c9f6bd670a804" ] ;
+    dcat:contactPoint <https://www.data.gouv.fr/api/1/contacts/6b0e0e30d28f2a426b98f0ee/> ;
+    dcat:distribution <https://www.data.gouv.fr/datasets/6b10b14b5b2c9f6bd670a804?resource_id=01c4f0aa-3d39-4b1a-af00-cca5e0e4e09b>,
+        <https://www.data.gouv.fr/datasets/6b10b14b5b2c9f6bd670a804?resource_id=5089157b-1bf7-4e9d-b90b-dcf025b0c32c>,
+        <https://www.data.gouv.fr/datasets/6b10b14b5b2c9f6bd670a804?resource_id=520a19de-09aa-44ac-8484-3503695d9748> ;
+    dcat:landingPage <https://www.data.gouv.fr/datasets/donnee-classes-detat-quantitatif-des-masses-deau-souterraine-grand-est> .
+
+<http://publications.europa.eu/resource/authority/access-right/PUBLIC> a dcterms:RightsStatement .
+
+<https://www.data.gouv.fr/datasets/6b10b14b5b2c9f6bd670a804?resource_id=01c4f0aa-3d39-4b1a-af00-cca5e0e4e09b> a dcat:Distribution ;
+    dcterms:description "Carte état écologique des masses d eau souterraines, avec surface et pourcentage en m2" ;
+    dcterms:format "wms" ;
+    dcterms:identifier "01c4f0aa-3d39-4b1a-af00-cca5e0e4e09b" ;
+    dcterms:rights "License Not Specified" ;
+    dcterms:title "ind_etat_quanti_meso_epsg2154" ;
+    dcat:accessService [ a dcat:DataService ;
+            dcterms:conformsTo <http://www.opengeospatial.org/standards/wms> ;
+            dcterms:rights "License Not Specified" ;
+            dcterms:title "ind_etat_quanti_meso_epsg2154" ;
+            dcat:contactPoint <https://www.data.gouv.fr/api/1/contacts/6b0e0e30d28f2a426b98f0ee/> ;
+            dcat:endpointDescription <https://www.datagrandest.fr/geoserver/obs-eau-prod/wms?service=WMS&request=GetCapabilities> ;
+            dcat:endpointURL <https://www.datagrandest.fr/geoserver/obs-eau-prod/wms> ] ;
+    dcat:accessURL <https://www.data.gouv.fr/api/1/datasets/r/01c4f0aa-3d39-4b1a-af00-cca5e0e4e09b> ;
+    dcat:downloadURL <https://www.datagrandest.fr/geoserver/obs-eau-prod/wms?service=WMS&request=GetCapabilities> .
+
+<https://www.data.gouv.fr/datasets/6b10b14b5b2c9f6bd670a804?resource_id=5089157b-1bf7-4e9d-b90b-dcf025b0c32c> a dcat:Distribution ;
+    dcterms:description "Indicateur état écologique des masses d eau souterraines, avec surface et pourcentage en m2" ;
+    dcterms:format "wfs" ;
+    dcterms:identifier "5089157b-1bf7-4e9d-b90b-dcf025b0c32c" ;
+    dcterms:rights "License Not Specified" ;
+    dcterms:title "obs-eau-prod:ind_etat_quanti_meso_nogeom" ;
+    dcat:accessService [ a dcat:DataService ;
+            dcterms:conformsTo <http://www.opengeospatial.org/standards/wfs> ;
+            dcterms:rights "License Not Specified" ;
+            dcterms:title "obs-eau-prod:ind_etat_quanti_meso_nogeom" ;
+            dcat:contactPoint <https://www.data.gouv.fr/api/1/contacts/6b0e0e30d28f2a426b98f0ee/> ;
+            dcat:endpointDescription <https://www.datagrandest.fr/geoserver/obs-eau-prod/wfs?service=WFS&request=GetCapabilities> ;
+            dcat:endpointURL <https://www.datagrandest.fr/geoserver/obs-eau-prod/wfs> ] ;
+    dcat:accessURL <https://www.data.gouv.fr/api/1/datasets/r/5089157b-1bf7-4e9d-b90b-dcf025b0c32c> ;
+    dcat:downloadURL <https://www.datagrandest.fr/geoserver/obs-eau-prod/wfs?service=WFS&request=GetCapabilities> .
+
+<https://www.data.gouv.fr/datasets/6b10b14b5b2c9f6bd670a804?resource_id=520a19de-09aa-44ac-8484-3503695d9748> a dcat:Distribution ;
+    dcterms:description "Carte état écologique des masses d eau souterraines, avec surface et pourcentage en m2" ;
+    dcterms:format "wfs" ;
+    dcterms:identifier "520a19de-09aa-44ac-8484-3503695d9748" ;
+    dcterms:rights "License Not Specified" ;
+    dcterms:title "obs-eau-prod:ind_etat_quanti_meso_epsg2154" ;
+    dcat:accessService [ a dcat:DataService ;
+            dcterms:conformsTo <http://www.opengeospatial.org/standards/wfs> ;
+            dcterms:rights "License Not Specified" ;
+            dcterms:title "obs-eau-prod:ind_etat_quanti_meso_epsg2154" ;
+            dcat:contactPoint <https://www.data.gouv.fr/api/1/contacts/6b0e0e30d28f2a426b98f0ee/> ;
+            dcat:endpointDescription <https://www.datagrandest.fr/geoserver/obs-eau-prod/wfs?service=WFS&request=GetCapabilities> ;
+            dcat:endpointURL <https://www.datagrandest.fr/geoserver/obs-eau-prod/wfs> ] ;
+    dcat:accessURL <https://www.data.gouv.fr/api/1/datasets/r/520a19de-09aa-44ac-8484-3503695d9748> ;
+    dcat:downloadURL <https://www.datagrandest.fr/geoserver/obs-eau-prod/wfs?service=WFS&request=GetCapabilities> .
+
+<https://www.data.gouv.fr/organizations/55df259f88ee386e57a46ec2> a foaf:Organization ;
+    rdfs:label "Région GRAND EST" ;
+    foaf:homepage <https://www.grandest.fr> ;
+    foaf:name "Région GRAND EST" .
+
+<https://www.data.gouv.fr/api/1/contacts/6b0e0e30d28f2a426b98f0ee/> a ns1:Kind ;
+    ns1:fn "Région Grand Est" ;
+    ns1:hasEmail <mailto:observatoire-eau@grandest.fr> .
+

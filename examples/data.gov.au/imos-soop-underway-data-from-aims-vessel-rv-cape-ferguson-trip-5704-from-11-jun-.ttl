@@ -1,0 +1,79 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix gsp: <http://www.opengis.net/ont/geosparql#> .
+@prefix locn: <http://www.w3.org/ns/locn#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://data.gov.au/dataset/92b91d1d-6ec1-4f74-83d9-41d3a579bad5> a dcat:Dataset ;
+    dct:description """'Ships of Opportunity' (SOOP) is a facility of the Australian 'Integrated Marine Observing System' (IMOS) project. This data set was collected by the SOOP sub-facility 'Sensors on Tropical Research Vessels' aboard the RV Cape Ferguson Trip 5704.
+
+Instrumentation was deployed for measuring Seawater Intake Temperature at 1.9m  on trip 5704 from 11 Jun 2013 through to 24 Jun 2013, and the installation was located at/on RV Cape Ferguson. Sensor deployed was a SBE 38 remote temperature sensor manufactured by Sea-Bird Electronics, Inc., model SBE 38. 
+
+Instrumentation was deployed for measuring Salinity at 1.9m  on trip 5704 from 11 Jun 2013 through to 24 Jun 2013, and the installation was located at/on RV Cape Ferguson. Sensor deployed was a SBE 21 conductivity cell manufactured by Sea-Bird Electronics, Inc., model SBE 21. 
+
+Instrumentation was deployed for measuring Turbidity at 1.9m  on trip 5704 from 11 Jun 2013 through to 24 Jun 2013, and the installation was located at/on RV Cape Ferguson. Sensor deployed was a Wet Labs FLNTU-RT Optical sensor (Turbidity and Fluorescence) manufactured by Wetlabs, model FLNTU-RT. 
+
+Instrumentation was deployed for measuring Fluorescence at 1.9m  on trip 5704 from 11 Jun 2013 through to 24 Jun 2013, and the installation was located at/on RV Cape Ferguson. Sensor deployed was a Wet Labs FLNTU-RT Optical sensor (Turbidity and Fluorescence) manufactured by Wetlabs, model FLNTU-RT.""" ;
+    dct:identifier "f1fc1b90-d7e9-4cb0-998d-3ba04e773cfa" ;
+    dct:issued "2017-06-24T14:12:58.239304"^^xsd:dateTime ;
+    dct:modified "2023-08-11T08:48:22.570429"^^xsd:dateTime ;
+    dct:publisher <https://data.gov.au/organization/cd2fe71e-4353-41a3-9201-05602b04110d> ;
+    dct:spatial [ a dct:Location ;
+            locn:geometry "POINT (146.9779 -19.1849)"^^gsp:wktLiteral ] ;
+    dct:title "IMOS SOOP Underway Data from AIMS Vessel RV Cape Ferguson Trip 5704 From 11 Jun 2013 To 24 Jun 2013" ;
+    dcat:distribution <https://data.gov.au/dataset/92b91d1d-6ec1-4f74-83d9-41d3a579bad5/resource/adedcaa1-4986-44fd-ad85-6977b7a4f921>,
+        <https://data.gov.au/dataset/92b91d1d-6ec1-4f74-83d9-41d3a579bad5/resource/e088ad8e-9dc6-4d2e-a845-6940d4410586>,
+        <https://data.gov.au/dataset/92b91d1d-6ec1-4f74-83d9-41d3a579bad5/resource/e347f10e-fae5-479f-88f7-171021fb8ddf>,
+        <https://data.gov.au/dataset/92b91d1d-6ec1-4f74-83d9-41d3a579bad5/resource/e3b8fdf1-14c7-4d13-8ce8-1b2741745cc3> ;
+    dcat:keyword "Bathymetry",
+        "Biological Oceanography",
+        "Chemical Oceanography",
+        "Conductivity",
+        "EARTH SCIENCES",
+        "Fluorescence",
+        "IMOS Sub-Facility",
+        "Ocean Chemistry",
+        "Ocean Optics",
+        "Ocean Temperature",
+        "Oceanography",
+        "Oceans",
+        "Physical Oceanography",
+        "SOOP-TRV",
+        "Sensors on Tropical Research Vessels",
+        "Thermosalinographs",
+        "Turbidity",
+        "Water Temperature" .
+
+<https://data.gov.au/dataset/92b91d1d-6ec1-4f74-83d9-41d3a579bad5/resource/adedcaa1-4986-44fd-ad85-6977b7a4f921> a dcat:Distribution ;
+    dct:description "WMS Layer for underway data from trip:5704 from 11 Jun 2013 until 24 Jun 2013" ;
+    dct:format "WMS" ;
+    dct:issued "2017-10-10T05:22:11.917985"^^xsd:dateTime ;
+    dct:modified "2023-08-11T08:48:22.578565"^^xsd:dateTime ;
+    dct:title "aims:AIMS_TRIP_5704" ;
+    dcat:accessURL <http://maps.aims.gov.au/geoserver/wms> .
+
+<https://data.gov.au/dataset/92b91d1d-6ec1-4f74-83d9-41d3a579bad5/resource/e088ad8e-9dc6-4d2e-a845-6940d4410586> a dcat:Distribution ;
+    dct:format "HTML" ;
+    dct:issued "2017-10-10T05:22:11.917958"^^xsd:dateTime ;
+    dct:modified "2023-08-11T08:48:22.578350"^^xsd:dateTime ;
+    dct:title "Automatically Checked Underway Data - RV Cape Ferguson Trip 5704 From 11 Jun 2013 Until 25 Jun 2013 (Quality Controlled Data)" ;
+    dcat:accessURL <http://data.aims.gov.au/aimsrtds/datatool.xhtml?qc=level1&channels=22497%2C22498%2C22499%2C22500> .
+
+<https://data.gov.au/dataset/92b91d1d-6ec1-4f74-83d9-41d3a579bad5/resource/e347f10e-fae5-479f-88f7-171021fb8ddf> a dcat:Distribution ;
+    dct:format "KML" ;
+    dct:issued "2017-10-10T05:22:11.917979"^^xsd:dateTime ;
+    dct:modified "2023-08-11T08:48:22.578468"^^xsd:dateTime ;
+    dct:title "Google Earth KML for trip:5704" ;
+    dcat:accessURL <http://data.aims.gov.au/gbroosdata/services/kml/underway/5704/level1> .
+
+<https://data.gov.au/dataset/92b91d1d-6ec1-4f74-83d9-41d3a579bad5/resource/e3b8fdf1-14c7-4d13-8ce8-1b2741745cc3> a dcat:Distribution ;
+    dct:format "HTML" ;
+    dct:issued "2017-10-10T05:22:11.917989"^^xsd:dateTime ;
+    dct:modified "2023-08-11T08:48:22.578662"^^xsd:dateTime ;
+    dct:title "Point of truth URL of this metadata record" ;
+    dcat:accessURL <http://data.aims.gov.au/metadataviewer/faces/view.xhtml?uuid=f1fc1b90-d7e9-4cb0-998d-3ba04e773cfa> .
+
+<https://data.gov.au/organization/cd2fe71e-4353-41a3-9201-05602b04110d> a foaf:Agent ;
+    foaf:name "Australian Institute of Marine Science" .
+

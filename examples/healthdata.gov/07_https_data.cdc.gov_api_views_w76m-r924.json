@@ -1,0 +1,64 @@
+{
+ "@context": "https://project-open-data.cio.gov/v1.1/schema/catalog.jsonld",
+ "@id": "https://healthdata.gov/data.json",
+ "@type": "dcat:Catalog",
+ "conformsTo": "https://project-open-data.cio.gov/v1.1/schema",
+ "describedBy": "https://project-open-data.cio.gov/v1.1/schema/catalog.json",
+ "dataset": [
+  {
+   "accessLevel": "public",
+   "landingPage": "https://www.cdc.gov/vaccines/vaxview/index.html",
+   "bureauCode": [
+    "009:20"
+   ],
+   "issued": "2023-12-16",
+   "@type": "dcat:Dataset",
+   "modified": "2026-09-10",
+   "keyword": [
+    "covid-19 vaccination",
+    "adults",
+    "iqvia"
+   ],
+   "contactPoint": {
+    "@type": "vcard:Contact",
+    "fn": "VaxView Team",
+    "hasEmail": "mailto:VaxView@cdc.gov"
+   },
+   "publisher": {
+    "@type": "org:Organization",
+    "name": "Centers for Disease Control and Prevention"
+   },
+   "identifier": "https://data.cdc.gov/api/views/w76m-r924",
+   "description": "Weekly Cumulative Estimated Number of Updated 2023-24 COVID-19 Vaccinations Administered in Pharmacies and Physical Medical Offices, Adults 18 Years and Older, United States \n\n• Estimated number of updated COVID-19 vaccinations among adults 18 years and older is assessed through IQVIA (https://www.iqvia.com/) as a source of information on vaccinations administered in retail pharmacies (include chain, mass merchandise, food stores, and independent pharmacies) and physician medical offices. \n\n• Starting in September 2023, the CDC recommended the updated 2023-2024 COVID-19 vaccine for adults ages 18 years and older.",
+   "title": "Weekly Cumulative Estimated Number of Updated 2023-24 COVID-19 Vaccinations Administered in Pharmacies and Physician Medical Offices, Adults 18 years and older, United States, Data Source(s): IQVIA Pharmacy and Physician Medical Office Claims",
+   "programCode": [
+    "009:020"
+   ],
+   "distribution": [
+    {
+     "@type": "dcat:Distribution",
+     "downloadURL": "https://data.cdc.gov/api/v3/views/w76m-r924/export.csv?accessType=DOWNLOAD",
+     "mediaType": "text/csv"
+    },
+    {
+     "@type": "dcat:Distribution",
+     "downloadURL": "https://data.cdc.gov/api/v3/views/w76m-r924/query.json?accessType=DOWNLOAD",
+     "mediaType": "application/json"
+    },
+    {
+     "@type": "dcat:Distribution",
+     "downloadURL": "https://data.cdc.gov/api/v3/views/w76m-r924/query.xml?accessType=DOWNLOAD",
+     "mediaType": "application/xml"
+    }
+   ],
+   "spatial": "United States - National",
+   "license": "https://www.usa.gov/government-works",
+   "theme": [
+    "Vaccinations"
+   ],
+   "language": [
+    "English"
+   ]
+  }
+ ]
+}

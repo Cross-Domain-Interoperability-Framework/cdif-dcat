@@ -1,0 +1,119 @@
+PREFIX dcat:   <http://www.w3.org/ns/dcat#>
+PREFIX dcatap: <http://data.europa.eu/r5r/>
+PREFIX dct:    <http://purl.org/dc/terms/>
+PREFIX foaf:   <http://xmlns.com/foaf/0.1/>
+PREFIX locn:   <http://www.w3.org/ns/locn#>
+PREFIX org:    <http://www.w3.org/ns/org#>
+PREFIX prov:   <http://www.w3.org/ns/prov#>
+PREFIX rdf:    <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs:   <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX vcard:  <http://www.w3.org/2006/vcard/ns#>
+
+_:b0    rdf:type       foaf:Organization;
+        locn:address   [ rdf:type           locn:Address;
+                         locn:adminUnitL1   "Malta";
+                         locn:postCode      "FRN 1230";
+                         locn:postName      "Floriana";
+                         locn:thoroughfare  "St Francis Ravelin"
+                       ];
+        org:hasMember  [ rdf:type      foaf:Person;
+                         org:memberOf  _:b0;
+                         foaf:name     "Planning Authority"
+                       ];
+        foaf:homepage  <https://www.pa.org.mt>;
+        foaf:mbox      <mailto:inspire@pa.org.mt>;
+        foaf:name      "Planning Authority Malta" .
+
+<urn:edp-geo-harvest:c2596b4c-0296-415a-bdd5-6b88ccc719d2_ds>
+        rdf:type                  dcat:DataService;
+        <http://data.europa.eu/930/serviceProtocol>
+                <http://www.opengeospatial.org/standards/wfs>;
+        <http://data.europa.eu/930/serviceType>
+                <http://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceType/download>;
+        dct:title                 "WFS"@en;
+        dcat:endpointDescription  <https://haleconnect.com/ows/services/org.1261.d6ef3ad5-30c5-43a0-9648-a55c0931ab33_wfs?SERVICE=WFS&Request=GetCapabilities>;
+        dcat:endpointURL          <https://haleconnect.com/ows/services/org.1261.d6ef3ad5-30c5-43a0-9648-a55c0931ab33_wfs> .
+
+<http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/pointOfContact>
+        rdf:type  dcat:Role .
+
+<http://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess/noLimitations>
+        rdf:type  dct:RightsStatement .
+
+<http://data.europa.eu/88u/distribution/3a6ef195-7279-4c76-8149-67efa01387ce>
+        rdf:type            dcat:Distribution;
+        dct:accessRights    <http://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess/noLimitations>;
+        dct:format          <http://publications.europa.eu/resource/authority/file-type/WFS_SRVC>;
+        dct:issued          "2023-10-10"^^<http://www.w3.org/2001/XMLSchema#date>;
+        dct:license         [ rdf:type    dct:LicenseDocument;
+                              rdfs:label  "Attribution-NonCommercial-NoDerivatives 4.0 International"@en
+                            ];
+        dct:modified        "2024-08-13"^^<http://www.w3.org/2001/XMLSchema#date>;
+        dct:title           "download"@en;
+        dcat:accessService  <urn:edp-geo-harvest:c2596b4c-0296-415a-bdd5-6b88ccc719d2_ds>;
+        dcat:accessURL      <https://haleconnect.com/ows/services/org.1261.d6ef3ad5-30c5-43a0-9648-a55c0931ab33_wfs?SERVICE=WFS&Request=GetCapabilities> .
+
+<http://data.europa.eu/88u/dataset/c2596b4c-0296-415a-bdd5-6b88ccc719d2>
+        rdf:type                      dcat:Dataset;
+        <http://data.europa.eu/930/referenceSystem>
+                <http://www.opengis.net/def/crs/EPSG/0/3045> , <http://www.opengis.net/def/crs/EPSG/0/3035>;
+        <http://data.europa.eu/930/resourceType>
+                <http://inspire.ec.europa.eu/metadata-codelist/ResourceType/dataset>;
+        dcatap:applicableLegislation  <http://data.europa.eu/eli/dir/2007/2/oj>;
+        dct:conformsTo                <http://data.europa.eu/eli/reg/2009/976>;
+        dct:created                   "2023-10-10"^^<http://www.w3.org/2001/XMLSchema#date>;
+        dct:description               "US.CPDsites"@hr-t-en-t0-mtec , "US.CPDsites"@pl-t-en-t0-mtec , "US.CPD-webbplatser"@sv-t-en-t0-mtec , "US.CPDsites"@en , "Site-urile US.CPD"@ro-t-en-t0-mtec , "US.CPDsites"@fr-t-en-t0-mtec , "US.CPDstránky"@sk-t-en-t0-mtec , "US.CPDsites"@uk-t-en-t0-mtec , "US.CPD-sivustot"@fi-t-en-t0-mtec , "Webové stránky US.CPD"@cs-t-en-t0-mtec , "Sítios Web da US.CPD"@pt-t-en-t0-mtec , "US.CPDsites"@mt-t-en-t0-mtec , "US.CPD vietnes"@lv-t-en-t0-mtec , "US.CPDsites"@hu-t-en-t0-mtec , "US.CPDsites"@lt-t-en-t0-mtec , "US.CPDsites"@nl-t-en-t0-mtec , "Списък на полицейските участъци в САЩ"@bg-t-en-t0-mtec , "US.CPDsites"@el-t-en-t0-mtec , "US.CPDsites"@de-t-en-t0-mtec , "US.CPDsites"@it-t-en-t0-mtec , "US.CPDsites"@da-t-en-t0-mtec , "US.CPDsites"@es-t-en-t0-mtec , "US.CPDsites"@sl-t-en-t0-mtec , "US.CPDsaidid"@et-t-en-t0-mtec , "Suíomhanna gréasáin US.CPD"@ga-t-en-t0-mtec;
+        dct:issued                    "2023-10-10"^^<http://www.w3.org/2001/XMLSchema#date>;
+        dct:modified                  "2024-08-13"^^<http://www.w3.org/2001/XMLSchema#date>;
+        dct:spatial                   [ rdf:type   dct:Location;
+                                        dcat:bbox  "POLYGON((14.272509 36.0264188,14.5095122 36.0264188,14.5095122 35.819675,14.272509 35.819675,14.272509 36.0264188))"^^<http://www.opengis.net/ont/geosparql#wktLiteral>
+                                      ];
+        dct:title                     "Списък на полицейските участъци в САЩ"@bg-t-en-t0-mtec , "US.CPDsites"@en , "Webové stránky US.CPD"@cs-t-en-t0-mtec , "US.CPDsites"@da-t-en-t0-mtec , "US.CPDsites"@it-t-en-t0-mtec , "US.CPDsites"@el-t-en-t0-mtec , "US.CPDsites"@hr-t-en-t0-mtec , "Sítios Web da US.CPD"@pt-t-en-t0-mtec , "US.CPDsites"@es-t-en-t0-mtec , "US.CPDsites"@sl-t-en-t0-mtec , "US.CPD vietnes"@lv-t-en-t0-mtec , "US.CPDsites"@lt-t-en-t0-mtec , "US.CPDstránky"@sk-t-en-t0-mtec , "US.CPDsites"@pl-t-en-t0-mtec , "US.CPDsites"@de-t-en-t0-mtec , "Site-urile US.CPD"@ro-t-en-t0-mtec , "US.CPDsites"@fr-t-en-t0-mtec , "US.CPDsites"@nl-t-en-t0-mtec , "Suíomhanna gréasáin US.CPD"@ga-t-en-t0-mtec , "US.CPDsites"@uk-t-en-t0-mtec , "US.CPDsites"@mt-t-en-t0-mtec , "US.CPD-sivustot"@fi-t-en-t0-mtec , "US.CPDsites"@hu-t-en-t0-mtec , "US.CPD-webbplatser"@sv-t-en-t0-mtec , "US.CPDsaidid"@et-t-en-t0-mtec;
+        dcat:contactPoint             [ rdf:type                 vcard:Individual;
+                                        vcard:fn                 "Planning Authority";
+                                        vcard:hasAddress         [ rdf:type              vcard:Address;
+                                                                   vcard:country-name    "Malta";
+                                                                   vcard:locality        "Floriana";
+                                                                   vcard:postal-code     "FRN 1230";
+                                                                   vcard:street-address  "St Francis Ravelin"
+                                                                 ];
+                                        vcard:hasEmail           <mailto:inspire@pa.org.mt>;
+                                        vcard:hasURL             <https://www.pa.org.mt>;
+                                        vcard:organization-name  "Planning Authority Malta"
+                                      ];
+        dcat:distribution             <http://data.europa.eu/88u/distribution/3a6ef195-7279-4c76-8149-67efa01387ce>;
+        dcat:keyword                  "infoFeatureAccessService"@en;
+        dcat:theme                    <http://inspire.ec.europa.eu/theme/us>;
+        prov:qualifiedAttribution     [ rdf:type      prov:Attribution;
+                                        dcat:hadRole  <http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/pointOfContact>;
+                                        prov:agent    _:b0
+                                      ];
+        prov:wasUsedBy                [ rdf:type                   prov:Activity;
+                                        prov:generated             [ rdf:type         prov:Entity;
+                                                                     dct:description  "See the referenced specification"@en;
+                                                                     dct:type         <http://inspire.ec.europa.eu/metadata-codelist/DegreeOfConformity/conformant>
+                                                                   ];
+                                        prov:qualifiedAssociation  [ rdf:type      prov:Association;
+                                                                     prov:hadPlan  [ rdf:type             prov:Plan;
+                                                                                     prov:wasDerivedFrom  <http://data.europa.eu/eli/reg/2009/976>
+                                                                                   ]
+                                                                   ]
+                                      ];
+        foaf:isPrimaryTopicOf         []  .
+
+<http://www.opengeospatial.org/standards/wfs>
+        rdf:type  dct:Standard .
+
+<http://www.opengis.net/def/crs/EPSG/0/3035>
+        rdf:type  dct:Standard;
+        dct:type  <http://inspire.ec.europa.eu/metadata-codelist/SpatialReferenceSystem> .
+
+<http://data.europa.eu/eli/reg/2009/976>
+        rdf:type  prov:Entity .
+
+<http://www.opengis.net/def/crs/EPSG/0/3045>
+        rdf:type  dct:Standard;
+        dct:type  <http://inspire.ec.europa.eu/metadata-codelist/SpatialReferenceSystem> .
+
+<http://publications.europa.eu/resource/authority/file-type/WFS_SRVC>
+        rdf:type  dct:MediaType .

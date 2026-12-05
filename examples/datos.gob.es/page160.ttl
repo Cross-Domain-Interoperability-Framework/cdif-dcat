@@ -1,0 +1,56 @@
+@prefix dct:   <http://purl.org/dc/terms/> .
+@prefix rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xsd:   <http://www.w3.org/2001/XMLSchema#> .
+@prefix api:   <http://purl.org/linked-data/api/vocab#> .
+@prefix dcat:  <http://www.w3.org/ns/dcat#> .
+
+<https://datos.gob.es/catalogo/ea0041268-modulacion-diferencial-de-la-firma-de-lipidos-en-zea-mays-l-resistente-y-susceptible-de-las-lineas-de-inbredo-despues-de-fusarium-verticillioides-infeccion-traduccion-automatica/resource/31796b3d-b9fc-4fe1-a768-7a7db563bd13>
+        a                 dcat:Distribution ;
+        dct:title         "README.txt"@es ;
+        dcat:accessURL    <https://digital.csic.es/bitstream/10261/400952/3/README.txt> ;
+        dcat:byteSize     3022 ;
+        dcat:downloadURL  <https://digital.csic.es/bitstream/10261/400952/3/README.txt> .
+
+<https://datos.gob.es/catalogo/ea0041268-modulacion-diferencial-de-la-firma-de-lipidos-en-zea-mays-l-resistente-y-susceptible-de-las-lineas-de-inbredo-despues-de-fusarium-verticillioides-infeccion-traduccion-automatica/resource/5fda36ac-64a0-4cc1-b04b-a184ae7523b1>
+        a                 dcat:Distribution ;
+        dct:title         "Differential_modulation_Carbonell_Rozas.zip"@es ;
+        dcat:accessURL    <https://digital.csic.es/bitstream/10261/400952/1/Differential_modulation_Carbonell_Rozas.zip> ;
+        dcat:byteSize     5416750 ;
+        dcat:downloadURL  <https://digital.csic.es/bitstream/10261/400952/1/Differential_modulation_Carbonell_Rozas.zip> .
+
+<https://datos.gob.es/catalogo/ea0041268-modulacion-diferencial-de-la-firma-de-lipidos-en-zea-mays-l-resistente-y-susceptible-de-las-lineas-de-inbredo-despues-de-fusarium-verticillioides-infeccion-traduccion-automatica>
+        a                  dcat:Dataset ;
+        dct:description    "Lipidomics dataset obtained on a UHPLC-TWIMS-QTOF instrument for F. verticillioides infected mazie samples and used for the manuscript entitled \"Differential modulation of the lipid signature in Zea mays L. resistant and susceptible inbred lines after Fusarium verticillioides infection\" by L. Carbonell-Rozas et al., submitted to JAFC on December 2024."@en , "Dataset Lipidomics obtenido en un instrumento UHPLC-TWIMS-QTOF para muestras de mazie infectadas F. verticillioides y utilizado para el manuscrito titulado \"Modulación diferencial de la firma lípido en Zea mays L. resistente y susceptible de las líneas de inbredo después de la infección Fusarium verticillioides\" por L. Carbonell-Rozas et al., presentado a JAFC el 2024 diciembre. (Traducción automática)"@es ;
+        dct:identifier     "http://hdl.handle.net/10261/400952"^^xsd:string ;
+        dct:issued         "2024-12-14"^^xsd:date ;
+        dct:language       <http://publications.europa.eu/resource/authority/language/SPA> , <http://publications.europa.eu/resource/authority/language/ENG> ;
+        dct:modified       "2026-06-18"^^xsd:date ;
+        dct:publisher      <http://datos.gob.es/recurso/sector-publico/org/Organismo/EA0041268> ;
+        dct:temporal       <https://caoba.csic.es/bnode/Nfbc82ef1020f4934be1aba4b9a8cd219> , <https://caoba.csic.es/bnode/N46de1269e8404335890ed04fca493eb0> ;
+        dct:title          "Differential modulation of the lipid signature in Zea mays L. resistant and susceptible inbred lines after Fusarium verticillioides infection"@en , "Modulación diferencial de la firma de lípidos en Zea mays L. resistente y susceptible de las líneas de inbredo después de Fusarium verticillioides infección (Traducción automática)"@es ;
+        dcat:distribution  <https://datos.gob.es/catalogo/ea0041268-modulacion-diferencial-de-la-firma-de-lipidos-en-zea-mays-l-resistente-y-susceptible-de-las-lineas-de-inbredo-despues-de-fusarium-verticillioides-infeccion-traduccion-automatica/resource/5fda36ac-64a0-4cc1-b04b-a184ae7523b1> , <https://datos.gob.es/catalogo/ea0041268-modulacion-diferencial-de-la-firma-de-lipidos-en-zea-mays-l-resistente-y-susceptible-de-las-lineas-de-inbredo-despues-de-fusarium-verticillioides-infeccion-traduccion-automatica/resource/31796b3d-b9fc-4fe1-a768-7a7db563bd13> ;
+        dcat:keyword       "Lipidomics"@es , "IMS"@es , "Fumonisins"@es ;
+        dcat:theme         <http://datos.gob.es/kos/sector-publico/sector/ciencia-tecnologia> .
+
+<http://datos.gob.es/apidata/catalog/dataset.ttl>
+        a               api:ListEndpoint ;
+        dct:hasPart     <http://datos.gob.es/apidata/catalog/dataset.ttl?_pageSize=1&_page=160> ;
+        api:definition  <http://datos.gob.es/apidata/catalog/meta/dataset.ttl> .
+
+<http://datos.gob.es/apidata/catalog/dataset.ttl?_pageSize=1&_page=160>
+        a                            api:Page ;
+        <http://a9.com/-/spec/opensearch/1.1/itemsPerPage>
+                "1"^^xsd:long ;
+        <http://a9.com/-/spec/opensearch/1.1/startIndex>
+                "161"^^xsd:long ;
+        dct:isPartOf                 <http://datos.gob.es/apidata/catalog/dataset.ttl> ;
+        api:definition               <http://datos.gob.es/apidata/catalog/meta/dataset.ttl> ;
+        api:extendedMetadataVersion  <http://datos.gob.es/apidata/catalog/dataset.ttl?_pageSize=1&_page=160&_metadata=all> ;
+        api:items                    ( <https://datos.gob.es/catalogo/ea0041268-modulacion-diferencial-de-la-firma-de-lipidos-en-zea-mays-l-resistente-y-susceptible-de-las-lineas-de-inbredo-despues-de-fusarium-verticillioides-infeccion-traduccion-automatica> ) ;
+        api:page                     "160"^^xsd:long ;
+        <http://www.w3.org/1999/xhtml/vocab#first>
+                <http://datos.gob.es/apidata/catalog/dataset.ttl?_page=0> ;
+        <http://www.w3.org/1999/xhtml/vocab#next>
+                <http://datos.gob.es/apidata/catalog/dataset.ttl?_page=161> ;
+        <http://www.w3.org/1999/xhtml/vocab#prev>
+                <http://datos.gob.es/apidata/catalog/dataset.ttl?_page=159> .

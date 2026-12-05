@@ -1,0 +1,143 @@
+PREFIX dcat:   <http://www.w3.org/ns/dcat#>
+PREFIX dcatap: <http://data.europa.eu/r5r/>
+PREFIX dct:    <http://purl.org/dc/terms/>
+PREFIX edp:    <https://europeandataportal.eu/voc#>
+PREFIX foaf:   <http://xmlns.com/foaf/0.1/>
+PREFIX locn:   <http://www.w3.org/ns/locn#>
+PREFIX prov:   <http://www.w3.org/ns/prov#>
+PREFIX rdf:    <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs:   <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX skos:   <http://www.w3.org/2004/02/skos/core#>
+PREFIX spdx:   <http://spdx.org/rdf/terms#>
+PREFIX vcard:  <http://www.w3.org/2006/vcard/ns#>
+
+<http://data.europa.eu/88u/dataset/5b82972b-f650-4506-b213-f0ae984a275b>
+        rdf:type                      dcat:Dataset;
+        <http://data.europa.eu/930/referenceSystem>
+                <http://www.opengis.net/def/crs/EPSG/0/25832> , <http://www.opengis.net/def/crs/EPSG/0/31467> , <http://www.opengis.net/def/crs/EPSG/0/4326> , <http://www.opengis.net/def/crs/EPSG/0/4258>;
+        <http://data.europa.eu/930/resourceType>
+                <http://inspire.ec.europa.eu/metadata-codelist/ResourceType/dataset>;
+        dcatap:applicableLegislation  <http://data.europa.eu/eli/dir/2007/2/2019-06-26>;
+        dct:conformsTo                [ rdf:type    dct:Standard;
+                                        dct:issued  "2009-10-20"^^<http://www.w3.org/2001/XMLSchema#date>;
+                                        dct:title   "VERORDNUNG (EG) Nr. 976/2009 DER KOMMISSION vom 19. Oktober 2009 zur Durchführung der Richtlinie 2007/2/EG des Europäischen Parlaments und des Rates hinsichtlich der Netzdienste"@de
+                                      ];
+        dct:created                   "2021-06-10"^^<http://www.w3.org/2001/XMLSchema#date>;
+        dct:description               "WFS-tjeneste for byudviklingsplanen »Neckartal-/Enzstraße Münster Plan 461.57« for byen Stuttgart fra XPlanung 5.0. Beskrivelse: Byudviklingsplan for byen Stuttgart."@da-t-de-t0-mtec , "Is-servizz tad-WFS tal-pjan ta’ żvilupp urban “Neckartal-/Enzstraße Münster Plan 461.57” tal-belt ta’ Stuttgart minn XPlanung 5.0. Deskrizzjoni: Pjan ta’ żvilupp urban tal-belt ta’ Stuttgart."@mt-t-de-t0-mtec , "Stuttgartin kaupungin kaupunkikehityssuunnitelman ”Neckartal-/Enzstraße Münster Plan 461.57” WFS-palvelu alkaen XPlanung 5.0. Kuvaus: Stuttgartin kaupungin kaupunkikehityssuunnitelma."@fi-t-de-t0-mtec , "Serviço WFS do plano de desenvolvimento urbano «Neckartal-/Enzstraße Münster Plan 461.57» da cidade de Estugarda a partir de XPlanung 5.0. Descrição: Plano de desenvolvimento urbano da cidade de Estugarda."@pt-t-de-t0-mtec , "Serviciul WFS al planului de dezvoltare urbană „Neckartal-/Enzstraße Münster Plan 461.57” al orașului Stuttgart de la XPlanung 5.0. Descriere: Planul de dezvoltare urbană a orașului Stuttgart."@ro-t-de-t0-mtec , "Stuttgart város „Neckartal-/Enzstraße Münster Plan 461.57” városfejlesztési tervének WFS szolgáltatása az XPlanung 5.0-tól. Leírás: Stuttgart városfejlesztési terve."@hu-t-de-t0-mtec , "WFS-dienst van het stedenbouwkundig plan „Neckartal-/Enzstraße Münster Plan 461.57” van de stad Stuttgart uit XPlanung 5.0. Beschrijving: Stedenbouwkundig plan van de stad Stuttgart."@nl-t-de-t0-mtec , "Υπηρεσία WFS του πολεοδομικού σχεδίου «Neckartal-/Enzstraße Münster Plan 461.57» της πόλης της Στουτγάρδης από το XPlanung 5.0. Περιγραφή: Πολεοδομικό σχέδιο της πόλης της Στουτγάρδης."@el-t-de-t0-mtec , "* Служба WFS плану міського розвитку ‘Neckartal-/Enzstraße Münster Plan 461.57’ міста Штутгарт від XPlanung 5.0. Опис об'єкта: План міського розвитку міста Штутгарт."@uk-t-de-t0-mtec , "Služba WFS územního plánu „Neckartal-/Enzstraße Münster Plan 461.57“ města Stuttgart z XPlanung 5.0. Popis: Plán rozvoje města Stuttgart."@cs-t-de-t0-mtec , "Služba WFS za urbanistični načrt „Neckartal-/Enzstraße Münster Plan 461.57“ mesta Stuttgart iz XPlanung 5.0. Opis: Urbanistični načrt mesta Stuttgart."@sl-t-de-t0-mtec , "Service WFS du plan d’urbanisme «Neckartal-/Enzstraße Münster Plan 461.57» de la ville de Stuttgart de XPlanung 5.0. Description : Plan d'aménagement de la ville de Stuttgart."@fr-t-de-t0-mtec , "Služba WFS v rámci plánu rozvoja miest „Neckartal-/Enzstraße Münster Plan 461.57“ mesta Stuttgart od XPlanung 5.0. Opis: Plán mestského rozvoja mesta Stuttgart."@sk-t-de-t0-mtec , "Stuttgarti linna linna arengukava „Neckartal-/Enzstraße Münster Plan 461.57“ WFS teenus alates XPlanung 5.0-st. Kirjeldus: Stuttgarti linna arengukava."@et-t-de-t0-mtec , "Servizio WFS del piano urbanistico «Neckartal-/Enzstraße Münster Plan 461.57» della città di Stoccarda da XPlanung 5.0. Descrizione: Piano di sviluppo urbano della città di Stoccarda."@it-t-de-t0-mtec , "WFS-Dienst des Bebauungsplans „Neckartal-/Enzstraße Münster Plan 461.57“ der Stadt Stuttgart aus XPlanung 5.0. Beschreibung: Bebauungsplan der Stadt Stuttgart."@de , "WFS service of the urban development plan ‘Neckartal-/Enzstraße Münster Plan 461.57’ of the city of Stuttgart from XPlanung 5.0. Description: Urban development plan of the city of Stuttgart."@en-t-de-t0-mtec , "Usluga WFS-a za plan urbanističkog razvoja „Neckartal-/Enzstraße Münster Plan 461.57” grada Stuttgarta od XPlanung 5.0. Opis: Plan urbanističkog razvoja grada Stuttgarta."@hr-t-de-t0-mtec , "WFS Štutgarto miesto plėtros plano „Neckartal-/Enzstraße Münster Plan 461.57“ paslauga iš XPlanung 5.0. Apibūdinimas: Štutgarto miesto plėtros planas."@lt-t-de-t0-mtec , "WFS услуга на градоустройствения план „Neckartal-/Enzstraße Münster Plan 461.57“ на град Щутгарт от XPlanung 5.0. Описание: Градоустройствен план на град Щутгарт."@bg-t-de-t0-mtec , "WFS-tjänsten för stadsutvecklingsplanen ”Neckartal-/Enzstraße Münster Plan 461.57” i staden Stuttgart från XPlanung 5.0. Beskrivning: Stadsutvecklingsplan för staden Stuttgart."@sv-t-de-t0-mtec , "Štutgartes pilsētas pilsētas attīstības plāna “Neckartal-/Enzstraße Münster Plan 461.57” WFS pakalpojums no XPlanung 5.0. Apraksts: Štutgartes pilsētas attīstības plāns."@lv-t-de-t0-mtec , "Seirbhís WFS an phlean forbartha uirbí ‘Neckartal-/Enzstraße Münster Plan 461.57’ de chuid chathair Stuttgart ó XPlanung 5.0. Cur síos: Plean forbartha uirbí chathair Stuttgart."@ga-t-de-t0-mtec , "Usługa WFS w ramach planu zagospodarowania przestrzennego „Neckartal-/Enzstraße Münster Plan 461.57” miasta Stuttgart od XPlanung 5.0. Opis: Plan zagospodarowania przestrzennego miasta Stuttgart."@pl-t-de-t0-mtec , "Servicio WFS del plan urbanístico «Neckartal-/Enzstraße Münster Plan 461.57» de la ciudad de Stuttgart desde XPlanung 5.0. Descripción: Plan de desarrollo urbano de la ciudad de Stuttgart."@es-t-de-t0-mtec;
+        dct:issued                    "2021-06-10"^^<http://www.w3.org/2001/XMLSchema#date>;
+        dct:modified                  "2021-07-24"^^<http://www.w3.org/2001/XMLSchema#date>;
+        dct:spatial                   [ rdf:type   dct:Location;
+                                        dcat:bbox  "POLYGON((9.2207321 48.8191026,9.2251341 48.8191026,9.2251341 48.8163921,9.2207321 48.8163921,9.2207321 48.8191026))"^^<http://www.opengis.net/ont/geosparql#wktLiteral>
+                                      ];
+        dct:title                     "WFS XPlanung BPL “Pjan 461.57 tan-Neckartal-/Enzstraße Münster”"@mt-t-de-t0-mtec , "Πρόγραμμα WFS XPlanung BPL «Neckartal-/Enzstraße Münster Plan 461.57»"@el-t-de-t0-mtec , "WFS XPlanung BPL „Planul Neckartal-/Enzstraße Münster 461,57”"@ro-t-de-t0-mtec , "WFS XPlanung BPL „Neckartal-/Enzstraße Münster Plan 461.57“"@cs-t-de-t0-mtec , "WFS XPlanung BPL „Neckartal-/Enzstraße Münster Plan 461.57”"@hr-t-de-t0-mtec , "WFS XPlanung BPL «Neckartal-/Enzstraße Münster Plan 461.57»"@pt-t-de-t0-mtec , "WFS XPlanung BPL „Neckartal-/Enzstraße Münster Plan 461.57“ (Plán Neckartal-/Enzstraße Münster 461.57)"@sk-t-de-t0-mtec , "WFS XPlanung BPL “Neckartal-/Enzstraße Minsteres plāns 461.57”"@lv-t-de-t0-mtec , "WFS XPlanung BPL „Neckartal-/Enzstraße Münsteri kava 461.57“"@et-t-de-t0-mtec , "WFS XPlanung BPL ‘Plean Neckartal-/Enzstraße Münster 461.57’"@ga-t-de-t0-mtec , "WFS XPlanung BPL „Neckartal-/Enzstraße Münster Plan 461.57“"@bg-t-de-t0-mtec , "WFS XPlanung BPL „Neckartal-/Enzstraße Münster Plan 461.57“"@lt-t-de-t0-mtec , "WFS XPlanung BPL «Neckartal-/Enzstraße Münster Plan 461.57»"@it-t-de-t0-mtec , "WFS XPlanung BPL ”Neckartal-/Enzstraße Münster Plan 461.57”"@fi-t-de-t0-mtec , "WFS XPlanung BPL ‘Neckartal-/Enzstraße Münster Plan 461.57’"@uk-t-de-t0-mtec , "WFS XPlanung BPL «Neckartal-/Enzstraße Münster Plan 461.57»"@es-t-de-t0-mtec , "WFS XPlanung BPL „Neckartal-/Enzstraße Münster Plan 461.57”"@nl-t-de-t0-mtec , "WFS XPlanung BPL „Neckartal-/Enzstraße Münster Plan 461.57”"@pl-t-de-t0-mtec , "WFS XPlanung BPL ‘Neckartal-/Enzstraße Münster Plan 461.57’"@en-t-de-t0-mtec , "WFS XPlanung BPL „Neckartal-/Enzstraße Münster Plan 461.57“"@sl-t-de-t0-mtec , "WFS XPlanung BPL »Neckartal-/Enzstraße Münster Plan 461.57«"@da-t-de-t0-mtec , "WFS XPlanung BPL «Neckartal-/Enzstraße Münster Plan 461.57»"@fr-t-de-t0-mtec , "WFS XPlanung BPL ”Neckartal-/Enzstraße Münster Plan 461.57”"@sv-t-de-t0-mtec , "WFS XPlanung BPL „Neckartal-/Enzstraße Münster Plan 461.57“"@de , "WFS XPlanung BPL „Neckartal-/Enzstraße Münster Plan 461.57” (Neckartal-/Enzstraße Münster-terv 461.57)"@hu-t-de-t0-mtec;
+        dcat:contactPoint             [ rdf:type            vcard:Organization;
+                                        vcard:fn            "Stadt Stuttgart";
+                                        vcard:hasAddress    [ rdf:type              vcard:Address;
+                                                              vcard:country-name    "Deutschland";
+                                                              vcard:locality        "Stuttgart";
+                                                              vcard:postal-code     "70173";
+                                                              vcard:region          "Baden-Württemberg";
+                                                              vcard:street-address  "Marktplatz 1"
+                                                            ];
+                                        vcard:hasEmail      <mailto:post@stuttgart.de>;
+                                        vcard:hasTelephone  <tel:+07112160>;
+                                        vcard:hasURL        <http://www.stuttgart.de>
+                                      ];
+        dcat:distribution             <http://data.europa.eu/88u/distribution/457be186-24d5-4d63-a085-9b6e232baab4>;
+        dcat:keyword                  "Bebauungspläne"@de , "Neckartal-/Enzstraße Münster Plan 461.57"@de , "Bauplätze"@de , "XPlanung 5.0"@de , "Bebauungsplan"@de , "XPlanGML"@de , "Stadt Stuttgart"@de , "1974_010_bl4"@de , "infoFeatureAccessService"@de , "Bauvorschrift"@de , "Bauleitpläne"@de , "Bauplatz"@de , "B-Plan"@de , "GDI-BW"@de , "Bauleitplan"@de , "XPlanung"@de;
+        dcat:theme                    <http://publications.europa.eu/resource/authority/data-theme/AGRI>;
+        dcat:theme                    [ rdf:type        skos:Concept;
+                                        skos:inScheme   [ rdf:type    skos:ConceptScheme;
+                                                          dct:issued  "2008-06-01"^^<http://www.w3.org/2001/XMLSchema#date>;
+                                                          dct:title   "GEMET - INSPIRE themes, version 1.0"@de
+                                                        ];
+                                        skos:prefLabel  "Bodennutzung"
+                                      ];
+        prov:qualifiedAttribution     [ rdf:type      prov:Attribution;
+                                        dcat:hadRole  <http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/pointOfContact>;
+                                        prov:agent    [ rdf:type       foaf:Organization;
+                                                        locn:address   [ rdf:type           locn:Address;
+                                                                         locn:adminUnitL1   "Deutschland";
+                                                                         locn:adminUnitL2   "Baden-Württemberg";
+                                                                         locn:postCode      "70173";
+                                                                         locn:postName      "Stuttgart";
+                                                                         locn:thoroughfare  "Marktplatz 1"
+                                                                       ];
+                                                        foaf:homepage  <http://www.stuttgart.de>;
+                                                        foaf:mbox      <mailto:post@stuttgart.de>;
+                                                        foaf:name      "Stadt Stuttgart";
+                                                        foaf:phone     <tel:+0711%20216%200>
+                                                      ]
+                                      ];
+        prov:wasUsedBy                [ rdf:type                   prov:Activity;
+                                        prov:generated             [ rdf:type         prov:Entity;
+                                                                     dct:description  "Siehe referenzierte Spezifikation"@de;
+                                                                     dct:type         <http://inspire.ec.europa.eu/metadata-codelist/DegreeOfConformity/conformant>
+                                                                   ];
+                                        prov:qualifiedAssociation  [ rdf:type      prov:Association;
+                                                                     prov:hadPlan  [ rdf:type             prov:Plan;
+                                                                                     prov:wasDerivedFrom  [ rdf:type    prov:Entity;
+                                                                                                            dct:issued  "2009-10-20"^^<http://www.w3.org/2001/XMLSchema#date>;
+                                                                                                            dct:title   "VERORDNUNG (EG) Nr. 976/2009 DER KOMMISSION vom 19. Oktober 2009 zur Durchführung der Richtlinie 2007/2/EG des Europäischen Parlaments und des Rates hinsichtlich der Netzdienste"@de
+                                                                                                          ]
+                                                                                   ]
+                                                                   ]
+                                      ];
+        foaf:isPrimaryTopicOf         []  .
+
+<http://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess/noLimitations>
+        rdf:type  dct:RightsStatement .
+
+<http://data.europa.eu/88u/distribution/457be186-24d5-4d63-a085-9b6e232baab4>
+        rdf:type            dcat:Distribution;
+        dct:accessRights    <http://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess/noLimitations>;
+        dct:format          <http://publications.europa.eu/resource/authority/file-type/WFS_SRVC>;
+        dct:identifier      "\"download\"@en";
+        dct:issued          "2021-06-10"^^<http://www.w3.org/2001/XMLSchema#date>;
+        dct:license         [ rdf:type    dct:LicenseDocument;
+                              rdfs:label  "Die dargestellten Daten geben den Inhalt der Bebauungspläne wieder. Es handelt sich hier um keine rechtlich verbindlichen Informationen. Amtliche Auskünft sind bei der jeweiligen Gemeindeverwaltung (Datenherr) zu erfragen."@de
+                            ];
+        dct:modified        "2021-07-24"^^<http://www.w3.org/2001/XMLSchema#date>;
+        dct:title           "download"@nl-t-en-t0-mtec , "preuzimanje"@hr-t-en-t0-mtec , "prenos"@sl-t-en-t0-mtec , "nedladdning"@sv-t-en-t0-mtec , "baixar"@pt-t-en-t0-mtec , "lejupielādēt"@lv-t-en-t0-mtec , "Descarcă"@ro-t-en-t0-mtec , "télécharger"@fr-t-en-t0-mtec , "allalaadimine"@et-t-en-t0-mtec , "letöltés"@hu-t-en-t0-mtec , "download"@en , "íoslódáil"@ga-t-en-t0-mtec , "τηλεφόρτωση"@el-t-en-t0-mtec , "download"@da-t-en-t0-mtec , "stáhnout"@cs-t-en-t0-mtec , "scarica"@it-t-en-t0-mtec , "tniżżil"@mt-t-en-t0-mtec , "atsiųsti"@lt-t-en-t0-mtec , "stiahnuť"@sk-t-en-t0-mtec , "lataa"@fi-t-en-t0-mtec , "Pobierz"@pl-t-en-t0-mtec , "descargar"@es-t-en-t0-mtec , "изтегли"@bg-t-en-t0-mtec , "herunterladen"@de-t-en-t0-mtec , "завантажити"@uk-t-en-t0-mtec;
+        dcat:accessService  [ rdf:type                  dcat:DataService;
+                              <http://data.europa.eu/930/serviceProtocol>
+                                      <http://www.opengeospatial.org/standards/wfs>;
+                              <http://data.europa.eu/930/serviceType>
+                                      <http://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceType/download>;
+                              dct:title                 "WFS"@en;
+                              dcat:endpointDescription  <https://geodienste.komm.one/ows/services/org.152.b5d3e01f-2ed2-4ee4-b33f-7b80993045a0_wfs/org.152.779cc85c-471a-43b3-9c5d-1ced35c83093?SERVICE=WFS&Request=GetCapabilities>;
+                              dcat:endpointURL          <https://geodienste.komm.one/ows/services/org.152.b5d3e01f-2ed2-4ee4-b33f-7b80993045a0_wfs/org.152.779cc85c-471a-43b3-9c5d-1ced35c83093>
+                            ];
+        dcat:accessURL      <https://geodienste.komm.one/ows/services/org.152.b5d3e01f-2ed2-4ee4-b33f-7b80993045a0_wfs/org.152.779cc85c-471a-43b3-9c5d-1ced35c83093?SERVICE=WFS&Request=GetCapabilities> .
+
+<http://www.opengis.net/def/crs/EPSG/0/4326>
+        rdf:type  dct:Standard;
+        dct:type  <http://inspire.ec.europa.eu/metadata-codelist/SpatialReferenceSystem> .
+
+<http://www.opengis.net/def/crs/EPSG/0/31467>
+        rdf:type  dct:Standard;
+        dct:type  <http://inspire.ec.europa.eu/metadata-codelist/SpatialReferenceSystem> .
+
+<http://www.opengis.net/def/crs/EPSG/0/4258>
+        rdf:type  dct:Standard;
+        dct:type  <http://inspire.ec.europa.eu/metadata-codelist/SpatialReferenceSystem> .
+
+<http://www.opengeospatial.org/standards/wfs>
+        rdf:type  dct:Standard .
+
+<http://www.opengis.net/def/crs/EPSG/0/25832>
+        rdf:type  dct:Standard;
+        dct:type  <http://inspire.ec.europa.eu/metadata-codelist/SpatialReferenceSystem> .
+
+<http://publications.europa.eu/resource/authority/file-type/WFS_SRVC>
+        rdf:type  dct:MediaType .
+
+<http://data.europa.eu/88u/record/5b82972b-f650-4506-b213-f0ae984a275b>
+        dct:creator        <http://piveau.io>;
+        dct:modified       "2026-05-30T19:50:38Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+        spdx:checksum      [ rdf:type            spdx:Checksum;
+                             spdx:algorithm      spdx:checksumAlgorithm_md5;
+                             spdx:checksumValue  "8cb7d2f633e07119148311c454027aa1"
+                           ];
+        edp:transReceived  "2026-04-26T01:48:41Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+        edp:transStatus    edp:TransCompleted .

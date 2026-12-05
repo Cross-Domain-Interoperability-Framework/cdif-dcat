@@ -1,0 +1,36 @@
+PREFIX dcat:  <http://www.w3.org/ns/dcat#>
+PREFIX dct:   <http://purl.org/dc/terms/>
+PREFIX foaf:  <http://xmlns.com/foaf/0.1/>
+PREFIX locn:  <http://www.w3.org/ns/locn#>
+PREFIX rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX skos:  <http://www.w3.org/2004/02/skos/core#>
+PREFIX vcard: <http://www.w3.org/2006/vcard/ns#>
+
+<http://data.europa.eu/88u/dataset/eac58c16-1e4c-4524-9800-aife1522013g>
+        rdf:type                dcat:Dataset;
+        dct:accrualPeriodicity  [ rdf:type   dct:Frequency;
+                                  rdf:value  "R/PT1S"
+                                ];
+        dct:description         "E-Commerce por Actividad Profesional , Anual"@es-t-el-t0-mtec , "E-Commerce nach Berufstätigkeit , Annual"@de-t-el-t0-mtec , "· Ríomhthráchtáil de réir Gníomhaíocht Ghairmiúil , Annual"@ga-t-el-t0-mtec , "Elektronický obchod podle profesní činnosti , Annual"@cs-t-el-t0-mtec , "E-Commerce per attività professionale , Annual"@it-t-el-t0-mtec , "E-komercija ar profesionālo darbību , Gada"@lv-t-el-t0-mtec , "Sähköinen kaupankäynti ammattialoittain , Annual"@fi-t-el-t0-mtec , "Електронна търговия по професионална дейност , Годишен"@bg-t-el-t0-mtec , "E-Commerce by Professional Activity , Annual"@ro-t-el-t0-mtec , "« E-Commerce by Professional Activity , Annual » (em inglês"@pt-t-el-t0-mtec , "E-Commerce by Professional Activity , Annual"@en-t-el-t0-mtec , "E-handel efter yrkesverksamhet , Årlig"@sv-t-el-t0-mtec , "E-trgovina po poklicni dejavnosti , Letno"@sl-t-el-t0-mtec , "E-komercija pagal profesinę veiklą , Metinis"@lt-t-el-t0-mtec , "* Електронна комерція за професійною діяльністю , Annual"@uk-t-el-t0-mtec , "E-kaubandus kutsetegevuse järgi , Aastane"@et-t-el-t0-mtec , "E-Commerce par activité professionnelle , Annuel"@fr-t-el-t0-mtec , "E-commerce według aktywności zawodowej , Annual"@pl-t-el-t0-mtec , "Ηλεκτρονικό Εμπόριο κατά Επαγγελματική Δραστηριότητα , Ετήσια" , "Elektronický obchod podľa profesionálnej činnosti , Annual"@sk-t-el-t0-mtec , "e-kereskedelem a szakmai tevékenység szerint , Annual"@hu-t-el-t0-mtec , ", Godišnja e-trgovina za profesionalnu aktivnost"@hr-t-el-t0-mtec , "E-handel af Professional Activity , Årlig"@da-t-el-t0-mtec , "E-commerce door professionele activiteit , Annual"@nl-t-el-t0-mtec , "Negozju elettroniku skont l-Attività Professjonali , Annwali"@mt-t-el-t0-mtec;
+        dct:identifier          "eac58c16-1e4c-4524-9800-aife1522013G";
+        dct:issued              "2025-12-11T08:00:00+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+        dct:language            [ rdf:type      dct:LinguisticSystem;
+                                  rdf:language  "el"
+                                ];
+        dct:modified            "2025-12-11T08:00:00+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+        dct:publisher           [ rdf:type   foaf:Agent;
+                                  foaf:name  "Στατιστική Υπηρεσία"
+                                ];
+        dct:spatial             [ rdf:type       dct:Location;
+                                  locn:geometry  "POLYGON ((31.723022460938 34.453492428155, 31.723022460938 35.783424029536, 34.843139648438 35.783424029536, 34.843139648438 34.453492428155))"
+                                ];
+        dct:title               "Sähköinen kaupankäynti ammattialoittain , Annual"@fi-t-el-t0-mtec , "· Ríomhthráchtáil de réir Gníomhaíocht Ghairmiúil , Annual"@ga-t-el-t0-mtec , "* Електронна комерція за професійною діяльністю , Annual"@uk-t-el-t0-mtec , "Електронна търговия по професионална дейност , Годишен"@bg-t-el-t0-mtec , "E-kaubandus kutsetegevuse järgi , Aastane"@et-t-el-t0-mtec , "E-trgovina po poklicni dejavnosti , Letno"@sl-t-el-t0-mtec , "E-Commerce por Actividad Profesional , Anual"@es-t-el-t0-mtec , "« E-Commerce by Professional Activity , Annual » (em inglês"@pt-t-el-t0-mtec , "E-commerce według aktywności zawodowej , Annual"@pl-t-el-t0-mtec , "Ηλεκτρονικό Εμπόριο κατά Επαγγελματική Δραστηριότητα , Ετήσια" , "E-handel af Professional Activity , Årlig"@da-t-el-t0-mtec , "E-Commerce by Professional Activity , Annual"@ro-t-el-t0-mtec , "E-komercija pagal profesinę veiklą , Metinis"@lt-t-el-t0-mtec , "E-handel efter yrkesverksamhet , Årlig"@sv-t-el-t0-mtec , "Elektronický obchod podľa profesionálnej činnosti , Annual"@sk-t-el-t0-mtec , "E-Commerce par activité professionnelle , Annuel"@fr-t-el-t0-mtec , "E-Commerce by Professional Activity , Annual"@en-t-el-t0-mtec , "E-Commerce per attività professionale , Annual"@it-t-el-t0-mtec , "E-commerce door professionele activiteit , Annual"@nl-t-el-t0-mtec , "E-Commerce nach Berufstätigkeit , Annual"@de-t-el-t0-mtec , "E-komercija ar profesionālo darbību , Gada"@lv-t-el-t0-mtec , "Elektronický obchod podle profesní činnosti , Annual"@cs-t-el-t0-mtec , "Negozju elettroniku skont l-Attività Professjonali , Annwali"@mt-t-el-t0-mtec , ", Godišnja e-trgovina za profesionalnu aktivnost"@hr-t-el-t0-mtec , "e-kereskedelem a szakmai tevékenység szerint , Annual"@hu-t-el-t0-mtec;
+        dcat:Distribution       <https://www.data.gov.cy/index.php/en/resource/i/2be62d3c-9e10-440c-a1d9-4990b99fb74a>;
+        dcat:contactPoint       [ rdf:type        vcard:Kind;
+                                  vcard:fn        "Αντρέας Χαραλάμπους, Λειτουργός Στατιστικής, Τηλ.: 26804436";
+                                  vcard:hasEmail  "person-01@example.org"
+                                ];
+        dcat:theme              [ rdf:type        skos:Concept;
+                                  rdf:value       "Επιστήμη και Τεχνολογία";
+                                  skos:prefLabel  "Επιστήμη και Τεχνολογία"
+                                ] .

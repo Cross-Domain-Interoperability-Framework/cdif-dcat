@@ -1,0 +1,111 @@
+@prefix dct:   <http://purl.org/dc/terms/> .
+@prefix rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xsd:   <http://www.w3.org/2001/XMLSchema#> .
+@prefix api:   <http://purl.org/linked-data/api/vocab#> .
+@prefix dcat:  <http://www.w3.org/ns/dcat#> .
+
+<https://datos.gob.es/catalogo/a05003423-accidentes-de-trabajo-con-baja-segun-gravedad-divisiones-de-actividad-cnae-09-y-sexos-canarias-y-anos>
+        a                  dcat:Dataset ;
+        dct:description    "En esta tabla se ofrecen anualmente, desde 2003, datos de accidentes de trabajo con baja según divisiones de actividad (CNAE-09), gravedad y sexos. Los datos son para Canarias."@es ;
+        dct:identifier     "https://datos.canarias.es/catalogos/estadisticas/dataset/urn-siemac-org-siemac-metamac-infomodel-statisticalresources-dataset-istac-e58012a_000006" ;
+        dct:issued         "2023-09-21T20:31:43+02:00"^^xsd:dateTime ;
+        dct:language       <http://publications.europa.eu/resource/authority/language/SPA> , <http://publications.europa.eu/resource/authority/language/ENG> ;
+        dct:modified       "2026-11-20T12:29:58+01:00"^^xsd:dateTime ;
+        dct:publisher      <http://datos.gob.es/recurso/sector-publico/org/Organismo/A05003423> ;
+        dct:title          "Accidentes de trabajo con baja según gravedad, divisiones de actividad (CNAE-09) y sexos. Canarias y años"@es ;
+        dcat:distribution  <https://datos.gob.es/catalogo/a05003423-accidentes-de-trabajo-con-baja-segun-gravedad-divisiones-de-actividad-cnae-09-y-sexos-canarias-y-anos/resource/0b771d10-b199-4a75-9f02-d3d82d14ce6f> , <https://datos.gob.es/catalogo/a05003423-accidentes-de-trabajo-con-baja-segun-gravedad-divisiones-de-actividad-cnae-09-y-sexos-canarias-y-anos/resource/82658631-939f-458e-9325-3a59adfd5264> , <https://datos.gob.es/catalogo/a05003423-accidentes-de-trabajo-con-baja-segun-gravedad-divisiones-de-actividad-cnae-09-y-sexos-canarias-y-anos/resource/ee121def-e04a-44f8-aa7e-c998741a3648> , <https://datos.gob.es/catalogo/a05003423-accidentes-de-trabajo-con-baja-segun-gravedad-divisiones-de-actividad-cnae-09-y-sexos-canarias-y-anos/resource/36f14a16-aea0-4956-af75-772380541b84> , <https://datos.gob.es/catalogo/a05003423-accidentes-de-trabajo-con-baja-segun-gravedad-divisiones-de-actividad-cnae-09-y-sexos-canarias-y-anos/resource/4d5f8782-3b9d-40a0-a55c-5bfec4583c66> , <https://datos.gob.es/catalogo/a05003423-accidentes-de-trabajo-con-baja-segun-gravedad-divisiones-de-actividad-cnae-09-y-sexos-canarias-y-anos/resource/32b6a7e0-a446-446e-954c-a27066849d50> , <https://datos.gob.es/catalogo/a05003423-accidentes-de-trabajo-con-baja-segun-gravedad-divisiones-de-actividad-cnae-09-y-sexos-canarias-y-anos/resource/ce342a5f-fc11-4ade-9449-7aae593e4543> ;
+        dcat:keyword       "Cubo estadístico"@es , "Statistical cube"@es ;
+        dcat:theme         <http://datos.gob.es/kos/sector-publico/sector/empleo> .
+
+<https://datos.gob.es/catalogo/a05003423-accidentes-de-trabajo-con-baja-segun-gravedad-divisiones-de-actividad-cnae-09-y-sexos-canarias-y-anos/resource/4d5f8782-3b9d-40a0-a55c-5bfec4583c66/format>
+        a          dct:IMT ;
+        rdf:value  "application/json" .
+
+<https://datos.gob.es/catalogo/a05003423-accidentes-de-trabajo-con-baja-segun-gravedad-divisiones-de-actividad-cnae-09-y-sexos-canarias-y-anos/resource/36f14a16-aea0-4956-af75-772380541b84>
+        a               dcat:Distribution ;
+        dct:format      <https://datos.gob.es/catalogo/a05003423-accidentes-de-trabajo-con-baja-segun-gravedad-divisiones-de-actividad-cnae-09-y-sexos-canarias-y-anos/resource/36f14a16-aea0-4956-af75-772380541b84/format> ;
+        dct:title       "Cubo estadístico. ISTAC:E58012A_000006 (TSV)"@es ;
+        dcat:accessURL  <https://datos.canarias.es/api/estadisticas/statistical-resources/v1.0/datasets/ISTAC/E58012A_000006/1.5.tsv> .
+
+<https://datos.gob.es/catalogo/a05003423-accidentes-de-trabajo-con-baja-segun-gravedad-divisiones-de-actividad-cnae-09-y-sexos-canarias-y-anos/resource/32b6a7e0-a446-446e-954c-a27066849d50>
+        a               dcat:Distribution ;
+        dct:format      <https://datos.gob.es/catalogo/a05003423-accidentes-de-trabajo-con-baja-segun-gravedad-divisiones-de-actividad-cnae-09-y-sexos-canarias-y-anos/resource/32b6a7e0-a446-446e-954c-a27066849d50/format> ;
+        dct:title       "Cubo estadístico. ISTAC:E58012A_000006 (XLSX)"@es ;
+        dcat:accessURL  <https://datos.canarias.es/api/estadisticas/statistical-resources/v1.0/datasets/ISTAC/E58012A_000006/1.5.xlsx> .
+
+<https://datos.gob.es/catalogo/a05003423-accidentes-de-trabajo-con-baja-segun-gravedad-divisiones-de-actividad-cnae-09-y-sexos-canarias-y-anos/resource/82658631-939f-458e-9325-3a59adfd5264/format>
+        a          dct:IMT ;
+        rdf:value  "text/html" .
+
+<https://datos.gob.es/catalogo/a05003423-accidentes-de-trabajo-con-baja-segun-gravedad-divisiones-de-actividad-cnae-09-y-sexos-canarias-y-anos/resource/ce342a5f-fc11-4ade-9449-7aae593e4543>
+        a               dcat:Distribution ;
+        dct:format      <https://datos.gob.es/catalogo/a05003423-accidentes-de-trabajo-con-baja-segun-gravedad-divisiones-de-actividad-cnae-09-y-sexos-canarias-y-anos/resource/ce342a5f-fc11-4ade-9449-7aae593e4543/format> ;
+        dct:title       "Cubo estadístico. ISTAC:E58012A_000006 (JSONSTAT)"@es ;
+        dcat:accessURL  <https://datos.canarias.es/api/estadisticas/statistical-resources/v1.0/datasets/ISTAC/E58012A_000006/1.5.jsonstat> .
+
+<https://datos.gob.es/catalogo/a05003423-accidentes-de-trabajo-con-baja-segun-gravedad-divisiones-de-actividad-cnae-09-y-sexos-canarias-y-anos/resource/0b771d10-b199-4a75-9f02-d3d82d14ce6f/format>
+        a          dct:IMT ;
+        rdf:value  "application/xml" .
+
+<https://datos.gob.es/catalogo/a05003423-accidentes-de-trabajo-con-baja-segun-gravedad-divisiones-de-actividad-cnae-09-y-sexos-canarias-y-anos/resource/82658631-939f-458e-9325-3a59adfd5264>
+        a               dcat:Distribution ;
+        dct:format      <https://datos.gob.es/catalogo/a05003423-accidentes-de-trabajo-con-baja-segun-gravedad-divisiones-de-actividad-cnae-09-y-sexos-canarias-y-anos/resource/82658631-939f-458e-9325-3a59adfd5264/format> ;
+        dct:title       "Cubo estadístico. ISTAC:E58012A_000006 (HTML)"@es ;
+        dcat:accessURL  <https://www3.gobiernodecanarias.org/istac/statistical-visualizer/visualizer/data.html?resourceType=dataset&agencyId=ISTAC&resourceId=E58012A_000006&version=1.5> .
+
+<https://datos.gob.es/catalogo/a05003423-accidentes-de-trabajo-con-baja-segun-gravedad-divisiones-de-actividad-cnae-09-y-sexos-canarias-y-anos/resource/ee121def-e04a-44f8-aa7e-c998741a3648/format>
+        a          dct:IMT ;
+        rdf:value  "text/csv" .
+
+<https://datos.gob.es/catalogo/a05003423-accidentes-de-trabajo-con-baja-segun-gravedad-divisiones-de-actividad-cnae-09-y-sexos-canarias-y-anos/resource/32b6a7e0-a446-446e-954c-a27066849d50/format>
+        a          dct:IMT ;
+        rdf:value  "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" .
+
+<https://datos.gob.es/catalogo/a05003423-accidentes-de-trabajo-con-baja-segun-gravedad-divisiones-de-actividad-cnae-09-y-sexos-canarias-y-anos/resource/36f14a16-aea0-4956-af75-772380541b84/format>
+        a          dct:IMT ;
+        rdf:value  "text/tab-separated-values" .
+
+<https://datos.gob.es/catalogo/a05003423-accidentes-de-trabajo-con-baja-segun-gravedad-divisiones-de-actividad-cnae-09-y-sexos-canarias-y-anos/resource/4d5f8782-3b9d-40a0-a55c-5bfec4583c66>
+        a               dcat:Distribution ;
+        dct:format      <https://datos.gob.es/catalogo/a05003423-accidentes-de-trabajo-con-baja-segun-gravedad-divisiones-de-actividad-cnae-09-y-sexos-canarias-y-anos/resource/4d5f8782-3b9d-40a0-a55c-5bfec4583c66/format> ;
+        dct:title       "Cubo estadístico. ISTAC:E58012A_000006 (JSON)"@es ;
+        dcat:accessURL  <https://datos.canarias.es/api/estadisticas/statistical-resources/v1.0/datasets/ISTAC/E58012A_000006/1.5.json> .
+
+<https://datos.gob.es/catalogo/a05003423-accidentes-de-trabajo-con-baja-segun-gravedad-divisiones-de-actividad-cnae-09-y-sexos-canarias-y-anos/resource/ce342a5f-fc11-4ade-9449-7aae593e4543/format>
+        a          dct:IMT ;
+        rdf:value  "application/json" .
+
+<https://datos.gob.es/catalogo/a05003423-accidentes-de-trabajo-con-baja-segun-gravedad-divisiones-de-actividad-cnae-09-y-sexos-canarias-y-anos/resource/ee121def-e04a-44f8-aa7e-c998741a3648>
+        a               dcat:Distribution ;
+        dct:format      <https://datos.gob.es/catalogo/a05003423-accidentes-de-trabajo-con-baja-segun-gravedad-divisiones-de-actividad-cnae-09-y-sexos-canarias-y-anos/resource/ee121def-e04a-44f8-aa7e-c998741a3648/format> ;
+        dct:title       "Cubo estadístico. ISTAC:E58012A_000006 (CSV)"@es ;
+        dcat:accessURL  <https://datos.canarias.es/api/estadisticas/statistical-resources/v1.0/datasets/ISTAC/E58012A_000006/1.5.csv> .
+
+<https://datos.gob.es/catalogo/a05003423-accidentes-de-trabajo-con-baja-segun-gravedad-divisiones-de-actividad-cnae-09-y-sexos-canarias-y-anos/resource/0b771d10-b199-4a75-9f02-d3d82d14ce6f>
+        a               dcat:Distribution ;
+        dct:format      <https://datos.gob.es/catalogo/a05003423-accidentes-de-trabajo-con-baja-segun-gravedad-divisiones-de-actividad-cnae-09-y-sexos-canarias-y-anos/resource/0b771d10-b199-4a75-9f02-d3d82d14ce6f/format> ;
+        dct:title       "Cubo estadístico. ISTAC:E58012A_000006 (XML)"@es ;
+        dcat:accessURL  <https://datos.canarias.es/api/estadisticas/statistical-resources/v1.0/datasets/ISTAC/E58012A_000006/1.5.xml> .
+
+<http://datos.gob.es/apidata/catalog/dataset.ttl?_pageSize=1&_page=1401>
+        a                            api:Page ;
+        <http://a9.com/-/spec/opensearch/1.1/itemsPerPage>
+                "1"^^xsd:long ;
+        <http://a9.com/-/spec/opensearch/1.1/startIndex>
+                "1402"^^xsd:long ;
+        dct:isPartOf                 <http://datos.gob.es/apidata/catalog/dataset.ttl> ;
+        api:definition               <http://datos.gob.es/apidata/catalog/meta/dataset.ttl> ;
+        api:extendedMetadataVersion  <http://datos.gob.es/apidata/catalog/dataset.ttl?_pageSize=1&_page=1401&_metadata=all> ;
+        api:items                    ( <https://datos.gob.es/catalogo/a05003423-accidentes-de-trabajo-con-baja-segun-gravedad-divisiones-de-actividad-cnae-09-y-sexos-canarias-y-anos> ) ;
+        api:page                     "1401"^^xsd:long ;
+        <http://www.w3.org/1999/xhtml/vocab#first>
+                <http://datos.gob.es/apidata/catalog/dataset.ttl?_page=0> ;
+        <http://www.w3.org/1999/xhtml/vocab#next>
+                <http://datos.gob.es/apidata/catalog/dataset.ttl?_page=1402> ;
+        <http://www.w3.org/1999/xhtml/vocab#prev>
+                <http://datos.gob.es/apidata/catalog/dataset.ttl?_page=1400> .
+
+<http://datos.gob.es/apidata/catalog/dataset.ttl>
+        a               api:ListEndpoint ;
+        dct:hasPart     <http://datos.gob.es/apidata/catalog/dataset.ttl?_pageSize=1&_page=1401> ;
+        api:definition  <http://datos.gob.es/apidata/catalog/meta/dataset.ttl> .

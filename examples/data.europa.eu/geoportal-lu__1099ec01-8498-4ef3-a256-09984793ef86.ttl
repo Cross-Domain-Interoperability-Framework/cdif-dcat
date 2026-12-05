@@ -1,0 +1,301 @@
+PREFIX adms:   <http://www.w3.org/ns/adms#>
+PREFIX dcat:   <http://www.w3.org/ns/dcat#>
+PREFIX dcatap: <http://data.europa.eu/r5r/>
+PREFIX dct:    <http://purl.org/dc/terms/>
+PREFIX foaf:   <http://xmlns.com/foaf/0.1/>
+PREFIX locn:   <http://www.w3.org/ns/locn#>
+PREFIX org:    <http://www.w3.org/ns/org#>
+PREFIX prov:   <http://www.w3.org/ns/prov#>
+PREFIX rdf:    <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs:   <http://www.w3.org/2000/01/rdf-schema#>
+
+<http://www.opengis.net/def/crs/EPSG/0/3035>
+        rdf:type  dct:Standard;
+        dct:type  <http://inspire.ec.europa.eu/metadata-codelist/SpatialReferenceSystem> .
+
+<https://data.public.lu/datasets/6386420b9eb44a1a4dce4421>
+        rdf:type         foaf:Document;
+        dct:description  "Link to the output resource created on data.public.lu"@en;
+        dct:title        "Destination dataset on data.public.lu"@en .
+
+<urn:edp-geo-harvest:1099ec01-8498-4ef3-a256-09984793ef86_d50780e47536>
+        rdf:type                  dcat:DataService;
+        <http://data.europa.eu/930/serviceProtocol>
+                <http://www.opengis.net/def/serviceType/ogc/wms>;
+        <http://data.europa.eu/930/serviceType>
+                <http://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceType/view>;
+        dct:title                 "EF.EnvironmentalMonitoringNetwork_AQ"@en;
+        dcat:endpointDescription  <https://wms.inspire.geoportail.lu/geoserver/ef/wms?service=WMS&version=1.3.0&request=GetCapabilities>;
+        dcat:endpointURL          <https://wms.inspire.geoportail.lu/geoserver/ef/wms> .
+
+<https://cdr.eionet.europa.eu/lu/eu/aqd/d/envanpmg>
+        rdf:type         foaf:Document;
+        dct:description  "Link to the source data (eionet) published by Luxembourg public administration"@en;
+        dct:title        "Source dataset"@en .
+
+<http://publications.europa.eu/resource/authority/file-type/OGCFEAT>
+        rdf:type  dct:MediaType .
+
+<http://eur-lex.europa.eu/eli/reg_impl/2023/138/oj>
+        rdf:type  prov:Entity .
+
+<http://data.europa.eu/eli/reg/2010/1089>
+        rdf:type  prov:Entity .
+
+<https://creativecommons.org/publicdomain/zero/1.0/>
+        rdf:type  dct:LicenseDocument .
+
+_:b0    rdf:type       foaf:Organization;
+        locn:address   [ rdf:type           locn:Address;
+                         locn:adminUnitL1   "Luxembourg";
+                         locn:postCode      "L-4366";
+                         locn:postName      "Esch-sur-Alzette";
+                         locn:thoroughfare  "1, avenue du Rock'n'Roll"
+                       ];
+        locn:address   [ rdf:type           locn:Address;
+                         locn:adminUnitL1   "Luxembourg";
+                         locn:postCode      "L-4366";
+                         locn:postName      "Esch-sur-Alzette";
+                         locn:thoroughfare  "1, avenue du Rock'n'Roll"
+                       ];
+        org:hasMember  [ rdf:type      foaf:Person;
+                         org:memberOf  _:b0;
+                         foaf:name     "data@aev.etat.lu"
+                       ];
+        org:hasMember  [ rdf:type      foaf:Person;
+                         org:memberOf  _:b0;
+                         foaf:name     "data@aev.etat.lu"
+                       ];
+        foaf:homepage  <https://aev.gouvernement.lu/fr.html>;
+        foaf:mbox      <mailto:data@aev.etat.lu>;
+        foaf:name      "Administration de l'Environnement" .
+
+<https://wms.inspire.geoportail.lu/geoserver/ef/ogc/features/v1/openapi?f=json>
+        rdf:type         foaf:Document;
+        dct:description  "API endpoint documentation in machine-readable format"@en;
+        dct:title        "API Documentation - Machine"@en .
+
+<http://www.opengis.net/def/interface/ogcapi-features>
+        rdf:type  dct:Standard .
+
+<http://data.europa.eu/88u/distribution/432107d4-acb4-4744-ac5d-d1717753b29a>
+        rdf:type                      dcat:Distribution;
+        dcatap:applicableLegislation  <http://data.europa.eu/eli/reg_impl/2023/138/oj>;
+        dct:accessRights              <http://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess/noLimitations>;
+        dct:description               "Environmental Monitoring Network - air quality monitoring stations"@en;
+        dct:format                    <http://publications.europa.eu/resource/authority/file-type/WMS_SRVC>;
+        dct:issued                    "2009-12-22"^^<http://www.w3.org/2001/XMLSchema#date>;
+        dct:license                   <https://creativecommons.org/publicdomain/zero/1.0/>;
+        dct:modified                  "2026-11-16T16:31:58"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+        dct:title                     "EF.EnvironmentalMonitoringNetwork_AQ"@en;
+        <http://www.w3.org/2011/content#characterEncoding>
+                "UTF-8";
+        adms:representationTechnique  <http://inspire.ec.europa.eu/metadata-codelist/SpatialRepresentationType/vector>;
+        dcat:accessService            <urn:edp-geo-harvest:1099ec01-8498-4ef3-a256-09984793ef86_d50780e47536>;
+        dcat:accessURL                <https://wms.inspire.geoportail.lu/geoserver/ef/wms?service=WMS&version=1.3.0&request=GetCapabilities> .
+
+<http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/custodian>
+        rdf:type  dcat:Role .
+
+<http://data.europa.eu/88u/distribution/ffbc8ff3-692e-4698-9d44-970d9456d282>
+        rdf:type                      dcat:Distribution;
+        dcatap:applicableLegislation  <http://data.europa.eu/eli/reg_impl/2023/138/oj>;
+        dct:accessRights              <http://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess/noLimitations>;
+        dct:description               "Luxembourg API endpoint exposing spatial datasets falling under INSPIRE and/or HVD scope"@en;
+        dct:format                    <http://publications.europa.eu/resource/authority/file-type/OGCFEAT>;
+        dct:issued                    "2009-12-22"^^<http://www.w3.org/2001/XMLSchema#date>;
+        dct:license                   <https://creativecommons.org/publicdomain/zero/1.0/>;
+        dct:modified                  "2026-11-16T16:31:58"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+        dct:title                     "API"@en;
+        <http://www.w3.org/2011/content#characterEncoding>
+                "UTF-8";
+        adms:representationTechnique  <http://inspire.ec.europa.eu/metadata-codelist/SpatialRepresentationType/vector>;
+        dcat:accessService            <urn:edp-geo-harvest:1099ec01-8498-4ef3-a256-09984793ef86_d50780e47814>;
+        dcat:accessURL                <https://wms.inspire.geoportail.lu/geoserver/ef/ogc/features/v1/collections/EF.EnvironmentalMonitoringNetwork_AQ> .
+
+<https://tools.ietf.org/html/rfc4287>
+        rdf:type  dct:Standard .
+
+<http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/distributor>
+        rdf:type  dcat:Role .
+
+<http://data.europa.eu/88u/dataset/1099ec01-8498-4ef3-a256-09984793ef86>
+        rdf:type                      dcat:Dataset;
+        <http://data.europa.eu/930/custodian>
+                _:b0;
+        <http://data.europa.eu/930/distributor>
+                [ rdf:type       foaf:Organization;
+                  locn:address   [ rdf:type           locn:Address;
+                                   locn:adminUnitL1   "Luxembourg";
+                                   locn:postCode      "L-2450";
+                                   locn:postName      "Luxembourg";
+                                   locn:thoroughfare  "33, boulevard Roosevelt"
+                                 ];
+                  foaf:homepage  <https://data.public.lu/>;
+                  foaf:mbox      <mailto:info@data.public.lu>;
+                  foaf:name      "Open Data Portal"
+                ];
+        <http://data.europa.eu/930/referenceSystem>
+                <http://www.opengis.net/def/crs/EPSG/0/3035>;
+        <http://data.europa.eu/930/resourceType>
+                <http://inspire.ec.europa.eu/metadata-codelist/ResourceType/dataset>;
+        <http://data.europa.eu/930/topicCategory>
+                <http://inspire.ec.europa.eu/metadata-codelist/TopicCategory/environment>;
+        dcatap:applicableLegislation  <http://data.europa.eu/eli/reg_impl/2023/138/oj> , <http://data.europa.eu/eli/dir/2007/2/oj>;
+        dcatap:hvdCategory            <http://data.europa.eu/bna/c_dd313021> , <http://data.europa.eu/bna/c_7b8fbb64>;
+        dct:accrualPeriodicity        <http://inspire.ec.europa.eu/metadata-codelist/MaintenanceFrequency/asNeeded>;
+        dct:conformsTo                <http://data.europa.eu/eli/reg/2010/1089> , <http://eur-lex.europa.eu/eli/reg/2009/976/oj> , <http://eur-lex.europa.eu/eli/reg_impl/2023/138/oj>;
+        dct:description               "Detta dataset rapporterades av Storhertigdömet Luxemburg enligt luftkvalitetsdirektivet.\n\nDetta dataset innehåller nätverket av alla övervakningsstationer för luftkvalitet där mätdata samlas in för den bedömning som anges av medlemsstaterna i enlighet med artikel 9 för de föroreningar som förtecknas i delarna B och C i bilaga I.\n\nDetta dataset är strukturerat i enlighet med Inspire-riktlinjerna för temat miljöövervakningsanläggningar."@sv-t-fr-t0-mtec , "Questa serie di dati è stata segnalata dal Granducato di Lussemburgo ai sensi della direttiva sulla qualità dell'aria.\n\nQuesta serie di dati contiene la rete di tutte le stazioni di monitoraggio della qualità dell'aria in cui sono raccolti i dati di misurazione ai fini della valutazione, come indicato dagli Stati membri a norma dell'articolo 9 per gli inquinanti elencati nell'allegato I, parti B e C.\n\nQuesto set di dati è strutturato secondo le linee guida INSPIRE del tema Strutture di monitoraggio ambientale"@it-t-fr-t0-mtec , "Veliko Vojvodstvo Luksemburg izvijestilo je o tom skupu podataka u skladu s Direktivom o kvaliteti zraka.\n\nOvaj skup podataka sadržava mrežu svih postaja za praćenje kvalitete zraka na kojima se prikupljaju podaci o mjerenju za potrebe procjene koju su države članice navele u skladu s člankom 9. za onečišćujuće tvari navedene u dijelovima B i C Priloga I.\n\nOvaj skup podataka strukturiran je prema INSPIRE smjernicama teme Postrojenja za praćenje okoliša"@hr-t-fr-t0-mtec , "Veliko vojvodstvo Luksemburg je o tem naboru podatkov poročalo v skladu z direktivo o kakovosti zraka.\n\nTa nabor podatkov vsebuje mrežo vseh postaj za spremljanje kakovosti zraka, na katerih se zbirajo podatki o meritvah za namene ocene, ki jo navedejo države članice v skladu s členom 9 za onesnaževala iz delov B in C Priloge I.\n\nTa nabor podatkov je strukturiran v skladu s smernicami INSPIRE na temo Objekti za spremljanje okolja."@sl-t-fr-t0-mtec , "Ten zbiór danych został zgłoszony przez Wielkie Księstwo Luksemburga na podstawie dyrektywy w sprawie jakości powietrza.\n\nTen zbiór danych zawiera sieć wszystkich stacji monitorowania jakości powietrza, w których gromadzone są dane pomiarowe do celów oceny wskazane przez państwa członkowskie zgodnie z art. 9 w odniesieniu do zanieczyszczeń wymienionych w częściach B i C załącznika I.\n\nTen zbiór danych jest skonstruowany zgodnie z wytycznymi INSPIRE dotyczącymi tematu „Infrastruktura monitorowania środowiska”."@pl-t-fr-t0-mtec , "Ezt az adatkészletet a Luxemburgi Nagyhercegség jelentette a levegőminőségi irányelv alapján.\n\nEz az adatkészlet tartalmazza az összes olyan levegőminőségi megfigyelőállomás hálózatát, ahol az I. melléklet B. és C. részében felsorolt szennyező anyagokra vonatkozóan a tagállamok által a 9. cikknek megfelelően jelzett értékelés céljából mérési adatokat gyűjtenek.\n\nEz az adatkészlet a Környezeti Monitoring Létesítmények témakör INSPIRE-iránymutatásai szerint épül fel."@hu-t-fr-t0-mtec , "Tento soubor údajů oznámilo Lucemburské velkovévodství podle směrnice o kvalitě ovzduší.\n\nTento soubor údajů obsahuje síť všech stanic pro monitorování kvality ovzduší, kde jsou shromažďovány údaje z měření pro účely posouzení, jak uvedly členské státy podle článku 9 pro znečišťující látky uvedené v částech B a C přílohy I.\n\nTento datový soubor je strukturován podle pokynů INSPIRE k tématu Zařízení pro monitorování životního prostředí"@cs-t-fr-t0-mtec , "Šį duomenų rinkinį Liuksemburgo Didžioji Hercogystė pateikė pagal Oro kokybės direktyvą.\n\nŠį duomenų rinkinį sudaro visų oro kokybės stebėsenos stočių, kuriose vertinimo tikslais renkami I priedo B ir C dalyse išvardytų teršalų matavimo duomenys, valstybių narių nurodyti pagal 9 straipsnį, tinklas.\n\nŠis duomenų rinkinys yra struktūrizuotas pagal INSPIRE gaires tema \"Aplinkos monitoringo įrenginiai\""@lt-t-fr-t0-mtec , "Šo datu kopu Luksemburgas Lielhercogiste paziņoja saskaņā ar Gaisa kvalitātes direktīvu.\n\nŠī datu kopa ietver visu to gaisa kvalitātes monitoringa staciju tīklu, kurās tiek vākti mērījumu dati novērtējuma vajadzībām, kā dalībvalstis norādījušas saskaņā ar 9. pantu attiecībā uz I pielikuma B un C daļā uzskaitītajām piesārņojošām vielām.\n\nŠī datu kopa ir strukturēta saskaņā ar INSPIRE pamatnostādnēm par tematu “Vides monitoringa iekārtas”"@lv-t-fr-t0-mtec , "Este conjunto de dados foi comunicado pelo Grão-Ducado do Luxemburgo ao abrigo da Diretiva Qualidade do Ar.\n\nEste conjunto de dados contém a rede de todas as estações de monitorização da qualidade do ar onde são recolhidos dados de medição para efeitos da avaliação indicada pelos Estados-Membros em conformidade com o artigo 9.o para os poluentes enumerados no anexo I, partes B e C.\n\nEste conjunto de dados está estruturado de acordo com as diretrizes INSPIRE do tema Instalações de Monitorização Ambiental"@pt-t-fr-t0-mtec , "Deze dataset werd door het Groothertogdom Luxemburg gerapporteerd in het kader van de luchtkwaliteitsrichtlijn.\n\nDeze gegevensset bevat het netwerk van alle meetstations voor luchtkwaliteit waar meetgegevens worden verzameld ten behoeve van de beoordeling zoals aangegeven door de lidstaten overeenkomstig artikel 9 voor de in de delen B en C van bijlage I vermelde verontreinigende stoffen.\n\nDeze dataset is gestructureerd volgens de INSPIRE richtlijnen van het thema Environmental Monitoring Facilities"@nl-t-fr-t0-mtec , "Luksemburgi Suurhertsogiriik esitas selle andmekogumi õhukvaliteedi direktiivi alusel.\n\nSee andmekogum sisaldab kõigi selliste õhukvaliteedi seirejaamade võrgustikku, kus kogutakse hindamise eesmärgil mõõtmisandmeid, nagu liikmesriigid on märkinud vastavalt artiklile 9 I lisa B ja C osas loetletud saasteainete kohta.\n\nSee andmekogum on üles ehitatud vastavalt INSPIRE suunistele teema „Keskkonnaseirerajatised“ kohta."@et-t-fr-t0-mtec , "Про це повідомляє Велике Герцогство Люксембург відповідно до Директиви про якість повітря.\n\nЦей набір даних містить мережу всіх станцій моніторингу якості повітря, де збираються дані вимірювань з метою оцінки, як зазначено державами-членами відповідно до статті 9 для забруднювачів, перелічених у частинах B та C Додатка I.\n\nЦей набір даних структурований відповідно до керівних принципів INSPIRE теми Об'єкти моніторингу навколишнього середовища"@uk-t-fr-t0-mtec , "Dan is-sett ta’ data ġie rrapportat mill-Gran Dukat tal-Lussemburgu skont id-Direttiva dwar il-Kwalità tal-Arja.\n\nDan is-sett tad-data fih in-network tal-istazzjonijiet kollha ta’ monitoraġġ tal-Kwalità tal-Arja fejn tinġabar id-data tal-kejl għall-fini tal-valutazzjoni kif indikat mill-Istati Membri skont l-Artikolu 9 għas-sustanzi niġġiesa elenkati fil-Partijiet B u C tal-Anness I.\n\nDan is-sett ta’ data huwa strutturat skont il-linji gwida ta’ INSPIRE tat-tema Faċilitajiet ta’ Monitoraġġ Ambjentali"@mt-t-fr-t0-mtec , "Dette datasæt blev indberettet af Storhertugdømmet Luxembourg i henhold til luftkvalitetsdirektivet.\n\nDette datasæt indeholder netværket af alle luftkvalitetsovervågningsstationer, hvor der indsamles måledata med henblik på vurderingen som angivet af medlemsstaterne i henhold til artikel 9 for de forurenende stoffer, der er opført i bilag I, del B og C.\n\nDette datasæt er struktureret i overensstemmelse med Inspire-retningslinjerne under temaet Miljøovervågningsfaciliteter"@da-t-fr-t0-mtec , "Το εν λόγω σύνολο δεδομένων υποβλήθηκε από το Μεγάλο Δουκάτο του Λουξεμβούργου βάσει της οδηγίας για την ποιότητα του αέρα.\n\nΤο εν λόγω σύνολο δεδομένων περιέχει το δίκτυο όλων των σταθμών παρακολούθησης της ποιότητας του αέρα όπου συλλέγονται δεδομένα μετρήσεων για τους σκοπούς της αξιολόγησης, όπως υποδεικνύεται από τα κράτη μέλη σύμφωνα με το άρθρο 9 για τους ρύπους που απαριθμούνται στα μέρη Β και Γ του παραρτήματος I.\n\nΑυτό το σύνολο δεδομένων είναι δομημένο σύμφωνα με τις κατευθυντήριες γραμμές INSPIRE του θέματος Εγκαταστάσεις Περιβαλλοντικής Παρακολούθησης"@el-t-fr-t0-mtec , "Thuairiscigh Ard-Diúcacht Lucsamburg an tacar sonraí sin faoin Treoir maidir le Cáilíocht an Aeir.\n\nSa tacar sonraí seo tá líonra na stáisiún faireacháin uile um Cháilíocht an Aeir ina mbailítear sonraí tomhais chun críche an mheasúnaithe arna léiriú ag na Ballstáit de réir Airteagal 9 le haghaidh na dtruailleán a liostaítear i gCodanna B agus C d’Iarscríbhinn I.\n\nTá an tacar sonraí seo struchtúrtha de réir threoirlínte INSPIRE an téama Saoráidí Monatóireachta Comhshaoil"@ga-t-fr-t0-mtec , "Acest set de date a fost raportat de Marele Ducat al Luxemburgului în temeiul Directivei privind calitatea aerului.\n\nAcest set de date conține rețeaua tuturor stațiilor de monitorizare a calității aerului în care sunt colectate date de măsurare în scopul evaluării indicate de statele membre în conformitate cu articolul 9 pentru poluanții enumerați în părțile B și C din anexa I.\n\nAcest set de date este structurat în conformitate cu orientările INSPIRE ale temei „Instalații de monitorizare a mediului”"@ro-t-fr-t0-mtec , "This dataset was reported by the Grand Duchy of Luxembourg under the Air Quality Directive.\n\nThis dataset contains the network of all Air Quality monitoring stations where measurement data is collected for the purpose of the assessment as indicated by Member States according to Article 9 for the pollutants listed in Parts B and C of Annex I.\n\nThis dataset is structured according to the INSPIRE guidelines of the theme Environmental Monitoring Facilities"@en , "This dataset was reported by the Grand Duchy of Luxembourg under the Air Quality Directive.\n\nThis dataset contains the network of all Air Quality monitoring stations where measurement data is collectiond for the purpose of the assessment as indicated by Member States according to Article 9 for the pollutants listed in Parts B and C of Annex I.\n\nThis dataset is structured according to the INSPIRE guidelines of theme Environmental Monitoring Facilities (Diese Datensätze sind auf die INSPIRE-Leitlinien für Umweltüberwachungseinrichtungen abgestimmt)"@de-t-fr-t0-mtec , "Este conjunto de datos fue notificado por el Gran Ducado de Luxemburgo con arreglo a la Directiva sobre la calidad del aire.\n\nEste conjunto de datos contiene la red de todas las estaciones de control de la calidad del aire en las que se recogen datos de medición a efectos de la evaluación indicada por los Estados miembros de conformidad con el artículo 9 para los contaminantes enumerados en el anexo I, partes B y C.\n\nEste conjunto de datos está estructurado de acuerdo con las directrices INSPIRE del tema Instalaciones de vigilancia ambiental."@es-t-fr-t0-mtec , "Tento súbor údajov oznámilo Luxemburské veľkovojvodstvo podľa smernice o kvalite ovzdušia.\n\nTento súbor údajov obsahuje sieť všetkých monitorovacích staníc kvality ovzdušia, kde sa zhromažďujú údaje z meraní na účely posúdenia, ako uvádzajú členské štáty podľa článku 9 pre znečisťujúce látky uvedené v častiach B a C prílohy I.\n\nTento súbor údajov je štruktúrovaný podľa usmernení INSPIRE k téme Zariadenia na monitorovanie životného prostredia"@sk-t-fr-t0-mtec , "Този набор от данни беше докладван от Великото херцогство Люксембург съгласно Директивата за качеството на въздуха.\n\nТози набор от данни съдържа мрежата от всички станции за мониторинг на качеството на въздуха, в които се събират данни от измервания за целите на оценката, както е посочено от държавите членки съгласно член 9 за замърсителите, изброени в части Б и В от приложение I.\n\nТози набор от данни е структуриран в съответствие с насоките на INSPIRE по темата Съоръжения за мониторинг на околната среда"@bg-t-fr-t0-mtec , "Luxemburgin suurherttuakunta toimitti nämä tiedot ilmanlaatudirektiivin mukaisesti.\n\nTämä tietoaineisto sisältää kaikkien sellaisten ilmanlaadun seuranta-asemien verkoston, joilla kerätään mittaustietoja arviointia varten, kuten jäsenvaltiot ovat ilmoittaneet 9 artiklan mukaisesti liitteessä I olevassa B ja C osassa lueteltujen epäpuhtauksien osalta.\n\nTämä tietoaineisto on jäsennelty INSPIRE-ohjeiden mukaisesti teemalla Ympäristönseurantalaitokset"@fi-t-fr-t0-mtec;
+        dct:identifier                "https://data.public.lu/api/1/datasets/6386420b9eb44a1a4dce4421"^^<http://www.w3.org/2001/XMLSchema#anyURI>;
+        dct:issued                    "2009-12-22"^^<http://www.w3.org/2001/XMLSchema#date>;
+        dct:language                  <http://publications.europa.eu/resource/authority/language/ENG>;
+        dct:modified                  "2026-11-16T16:31:58"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+        dct:provenance                [ rdf:type    dct:ProvenanceStatement;
+                                        rdfs:label  "no information available"@en
+                                      ];
+        dct:spatial                   [ rdf:type    dct:Location;
+                                        rdfs:label  "Luxembourg"@en;
+                                        dcat:bbox   "POLYGON((5.55 50.25,6.74 50.25,6.74 49.42,5.55 49.42,5.55 50.25))"^^<http://www.opengis.net/ont/geosparql#wktLiteral>
+                                      ];
+        dct:temporal                  [ rdf:type        dct:PeriodOfTime;
+                                        dcat:endDate    "2024-12-31"^^<http://www.w3.org/2001/XMLSchema#date>;
+                                        dcat:startDate  "2024-01-01"^^<http://www.w3.org/2001/XMLSchema#date>
+                                      ];
+        dct:title                     "INSPIRE - Annex III Theme Environmental Monitoring Facilities - EnvironmentalMonitoringNetwork_AQ"@en , "INSPIRE - Приложение III Тема Съоръжения за мониторинг на околната среда - EnvironmentalMonitoringNetwork_AQ"@bg-t-fr-t0-mtec , "INSPIRE - III pielikums Tēma Vides monitoringa iekārtas - EnvironmentalMonitoringNetwork_AQ"@lv-t-fr-t0-mtec , "INSPIRE - Příloha III Téma Zařízení pro monitorování životního prostředí - EnvironmentalMonitoringNetwork_AQ"@cs-t-fr-t0-mtec , "INSPIRE - III. melléklet Téma Környezeti monitoring létesítmények - EnvironmentalMonitoringNetwork_AQ"@hu-t-fr-t0-mtec , "INSPIRE - Liite III Teema Ympäristön seurantalaitokset - EnvironmentalMonitoringNetwork_AQ"@fi-t-fr-t0-mtec , "INSPIRE - Anness III Tema Faċilitajiet ta' Monitoraġġ Ambjentali - EnvironmentalMonitoringNetwork_AQ"@mt-t-fr-t0-mtec , "INSPIRE - Iarscríbhinn III Áiseanna Monatóireachta Comhshaoil Téama - EnvironmentalMonitoringNetwork_AQ"@ga-t-fr-t0-mtec , "INSPIRE - Príloha III Téma Zariadenia na monitorovanie životného prostredia - EnvironmentalMonitoringNetwork_AQ"@sk-t-fr-t0-mtec , "INSPIRE - Anexo III Tema Instalaciones de Monitoreo Ambiental - EnvironmentalMonitoringNetwork_AQ"@es-t-fr-t0-mtec , "Inspire - Bilaga III Tema Miljöövervakningsanläggningar - EnvironmentalMonitoringNetwork_AQ"@sv-t-fr-t0-mtec , "INSPIRE – Załącznik III Temat „Instalacje monitorowania środowiska” – „EnvironmentalMonitoringNetwork_AQ”"@pl-t-fr-t0-mtec , "INSPIRE - III lisa teema keskkonnaseire rajatised - EnvironmentalMonitoringNetwork_AQ"@et-t-fr-t0-mtec , "INSPIRE - Allegato III Tema Strutture di Monitoraggio Ambientale - EnvironmentalMonitoringNetwork _AQ"@it-t-fr-t0-mtec , "INSPIRE - Anexa III Tema Instalații de monitorizare a mediului - EnvironmentalMonitoringNetwork_AQ"@ro-t-fr-t0-mtec , "INSPIRE - Bijlage III Thema Milieumonitoringfaciliteiten - EnvironmentalMonitoringNetwork_AQ"@nl-t-fr-t0-mtec , "Inspire - Bilag III Tema Miljøovervågningsfaciliteter - EnvironmentalMonitoringNetværk_AQ"@da-t-fr-t0-mtec , "INSPIRE - Anexo III Tema Instalações de Monitorização Ambiental - EnvironmentalMonitoringNetwork_AQ"@pt-t-fr-t0-mtec , "INSPIRE - Παράρτημα III Θέμα Εγκαταστάσεις Περιβαλλοντικής Παρακολούθησης - EnvironmentalMonitoringNetwork_AQ"@el-t-fr-t0-mtec , "INSPIRE - Додаток III Тема Екологічний моніторинг об'єктів - EnvironmentalMonitoringNetwork_AQ"@uk-t-fr-t0-mtec , "INSPIRE - III priedas Tema Aplinkos monitoringo priemonės - EnvironmentalMonitoringNetwork_AQ"@lt-t-fr-t0-mtec , "INSPIRE - Priloga III Tema Obrati za spremljanje okolja - EnvironmentalMonitoringNetwork_AQ"@sl-t-fr-t0-mtec , "INSPIRE - Prilog III. Postrojenja za praćenje okoliša - EnvironmentalMonitoringNetwork_AQ"@hr-t-fr-t0-mtec , "INSPIRE - Annex III Theme Environmental Monitoring Facilities - EnvironmentalMonitoringNetwork_AQ"@de-t-fr-t0-mtec;
+        dcat:distribution             <http://data.europa.eu/88u/distribution/432107d4-acb4-4744-ac5d-d1717753b29a> , <http://data.europa.eu/88u/distribution/ffbc8ff3-692e-4698-9d44-970d9456d282> , <http://data.europa.eu/88u/distribution/9ebee4eb-1cb9-484f-87bf-84e649d3a7ad> , <http://data.europa.eu/88u/distribution/e355e9d1-3d9c-4de6-8606-247ef9754b76>;
+        dcat:keyword                  "Priority Dataset"@en , "INSPIRE"@en;
+        dcat:theme                    <http://inspire.ec.europa.eu/theme/ef> , <http://data.europa.eu/eli/dir/2008/50/oj> , <http://inspire.ec.europa.eu/metadata-codelist/SpatialScope/national> , <http://inspire.ec.europa.eu/metadata-codelist/PriorityDataset/MonitoringStations-dir-2008-50> , <http://inspire.ec.europa.eu/metadata-codelist/PriorityDataset/dir-2008-50>;
+        prov:qualifiedAttribution     [ rdf:type      prov:Attribution;
+                                        dcat:hadRole  <http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/distributor>;
+                                        prov:agent    [ rdf:type       foaf:Organization;
+                                                        locn:address   [ rdf:type           locn:Address;
+                                                                         locn:adminUnitL1   "Luxembourg";
+                                                                         locn:postCode      "L-2450";
+                                                                         locn:postName      "Luxembourg";
+                                                                         locn:thoroughfare  "33, boulevard Roosevelt"
+                                                                       ];
+                                                        foaf:homepage  <https://data.public.lu/>;
+                                                        foaf:mbox      <mailto:info@data.public.lu>;
+                                                        foaf:name      "Open Data Portal"
+                                                      ]
+                                      ];
+        prov:qualifiedAttribution     [ rdf:type      prov:Attribution;
+                                        dcat:hadRole  <http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/custodian>;
+                                        prov:agent    _:b0
+                                      ];
+        prov:wasUsedBy                [ rdf:type                   prov:Activity;
+                                        prov:generated             [ rdf:type         prov:Entity;
+                                                                     dct:description  "See cited Commission Regulation."@en;
+                                                                     dct:type         <http://inspire.ec.europa.eu/metadata-codelist/DegreeOfConformity/conformant>
+                                                                   ];
+                                        prov:qualifiedAssociation  [ rdf:type      prov:Association;
+                                                                     prov:hadPlan  [ rdf:type             prov:Plan;
+                                                                                     prov:wasDerivedFrom  <http://eur-lex.europa.eu/eli/reg/2009/976/oj>
+                                                                                   ]
+                                                                   ]
+                                      ];
+        prov:wasUsedBy                [ rdf:type                   prov:Activity;
+                                        prov:generated             [ rdf:type         prov:Entity;
+                                                                     dct:description  "See cited Commission Regulation."@en;
+                                                                     dct:type         <http://inspire.ec.europa.eu/metadata-codelist/DegreeOfConformity/conformant>
+                                                                   ];
+                                        prov:qualifiedAssociation  [ rdf:type      prov:Association;
+                                                                     prov:hadPlan  [ rdf:type             prov:Plan;
+                                                                                     prov:wasDerivedFrom  <http://data.europa.eu/eli/reg/2010/1089>
+                                                                                   ]
+                                                                   ]
+                                      ];
+        prov:wasUsedBy                [ rdf:type                   prov:Activity;
+                                        prov:generated             [ rdf:type         prov:Entity;
+                                                                     dct:description  "See cited Commission Regulation."@en;
+                                                                     dct:type         <http://inspire.ec.europa.eu/metadata-codelist/DegreeOfConformity/conformant>
+                                                                   ];
+                                        prov:qualifiedAssociation  [ rdf:type      prov:Association;
+                                                                     prov:hadPlan  [ rdf:type             prov:Plan;
+                                                                                     prov:wasDerivedFrom  <http://eur-lex.europa.eu/eli/reg_impl/2023/138/oj>
+                                                                                   ]
+                                                                   ]
+                                      ];
+        foaf:isPrimaryTopicOf         [] ;
+        foaf:page                     <https://data.public.lu/datasets/6386420b9eb44a1a4dce4421> , <https://wms.inspire.geoportail.lu/geoserver/ef/ogc/features/v1/openapi?f=text%2Fhtml> , <https://cdr.eionet.europa.eu/lu/eu/aqd/d/envanpmg> , <https://wms.inspire.geoportail.lu/geoserver/ef/ogc/features/v1/openapi?f=json> .
+
+<https://wms.inspire.geoportail.lu/geoserver/ef/ogc/features/v1/openapi?f=text%2Fhtml>
+        rdf:type         foaf:Document;
+        dct:description  "API endpoint documentation in human-readable format"@en;
+        dct:title        "API Documentation - Human"@en .
+
+<http://data.europa.eu/88u/distribution/e355e9d1-3d9c-4de6-8606-247ef9754b76>
+        rdf:type                      dcat:Distribution;
+        dcatap:applicableLegislation  <http://data.europa.eu/eli/reg_impl/2023/138/oj>;
+        dct:accessRights              <http://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess/noLimitations>;
+        dct:format                    <http://publications.europa.eu/resource/authority/file-type/ATOM>;
+        dct:issued                    "2009-12-22"^^<http://www.w3.org/2001/XMLSchema#date>;
+        dct:license                   <https://creativecommons.org/publicdomain/zero/1.0/>;
+        dct:modified                  "2026-11-16T16:31:58"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+        dct:title                     "EF - Download Service"@en;
+        <http://www.w3.org/2011/content#characterEncoding>
+                "UTF-8";
+        adms:representationTechnique  <http://inspire.ec.europa.eu/metadata-codelist/SpatialRepresentationType/vector>;
+        dcat:accessService            <urn:edp-geo-harvest:1099ec01-8498-4ef3-a256-09984793ef86_d50780e47628>;
+        dcat:accessURL                <https://catalog.inspire.geoportail.lu/geonetwork/srv/atom/describe/service?uuid=c46479ea-e279-4a45-aef2-c4e59379fa85> .
+
+<http://data.europa.eu/88u/distribution/9ebee4eb-1cb9-484f-87bf-84e649d3a7ad>
+        rdf:type                      dcat:Distribution;
+        dcatap:applicableLegislation  <http://data.europa.eu/eli/reg_impl/2023/138/oj>;
+        dct:accessRights              <http://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess/noLimitations>;
+        dct:description               "http://www.opengis.net/def/crs/EPSG/0/3035"@en;
+        dct:format                    <http://publications.europa.eu/resource/authority/file-type/GML>;
+        dct:issued                    "2009-12-22"^^<http://www.w3.org/2001/XMLSchema#date>;
+        dct:license                   <https://creativecommons.org/publicdomain/zero/1.0/>;
+        dct:modified                  "2026-11-16T16:31:58"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+        dct:title                     "EF.EnvironmentalMonitoringNetwork_AQ.gml"@en;
+        <http://www.w3.org/2011/content#characterEncoding>
+                "UTF-8";
+        adms:representationTechnique  <http://inspire.ec.europa.eu/metadata-codelist/SpatialRepresentationType/vector>;
+        dcat:accessURL                <https://data.public.lu/fr/datasets/r/ce4c1cfa-1d6b-43bb-b74c-38d9f8f3e522>;
+        dcat:byteSize                 "59447000000"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+
+<urn:edp-geo-harvest:1099ec01-8498-4ef3-a256-09984793ef86_d50780e47628>
+        rdf:type                  dcat:DataService;
+        <http://data.europa.eu/930/serviceProtocol>
+                <https://tools.ietf.org/html/rfc4287>;
+        <http://data.europa.eu/930/serviceType>
+                <http://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceType/download>;
+        dct:title                 "EF - Download Service"@en;
+        dcat:endpointDescription  <https://catalog.inspire.geoportail.lu/geonetwork/srv/atom/describe/service?uuid=c46479ea-e279-4a45-aef2-c4e59379fa85>;
+        dcat:endpointURL          <https://catalog.inspire.geoportail.lu/geonetwork/srv/atom/describe/service> .
+
+<http://publications.europa.eu/resource/authority/file-type/WMS_SRVC>
+        rdf:type  dct:MediaType .
+
+<http://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess/noLimitations>
+        rdf:type  dct:RightsStatement .
+
+<http://publications.europa.eu/resource/authority/file-type/ATOM>
+        rdf:type  dct:MediaType .
+
+<http://publications.europa.eu/resource/authority/language/ENG>
+        rdf:type  dct:LinguisticSystem .
+
+<http://www.opengis.net/def/serviceType/ogc/wms>
+        rdf:type  dct:Standard .
+
+<http://publications.europa.eu/resource/authority/file-type/GML>
+        rdf:type  dct:MediaType .
+
+<urn:edp-geo-harvest:1099ec01-8498-4ef3-a256-09984793ef86_d50780e47814>
+        rdf:type                  dcat:DataService;
+        <http://data.europa.eu/930/serviceProtocol>
+                <http://www.opengis.net/def/interface/ogcapi-features>;
+        <http://data.europa.eu/930/serviceType>
+                <http://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceType/download>;
+        dct:title                 "API"@en;
+        dcat:endpointDescription  <https://wms.inspire.geoportail.lu/geoserver/ef/ogc/features/v1/collections/EF.EnvironmentalMonitoringNetwork_AQ>;
+        dcat:endpointURL          <https://wms.inspire.geoportail.lu/geoserver/ef/ogc/features/v1/collections/EF.EnvironmentalMonitoringNetwork_AQ>;
+        foaf:page                 <https://wms.inspire.geoportail.lu/geoserver/ef/ogc/features/v1/collections/EF.EnvironmentalMonitoringNetwork_AQ> .
+
+<http://inspire.ec.europa.eu/metadata-codelist/MaintenanceFrequency/asNeeded>
+        rdf:type  dct:Frequency .
+
+<http://eur-lex.europa.eu/eli/reg/2009/976/oj>
+        rdf:type  prov:Entity .

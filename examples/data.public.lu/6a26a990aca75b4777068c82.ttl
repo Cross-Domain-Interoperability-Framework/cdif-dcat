@@ -1,0 +1,229 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix ns1: <http://spdx.org/rdf/terms#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://data.public.lu/datasets/6a26a990aca75b4777068c82/> a dcat:Dataset ;
+    dct:accrualPeriodicity <http://publications.europa.eu/resource/authority/frequency/WEEKLY> ;
+    dct:description """Le tribunal d’arrondissement de Luxembourg est territorialement compétent dans l’arrondissement dans lequel il se trouve. Il comprend 21 chambres auxquelles les affaires sont réparties par le président du tribunal en fonction des matières.\r
+Auprès du tribunal d'arrondissement il existe un parquet composé d'un procureur d'Etat et de substituts et un cabinet d’instruction composé de juges d'instructions, qui sont chargés d'instruire les affaires criminelles et, s'il y a lieu, les affaires correctionnelles.
+Les décisions juridiques contenues dans ce jeu de données sont publiées sous les termes de la licence [Creative Commons Attribution - pas de modification (CC BY-ND)](https://creativecommons.org/licenses/by-nd/4.0/deed). La source officielle de recherche de la jurisprudence nationale reste le [portail de la justice](https://justice.public.lu/fr/jurisprudence.html).""" ;
+    dct:identifier "6a26a990aca75b4777068c82" ;
+    dct:issued "2026-06-08T11:37:52.304000"^^xsd:dateTime ;
+    dct:modified "2026-11-23T00:08:52.123000"^^xsd:dateTime ;
+    dct:publisher <https://data.public.lu/organizations/656ed2c324e7ba9489a8025f/> ;
+    dct:title "Tribunal d'Arrondissement Luxembourg - Pénal Vacation" ;
+    dcat:distribution <https://data.public.lu/datasets/6a26a990aca75b4777068c82/#resource-1053cc88-c05e-45f7-abbb-b31c53095028>,
+        <https://data.public.lu/datasets/6a26a990aca75b4777068c82/#resource-386cff09-5e03-4021-9a75-eee8e4228d56>,
+        <https://data.public.lu/datasets/6a26a990aca75b4777068c82/#resource-3e017af7-eb74-4731-ab12-f2d11ccfae34>,
+        <https://data.public.lu/datasets/6a26a990aca75b4777068c82/#resource-5363ed46-d05d-47ec-8d3d-1896846d6750>,
+        <https://data.public.lu/datasets/6a26a990aca75b4777068c82/#resource-6e57a1f8-cee7-4d48-8a9a-b6e9076a2eb8>,
+        <https://data.public.lu/datasets/6a26a990aca75b4777068c82/#resource-718d3bdd-c277-40dc-9c45-c3fd8a086d6b>,
+        <https://data.public.lu/datasets/6a26a990aca75b4777068c82/#resource-787f09ae-5bf4-4b0e-a185-211913cc7e44>,
+        <https://data.public.lu/datasets/6a26a990aca75b4777068c82/#resource-97b55ab3-db7f-4bea-8367-afb28911f99f>,
+        <https://data.public.lu/datasets/6a26a990aca75b4777068c82/#resource-bac939f1-9bee-4fab-9774-3fba0c637d55>,
+        <https://data.public.lu/datasets/6a26a990aca75b4777068c82/#resource-bbe60fdc-caee-472a-9322-500f0f558c4d>,
+        <https://data.public.lu/datasets/6a26a990aca75b4777068c82/#resource-c5c2c76c-07d9-4ff0-8409-c339a5c938fb>,
+        <https://data.public.lu/datasets/6a26a990aca75b4777068c82/#resource-d2b20d9f-c38d-498a-b772-a7481255b976> ;
+    dcat:keyword "tribunal-darrondissement-luxembourg-penal",
+        "vacation" .
+
+<https://data.public.lu/datasets/6a26a990aca75b4777068c82/#resource-1053cc88-c05e-45f7-abbb-b31c53095028> a dcat:Distribution ;
+    dct:description "None" ;
+    dct:format "zip" ;
+    dct:identifier "1053cc88-c05e-45f7-abbb-b31c53095028" ;
+    dct:issued "2026-08-02T23:08:42.842000"^^xsd:dateTime ;
+    dct:modified "2026-11-23T00:08:52.117000"^^xsd:dateTime ;
+    dct:rights "Other (Open)" ;
+    dct:title "2026.zip" ;
+    ns1:checksum [ a ns1:Checksum ;
+            ns1:algorithm ns1:checksumAlgorithm_md5 ;
+            ns1:checksumValue "f87001eb6659fb5a0003ad196daf60ff" ] ;
+    dcat:accessURL <https://data.public.lu/fr/datasets/r/1053cc88-c05e-45f7-abbb-b31c53095028> ;
+    dcat:byteSize 1109857 ;
+    dcat:downloadURL <https://download.data.public.lu/resources/tribunal-darrondissement-luxembourg-penal-vacation/20261123-000851/2026.zip> ;
+    dcat:mediaType "application/zip" .
+
+<https://data.public.lu/datasets/6a26a990aca75b4777068c82/#resource-386cff09-5e03-4021-9a75-eee8e4228d56> a dcat:Distribution ;
+    dct:description "None" ;
+    dct:format "zip" ;
+    dct:identifier "386cff09-5e03-4021-9a75-eee8e4228d56" ;
+    dct:issued "2026-06-08T12:21:11.350000"^^xsd:dateTime ;
+    dct:modified "2026-06-08T12:21:12"^^xsd:dateTime ;
+    dct:rights "Other (Open)" ;
+    dct:title "2014.zip" ;
+    ns1:checksum [ a ns1:Checksum ;
+            ns1:algorithm ns1:checksumAlgorithm_md5 ;
+            ns1:checksumValue "b6863d4c04d9c8f6a8d5c6384fb2318f" ] ;
+    dcat:accessURL <https://data.public.lu/fr/datasets/r/386cff09-5e03-4021-9a75-eee8e4228d56> ;
+    dcat:byteSize 299533 ;
+    dcat:downloadURL <https://download.data.public.lu/resources/tribunal-darrondissement-luxembourg-penal-vacation/20260608-122111/2014.zip> ;
+    dcat:mediaType "application/zip" .
+
+<https://data.public.lu/datasets/6a26a990aca75b4777068c82/#resource-3e017af7-eb74-4731-ab12-f2d11ccfae34> a dcat:Distribution ;
+    dct:description "None" ;
+    dct:format "zip" ;
+    dct:identifier "3e017af7-eb74-4731-ab12-f2d11ccfae34" ;
+    dct:issued "2026-06-08T12:21:08.716000"^^xsd:dateTime ;
+    dct:modified "2026-06-08T12:21:09"^^xsd:dateTime ;
+    dct:rights "Other (Open)" ;
+    dct:title "2008.zip" ;
+    ns1:checksum [ a ns1:Checksum ;
+            ns1:algorithm ns1:checksumAlgorithm_md5 ;
+            ns1:checksumValue "0fd9cee81f1b660d38b28113e1968ae2" ] ;
+    dcat:accessURL <https://data.public.lu/fr/datasets/r/3e017af7-eb74-4731-ab12-f2d11ccfae34> ;
+    dcat:byteSize 314774 ;
+    dcat:downloadURL <https://download.data.public.lu/resources/tribunal-darrondissement-luxembourg-penal-vacation/20260608-122108/2008.zip> ;
+    dcat:mediaType "application/zip" .
+
+<https://data.public.lu/datasets/6a26a990aca75b4777068c82/#resource-5363ed46-d05d-47ec-8d3d-1896846d6750> a dcat:Distribution ;
+    dct:description "None" ;
+    dct:format "zip" ;
+    dct:identifier "5363ed46-d05d-47ec-8d3d-1896846d6750" ;
+    dct:issued "2026-06-08T12:21:14.342000"^^xsd:dateTime ;
+    dct:modified "2026-06-08T12:21:15"^^xsd:dateTime ;
+    dct:rights "Other (Open)" ;
+    dct:title "2021.zip" ;
+    ns1:checksum [ a ns1:Checksum ;
+            ns1:algorithm ns1:checksumAlgorithm_md5 ;
+            ns1:checksumValue "e055c47190028ed6a083d52c06b70635" ] ;
+    dcat:accessURL <https://data.public.lu/fr/datasets/r/5363ed46-d05d-47ec-8d3d-1896846d6750> ;
+    dcat:byteSize 186011 ;
+    dcat:downloadURL <https://download.data.public.lu/resources/tribunal-darrondissement-luxembourg-penal-vacation/20260608-122114/2021.zip> ;
+    dcat:mediaType "application/zip" .
+
+<https://data.public.lu/datasets/6a26a990aca75b4777068c82/#resource-6e57a1f8-cee7-4d48-8a9a-b6e9076a2eb8> a dcat:Distribution ;
+    dct:description "None" ;
+    dct:format "zip" ;
+    dct:identifier "6e57a1f8-cee7-4d48-8a9a-b6e9076a2eb8" ;
+    dct:issued "2026-06-08T12:21:13.243000"^^xsd:dateTime ;
+    dct:modified "2026-06-08T12:21:14"^^xsd:dateTime ;
+    dct:rights "Other (Open)" ;
+    dct:title "2020.zip" ;
+    ns1:checksum [ a ns1:Checksum ;
+            ns1:algorithm ns1:checksumAlgorithm_md5 ;
+            ns1:checksumValue "1dc10790ef2507174c4c9edc8f27517d" ] ;
+    dcat:accessURL <https://data.public.lu/fr/datasets/r/6e57a1f8-cee7-4d48-8a9a-b6e9076a2eb8> ;
+    dcat:byteSize 165780 ;
+    dcat:downloadURL <https://download.data.public.lu/resources/tribunal-darrondissement-luxembourg-penal-vacation/20260608-122113/2020.zip> ;
+    dcat:mediaType "application/zip" .
+
+<https://data.public.lu/datasets/6a26a990aca75b4777068c82/#resource-718d3bdd-c277-40dc-9c45-c3fd8a086d6b> a dcat:Distribution ;
+    dct:description "None" ;
+    dct:format "zip" ;
+    dct:identifier "718d3bdd-c277-40dc-9c45-c3fd8a086d6b" ;
+    dct:issued "2026-06-08T12:21:15.290000"^^xsd:dateTime ;
+    dct:modified "2026-06-08T12:21:16"^^xsd:dateTime ;
+    dct:rights "Other (Open)" ;
+    dct:title "2023.zip" ;
+    ns1:checksum [ a ns1:Checksum ;
+            ns1:algorithm ns1:checksumAlgorithm_md5 ;
+            ns1:checksumValue "8972402f45c0746f37f711daa2d7be79" ] ;
+    dcat:accessURL <https://data.public.lu/fr/datasets/r/718d3bdd-c277-40dc-9c45-c3fd8a086d6b> ;
+    dcat:byteSize 86814 ;
+    dcat:downloadURL <https://download.data.public.lu/resources/tribunal-darrondissement-luxembourg-penal-vacation/20260608-122115/2023.zip> ;
+    dcat:mediaType "application/zip" .
+
+<https://data.public.lu/datasets/6a26a990aca75b4777068c82/#resource-787f09ae-5bf4-4b0e-a185-211913cc7e44> a dcat:Distribution ;
+    dct:description "None" ;
+    dct:format "zip" ;
+    dct:identifier "787f09ae-5bf4-4b0e-a185-211913cc7e44" ;
+    dct:issued "2026-06-08T12:21:12.297000"^^xsd:dateTime ;
+    dct:modified "2026-06-08T12:21:13"^^xsd:dateTime ;
+    dct:rights "Other (Open)" ;
+    dct:title "2016.zip" ;
+    ns1:checksum [ a ns1:Checksum ;
+            ns1:algorithm ns1:checksumAlgorithm_md5 ;
+            ns1:checksumValue "4c8a2805841ba128f5eb0db4f6ae2e59" ] ;
+    dcat:accessURL <https://data.public.lu/fr/datasets/r/787f09ae-5bf4-4b0e-a185-211913cc7e44> ;
+    dcat:byteSize 526772 ;
+    dcat:downloadURL <https://download.data.public.lu/resources/tribunal-darrondissement-luxembourg-penal-vacation/20260608-122112/2016.zip> ;
+    dcat:mediaType "application/zip" .
+
+<https://data.public.lu/datasets/6a26a990aca75b4777068c82/#resource-97b55ab3-db7f-4bea-8367-afb28911f99f> a dcat:Distribution ;
+    dct:description "None" ;
+    dct:format "zip" ;
+    dct:identifier "97b55ab3-db7f-4bea-8367-afb28911f99f" ;
+    dct:issued "2026-06-08T12:21:10.370000"^^xsd:dateTime ;
+    dct:modified "2026-06-08T12:21:11"^^xsd:dateTime ;
+    dct:rights "Other (Open)" ;
+    dct:title "2013.zip" ;
+    ns1:checksum [ a ns1:Checksum ;
+            ns1:algorithm ns1:checksumAlgorithm_md5 ;
+            ns1:checksumValue "1cc7c735d350738e5980ea2d9dd8bc48" ] ;
+    dcat:accessURL <https://data.public.lu/fr/datasets/r/97b55ab3-db7f-4bea-8367-afb28911f99f> ;
+    dcat:byteSize 241484 ;
+    dcat:downloadURL <https://download.data.public.lu/resources/tribunal-darrondissement-luxembourg-penal-vacation/20260608-122110/2013.zip> ;
+    dcat:mediaType "application/zip" .
+
+<https://data.public.lu/datasets/6a26a990aca75b4777068c82/#resource-bac939f1-9bee-4fab-9774-3fba0c637d55> a dcat:Distribution ;
+    dct:description "None" ;
+    dct:format "zip" ;
+    dct:identifier "bac939f1-9bee-4fab-9774-3fba0c637d55" ;
+    dct:issued "2026-06-08T12:21:17.385000"^^xsd:dateTime ;
+    dct:modified "2026-06-08T12:21:18"^^xsd:dateTime ;
+    dct:rights "Other (Open)" ;
+    dct:title "2025.zip" ;
+    ns1:checksum [ a ns1:Checksum ;
+            ns1:algorithm ns1:checksumAlgorithm_md5 ;
+            ns1:checksumValue "79128eaf2c849052bf6f879a60f16e84" ] ;
+    dcat:accessURL <https://data.public.lu/fr/datasets/r/bac939f1-9bee-4fab-9774-3fba0c637d55> ;
+    dcat:byteSize 565754 ;
+    dcat:downloadURL <https://download.data.public.lu/resources/tribunal-darrondissement-luxembourg-penal-vacation/20260608-122117/2025.zip> ;
+    dcat:mediaType "application/zip" .
+
+<https://data.public.lu/datasets/6a26a990aca75b4777068c82/#resource-bbe60fdc-caee-472a-9322-500f0f558c4d> a dcat:Distribution ;
+    dct:description "None" ;
+    dct:format "zip" ;
+    dct:identifier "bbe60fdc-caee-472a-9322-500f0f558c4d" ;
+    dct:issued "2026-06-08T12:21:07.343000"^^xsd:dateTime ;
+    dct:modified "2026-06-08T12:21:08"^^xsd:dateTime ;
+    dct:rights "Other (Open)" ;
+    dct:title "2007.zip" ;
+    ns1:checksum [ a ns1:Checksum ;
+            ns1:algorithm ns1:checksumAlgorithm_md5 ;
+            ns1:checksumValue "0a6c440779bc6b3e5478d24ce9a154d0" ] ;
+    dcat:accessURL <https://data.public.lu/fr/datasets/r/bbe60fdc-caee-472a-9322-500f0f558c4d> ;
+    dcat:byteSize 167309 ;
+    dcat:downloadURL <https://download.data.public.lu/resources/tribunal-darrondissement-luxembourg-penal-vacation/20260608-122107/2007.zip> ;
+    dcat:mediaType "application/zip" .
+
+<https://data.public.lu/datasets/6a26a990aca75b4777068c82/#resource-c5c2c76c-07d9-4ff0-8409-c339a5c938fb> a dcat:Distribution ;
+    dct:description "None" ;
+    dct:format "zip" ;
+    dct:identifier "c5c2c76c-07d9-4ff0-8409-c339a5c938fb" ;
+    dct:issued "2026-06-08T12:21:09.342000"^^xsd:dateTime ;
+    dct:modified "2026-06-08T12:21:10"^^xsd:dateTime ;
+    dct:rights "Other (Open)" ;
+    dct:title "2012.zip" ;
+    ns1:checksum [ a ns1:Checksum ;
+            ns1:algorithm ns1:checksumAlgorithm_md5 ;
+            ns1:checksumValue "a1b980d8a9496761aa6b9f2b668547c2" ] ;
+    dcat:accessURL <https://data.public.lu/fr/datasets/r/c5c2c76c-07d9-4ff0-8409-c339a5c938fb> ;
+    dcat:byteSize 230894 ;
+    dcat:downloadURL <https://download.data.public.lu/resources/tribunal-darrondissement-luxembourg-penal-vacation/20260608-122109/2012.zip> ;
+    dcat:mediaType "application/zip" .
+
+<https://data.public.lu/datasets/6a26a990aca75b4777068c82/#resource-d2b20d9f-c38d-498a-b772-a7481255b976> a dcat:Distribution ;
+    dct:description "None" ;
+    dct:format "zip" ;
+    dct:identifier "d2b20d9f-c38d-498a-b772-a7481255b976" ;
+    dct:issued "2026-06-08T12:21:16.377000"^^xsd:dateTime ;
+    dct:modified "2026-06-08T12:21:17"^^xsd:dateTime ;
+    dct:rights "Other (Open)" ;
+    dct:title "2024.zip" ;
+    ns1:checksum [ a ns1:Checksum ;
+            ns1:algorithm ns1:checksumAlgorithm_md5 ;
+            ns1:checksumValue "f8e8ab2851f60d990ec061ca95184644" ] ;
+    dcat:accessURL <https://data.public.lu/fr/datasets/r/d2b20d9f-c38d-498a-b772-a7481255b976> ;
+    dcat:byteSize 557872 ;
+    dcat:downloadURL <https://download.data.public.lu/resources/tribunal-darrondissement-luxembourg-penal-vacation/20260608-122116/2024.zip> ;
+    dcat:mediaType "application/zip" .
+
+<https://data.public.lu/organizations/656ed2c324e7ba9489a8025f/> a foaf:Organization ;
+    rdfs:label "Administration judiciaire" ;
+    foaf:homepage <https://justice.public.lu/fr.html> ;
+    foaf:name "Administration judiciaire" .
+

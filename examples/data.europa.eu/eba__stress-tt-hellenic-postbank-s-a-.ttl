@@ -1,0 +1,109 @@
+PREFIX adms:  <http://www.w3.org/ns/adms#>
+PREFIX dcat:  <http://www.w3.org/ns/dcat#>
+PREFIX dct:   <http://purl.org/dc/terms/>
+PREFIX foaf:  <http://xmlns.com/foaf/0.1/>
+PREFIX owl:   <http://www.w3.org/2002/07/owl#>
+PREFIX rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX skos:  <http://www.w3.org/2004/02/skos/core#>
+PREFIX vcard: <http://www.w3.org/2006/vcard/ns#>
+
+<http://www.w3.org/2006/vcard/ns#Kind/e8dacc8d-dcda-4663-a6fc-228aff9417b9>
+        rdf:type                 vcard:Kind;
+        vcard:hasAddress         <http://www.w3.org/2006/vcard/ns#Address/2cb9ada9-fa82-4366-92d6-cf00e0dcd184>;
+        vcard:hasEmail           <mailto:info@eba.europa.eu>;
+        vcard:hasTelephone       <http://data.europa.eu/88u/voice/+4402073821770>;
+        vcard:hasURL             <http://www.eba.europa.eu/contacts>;
+        vcard:organisation-name  "EBA - European Banking Authority" .
+
+<http://publications.europa.eu/resource/authority/documentation-type/DOCUMENTATION_MAIN>
+        rdf:type  skos:Concept .
+
+<file:///usr/verticles/telephone-f3ffc34a-0f0c-41ad-92ea-c396f0e9e58c2e735797-6970-4325-815e-4acebf5aecee>
+        vcard:hasValue  <file:///usr/verticles/+4402073821770> .
+
+<http://www.eba.europa.eu/risk-analysis-and-data/eu-wide-stress-testing/2011/results>
+        rdf:type                 foaf:Document;
+        dct:title                "Background information on the stress test results"@en;
+        dct:type                 <http://publications.europa.eu/resource/authority/documentation-type/DOCUMENTATION_MAIN>;
+        <http://schema.org/url>  "http://www.eba.europa.eu/risk-analysis-and-data/eu-wide-stress-testing/2011/results";
+        foaf:topic               <http://data.europa.eu/88u/dataset/stress-tt-hellenic-postbank-s-a-> .
+
+<http://publications.europa.eu/resource/authority/language/ENG>
+        rdf:type  dct:LinguisticSystem .
+
+<http://data.europa.eu/88u/dataset/stress-tt-hellenic-postbank-s-a->
+        rdf:type           dcat:Dataset;
+        <http://data.europa.eu/88u/ontology/dcatapop#debugInfo>
+                "EUODP Legacy->DEU xslt, version:20220321";
+        dct:accessRights   <http://publications.europa.eu/resource/authority/access-right/PUBLIC>;
+        dct:description    "Europeiska bankmyndigheten (EBA) offentliggjorde resultaten av sitt EU-omfattande stresstest 2011 på 90 banker i 21 länder. Syftet med stresstestet 2011 är att bedöma finansinstitutens motståndskraft mot ogynnsam marknadsutveckling och att bidra till den övergripande bedömningen av systemrisker i EU:s finansiella system."@sv-t-en-t0-mtec , "Europejski Urząd Nadzoru Bankowego (EUNB) opublikował wyniki ogólnounijnego testu warunków skrajnych z 2011 r. przeprowadzonego przez 90 banków w 21 krajach. Celem ogólnounijnego testu warunków skrajnych w 2011 r. jest ocena odporności instytucji finansowych na niekorzystne zmiany na rynku, a także przyczynienie się do ogólnej oceny ryzyka systemowego w systemie finansowym UE."@pl-t-en-t0-mtec , "Eiropas Banku iestāde (EBI) publicēja 2011. gada ES mēroga spriedzes testa rezultātus 90 bankām 21 valstī. 2011. gada ES mēroga stresa testa mērķis ir novērtēt finanšu iestāžu noturību pret nelabvēlīgiem notikumiem tirgū, kā arī sniegt ieguldījumu sistēmiskā riska vispārējā novērtējumā ES finanšu sistēmā."@lv-t-en-t0-mtec , "Европейският банков орган (ЕБО) публикува резултатите от проведения в целия ЕС стрес тест за 2011 г. на 90 банки в 21 държави. Целта на стрес теста в целия ЕС през 2011 г. е да се оцени устойчивостта на финансовите институции спрямо неблагоприятни пазарни тенденции, както и да се допринесе за цялостната оценка на системния риск във финансовата система на ЕС."@bg-t-en-t0-mtec , "Az Európai Bankhatóság (EBH) 21 országban 90 bankra kiterjedő, az egész EU-ra kiterjedő stressztesztjének eredményeit tette közzé. A 2011-es uniós szintű stresszteszt célja a pénzügyi intézmények kedvezőtlen piaci fejleményekkel szembeni ellenálló képességének értékelése, valamint az uniós pénzügyi rendszer rendszerkockázatának átfogó értékeléséhez való hozzájárulás."@hu-t-en-t0-mtec , "Evropski bančni organ (EBA) je objavil rezultate stresnega testa 90 bank v 21 državah za leto 2011 na ravni EU. Cilj stresnega testa za celotno EU iz leta 2011 je oceniti odpornost finančnih institucij na neugodne razmere na trgu ter prispevati k splošni oceni sistemskega tveganja v finančnem sistemu EU."@sl-t-en-t0-mtec , "Η Ευρωπαϊκή Αρχή Τραπεζών (ΕΑΤ) δημοσίευσε τα αποτελέσματα της πανευρωπαϊκής προσομοίωσης ακραίων καταστάσεων 90 τραπεζών σε 21 χώρες. Στόχος της προσομοίωσης ακραίων καταστάσεων σε επίπεδο ΕΕ είναι η αξιολόγηση της ανθεκτικότητας των χρηματοπιστωτικών ιδρυμάτων σε αντίξοες εξελίξεις της αγοράς, καθώς και η συμβολή στη συνολική αξιολόγηση του συστημικού κινδύνου στο χρηματοπιστωτικό σύστημα της ΕΕ."@el-t-en-t0-mtec , "Europsko nadzorno tijelo za bankarstvo (EBA) objavilo je rezultate svojeg testiranja otpornosti na stres na razini EU-a iz 2011. koje je provelo 90 banaka u 21 zemlji. Cilj je testiranja otpornosti financijskih institucija na nepovoljna tržišna kretanja na razini EU-a iz 2011. ocijeniti otpornost financijskih institucija na nepovoljna tržišna kretanja te doprinijeti ukupnoj procjeni sistemskog rizika u financijskom sustavu EU-a."@hr-t-en-t0-mtec , "De Europese Bankautoriteit (EBA) publiceerde de resultaten van haar EU-brede stresstest van 2011 bij 90 banken in 21 landen. Het doel van de EU-brede stresstest van 2011 is de veerkracht van financiële instellingen tegen ongunstige marktontwikkelingen te beoordelen en bij te dragen tot de algehele beoordeling van systeemrisico’s in het financiële stelsel van de EU."@nl-t-en-t0-mtec , "Európsky orgán pre bankovníctvo (EBA) uverejnil výsledky stresového testu 90 bánk v 21 krajinách v celej EÚ z roku 2011. Cieľom stresového testu v celej EÚ z roku 2011 je posúdiť odolnosť finančných inštitúcií voči nepriaznivému vývoju na trhu, ako aj prispieť k celkovému hodnoteniu systémového rizika vo finančnom systéme EÚ."@sk-t-en-t0-mtec , "Euroopan pankkiviranomainen (EPV) julkaisi vuonna 2011 tekemänsä EU:n laajuisen stressitestin tulokset, jotka koskivat 90 pankkia 21 maassa. Vuoden 2011 EU:n laajuisen stressitestin tavoitteena on arvioida rahoituslaitosten kykyä sietää epäsuotuisaa markkinakehitystä sekä osallistua EU:n rahoitusjärjestelmän järjestelmäriskin kokonaisarviointiin."@fi-t-en-t0-mtec , "L’Autorité bancaire européenne (ABE) a publié les résultats de son test de résistance 2011 de 90 banques dans 21 pays. L’objectif du test de résistance à l’échelle de l’UE de 2011 est d’évaluer la résilience des établissements financiers aux évolutions défavorables des marchés et de contribuer à l’évaluation globale du risque systémique dans le système financier de l’UE."@fr-t-en-t0-mtec , "Evropský orgán pro bankovnictví (EBA) zveřejnil výsledky svého celoevropského zátěžového testu 90 bank ve 21 zemích v roce 2011. Cílem zátěžového testu v celé EU z roku 2011 je posoudit odolnost finančních institucí vůči nepříznivému vývoji na trhu a přispět k celkovému posouzení systémového rizika ve finančním systému EU."@cs-t-en-t0-mtec , "Den Europæiske Banktilsynsmyndighed (EBA) offentliggjorde resultaterne af sin EU-dækkende stresstest fra 2011 af 90 banker i 21 lande. Formålet med den EU-dækkende stresstest fra 2011 er at vurdere de finansielle institutioners modstandsdygtighed over for ugunstige markedsudviklinger og at bidrage til den samlede vurdering af systemiske risici i EU's finansielle system."@da-t-en-t0-mtec , "The European Banking Authority (EBA) published the results of its 2011 EU-wide stress test of 90 banks in 21 countries. The aim of the 2011 EU-wide stress test is to assess the resilience of financial institutions to adverse market developments, as well as to contribute to the overall assessment of systemic risk in the EU financial system."@en , "Die Europäische Bankenaufsichtsbehörde (EBA) veröffentlichte die Ergebnisse ihres EU-weiten Stresstests 2011 von 90 Banken in 21 Ländern. Ziel des EU-weiten Stresstests von 2011 ist es, die Widerstandsfähigkeit von Finanzinstituten gegenüber ungünstigen Marktentwicklungen zu bewerten und zur Gesamtbewertung des Systemrisikos im EU-Finanzsystem beizutragen."@de-t-en-t0-mtec , "L-Awtorità Bankarja Ewropea (ABE) ippubblikat ir-riżultati tat-test tal-istress tagħha tal-2011 madwar l-UE ta’ 90 bank f’21 pajjiż. L-għan tat-test tal-istress tal-2011 fl-UE kollha huwa li jivvaluta r-reżiljenza tal-istituzzjonijiet finanzjarji għall-iżviluppi negattivi tas-suq, kif ukoll li jikkontribwixxi għall-valutazzjoni ġenerali tar-riskju sistemiku fis-sistema finanzjarja tal-UE."@mt-t-en-t0-mtec , "D’fhoilsigh an tÚdarás Baincéireachta Eorpach (ÚBE) torthaí na tástála struis a rinne sé ar fud an AE in 2011 ar 90 banc in 21 thír. Is é is aidhm don tástáil struis ar fud an AE 2011 measúnú a dhéanamh ar athléimneacht na n-institiúidí airgeadais i leith forbairtí dochracha sa mhargadh, chomh maith le rannchuidiú leis an measúnú foriomlán ar riosca sistéamach i gcóras airgeadais an AE."@ga-t-en-t0-mtec , "La Autoridad Bancaria Europea (ABE) publicó los resultados de su prueba de resistencia a escala de la UE de 2011 de 90 bancos en 21 países. El objetivo de la prueba de resistencia a escala de la UE de 2011 es evaluar la resistencia de las entidades financieras a la evolución adversa del mercado, así como contribuir a la evaluación global del riesgo sistémico en el sistema financiero de la UE."@es-t-en-t0-mtec , "L'Autorità bancaria europea (ABE) ha pubblicato i risultati della prova di stress condotta nel 2011 a livello dell'UE su 90 banche in 21 paesi. L'obiettivo della prova di stress a livello dell'UE del 2011 è valutare la resilienza degli istituti finanziari agli sviluppi negativi del mercato e contribuire alla valutazione complessiva del rischio sistemico nel sistema finanziario dell'UE."@it-t-en-t0-mtec , "Euroopa Pangandusjärelevalve (EBA) avaldas 2011. aasta kogu ELi hõlmava stressitesti tulemused, mis hõlmasid 90 panka 21 riigis. 2011. aasta kogu ELi hõlmava stressitesti eesmärk on hinnata finantseerimisasutuste vastupanuvõimet ebasoodsatele turusuundumustele ning aidata kaasa süsteemse riski üldisele hindamisele ELi finantssüsteemis."@et-t-en-t0-mtec , "Autoritatea Bancară Europeană (ABE) a publicat rezultatele simulării de criză efectuate la nivelul UE în 2011 pentru 90 de bănci din 21 de țări. Scopul simulării de criză la nivelul UE din 2011 este de a evalua reziliența instituțiilor financiare la evoluții negative ale pieței, precum și de a contribui la evaluarea globală a riscului sistemic în sistemul financiar al UE."@ro-t-en-t0-mtec , "A Autoridade Bancária Europeia (EBA) publicou os resultados do seu teste de esforço à escala da UE de 2011 a 90 bancos em 21 países. O objetivo do teste de esforço à escala da UE de 2011 é avaliar a resiliência das instituições financeiras a uma evolução desfavorável dos mercados, bem como contribuir para a avaliação global do risco sistémico no sistema financeiro da UE."@pt-t-en-t0-mtec , "Europos bankininkystės institucija (EBI) paskelbė savo 2011 m. ES masto 90 bankų testavimo nepalankiausiomis sąlygomis 21 šalyje rezultatus. 2011 m. ES masto testavimo nepalankiausiomis sąlygomis tikslas – įvertinti finansų įstaigų atsparumą nepalankiems rinkos pokyčiams ir prisidėti prie bendro sisteminės rizikos ES finansų sistemoje vertinimo."@lt-t-en-t0-mtec;
+        dct:issued         "2015-03-19T11:46:14.543109+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+        dct:language       <http://publications.europa.eu/resource/authority/language/ENG>;
+        dct:modified       "2015-07-27 15:35:54.225839";
+        dct:publisher      <http://publications.europa.eu/resource/authority/corporate-body/EBA>;
+        dct:spatial        <http://publications.europa.eu/resource/authority/country/GRC>;
+        dct:subject        <http://eurovoc.europa.eu/285> , <http://eurovoc.europa.eu/2149> , <http://eurovoc.europa.eu/3119> , <http://eurovoc.europa.eu/189> , <http://eurovoc.europa.eu/1804> , <http://eurovoc.europa.eu/4347> , <http://eurovoc.europa.eu/2656> , <http://eurovoc.europa.eu/1016> , <http://eurovoc.europa.eu/2447> , <http://eurovoc.europa.eu/3251> , <http://eurovoc.europa.eu/4356>;
+        dct:title          "Bankas stresa tests: TT HELLENIC POSTBANK S.A."@lv-t-en-t0-mtec , "Testiranje otpornosti na stres za banke: TT HELLENIC POSTBANK S.A."@hr-t-en-t0-mtec , "Προσομοίωση ακραίων καταστάσεων για τις τράπεζες: ΤΤ ΤΑΧΥΔΡΟΜΕΊΟ Α.Ε."@el-t-en-t0-mtec , "Test tal-istress għall-bank: TT HELLENIC POSTBANK S.A."@mt-t-en-t0-mtec , "Stresni test za banko: TT HELLENIC POSTBANK S.A."@sl-t-en-t0-mtec , "Teste de esforço para o banco: TT HELLENIC POSTBANK S.A."@pt-t-en-t0-mtec , "Zátěžový test banky: TT HELLENIC POSTBANK S.A."@cs-t-en-t0-mtec , "Stress test for bank: TT HELLENIC POSTBANK S.A."@en , "Stresstest voor bank: TT HELLENIC POSTBANK S.A."@nl-t-en-t0-mtec , "Stresstest für Bank: TT HELLENIC POSTBANK S.A."@de-t-en-t0-mtec , "Stresstest for bank: TT HELLENIC POSTBANK S.A."@da-t-en-t0-mtec , "Test warunków skrajnych dla banku: TT HELLENIC POSTBANK S.A."@pl-t-en-t0-mtec , "Pankkien stressitesti: TT HELLENIC POSTBANK S.A."@fi-t-en-t0-mtec , "Стрес тест за банка: TT HELLENIC POSTBANK S.A."@bg-t-en-t0-mtec , "Stresstest för bank: TT HELLENIC POSTBANK S.A."@sv-t-en-t0-mtec , "Test de résistance pour la banque: TT HELLENIC POSTBANK S.A."@fr-t-en-t0-mtec , "Panga stressitest: TT HELLENIC POSTBANK S.A."@et-t-en-t0-mtec , "Prueba de resistencia para el banco: TT HELLENIC POSTBANK S.A."@es-t-en-t0-mtec , "Tástáil struis do bhainc: TT HEILLÉANACH POSTBANK S.A."@ga-t-en-t0-mtec , "Banko testavimas nepalankiausiomis sąlygomis: TT HELLENIC POSTBANK S.A."@lt-t-en-t0-mtec , "Simulare de criză pentru bănci: TT HELLENIC POSTBANK S.A."@ro-t-en-t0-mtec , "Stresszteszt a bank esetében: TT HELLENIC POSTBANK S.A."@hu-t-en-t0-mtec , "Záťažový test pre banku: TT HELLENIC POSTBANK S.A."@sk-t-en-t0-mtec , "Prova di stress per la banca: TT HELLENIC POSTBANK S.A."@it-t-en-t0-mtec;
+        owl:versionInfo    "";
+        dcat:contactPoint  <http://www.w3.org/2006/vcard/ns#Kind/e8dacc8d-dcda-4663-a6fc-228aff9417b9>;
+        dcat:distribution  <http://data.europa.eu/88u/distribution/ac7aa393-9a9a-4e87-90f1-3b041a553896>;
+        dcat:keyword       "Regulation and policy"@en , "Credit"@en , "Supervisory convergence"@en , "Market risk"@en , "RWA Composition data"@en , "European banking"@en , "Risk analysis"@en , "Market supervision"@en , "Sovereign data"@en , "Credit and financial institutions"@en , "Financial market"@en , "Capital composition data"@en;
+        dcat:landingPage   <http://www.eba.europa.eu/documents/10180/15935/GR035.pdf/2d660de7-2cec-47e8-b95b-76e3d6cb2d71>;
+        dcat:theme         <http://publications.europa.eu/resource/authority/data-theme/ECON> , <http://publications.europa.eu/resource/authority/data-theme/REGI>;
+        foaf:page          <http://www.eba.europa.eu/risk-analysis-and-data/eu-wide-stress-testing/2011/results> .
+
+<http://publications.europa.eu/resource/authority/data-theme/REGI>
+        rdf:type  skos:Concept .
+
+<http://publications.europa.eu/resource/authority/licence/COM_REUSE>
+        rdf:type  dct:LicenseDocument .
+
+<http://data.europa.eu/88u/distribution/ac7aa393-9a9a-4e87-90f1-3b041a553896>
+        rdf:type          dcat:Distribution;
+        dct:description   "TT HELLENIC POSTBANK S.A."@it-t-en-t0-mtec , "TT HELLENIC POSTBANK S.A."@es-t-en-t0-mtec , "TT HELLENIC POSTBANK S.A."@fr-t-en-t0-mtec , "TT HELLENIC POSTBANK S.A."@pl-t-en-t0-mtec , "TT HELLENIC POSTBANK S.A."@bg-t-en-t0-mtec , "TT HELLENIC POSTBANK S.A."@pt-t-en-t0-mtec , "TT HELLENIC POSTBANK S.A."@sk-t-en-t0-mtec , "TT HELLENIC POSTBANK S.A."@da-t-en-t0-mtec , "TT HELLENIC POSTBANK S.A."@hu-t-en-t0-mtec , "ΤΤ ΤΑΧΥΔΡΟΜΕΊΟ Α.Ε."@el-t-en-t0-mtec , "TT HELLENIC POSTBANK S.A."@lv-t-en-t0-mtec , "TT HELLENIC POSTBANK S.A."@et-t-en-t0-mtec , "TT HELLENIC POSTBANK S.A."@en , "TT HELLENIC POSTBANK S.A."@sl-t-en-t0-mtec , "TT HELLENIC POSTBANK S.A."@sv-t-en-t0-mtec , "TT HELLENIC POSTBANK S.A."@de-t-en-t0-mtec , "TT HELLENIC POSTBANK S.A."@cs-t-en-t0-mtec , "TT HELLENIC POSTBANK S.A."@fi-t-en-t0-mtec , "TT HELLENIC POSTBANK S.A."@hr-t-en-t0-mtec , "TT HELLENIC POSTBANK S.A."@mt-t-en-t0-mtec , "TT HELLENIC POSTBANK S.A."@ro-t-en-t0-mtec , "TT HELLENIC POSTBANK S.A."@lt-t-en-t0-mtec , "TT HELLENIC POSTBANK S.A."@nl-t-en-t0-mtec , "TT HEILLÉANACH POSTBANK S.A."@ga-t-en-t0-mtec;
+        dct:format        <http://publications.europa.eu/resource/authority/file-type/PDF>;
+        dct:identifier    "http://data.europa.eu/88u/distribution/5bc79c16-06df-49e0-a38a-f08b32ce997d";
+        dct:issued        "2015-03-25T10:49:20.212139+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+        dct:license       <http://publications.europa.eu/resource/authority/licence/COM_REUSE>;
+        dct:rights        <http://publications.europa.eu/resource/authority/access-right/PUBLIC>;
+        dct:title         "Προσομοίωση ακραίων καταστάσεων για τις τράπεζες: ΤΤ ΤΑΧΥΔΡΟΜΕΊΟ Α.Ε."@el-t-en-t0-mtec , "Banko testavimas nepalankiausiomis sąlygomis: TT HELLENIC POSTBANK S.A."@lt-t-en-t0-mtec , "Simulare de criză pentru bănci: TT HELLENIC POSTBANK S.A."@ro-t-en-t0-mtec , "Стрес тест за банка: TT HELLENIC POSTBANK S.A."@bg-t-en-t0-mtec , "Pankkien stressitesti: TT HELLENIC POSTBANK S.A."@fi-t-en-t0-mtec , "Tástáil struis do bhainc: TT HEILLÉANACH POSTBANK S.A."@ga-t-en-t0-mtec , "Panga stressitest: TT HELLENIC POSTBANK S.A."@et-t-en-t0-mtec , "Stresstest for bank: TT HELLENIC POSTBANK S.A."@da-t-en-t0-mtec , "Test de résistance pour la banque: TT HELLENIC POSTBANK S.A."@fr-t-en-t0-mtec , "Stresstest för bank: TT HELLENIC POSTBANK S.A."@sv-t-en-t0-mtec , "Test tal-istress għall-bank: TT HELLENIC POSTBANK S.A."@mt-t-en-t0-mtec , "Zátěžový test banky: TT HELLENIC POSTBANK S.A."@cs-t-en-t0-mtec , "Teste de esforço para o banco: TT HELLENIC POSTBANK S.A."@pt-t-en-t0-mtec , "Záťažový test pre banku: TT HELLENIC POSTBANK S.A."@sk-t-en-t0-mtec , "Stresni test za banko: TT HELLENIC POSTBANK S.A."@sl-t-en-t0-mtec , "Stresstest voor bank: TT HELLENIC POSTBANK S.A."@nl-t-en-t0-mtec , "Stresstest für Bank: TT HELLENIC POSTBANK S.A."@de-t-en-t0-mtec , "Bankas stresa tests: TT HELLENIC POSTBANK S.A."@lv-t-en-t0-mtec , "Stress test for bank: TT HELLENIC POSTBANK S.A."@en , "Test warunków skrajnych dla banku: TT HELLENIC POSTBANK S.A."@pl-t-en-t0-mtec , "Testiranje otpornosti na stres za banke: TT HELLENIC POSTBANK S.A."@hr-t-en-t0-mtec , "Stresszteszt a bank esetében: TT HELLENIC POSTBANK S.A."@hu-t-en-t0-mtec , "Prova di stress per la banca: TT HELLENIC POSTBANK S.A."@it-t-en-t0-mtec , "Prueba de resistencia para el banco: TT HELLENIC POSTBANK S.A."@es-t-en-t0-mtec;
+        dct:type          <http://publications.europa.eu/resource/authority/distribution-type/DOWNLOADABLE_FILE>;
+        adms:status       <http://purl.org/adms/status/Completed>;
+        dcat:accessURL    <http://www.eba.europa.eu/documents/10180/15935/GR035.pdf/2d660de7-2cec-47e8-b95b-76e3d6cb2d71>;
+        dcat:downloadURL  <http://www.eba.europa.eu/documents/10180/15935/GR035.pdf/2d660de7-2cec-47e8-b95b-76e3d6cb2d71>;
+        dcat:mediaType    <http://www.iana.org/assignments/media-types/application/pdf> .
+
+<http://purl.org/adms/status/Completed>
+        rdf:type  skos:Concept .
+
+<http://publications.europa.eu/resource/authority/data-theme/ECON>
+        rdf:type  skos:Concept .
+
+<http://www.eba.europa.eu/documents/10180/15935/GR035.pdf/2d660de7-2cec-47e8-b95b-76e3d6cb2d71>
+        rdf:type                 foaf:Document;
+        <http://schema.org/url>  "http://www.eba.europa.eu/documents/10180/15935/GR035.pdf/2d660de7-2cec-47e8-b95b-76e3d6cb2d71";
+        foaf:topic               <http://data.europa.eu/88u/dataset/stress-tt-hellenic-postbank-s-a-> .
+
+<http://www.eba.europa.eu/contacts>
+        rdf:type                 foaf:Document;
+        <http://schema.org/url>  "http://www.eba.europa.eu/contacts"^^foaf:Document;
+        foaf:topic               <file:///usr/verticles/> .
+
+<http://publications.europa.eu/resource/authority/access-right/PUBLIC>
+        rdf:type  dct:RightsStatement .
+
+<http://publications.europa.eu/resource/authority/corporate-body/EBA>
+        rdf:type  foaf:Agent .
+
+<http://www.w3.org/2006/vcard/ns#Address/2cb9ada9-fa82-4366-92d6-cf00e0dcd184>
+        rdf:type              vcard:Address;
+        vcard:street-address  "EBA Tower 42 (level 18) 25 Old Broad Street London EC2N 1HQ|UK"^^vcard:Address .
+
+<http://publications.europa.eu/resource/authority/file-type/PDF>
+        rdf:type  dct:MediaTypeOrExtent .
+
+<http://publications.europa.eu/resource/authority/country/GRC>
+        rdf:type  dct:Location .
+
+<http://www.iana.org/assignments/media-types/application/pdf>
+        rdf:type  dct:MediaType .

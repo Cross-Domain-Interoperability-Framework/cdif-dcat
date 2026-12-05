@@ -1,0 +1,111 @@
+@prefix dct:   <http://purl.org/dc/terms/> .
+@prefix rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xsd:   <http://www.w3.org/2001/XMLSchema#> .
+@prefix api:   <http://purl.org/linked-data/api/vocab#> .
+@prefix dcat:  <http://www.w3.org/ns/dcat#> .
+
+<https://datos.gob.es/catalogo/a05003423-efectivos-de-ganado-asnal-segun-categorias-de-animales-y-razas-islas-de-canarias-por-anos-desde-2014>
+        a                  dcat:Dataset ;
+        dct:description    "Efectivos de ganado asnal según categorías de animales (en función de su sexo, edad, orientación productiva: reproductora, reposición, cebo, etc.) y razas, además de por islas de Canarias y años."@es ;
+        dct:identifier     "https://datos.canarias.es/catalogos/estadisticas/dataset/urn-siemac-org-siemac-metamac-infomodel-statisticalresources-dataset-istac-e01008b_000017" ;
+        dct:issued         "2023-09-21T22:07:15+02:00"^^xsd:dateTime ;
+        dct:language       <http://publications.europa.eu/resource/authority/language/SPA> , <http://publications.europa.eu/resource/authority/language/ENG> ;
+        dct:modified       "2026-11-04T18:25:59+01:00"^^xsd:dateTime ;
+        dct:publisher      <http://datos.gob.es/recurso/sector-publico/org/Organismo/A05003423> ;
+        dct:title          "Efectivos de ganado asnal según categorías de animales y razas. Islas de Canarias por años. Desde 2014"@es ;
+        dcat:distribution  <https://datos.gob.es/catalogo/a05003423-efectivos-de-ganado-asnal-segun-categorias-de-animales-y-razas-islas-de-canarias-por-anos-desde-2014/resource/8e45c1a4-26d5-4bc7-b0cf-87e3e32ce218> , <https://datos.gob.es/catalogo/a05003423-efectivos-de-ganado-asnal-segun-categorias-de-animales-y-razas-islas-de-canarias-por-anos-desde-2014/resource/ecc150bf-af9a-4ba9-bea5-21953a74b0cb> , <https://datos.gob.es/catalogo/a05003423-efectivos-de-ganado-asnal-segun-categorias-de-animales-y-razas-islas-de-canarias-por-anos-desde-2014/resource/5d05618f-c46a-4ccf-a9cb-d307af916781> , <https://datos.gob.es/catalogo/a05003423-efectivos-de-ganado-asnal-segun-categorias-de-animales-y-razas-islas-de-canarias-por-anos-desde-2014/resource/09971436-3f54-4d69-ab41-bf19342d767a> , <https://datos.gob.es/catalogo/a05003423-efectivos-de-ganado-asnal-segun-categorias-de-animales-y-razas-islas-de-canarias-por-anos-desde-2014/resource/2a37f503-69cd-4e12-a570-a274855e2fd5> , <https://datos.gob.es/catalogo/a05003423-efectivos-de-ganado-asnal-segun-categorias-de-animales-y-razas-islas-de-canarias-por-anos-desde-2014/resource/ef8a6830-8a61-410b-850f-ebe8e7445d3d> , <https://datos.gob.es/catalogo/a05003423-efectivos-de-ganado-asnal-segun-categorias-de-animales-y-razas-islas-de-canarias-por-anos-desde-2014/resource/988bfcd3-61d9-4a7c-9b8c-9676fc3f0d4f> ;
+        dcat:keyword       "Statistical cube"@es , "Cubo estadístico"@es ;
+        dcat:theme         <http://datos.gob.es/kos/sector-publico/sector/medio-rural-pesca> .
+
+<https://datos.gob.es/catalogo/a05003423-efectivos-de-ganado-asnal-segun-categorias-de-animales-y-razas-islas-de-canarias-por-anos-desde-2014/resource/988bfcd3-61d9-4a7c-9b8c-9676fc3f0d4f>
+        a               dcat:Distribution ;
+        dct:format      <https://datos.gob.es/catalogo/a05003423-efectivos-de-ganado-asnal-segun-categorias-de-animales-y-razas-islas-de-canarias-por-anos-desde-2014/resource/988bfcd3-61d9-4a7c-9b8c-9676fc3f0d4f/format> ;
+        dct:title       "Cubo estadístico. ISTAC:E01008B_000017 (CSV)"@es ;
+        dcat:accessURL  <https://datos.canarias.es/api/estadisticas/statistical-resources/v1.0/datasets/ISTAC/E01008B_000017/1.6.csv> .
+
+<https://datos.gob.es/catalogo/a05003423-efectivos-de-ganado-asnal-segun-categorias-de-animales-y-razas-islas-de-canarias-por-anos-desde-2014/resource/09971436-3f54-4d69-ab41-bf19342d767a/format>
+        a          dct:IMT ;
+        rdf:value  "text/tab-separated-values" .
+
+<https://datos.gob.es/catalogo/a05003423-efectivos-de-ganado-asnal-segun-categorias-de-animales-y-razas-islas-de-canarias-por-anos-desde-2014/resource/ecc150bf-af9a-4ba9-bea5-21953a74b0cb/format>
+        a          dct:IMT ;
+        rdf:value  "application/json" .
+
+<https://datos.gob.es/catalogo/a05003423-efectivos-de-ganado-asnal-segun-categorias-de-animales-y-razas-islas-de-canarias-por-anos-desde-2014/resource/5d05618f-c46a-4ccf-a9cb-d307af916781/format>
+        a          dct:IMT ;
+        rdf:value  "text/html" .
+
+<https://datos.gob.es/catalogo/a05003423-efectivos-de-ganado-asnal-segun-categorias-de-animales-y-razas-islas-de-canarias-por-anos-desde-2014/resource/09971436-3f54-4d69-ab41-bf19342d767a>
+        a               dcat:Distribution ;
+        dct:format      <https://datos.gob.es/catalogo/a05003423-efectivos-de-ganado-asnal-segun-categorias-de-animales-y-razas-islas-de-canarias-por-anos-desde-2014/resource/09971436-3f54-4d69-ab41-bf19342d767a/format> ;
+        dct:title       "Cubo estadístico. ISTAC:E01008B_000017 (TSV)"@es ;
+        dcat:accessURL  <https://datos.canarias.es/api/estadisticas/statistical-resources/v1.0/datasets/ISTAC/E01008B_000017/1.6.tsv> .
+
+<https://datos.gob.es/catalogo/a05003423-efectivos-de-ganado-asnal-segun-categorias-de-animales-y-razas-islas-de-canarias-por-anos-desde-2014/resource/2a37f503-69cd-4e12-a570-a274855e2fd5/format>
+        a          dct:IMT ;
+        rdf:value  "application/json" .
+
+<https://datos.gob.es/catalogo/a05003423-efectivos-de-ganado-asnal-segun-categorias-de-animales-y-razas-islas-de-canarias-por-anos-desde-2014/resource/2a37f503-69cd-4e12-a570-a274855e2fd5>
+        a               dcat:Distribution ;
+        dct:format      <https://datos.gob.es/catalogo/a05003423-efectivos-de-ganado-asnal-segun-categorias-de-animales-y-razas-islas-de-canarias-por-anos-desde-2014/resource/2a37f503-69cd-4e12-a570-a274855e2fd5/format> ;
+        dct:title       "Cubo estadístico. ISTAC:E01008B_000017 (JSON)"@es ;
+        dcat:accessURL  <https://datos.canarias.es/api/estadisticas/statistical-resources/v1.0/datasets/ISTAC/E01008B_000017/1.6.json> .
+
+<https://datos.gob.es/catalogo/a05003423-efectivos-de-ganado-asnal-segun-categorias-de-animales-y-razas-islas-de-canarias-por-anos-desde-2014/resource/ecc150bf-af9a-4ba9-bea5-21953a74b0cb>
+        a               dcat:Distribution ;
+        dct:format      <https://datos.gob.es/catalogo/a05003423-efectivos-de-ganado-asnal-segun-categorias-de-animales-y-razas-islas-de-canarias-por-anos-desde-2014/resource/ecc150bf-af9a-4ba9-bea5-21953a74b0cb/format> ;
+        dct:title       "Cubo estadístico. ISTAC:E01008B_000017 (JSONSTAT)"@es ;
+        dcat:accessURL  <https://datos.canarias.es/api/estadisticas/statistical-resources/v1.0/datasets/ISTAC/E01008B_000017/1.6.jsonstat> .
+
+<https://datos.gob.es/catalogo/a05003423-efectivos-de-ganado-asnal-segun-categorias-de-animales-y-razas-islas-de-canarias-por-anos-desde-2014/resource/988bfcd3-61d9-4a7c-9b8c-9676fc3f0d4f/format>
+        a          dct:IMT ;
+        rdf:value  "text/csv" .
+
+<https://datos.gob.es/catalogo/a05003423-efectivos-de-ganado-asnal-segun-categorias-de-animales-y-razas-islas-de-canarias-por-anos-desde-2014/resource/8e45c1a4-26d5-4bc7-b0cf-87e3e32ce218/format>
+        a          dct:IMT ;
+        rdf:value  "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" .
+
+<https://datos.gob.es/catalogo/a05003423-efectivos-de-ganado-asnal-segun-categorias-de-animales-y-razas-islas-de-canarias-por-anos-desde-2014/resource/8e45c1a4-26d5-4bc7-b0cf-87e3e32ce218>
+        a               dcat:Distribution ;
+        dct:format      <https://datos.gob.es/catalogo/a05003423-efectivos-de-ganado-asnal-segun-categorias-de-animales-y-razas-islas-de-canarias-por-anos-desde-2014/resource/8e45c1a4-26d5-4bc7-b0cf-87e3e32ce218/format> ;
+        dct:title       "Cubo estadístico. ISTAC:E01008B_000017 (XLSX)"@es ;
+        dcat:accessURL  <https://datos.canarias.es/api/estadisticas/statistical-resources/v1.0/datasets/ISTAC/E01008B_000017/1.6.xlsx> .
+
+<https://datos.gob.es/catalogo/a05003423-efectivos-de-ganado-asnal-segun-categorias-de-animales-y-razas-islas-de-canarias-por-anos-desde-2014/resource/ef8a6830-8a61-410b-850f-ebe8e7445d3d>
+        a               dcat:Distribution ;
+        dct:format      <https://datos.gob.es/catalogo/a05003423-efectivos-de-ganado-asnal-segun-categorias-de-animales-y-razas-islas-de-canarias-por-anos-desde-2014/resource/ef8a6830-8a61-410b-850f-ebe8e7445d3d/format> ;
+        dct:title       "Cubo estadístico. ISTAC:E01008B_000017 (XML)"@es ;
+        dcat:accessURL  <https://datos.canarias.es/api/estadisticas/statistical-resources/v1.0/datasets/ISTAC/E01008B_000017/1.6.xml> .
+
+<https://datos.gob.es/catalogo/a05003423-efectivos-de-ganado-asnal-segun-categorias-de-animales-y-razas-islas-de-canarias-por-anos-desde-2014/resource/ef8a6830-8a61-410b-850f-ebe8e7445d3d/format>
+        a          dct:IMT ;
+        rdf:value  "application/xml" .
+
+<https://datos.gob.es/catalogo/a05003423-efectivos-de-ganado-asnal-segun-categorias-de-animales-y-razas-islas-de-canarias-por-anos-desde-2014/resource/5d05618f-c46a-4ccf-a9cb-d307af916781>
+        a               dcat:Distribution ;
+        dct:format      <https://datos.gob.es/catalogo/a05003423-efectivos-de-ganado-asnal-segun-categorias-de-animales-y-razas-islas-de-canarias-por-anos-desde-2014/resource/5d05618f-c46a-4ccf-a9cb-d307af916781/format> ;
+        dct:title       "Cubo estadístico. ISTAC:E01008B_000017 (HTML)"@es ;
+        dcat:accessURL  <https://www3.gobiernodecanarias.org/istac/statistical-visualizer/visualizer/data.html?resourceType=dataset&agencyId=ISTAC&resourceId=E01008B_000017&version=1.6> .
+
+<http://datos.gob.es/apidata/catalog/dataset.ttl>
+        a               api:ListEndpoint ;
+        dct:hasPart     <http://datos.gob.es/apidata/catalog/dataset.ttl?_pageSize=1&_page=2096> ;
+        api:definition  <http://datos.gob.es/apidata/catalog/meta/dataset.ttl> .
+
+<http://datos.gob.es/apidata/catalog/dataset.ttl?_pageSize=1&_page=2096>
+        a                            api:Page ;
+        <http://a9.com/-/spec/opensearch/1.1/itemsPerPage>
+                "1"^^xsd:long ;
+        <http://a9.com/-/spec/opensearch/1.1/startIndex>
+                "2097"^^xsd:long ;
+        dct:isPartOf                 <http://datos.gob.es/apidata/catalog/dataset.ttl> ;
+        api:definition               <http://datos.gob.es/apidata/catalog/meta/dataset.ttl> ;
+        api:extendedMetadataVersion  <http://datos.gob.es/apidata/catalog/dataset.ttl?_pageSize=1&_page=2096&_metadata=all> ;
+        api:items                    ( <https://datos.gob.es/catalogo/a05003423-efectivos-de-ganado-asnal-segun-categorias-de-animales-y-razas-islas-de-canarias-por-anos-desde-2014> ) ;
+        api:page                     "2096"^^xsd:long ;
+        <http://www.w3.org/1999/xhtml/vocab#first>
+                <http://datos.gob.es/apidata/catalog/dataset.ttl?_page=0> ;
+        <http://www.w3.org/1999/xhtml/vocab#next>
+                <http://datos.gob.es/apidata/catalog/dataset.ttl?_page=2097> ;
+        <http://www.w3.org/1999/xhtml/vocab#prev>
+                <http://datos.gob.es/apidata/catalog/dataset.ttl?_page=2095> .

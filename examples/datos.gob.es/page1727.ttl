@@ -1,0 +1,101 @@
+@prefix dct:   <http://purl.org/dc/terms/> .
+@prefix rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xsd:   <http://www.w3.org/2001/XMLSchema#> .
+@prefix api:   <http://purl.org/linked-data/api/vocab#> .
+@prefix dcat:  <http://www.w3.org/ns/dcat#> .
+
+<https://datos.gob.es/catalogo/a05003423-clasificacion-de-la-maturidad-istac-cl_maturidad/resource/5513c2f3-8ed6-4acb-9d0e-31f735f0a02d>
+        a               dcat:Distribution ;
+        dct:format      <https://datos.gob.es/catalogo/a05003423-clasificacion-de-la-maturidad-istac-cl_maturidad/resource/5513c2f3-8ed6-4acb-9d0e-31f735f0a02d/format> ;
+        dct:title       "Clasificación. ISTAC:CL_MATURIDAD (TSV)"@es ;
+        dcat:accessURL  <https://datos.canarias.es/api/estadisticas/structural-resources/v1.0/codelists/ISTAC/CL_MATURIDAD/01.000/codes.tsv?fields=+description> .
+
+<https://datos.gob.es/catalogo/a05003423-clasificacion-de-la-maturidad-istac-cl_maturidad/resource/37504e2d-751d-47f5-9979-c15f68a22f7f/format>
+        a          dct:IMT ;
+        rdf:value  "application/json" .
+
+<https://datos.gob.es/catalogo/a05003423-clasificacion-de-la-maturidad-istac-cl_maturidad/resource/2f9ee8bd-2668-4e0e-b31e-8c3ae9b7cd1a>
+        a               dcat:Distribution ;
+        dct:format      <https://datos.gob.es/catalogo/a05003423-clasificacion-de-la-maturidad-istac-cl_maturidad/resource/2f9ee8bd-2668-4e0e-b31e-8c3ae9b7cd1a/format> ;
+        dct:title       "Clasificación. ISTAC:CL_MATURIDAD (CSV)"@es ;
+        dcat:accessURL  <https://datos.canarias.es/api/estadisticas/structural-resources/v1.0/codelists/ISTAC/CL_MATURIDAD/01.000/codes.csv?fields=+description> .
+
+<https://datos.gob.es/catalogo/a05003423-clasificacion-de-la-maturidad-istac-cl_maturidad/resource/1a64f9c9-e7d1-4cc7-a225-8598dbb37418>
+        a               dcat:Distribution ;
+        dct:format      <https://datos.gob.es/catalogo/a05003423-clasificacion-de-la-maturidad-istac-cl_maturidad/resource/1a64f9c9-e7d1-4cc7-a225-8598dbb37418/format> ;
+        dct:title       "Clasificación. ISTAC:CL_MATURIDAD (XML)"@es ;
+        dcat:accessURL  <https://datos.canarias.es/api/estadisticas/structural-resources/v1.0/codelists/ISTAC/CL_MATURIDAD/01.000/codes.xml?fields=+description> .
+
+<https://datos.gob.es/catalogo/a05003423-clasificacion-de-la-maturidad-istac-cl_maturidad/resource/37504e2d-751d-47f5-9979-c15f68a22f7f>
+        a               dcat:Distribution ;
+        dct:format      <https://datos.gob.es/catalogo/a05003423-clasificacion-de-la-maturidad-istac-cl_maturidad/resource/37504e2d-751d-47f5-9979-c15f68a22f7f/format> ;
+        dct:title       "Clasificación. ISTAC:CL_MATURIDAD (JSON)"@es ;
+        dcat:accessURL  <https://datos.canarias.es/api/estadisticas/structural-resources/v1.0/codelists/ISTAC/CL_MATURIDAD/01.000/codes.json?fields=+description> .
+
+<https://datos.gob.es/catalogo/a05003423-clasificacion-de-la-maturidad-istac-cl_maturidad/resource/90445129-38f6-40bc-a87f-7993f152c586>
+        a               dcat:Distribution ;
+        dct:format      <https://datos.gob.es/catalogo/a05003423-clasificacion-de-la-maturidad-istac-cl_maturidad/resource/90445129-38f6-40bc-a87f-7993f152c586/format> ;
+        dct:title       "Clasificación. ISTAC:CL_MATURIDAD (HTML)"@es ;
+        dcat:accessURL  <https://www3.gobiernodecanarias.org/aplicaciones/appsistac/activos-semanticos/codelists/codelists/ISTAC/CL_MATURIDAD/01.000/detail> .
+
+<https://datos.gob.es/catalogo/a05003423-clasificacion-de-la-maturidad-istac-cl_maturidad>
+        a                  dcat:Dataset ;
+        dct:description    "Esta clasificación permite diferenciar entre bebés nacidos antes de alcanzar el desarrollo completo (prematuros) y aquellos que nacen en el periodo en que se considera que han completado su desarrollo gestacional (a término)"@es ;
+        dct:identifier     "https://datos.canarias.es/catalogos/estadisticas/dataset/urn-sdmx-org-sdmx-infomodel-codelist-codelist-istac-cl_maturidad" ;
+        dct:issued         "2024-09-16T12:44:00+02:00"^^xsd:dateTime ;
+        dct:language       <http://publications.europa.eu/resource/authority/language/SPA> , <http://publications.europa.eu/resource/authority/language/ENG> ;
+        dct:modified       "2026-11-04T16:19:42+01:00"^^xsd:dateTime ;
+        dct:publisher      <http://datos.gob.es/recurso/sector-publico/org/Organismo/A05003423> ;
+        dct:title          "Clasificación de la maturidad (ISTAC: CL_MATURIDAD)"@es ;
+        dcat:distribution  <https://datos.gob.es/catalogo/a05003423-clasificacion-de-la-maturidad-istac-cl_maturidad/resource/37504e2d-751d-47f5-9979-c15f68a22f7f> , <https://datos.gob.es/catalogo/a05003423-clasificacion-de-la-maturidad-istac-cl_maturidad/resource/90445129-38f6-40bc-a87f-7993f152c586> , <https://datos.gob.es/catalogo/a05003423-clasificacion-de-la-maturidad-istac-cl_maturidad/resource/2f9ee8bd-2668-4e0e-b31e-8c3ae9b7cd1a> , <https://datos.gob.es/catalogo/a05003423-clasificacion-de-la-maturidad-istac-cl_maturidad/resource/1a64f9c9-e7d1-4cc7-a225-8598dbb37418> , <https://datos.gob.es/catalogo/a05003423-clasificacion-de-la-maturidad-istac-cl_maturidad/resource/bc18ec16-0999-41f6-805d-a56f55456933> , <https://datos.gob.es/catalogo/a05003423-clasificacion-de-la-maturidad-istac-cl_maturidad/resource/5513c2f3-8ed6-4acb-9d0e-31f735f0a02d> ;
+        dcat:keyword       "Codelist"@es , "Clasificación"@es ;
+        dcat:theme         <http://datos.gob.es/kos/sector-publico/sector/demografia> , <http://datos.gob.es/kos/sector-publico/sector/sociedad-bienestar> , <http://datos.gob.es/kos/sector-publico/sector/deporte> , <http://datos.gob.es/kos/sector-publico/sector/hacienda> , <http://datos.gob.es/kos/sector-publico/sector/legislacion-justicia> , <http://datos.gob.es/kos/sector-publico/sector/cultura-ocio> , <http://datos.gob.es/kos/sector-publico/sector/comercio> , <http://datos.gob.es/kos/sector-publico/sector/ciencia-tecnologia> , <http://datos.gob.es/kos/sector-publico/sector/economia> , <http://datos.gob.es/kos/sector-publico/sector/energia> , <http://datos.gob.es/kos/sector-publico/sector/urbanismo-infraestructuras> , <http://datos.gob.es/kos/sector-publico/sector/medio-rural-pesca> , <http://datos.gob.es/kos/sector-publico/sector/salud> , <http://datos.gob.es/kos/sector-publico/sector/medio-ambiente> , <http://datos.gob.es/kos/sector-publico/sector/industria> , <http://datos.gob.es/kos/sector-publico/sector/seguridad> , <http://datos.gob.es/kos/sector-publico/sector/vivienda> , <http://datos.gob.es/kos/sector-publico/sector/sector-publico> , <http://datos.gob.es/kos/sector-publico/sector/empleo> , <http://datos.gob.es/kos/sector-publico/sector/educacion> , <http://datos.gob.es/kos/sector-publico/sector/transporte> , <http://datos.gob.es/kos/sector-publico/sector/turismo> .
+
+<https://datos.gob.es/catalogo/a05003423-clasificacion-de-la-maturidad-istac-cl_maturidad/resource/5513c2f3-8ed6-4acb-9d0e-31f735f0a02d/format>
+        a          dct:IMT ;
+        rdf:value  "text/tab-separated-values" .
+
+<https://datos.gob.es/catalogo/a05003423-clasificacion-de-la-maturidad-istac-cl_maturidad/resource/90445129-38f6-40bc-a87f-7993f152c586/format>
+        a          dct:IMT ;
+        rdf:value  "text/html" .
+
+<https://datos.gob.es/catalogo/a05003423-clasificacion-de-la-maturidad-istac-cl_maturidad/resource/1a64f9c9-e7d1-4cc7-a225-8598dbb37418/format>
+        a          dct:IMT ;
+        rdf:value  "application/xml" .
+
+<https://datos.gob.es/catalogo/a05003423-clasificacion-de-la-maturidad-istac-cl_maturidad/resource/bc18ec16-0999-41f6-805d-a56f55456933>
+        a               dcat:Distribution ;
+        dct:format      <https://datos.gob.es/catalogo/a05003423-clasificacion-de-la-maturidad-istac-cl_maturidad/resource/bc18ec16-0999-41f6-805d-a56f55456933/format> ;
+        dct:title       "Clasificación. ISTAC:CL_MATURIDAD (XLSX)"@es ;
+        dcat:accessURL  <https://datos.canarias.es/api/estadisticas/structural-resources/v1.0/codelists/ISTAC/CL_MATURIDAD/01.000/codes.xlsx?fields=+description> .
+
+<https://datos.gob.es/catalogo/a05003423-clasificacion-de-la-maturidad-istac-cl_maturidad/resource/bc18ec16-0999-41f6-805d-a56f55456933/format>
+        a          dct:IMT ;
+        rdf:value  "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" .
+
+<https://datos.gob.es/catalogo/a05003423-clasificacion-de-la-maturidad-istac-cl_maturidad/resource/2f9ee8bd-2668-4e0e-b31e-8c3ae9b7cd1a/format>
+        a          dct:IMT ;
+        rdf:value  "text/csv" .
+
+<http://datos.gob.es/apidata/catalog/dataset.ttl>
+        a               api:ListEndpoint ;
+        dct:hasPart     <http://datos.gob.es/apidata/catalog/dataset.ttl?_pageSize=1&_page=1727> ;
+        api:definition  <http://datos.gob.es/apidata/catalog/meta/dataset.ttl> .
+
+<http://datos.gob.es/apidata/catalog/dataset.ttl?_pageSize=1&_page=1727>
+        a                            api:Page ;
+        <http://a9.com/-/spec/opensearch/1.1/itemsPerPage>
+                "1"^^xsd:long ;
+        <http://a9.com/-/spec/opensearch/1.1/startIndex>
+                "1728"^^xsd:long ;
+        dct:isPartOf                 <http://datos.gob.es/apidata/catalog/dataset.ttl> ;
+        api:definition               <http://datos.gob.es/apidata/catalog/meta/dataset.ttl> ;
+        api:extendedMetadataVersion  <http://datos.gob.es/apidata/catalog/dataset.ttl?_pageSize=1&_page=1727&_metadata=all> ;
+        api:items                    ( <https://datos.gob.es/catalogo/a05003423-clasificacion-de-la-maturidad-istac-cl_maturidad> ) ;
+        api:page                     "1727"^^xsd:long ;
+        <http://www.w3.org/1999/xhtml/vocab#first>
+                <http://datos.gob.es/apidata/catalog/dataset.ttl?_page=0> ;
+        <http://www.w3.org/1999/xhtml/vocab#next>
+                <http://datos.gob.es/apidata/catalog/dataset.ttl?_page=1728> ;
+        <http://www.w3.org/1999/xhtml/vocab#prev>
+                <http://datos.gob.es/apidata/catalog/dataset.ttl?_page=1726> .

@@ -1,0 +1,106 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcatde: <http://dcat-ap.de/def/dcatde/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix gsp: <http://www.opengis.net/ont/geosparql#> .
+@prefix locn: <http://www.w3.org/ns/locn#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://piveau.offene.daten-brandenburg.de/api/hub/repo/datasets/93324c1d-8fe7-43fb-a4ba-a901e8f1d706> a dcat:Dataset ;
+    dcatde:contributorID <http://dcat-ap.de/def/contributors/openDataBrandenburg>,
+        <http://inspire-dcat-de-bridge-global-service.civora-system:8080/omdf/gp-csw/catalog.rdf?openData=true&cswUrl=https://geoportal.brandenburg.de/csw-gdi-bb/service> ;
+    dct:accessRights [ a dct:RightsStatement ;
+            rdfs:label "Die Daten können gemäß der „Datenlizenz Deutschland - Namensnennung - Version 2.0“ (https://www.govdata.de/dl-de/by-2-0) genutzt werden. Namensnennung: \"GeoBasis-DE/LGB\", Beispiel: „© GeoBasis-DE/LGB, dl-de/by-2-0, (Daten geändert)“, (Klammer = optional). Hinweis: bei Kartendarstellungen außerhalb des Landes Brandenburg sind die Lizenzbedingungen der betreffenden Länder zu beachten." ] ;
+    dct:accrualPeriodicity <http://publications.europa.eu/resource/authority/frequency/OTHER> ;
+    dct:description "Die Topographische Karte im Maßstab 1:10.000 ist der Grundmaßstab der Topographischen Landeskartenwerke Brandenburgs. Die Erdoberfläche wird relativ vollständig (nur geringfügig generalisiert) und maßstabsbezogen geometrisch exakt dargestellt. Sie ist die kartographische Umsetzung einer umfassenden topographischen Landesaufnahme (photogrammetrische Luftbildauswertung, Einarbeitung topographischer Zusatzinformationen, topographischer Feldvergleich). Die historischen Ausgaben der TK10 stehen aus verschiedenen Jahren ab 1992 (Grundaktualität einzelner Blätter älter) zur Verfügung. Ab dem Jahr 2002 entstand die TK10 (ATKIS) durch Ableitung aus dem Basis-Landschaftsmodell (Basis-DLM). In unterschiedlichen Kartenlayouts und -darstellungen bilden die historischen Kartenblätter ein Stück Zeitgeschichte Brandenburgs ab. Sie sind in analoger Plot-Ausgabe (Papier) verfügbar und stehen kostenfrei als Download zur Verfügung. Bei Nutzung der Daten sind die Lizenzbedingungen zu beachten." ;
+    dct:identifier "93324c1d-8fe7-43fb-a4ba-a901e8f1d706" ;
+    dct:issued "2008-06-30T00:00:00"^^xsd:dateTime ;
+    dct:language <http://publications.europa.eu/resource/authority/language/DEU> ;
+    dct:modified "2025-07-24T16:54:50"^^xsd:dateTime ;
+    dct:publisher [ a foaf:Agent ;
+            foaf:mbox "kundenservice@geobasis-bb.de" ;
+            foaf:name "Landesvermessung und Geobasisinformation Brandenburg (LGB)" ] ;
+    dct:spatial [ a dct:Location ;
+            locn:geometry "POLYGON ((14.3315 51.9487, 14.4148 51.9487, 14.4148 51.8987, 14.3315 51.8987, 14.3315 51.9487))"^^gsp:wktLiteral ] ;
+    dct:title "Topographische Karte 1 : 10 000 - 4052-SW Forst Peitz (2010)" ;
+    adms:identifier "93324c1d-8fe7-43fb-a4ba-a901e8f1d706" ;
+    dcat:contactPoint [ a vcard:Organization ;
+            vcard:fn "Landesvermessung und Geobasisinformation Brandenburg (LGB)" ;
+            vcard:hasEmail <mailto:kundenservice@geobasis-bb.de> ;
+            vcard:hasLocality "Potsdam" ;
+            vcard:hasPostalCode "14473" ;
+            vcard:hasStreetAddress "Heinrich-Mann-Allee 104 B" ;
+            vcard:hasTelephone <tel:+49-331-8844-123> ;
+            vcard:hasURL <https://geobasis-bb.de> ] ;
+    dcat:distribution <https://piveau.offene.daten-brandenburg.de/api/hub/repo/distributions/7204c7c1-4ba9-49e9-b2dc-487298f9b667>,
+        <https://piveau.offene.daten-brandenburg.de/api/hub/repo/distributions/89862afb-6333-4b78-8ad9-5c4b52ab9bae>,
+        <https://piveau.offene.daten-brandenburg.de/api/hub/repo/distributions/d6b6c313-3adf-43c1-81bf-2d8ebdcb77de> ;
+    dcat:keyword "110.000",
+        "historische-karte",
+        "karte",
+        "opendata",
+        "vermessung" ;
+    dcat:theme <http://publications.europa.eu/resource/authority/data-theme/AGRI>,
+        <http://publications.europa.eu/resource/authority/data-theme/ENVI>,
+        <http://publications.europa.eu/resource/authority/data-theme/GOVE>,
+        <http://publications.europa.eu/resource/authority/data-theme/REGI>,
+        <http://publications.europa.eu/resource/authority/data-theme/TECH> .
+
+<http://publications.europa.eu/resource/authority/file-type/PDF> a dct:MediaTypeOrExtent .
+
+<http://publications.europa.eu/resource/authority/frequency/OTHER> a dct:Frequency .
+
+<http://publications.europa.eu/resource/authority/language/DEU> a dct:LinguisticSystem .
+
+<https://piveau.offene.daten-brandenburg.de/api/hub/repo/distributions/7204c7c1-4ba9-49e9-b2dc-487298f9b667> a dcat:Distribution ;
+    dcatde:licenseAttributionByText "Quelle: © GeoBasis-DE/LGB, dl-de/by-2-0" ;
+    dct:description "statische Informationsseite" ;
+    dct:format <http://publications.europa.eu/resource/authority/file-type/HTML> ;
+    dct:issued "2026-12-05T03:28:05.914554"^^xsd:dateTime ;
+    dct:license <http://dcat-ap.de/def/licenses/dl-by-de/2.0> ;
+    dct:modified "2026-12-05T03:28:05.890113"^^xsd:dateTime ;
+    dct:title "statische Informationsseite" ;
+    dcat:accessURL <https://geobasis-bb.de/lgb/de/geodaten/historische-karten/top-karten-ab-1991/> ;
+    dcat:downloadURL <https://geobasis-bb.de/lgb/de/geodaten/historische-karten/top-karten-ab-1991/> ;
+    foaf:page <https://geobasis-bb.de/lgb/de/geodaten/historische-karten/top-karten-ab-1991/> .
+
+<https://piveau.offene.daten-brandenburg.de/api/hub/repo/distributions/89862afb-6333-4b78-8ad9-5c4b52ab9bae> a dcat:Distribution ;
+    dcatde:licenseAttributionByText "Quelle: © GeoBasis-DE/LGB, dl-de/by-2-0" ;
+    dct:description "Downloadseite" ;
+    dct:format <http://publications.europa.eu/resource/authority/file-type/PDF> ;
+    dct:issued "2026-12-05T03:28:05.914549"^^xsd:dateTime ;
+    dct:license <http://dcat-ap.de/def/licenses/dl-by-de/2.0> ;
+    dct:modified "2026-12-05T03:28:05.889922"^^xsd:dateTime ;
+    dct:title "Downloadseite" ;
+    dcat:accessURL <https://data.geobasis-bb.de/geobasis/karten/topographische-karten/tk10/historisch/tk10_4052-sw_2010.pdf> ;
+    dcat:downloadURL <https://data.geobasis-bb.de/geobasis/karten/topographische-karten/tk10/historisch/tk10_4052-sw_2010.pdf> ;
+    dcat:mediaType "application/pdf" ;
+    foaf:page <https://geobasis-bb.de/lgb/de/geodaten/historische-karten/top-karten-ab-1991/> .
+
+<https://piveau.offene.daten-brandenburg.de/api/hub/repo/distributions/d6b6c313-3adf-43c1-81bf-2d8ebdcb77de> a dcat:Distribution ;
+    dcatde:licenseAttributionByText "Quelle: © GeoBasis-DE/LGB, dl-de/by-2-0" ;
+    dct:description "Internetshop der LGB" ;
+    dct:format <http://publications.europa.eu/resource/authority/file-type/HTML> ;
+    dct:issued "2026-12-05T03:28:05.914553"^^xsd:dateTime ;
+    dct:license <http://dcat-ap.de/def/licenses/dl-by-de/2.0> ;
+    dct:modified "2026-12-05T03:28:05.890031"^^xsd:dateTime ;
+    dct:title "Internetshop der LGB" ;
+    dcat:accessURL <https://geobroker.geobasis-bb.de/gbss.php?MODE=GetProductInformation&PRODUCTID=74435757-fcf7-4c92-87ac-04dbf01bc338> ;
+    dcat:downloadURL <https://geobroker.geobasis-bb.de/gbss.php?MODE=GetProductInformation&PRODUCTID=74435757-fcf7-4c92-87ac-04dbf01bc338> ;
+    foaf:page <https://geobasis-bb.de/lgb/de/geodaten/historische-karten/top-karten-ab-1991/> .
+
+<http://publications.europa.eu/resource/authority/file-type/HTML> a dct:MediaTypeOrExtent .
+
+<https://data.geobasis-bb.de/geobasis/karten/topographische-karten/tk10/historisch/tk10_4052-sw_2010.pdf> a rdfs:Resource .
+
+<https://geobroker.geobasis-bb.de/gbss.php?MODE=GetProductInformation&PRODUCTID=74435757-fcf7-4c92-87ac-04dbf01bc338> a rdfs:Resource .
+
+<http://dcat-ap.de/def/licenses/dl-by-de/2.0> a dct:LicenseDocument ;
+    dct:type <http://purl.org/adms/licencetype/UnknownIPR> .
+
+<https://geobasis-bb.de/lgb/de/geodaten/historische-karten/top-karten-ab-1991/> a rdfs:Resource,
+        foaf:Document .
+

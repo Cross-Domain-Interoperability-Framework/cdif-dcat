@@ -1,0 +1,93 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://data.gov.ie/dataset/18d0309b-2863-4e50-9c22-9e2c03b743b8> a dcat:Dataset ;
+    dct:created "2021-07-09T11:03:11"^^xsd:dateTime ;
+    dct:description "Commencement Notices"@en ;
+    dct:identifier "18d0309b-2863-4e50-9c22-9e2c03b743b8" ;
+    dct:issued "2021-07-09T11:03:11"^^xsd:dateTime ;
+    dct:language <http://publications.europa.eu/resource/authority/language/ENG> ;
+    dct:modified "2026-12-05T01:21:18"^^xsd:dateTime ;
+    dct:publisher <https://data.gov.ie/organization/department-of-housing-planning-community-and-local-government> ;
+    dct:title "HSM13 - Commencement Notices"@en ;
+    dcat:contactPoint [ a vcard:Organization ;
+            vcard:fn "Statistics & Data Analytics Unit" ;
+            vcard:hasEmail <mailto:housing_Statistics_queries@housing.gov.ie> ] ;
+    dcat:distribution <https://data.gov.ie/dataset/18d0309b-2863-4e50-9c22-9e2c03b743b8/resource/641d7c9c-3aa6-49df-972d-93fc2b78d032>,
+        <https://data.gov.ie/dataset/18d0309b-2863-4e50-9c22-9e2c03b743b8/resource/9fd5da41-09e8-4695-8960-0fb53145608d>,
+        <https://data.gov.ie/dataset/18d0309b-2863-4e50-9c22-9e2c03b743b8/resource/b8c939cd-1e2f-4513-bc85-564e1357ed94>,
+        <https://data.gov.ie/dataset/18d0309b-2863-4e50-9c22-9e2c03b743b8/resource/d2ad00c0-8b62-4147-9def-1b8d511c147c> ;
+    dcat:keyword "HSM13",
+        "cso",
+        "department-of-housing-local-government-and-heritage" ;
+    dcat:landingPage <https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/HSM13/JSON-stat/2.0/en> ;
+    dcat:theme <Government>,
+        <http://publications.europa.eu/resource/authority/data-theme/GOVE> .
+
+<http://publications.europa.eu/resource/authority/language/ENG> a dct:LinguisticSystem .
+
+<https://data.gov.ie/dataset/18d0309b-2863-4e50-9c22-9e2c03b743b8/resource/641d7c9c-3aa6-49df-972d-93fc2b78d032> a dcat:Distribution ;
+    dct:format [ a dct:MediaTypeOrExtent ;
+            rdfs:label "px" ;
+            rdf:value "px" ] ;
+    dct:issued "2026-12-05T01:21:18"^^xsd:dateTime ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:modified "2026-12-05T01:21:18"^^xsd:dateTime ;
+    dct:title "Commencement Notices" ;
+    dcat:accessURL <https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/HSM13/PX/2013/en> ;
+    dcat:downloadURL <https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/HSM13/PX/2013/en> .
+
+<https://data.gov.ie/dataset/18d0309b-2863-4e50-9c22-9e2c03b743b8/resource/9fd5da41-09e8-4695-8960-0fb53145608d> a dcat:Distribution ;
+    dct:format [ a dct:MediaTypeOrExtent ;
+            rdfs:label "XLSX" ;
+            rdf:value "XLSX" ] ;
+    dct:issued "2026-12-05T01:21:18"^^xsd:dateTime ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:modified "2026-12-05T01:21:18"^^xsd:dateTime ;
+    dct:title "Commencement Notices" ;
+    dcat:accessURL <https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/HSM13/XLSX/2007/en> ;
+    dcat:downloadURL <https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/HSM13/XLSX/2007/en> .
+
+<https://data.gov.ie/dataset/18d0309b-2863-4e50-9c22-9e2c03b743b8/resource/b8c939cd-1e2f-4513-bc85-564e1357ed94> a dcat:Distribution ;
+    dct:format [ a dct:MediaTypeOrExtent ;
+            rdfs:label "CSV" ;
+            rdf:value "CSV" ] ;
+    dct:issued "2026-12-05T01:21:18"^^xsd:dateTime ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:modified "2026-12-05T01:21:18"^^xsd:dateTime ;
+    dct:title "Commencement Notices" ;
+    dcat:accessURL <https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/HSM13/CSV/1.0/en> ;
+    dcat:downloadURL <https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/HSM13/CSV/1.0/en> .
+
+<https://data.gov.ie/dataset/18d0309b-2863-4e50-9c22-9e2c03b743b8/resource/d2ad00c0-8b62-4147-9def-1b8d511c147c> a dcat:Distribution ;
+    dct:format [ a dct:MediaTypeOrExtent ;
+            rdfs:label "json-stat" ;
+            rdf:value "json-stat" ] ;
+    dct:issued "2026-12-05T01:21:18"^^xsd:dateTime ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:modified "2026-12-05T01:21:18"^^xsd:dateTime ;
+    dct:title "Commencement Notices" ;
+    dcat:accessURL <https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/HSM13/JSON-stat/1.0/en> ;
+    dcat:downloadURL <https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/HSM13/JSON-stat/1.0/en> .
+
+<https://data.gov.ie/organization/department-of-housing-planning-community-and-local-government> a foaf:Agent ;
+    foaf:name "Department of Housing, Local Government and Heritage" .
+
+<https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/HSM13/JSON-stat/2.0/en> a foaf:Document .
+
+<https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/HSM13/CSV/1.0/en> a rdfs:Resource .
+
+<https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/HSM13/JSON-stat/1.0/en> a rdfs:Resource .
+
+<https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/HSM13/PX/2013/en> a rdfs:Resource .
+
+<https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/HSM13/XLSX/2007/en> a rdfs:Resource .
+
+<https://creativecommons.org/licenses/by/4.0/> a dct:LicenseDocument ;
+    dct:type <http://purl.org/adms/licencetype/UnknownIPR> .
+

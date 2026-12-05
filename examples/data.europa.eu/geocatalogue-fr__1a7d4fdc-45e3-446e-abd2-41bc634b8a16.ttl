@@ -1,0 +1,168 @@
+PREFIX dcat: <http://www.w3.org/ns/dcat#>
+PREFIX dct:  <http://purl.org/dc/terms/>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+PREFIX locn: <http://www.w3.org/ns/locn#>
+PREFIX org:  <http://www.w3.org/ns/org#>
+PREFIX owl:  <http://www.w3.org/2002/07/owl#>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+
+[ rdf:type  skos:ConceptScheme ] .
+
+[ foaf:name  "FLUTET Gilles" ] .
+
+[ rdf:type  prov:Activity ] .
+
+[ rdf:type  prov:Attribution ] .
+
+[ rdf:type  foaf:Organization ] .
+
+[ rdfs:label  "Communes de France"@fr ] .
+
+[ rdf:type  skos:Concept ] .
+
+[ skos:inScheme  [] 
+] .
+
+[ rdfs:label  "Créé par dessin ou sélection de parcelles sur fond PCI Vecteur ou BD Parcellaire (quand le cadastre n'est pas vectorisé), cohérent topologiquement avec la couche parcelle ( à l'exception des parties de parcelles) quand PCI vecteur est utilisé."@fr ] .
+
+[ locn:address  [ locn:postName  "AVIGNON CEDEX 9" ]
+] .
+
+[ rdf:type  foaf:Person ] .
+
+[ foaf:homepage  <http://geoh.conterra:8080/oai-pmh-geo-harvest/harvesters//www.inao.gouv.fr> ] .
+
+[ locn:postCode  "21800" ] .
+
+[ dct:issued  "2000-01-01"^^<http://www.w3.org/2001/XMLSchema#date> ] .
+
+[ rdf:type  skos:ConceptScheme ] .
+
+[ skos:prefLabel  "RGF93 / Lambert-93 (EPSG:2154)"@fr ] .
+
+[ locn:postCode      "84097";
+  locn:thoroughfare  "ZI de Courtine_300 rue de Mourelet_BP 41083"
+] .
+
+[ foaf:name  "INAO DIJON" ] .
+
+[ dct:title  "Directive Délimitation"@fr ] .
+
+[ dct:type  <http://inspire.ec.europa.eu/metadata-codelist/SpatialReferenceSystem> ] .
+
+[ foaf:name  "INAO BDDC AVIGNON" ] .
+
+[ rdf:type  skos:ConceptScheme ] .
+
+[ locn:geometry  "<gml:Envelope srsName=\"http://www.opengis.net/def/EPSG/0/4326\"><gml:lowerCorner>47.17426 4.94969</gml:lowerCorner><gml:upperCorner>47.194401 4.96261</gml:upperCorner></gml:Envelope>"^^<http://www.opengis.net/ont/geosparql#gmlLiteral> , "POLYGON((4.94969 47.194401,4.96261 47.194401,4.96261 47.17426,4.94969 47.17426,4.94969 47.194401))"^^<http://www.opengis.net/ont/geosparql#wktLiteral> ] .
+
+[ rdf:type  foaf:Person ] .
+
+[ rdfs:label  "Régions de France"@fr ] .
+
+[ foaf:phone  <tel:+04%2090%2085%2038%2029> ] .
+
+[ foaf:mbox  <mailto:INAO-DIJON@inao.gouv.fr> ] .
+
+[ skos:inScheme  [] 
+] .
+
+[ owl:versionInfo  "7.4"@fr ] .
+
+[ prov:hadPlan  [] 
+] .
+
+[ dct:type  <http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/author> ] .
+
+[ prov:qualifiedAssociation  [] 
+] .
+
+[ org:memberOf  [] 
+] .
+
+[ skos:inScheme  [] 
+] .
+
+<http://data.europa.eu/88u/dataset/1a7d4fdc-45e3-446e-abd2-41bc634b8a16>
+        rdf:type                   dcat:Dataset;
+        dct:conformsTo             [] ;
+        dct:conformsTo             [] ;
+        dct:created                "2013-12-19"^^<http://www.w3.org/2001/XMLSchema#date>;
+        dct:description            "Nustatyta SKVN „CHAMBOLLE-MUSIGNY“ sklypo vietovė, po kurios nurodyta „premier cru“ ir (arba) klimatas „Les Carrières“.\n\nPagal Europos ir nacionalinius teisės aktus geografinė vietovė yra:\napibrėžtas produkto specifikacijoje po kilmės ženklu. Terminas \"sritis\"\nnustatytas sklypas – administracinėmis ribomis grindžiamas ribų nustatymas;\nkadastro (sklypai), kurio pakankamai smulkių akių dydis leidžia atsižvelgti į:\nlabai lokalizuotos fizinės aplinkos elementų variacijos. Jis atitinka teritoriją, kurioje\nžaliavų gamyba. Jis priklauso geografinei vietovei."@lt-t-fr-t0-mtec , "Superficie parcellare delimitata della DOP CHAMBOLLE-MUSIGNY seguita dalla menzione \"premier cru\" e/o dal clima \"Les Carrières\".\n\nIn conformità con le normative europee e nazionali, una zona geografica è\ndefinito nel disciplinare di produzione sotto il segno di origine. Il termine \"area\"\nparcella delimitata\": una delimitazione basata su confini amministrativi;\nil catasto (le parcelle) e la cui dimensione di maglia sufficientemente fine consente di tener conto\nvariazioni molto localizzate degli elementi dell'ambiente fisico. Corrisponde all'area di\nproduzione della materia prima. È compreso nella zona geografica"@it-t-fr-t0-mtec , "Wyznaczony obszar działki ChNP CHAMBOLLE-MUSIGNY, po którym następuje określenie „premier cru” lub klimat „Les Carrières”.\n\nZgodnie z przepisami europejskimi i krajowymi obszar geograficzny jest\nokreślone w specyfikacji produktu pod znakiem pochodzenia. Termin \"obszar\"\ndziałka wyznaczona” oznacza wyznaczenie oparte na granicach administracyjnych;\nkatastru (działek), którego wystarczająco drobny rozmiar oczek umożliwia uwzględnienie\nbardzo zlokalizowane odmiany elementów środowiska fizycznego. Odpowiada on obszarowi\nprodukcji surowca. Jest on włączony do obszaru geograficznego"@pl-t-fr-t0-mtec , "Superficie parcelaria delimitada de la DOP CHAMBOLLE-MUSIGNY seguida de la mención «premier cru» y/o el clima «Les Carrières».\n\nDe acuerdo con la normativa europea y nacional, una zona geográfica es\ndefinido en el pliego de condiciones bajo el signo de origen. El término \"área\"\n«parcela demarcada»: una delimitación basada en límites administrativos;\nel catastro (las parcelas) y cuyo tamaño de malla suficientemente fino permite tener en cuenta\nvariaciones muy localizadas de los elementos del entorno físico. Corresponde al área de\nproducción de la materia prima. Está incluido en la zona geográfica"@es-t-fr-t0-mtec , "Kaitstud päritolunimetuse „CHAMBOLLE-MUSIGNY“ piiritletud maatükk, millele järgneb märge „premier cru“ ja/või kliima „Les Carrières“.\n\nVastavalt Euroopa ja riiklikele eeskirjadele on geograafiline piirkond\nmis on määratletud tootespetsifikaadis päritolutähise all. Mõiste \"piirkond\"\npiiritletud maatükk – halduspiiridel põhinev piiritlemine;\nkataster (maatükid), mille piisavalt peen võrgusilma suurus võimaldab arvesse võtta\nfüüsilise keskkonna elementide väga lokaliseeritud variatsioonid. See vastab piirkonnale\ntooraine tootmine. See kuulub geograafilisse piirkonda."@et-t-fr-t0-mtec , "Ar ACVN “CHAMBOLLE-MUSIGNY” apzīmētā produkta noteiktais zemesgabalu apgabals, kam seko norāde “premier cru” un/vai klimats “Les Carrières”.\n\nSaskaņā ar Eiropas un valstu tiesību aktiem ģeogrāfiskais apgabals ir\nkas produkta specifikācijā definētas ar izcelsmes apzīmējumu. Termins \"apgabals\"\n“norobežots zemes gabals” ir uz administratīvajām robežām balstīta norobežošana;\nkadastrs (zemesgabali), kuru pietiekami smalkais linuma acs izmērs ļauj ņemt vērā:\nļoti lokalizētas fiziskās vides elementu variācijas. Tas atbilst\nizejvielu ražošana. Tas ir iekļauts ģeogrāfiskajā apgabalā"@lv-t-fr-t0-mtec , "Razgraničeno područje čestice ZOI CHAMBOLLE-MUSIGNY nakon čega slijedi napomena „premier cru” i/ili klima „Les Carrières”.\n\nU skladu s europskim i nacionalnim propisima zemljopisno područje je\ndefinirano u specifikaciji proizvoda pod znakom podrijetla. Pojam \"područje\"\nrazgraničena parcela” znači razgraničenje na temelju administrativnih granica;\nkatastar (površine) i čija dovoljno fina veličina oka mrežnog tega omogućuje uzimanje u obzir\nvrlo lokalizirane varijacije elemenata fizičkog okruženja. Odgovara području\nproizvodnja sirovina. Uključen je u zemljopisno područje"@hr-t-fr-t0-mtec , "Arealul parcelat delimitat al DOP CHAMBOLLE-MUSIGNY, urmat de mențiunea „premier cru” și/sau clima „Les Carrières”.\n\nÎn conformitate cu reglementările europene și naționale, o zonă geografică este\ndefinite în caietul de sarcini sub semnul de origine. Termenul \"zonă\"\nparcelă demarcată” înseamnă o delimitare bazată pe limite administrative\ncadastrul (parcelele) și a cărui dimensiune suficient de fină a ochiurilor de plasă permite luarea în considerare a\nvariații foarte localizate ale elementelor mediului fizic. Aceasta corespunde zonei de\nproducția de materii prime. Este inclusă în aria geografică"@ro-t-fr-t0-mtec , "Avgränsat skiftesområde för den skyddade ursprungsbeteckningen CHAMBOLLE-MUSIGNY följt av uppgiften ”premier cru” och/eller klimatet ”Les Carrières”.\n\nI enlighet med europeiska och nationella bestämmelser är ett geografiskt område\ndefinieras i produktspecifikationen under ursprungsmärkningen. Termen \"område\"\navgränsat skifte: en avgränsning baserad på administrativa gränser.\nfastighetsregistret (skiftena) och vars tillräckligt fina maskstorlek gör det möjligt att ta hänsyn till\nmycket lokaliserade variationer av elementen i den fysiska miljön. Det motsvarar området för\nproduktion av råvaran. Den ingår i det geografiska området."@sv-t-fr-t0-mtec , "Vymedzená parcelná oblasť CHOP CHAMBOLLE-MUSIGNY, po ktorej nasleduje označenie „premier cru“ a/alebo podnebie „Les Carrières“.\n\nV súlade s európskymi a vnútroštátnymi predpismi je zemepisná oblasť\nvymedzené v špecifikácii výrobku pod označením pôvodu. Pojem \"oblasť\"\nvymedzená parcela“ je vymedzenie založené na administratívnych hraniciach;\nkataster (parcely) a ktorého dostatočne jemná veľkosť ôk umožňuje zohľadniť\nveľmi lokalizované variácie prvkov fyzického prostredia. Zodpovedajú oblasti\nvýroba suroviny. Patrí do zemepisnej oblasti"@sk-t-fr-t0-mtec , "Abgegrenztes Parzellengebiet der g. U. CHAMBOLLE-MUSIGNY, gefolgt von der Angabe \"premier cru\" und/oder dem Klima \"Les Carrières\".\n\nGemäß den europäischen und nationalen Vorschriften ist ein geografisches Gebiet\ndie in den Produktspezifikationen für Erzeugnisse mit Ursprungszeichen festgelegt sind. Der Begriff \"Fläche\"\nabgegrenzte Parzellen\" ist eine Abgrenzung, die auf administrativen Grenzen beruht.\ndes Katasters (der Parzellen) und deren ausreichend feine Maschenöffnung es ermöglicht,\nsehr lokalisierte Variationen der Elemente des physikalischen Milieus. Sie entspricht der Fläche von\nHerstellung des Rohstoffs. Sie ist Teil des geografischen Gebiets"@de-t-fr-t0-mtec , "Afgebakend perceelgebied van de BOB CHAMBOLLE-MUSIGNY, gevolgd door de vermelding \"premier cru\" en/of het klimaat \"Les Carrières\".\n\nIn overeenstemming met de Europese en nationale regelgeving is een geografisch gebied\nomschreven in het productdossier onder het teken van oorsprong. De term \"gebied\"\nafgebakend perceel\": een afbakening op basis van administratieve grenzen;\nhet kadaster (de percelen) en waarvan de voldoende fijne maaswijdte het mogelijk maakt rekening te houden met:\nzeer gelokaliseerde variaties van de elementen van de fysieke omgeving. Het komt overeen met het gebied van\nproductie van de grondstof. Het is opgenomen in het geografische gebied"@nl-t-fr-t0-mtec , "Vymezená pozemková plocha CHOP CHAMBOLLE-MUSIGNY následovaná poznámkou „premier cru“ a/nebo podnebím „Les Carrières“.\n\nV souladu s evropskými a národními předpisy je zeměpisná oblast\ndefinovány ve specifikaci produktu pod označením původu. Pojem \"plocha\"\n„vymezeným pozemkem“ se rozumí vymezení založené na správních hranicích;\nkatastr (pozemky), jehož dostatečně jemná velikost ok umožňuje zohlednit\nvelmi lokalizované variace prvků fyzického prostředí. Odpovídá oblasti\nvýroba surovin. Patří do zeměpisné oblasti"@cs-t-fr-t0-mtec , "A CHAMBOLLE-MUSIGNY OEM parcelláinak körülhatárolt területe, amelyet a „premier cru” felirat és/vagy a „Les Carrières” éghajlat követ.\n\nAz európai és nemzeti szabályozásoknak megfelelően a földrajzi terület\na termékleírásban a származási jel alatt meghatározottak szerint. A \"terület\" kifejezés\nkörülhatárolt parcella: közigazgatási határokon alapuló elhatárolás;\na kataszter (a parcellák), amelynek kellően finom szembősége lehetővé teszi a következők figyelembevételét:\nA fizikai környezet elemeinek nagyon lokalizált változatai. Megfelel a következő területnek:\na nyersanyag előállítása. A földrajzi területhez tartozik"@hu-t-fr-t0-mtec , "Afgrænset parcelområde for BOB CHAMBOLLE-MUSIGNY efterfulgt af angivelsen \"premier cru\" og/eller klimaet \"Les Carrières\".\n\nI overensstemmelse med europæiske og nationale regler er et geografisk område\ndefineret i varespecifikationen under oprindelsestegnet. Udtrykket \"område\"\n\"afgrænset parcel\": en afgrænsning baseret på administrative grænser\nmatriklen (parcellerne), og hvis tilstrækkeligt fine maskestørrelse gør det muligt at tage hensyn til\nmeget lokaliserede variationer af elementerne i det fysiske miljø. Det svarer til arealet af\nproduktion af råvarer. Det indgår i det geografiske område"@da-t-fr-t0-mtec , "Aire parcellaire délimitée de l'AOP CHAMBOLLE-MUSIGNY suivie de la mention \"premier cru\" et/ou du climat \"Les Carrières\".\n\nEn application des réglementations européenne et nationale, une aire géographique est\ndéfinie dans les cahiers des charges des produits sous signe d'origine. Le terme \"aire\nparcellaire délimitée\" désigne une délimitation qui repose sur les limites administratives\ndu cadastre (les parcelles) et dont le maillage suffisamment fin permet de tenir compte\nde variations très localisées des éléments du milieu physique. Elle correspond à l'aire de\nproduction de la matière première. Elle est incluse dans l'aire géographique"@fr , "Limistéar dáileachta críochaithe an STFC CHAMBOLLE-MUSIGNY agus ina dhiaidh sin an tagairt ‘premier cru’ agus/nó an aeráid ‘Les Carrières’.\n\nI gcomhréir le rialacháin Eorpacha agus náisiúnta, tá limistéar geografach\na shainítear sa tsonraíocht táirge faoin gcomhartha tionscnaimh. An téarma \"limistéar\"\nciallaíonn \"dáileacht chríochaithe\" teorannú bunaithe ar theorainneacha riaracháin\nan cadastar (na dáileachtaí) agus ar féidir mogallmhéid atá mín go leor a chur san áireamh\nAthruithe an-áitiúla ar eilimintí an chomhshaoil fhisiciúil. Freagraíonn sé don réimse\ntáirgeadh an amhábhair. Tá sé san áireamh sa limistéar geografach"@ga-t-fr-t0-mtec , "Розмежована площа ділянки PDO CHAMBOLLE-MUSIGNY, за якою слідує згадка «прем'єр-крю» та/або клімат «Les Carrières».\n\nЗгідно з європейськими та національними законами, географічна зона\nвизначені в специфікації продукту під знаком походження. Термін \"область\"\nдемаркована посилка\" означає делімітацію на основі адміністративних меж\nкадастру (посилок) і чий досить дрібний розмір сітки дає можливість враховувати\nдуже локалізовані варіації елементів фізичного середовища. Він відповідає площі\nвиробництво сировини. Вона включена в географічний район"@uk-t-fr-t0-mtec , "Обособен парцелиран район на ЗНП „CHAMBOLLE-MUSIGNY“, последван от обозначението „premier cru“ и/или климата „Les Carrières“.\n\nВ съответствие с европейските и националните разпоредби географският район е\nопределени в продуктовата спецификация под знака за произход. Терминът „район“\n„обособен парцел“ означава разграничаване въз основа на административни граници;\nкадастъра (парцелите) и чийто достатъчно фин размер на окото позволява да се вземе предвид\nмного локализирани вариации на елементите на физическата среда. Съответства на площта на\nпроизводство на суровината. Включва се в географския район"@bg-t-fr-t0-mtec , "Żona ta’ roqgħa demarkata tad-DOP CHAMBOLLE-MUSIGNY segwita mir-referenza “premier cru” u/jew il-klima “Les Carrières”.\n\nF’konformità mar-regolamenti Ewropej u nazzjonali, żona ġeografika hija\ndefinit fl-ispeċifikazzjoni tal-prodott taħt is-sinjal tal-oriġini. It-terminu \"żona\"\nroqgħa demarkata\" tfisser delimitazzjoni bbażata fuq konfini amministrattivi\nil-katast (l-irqajja') u li d-daqs tal-malji fin biżżejjed tiegħu jagħmilha possibbli li jittieħed kont ta'\nvarjazzjonijiet lokalizzati ħafna tal-elementi tal-ambjent fiżiku. Jikkorrispondi għall-qasam ta'\nproduzzjoni tal-materja prima. Huwa inkluż fiż-żona ġeografika"@mt-t-fr-t0-mtec , "Οριοθετημένη περιοχή αμπελοτεμαχίων της ΠΟΠ CHAMBOLLE-MUSIGNY, ακολουθούμενη από την ένδειξη «premier cru» και/ή το κλίμα «Les Carrières».\n\nΣύμφωνα με τους ευρωπαϊκούς και εθνικούς κανονισμούς, μια γεωγραφική περιοχή\nορίζεται στις προδιαγραφές προϊόντος υπό το σήμα προέλευσης. Ο όρος «περιοχή»\n«οριοθετημένο αγροτεμάχιο»: οριοθέτηση βάσει διοικητικών ορίων\nτο κτηματολόγιο (τα αγροτεμάχια) και των οποίων το επαρκώς λεπτό μέγεθος ματιών επιτρέπει να λαμβάνεται υπόψη\nπολύ εντοπισμένες παραλλαγές των στοιχείων του φυσικού περιβάλλοντος. Αντιστοιχεί στην περιοχή των\nπαραγωγή της πρώτης ύλης. Περιλαμβάνεται στη γεωγραφική περιοχή"@el-t-fr-t0-mtec , "Razmejeno območje parcel ZOP CHAMBOLLE-MUSIGNY, ki mu sledi navedba „premier cru“ in/ali podnebje „Les Carrières“.\n\nV skladu z evropskimi in nacionalnimi predpisi je geografsko območje\nopredeljena v specifikaciji proizvoda pod znakom porekla. Izraz \"območje\"\nrazmejena parcela“ pomeni razmejitev na podlagi upravnih meja;\nkatastra (parcele), katerega dovolj majhna velikost mrežnega očesa omogoča upoštevanje\nzelo lokalizirane različice elementov fizičnega okolja. Ustreza področju\nproizvodnjo surovin. Vključena je v geografsko območje."@sl-t-fr-t0-mtec , "Demarcated parcel area of the PDO CHAMBOLLE-MUSIGNY followed by the mention \"premier cru\" and/or the climate \"Les Carrières\".\n\nIn accordance with European and national regulations, a geographical area is\ndefined in the product specification under the sign of origin. The term \"area\"\ndemarcated parcel\" means a delimitation based on administrative boundaries\nthe cadastre (the parcels) and whose sufficiently fine mesh size makes it possible to take account of\nvery localized variations of the elements of the physical environment. It corresponds to the area of\nproduction of the raw material. It is included in the geographical area"@en-t-fr-t0-mtec , "SAN-nimityksen CHAMBOLLE-MUSIGNY rajattu lohkoalue, jota seuraa maininta ”premier cru” ja/tai ilmasto ”Les Carrières”.\n\nEU:n ja kansallisten säännösten mukaan maantieteellinen alue on\nmääritellään tuote-eritelmässä alkuperämerkillä. Termi \"alue\"\n'rajatulla lohkolla' hallinnollisiin rajoihin perustuvaa rajausta;\nkiinteistörekisteri (lohkot), jonka riittävän hienosilmäisen silmäkoon perusteella voidaan ottaa huomioon\nfyysisen ympäristön elementtien hyvin paikallisia muunnelmia. Se vastaa seuraavien alueiden pinta-alaa:\nraaka-aineen tuotanto. Se kuuluu maantieteelliseen alueeseen"@fi-t-fr-t0-mtec , "Superfície parcelar delimitada da DOP «CHAMBOLLE-MUSIGNY», seguida da menção «premier cru» e/ou do clima «Les Carrières».\n\nDe acordo com a regulamentação europeia e nacional, uma área geográfica é\ndefinido no caderno de especificações sob o sinal de origem. O termo \"área\"\n\"Parcela demarcada\", uma delimitação baseada em limites administrativos;\no cadastro (as parcelas) e cuja malhagem suficientemente fina permite ter em conta:\nvariações muito localizadas dos elementos do ambiente físico. Corresponde à área de\nprodução da matéria-prima. Está incluído na área geográfica"@pt-t-fr-t0-mtec;
+        dct:identifier             "21133_ChMusigny1C_LesCarrières_DF_2013_12.TAB";
+        dct:language               <http://publications.europa.eu/resource/authority/language/FRE>;
+        dct:provenance             [] ;
+        dct:publisher              [] ;
+        dct:spatial                [] ;
+        dct:subject                <http://inspire.ec.europa.eu/metadata-codelist/TopicCategory/farming>;
+        dct:title                  "AOP_VIN_21133_CHAMBOLLE_MUSIGNY_1erCRU_LES_CARRIÈRES_AIRE_PARCELLAIRE_2011.11.14"@nl-t-fr-t0-mtec , "AOP_VIN_21133_CHAMBOLLE_MUSIGNY_1erCRU_LES_KARRIERE_APARCELLAIRE_2011.11.14"@de-t-fr-t0-mtec , "AOP_VIN_21133_CHAMBOLLE_MUSIGNY_1erCRU_LES_CARRIÈRES_AIRE_PARCELLAIRE_2011.11.14"@lt-t-fr-t0-mtec , "AOP_VIN_21133_CHAMBOLLE_MUSIGNY_1erCRU_LES_CARRIÈRES_AIRE_PARCELLAIRE_2011.11.14"@bg-t-fr-t0-mtec , "AOP_VIN_21133_CHAMBOLLE_MUSIGNY_1erCRU_LES_CARRIÈRES_AIRE_PARCELLAIRE_2011.11.14"@pt-t-fr-t0-mtec , "AOP_VIN_21133_CHAMBOLLE_MUSIGNY_1erCRU_LES_CARRIÈRES_AIRE_PARCELLAIRE_2011.11.14"@sv-t-fr-t0-mtec , "AOP_VIN_21133_CHAMBOLLE_MUSIGNY_1erCRU_LES_CARRIÈRES_AIRE_PARCELLAIRE_2011.11.14"@sl-t-fr-t0-mtec , "AOP_VIN_21133_CHAMBOLLE_MUSIGNY_1erCRU_LES_CARRIÈRES_AIRE_PARCELLAIRE_2011.11.14"@cs-t-fr-t0-mtec , "AOP_VIN_21133_CHAMBOLLE_MUSIGNY_1erCRU_LES_CARRIERES_AIRE_PARCELLAIRE_2011.11.14"@fr , "_VIN_21133_CHAMBOLLE_MUSIGNY_1erCRU_LES_CARRIÈRES_AIRE_PARCELLAIRE_2011.11.14"@mt-t-fr-t0-mtec , "AOP_VIN_21133_CHAMBOLLE_MUSIGNY_1erCRU_LES_CARRIÈRES_AIRE_PARCELLAIRE_2011.11.14"@es-t-fr-t0-mtec , "AOP_VIN_21133_CHAMBOLLE_MUSIGNY_1erCRU_LES_CARRIÈRES_AIRE_PARCELLAIRE_2011.11.14"@el-t-fr-t0-mtec , "AOP_VIN_21133_CHAMBOLLE_MUSIGNY_1erCRU_LES_CARRIÈRES_AIRE_PARCELLAIRE_2011.11.14"@en-t-fr-t0-mtec , "AOP_VIN_21133_CHAMBOLLE_MUSIGNY_1erCRU_LES_CARRIÈRES_AIRE_PARCELLAIRE_2011.11.14"@hr-t-fr-t0-mtec , "_VIN_21133_CHAMBOLLE_MUSIGNY_1erCRU_LES_CARRIÈRES_AIRE_PARCELLAIRE_2011.11.14"@ga-t-fr-t0-mtec , "AOP _VIN _21133 _CHAMBOLLE _MUSIGNY _1erCRU _LES _CARRIÈRES _AIRE _PARCELLAIRE _2011.11.14"@it-t-fr-t0-mtec , "AOP_VIN_21133_CHAMBOLLE_MUSIGNY_1erCRU_LES_CARRIÈRES_AIRE_PARCELLAIRE_2011.11.14"@uk-t-fr-t0-mtec , "AOP_VIN_21133_CHAMBOLLE_MUSIGNY_1erCRU_LES_CARRIÈRES_AIRE_PARCELLAIRE_2011.11.14"@et-t-fr-t0-mtec , "AOP_VIN_21133_CHAMBOLLE_MUSIGNY_1erCRU_LES_CARRIÈRES_AIRE_PARCELLAIRE_2011.11.14"@ro-t-fr-t0-mtec , "AOP_VIN_21133_CHAMBOLLE_MUSIGNY_1erCRU_LES_CARRIÈRES_AIRE_PARCELLAIRE_2011.11.14"@pl-t-fr-t0-mtec , "AOP_VIN_21133_CHAMBOLLE_MUSIGNY_1erCRU_LES_CARRIÈRES_AIRE_PARCELLAIRE_2011.11.14"@lv-t-fr-t0-mtec , "AOP_VIN_21133_CHAMBOLLE_MUSIGNY_1erCRU_LES_CARRIÈRES_AIRE_PARCELLAIRE_2011.11.14"@sk-t-fr-t0-mtec , "AOP_VIN_21133_CHAMBOLLE_MUSIGNY_1erCRU_LES_CARRIÈRES_AIRE_PARCELLAIRE_2011.11.14"@hu-t-fr-t0-mtec , "AOP_VIN_21133_CHAMBOLLE_MUSIGNY_1erCRU_LES_CARRIÈRES_AIRE_PARCELLAIRE_2011.11.14"@da-t-fr-t0-mtec , "AOP_VIN_21133_CHAMBOLLE_MUSIGNY_1erCRU_LES_CARRIÈRES_AIRE_PARCELLAIRE_2011.11.14"@fi-t-fr-t0-mtec;
+        dct:type                   <http://inspire.ec.europa.eu/metadata-codelist/ResourceType/dataset>;
+        dcat:keyword               "PREMIER CRU"@fr , "France"@fr , "CLIMAT"@fr , "COTE-D'OR"@fr , "AOC Appellation d'Origine Contrôlée"@fr , "ZONAGES_AGRICOLES"@fr , "AOP Appellation d'Origine Protégée"@fr , "AOC"@fr , "AGRICULTURE"@fr , "CHAMBOLLE-MUSIGNY"@fr , "Aire Parcellaire"@fr , "Les Carrières"@fr , "Cahier des Charges"@fr , "AOP"@fr;
+        dcat:landingPage           <http://www.inao.gouv.fr/public/home.php?pageFromIndex=produits/index.php~mnu=145>;
+        dcat:theme                 <http://eurovoc.europa.eu/4630> , <http://inspire.ec.europa.eu/theme/lu> , <http://eurovoc.europa.eu/100156> , <http://publications.europa.eu/resource/authority/data-theme/AGRI>;
+        dcat:theme                 [] ;
+        dcat:theme                 [] ;
+        prov:qualifiedAttribution  [] ;
+        prov:wasUsedBy             [] ;
+        foaf:isPrimaryTopicOf      []  .
+
+[ dct:title  "EPSG"@fr ] .
+
+[ rdf:type  locn:Address ] .
+
+[ skos:prefLabel  "BOURGOGNE" ] .
+
+[ locn:adminUnitL1  "France" ] .
+
+[ rdf:type  locn:Address ] .
+
+[ rdfs:label  "France"@fr ] .
+
+[ foaf:mbox  <mailto:avignon-bddc@inao.gouv.fr> ] .
+
+[ locn:address  [ locn:postName  "QUETIGNY" ]
+] .
+
+[ org:memberOf  [] 
+] .
+
+[ prov:wasDerivedFrom  [] 
+] .
+
+<http://www.inao.gouv.fr/public/home.php?pageFromIndex=produits/index.php~mnu=145>
+        rdf:type  foaf:Document .
+
+[ dct:title  "Directive Délimitation"@fr ] .
+
+[ foaf:name  "JOLY Nathalie" ] .
+
+[ dct:type  <http://inspire.ec.europa.eu/metadata-codelist/DegreeOfConformity/conformant> ] .
+
+[ foaf:homepage  <http://geoh.conterra:8080/oai-pmh-geo-harvest/harvesters//www.inao.gouv.fr> ] .
+
+[ dct:issued  "2006-09-22"^^<http://www.w3.org/2001/XMLSchema#date> ] .
+
+[ dct:issued  "2006-09-22"^^<http://www.w3.org/2001/XMLSchema#date> ] .
+
+[ skos:prefLabel  "CHAMBOLLE-MUSIGNY" ] .
+
+[ rdf:type  skos:Concept ] .
+
+[ dct:issued  "2000-01-01"^^<http://www.w3.org/2001/XMLSchema#date> ] .
+
+[ rdf:type  dct:ProvenanceStatement ] .
+
+[ dct:description  "Conforme à la Directive 1/2000 de l'INAO"@fr ] .
+
+[ rdf:type  foaf:Organization ] .
+
+[ rdf:type  dct:Location ] .
+
+[ prov:generated  [] 
+] .
+
+[ prov:agent  [] 
+] .

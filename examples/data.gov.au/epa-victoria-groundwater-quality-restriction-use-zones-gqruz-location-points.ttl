@@ -1,0 +1,99 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://data.gov.au/dataset/6c73b50b-5577-4988-b6a1-368d5ac839b6> a dcat:Dataset ;
+    dct:description """Groundwater Quality Restricted Use Zones (GQRUZ) are areas where there has been historic groundwater pollution as a result of previous industrial or other activities. These zones have been subject to clean up in line with the relevant environmental standards. However, restrictions remain on what the water can be used for if it is extracted via a groundwater bore.
+
+A GQRUZ remains when attempts have been made to clean up the groundwater at the affected site, but full clean-up was not possible - as it is often difficult to remove 100 per cent of groundwater pollution. It also may be impractical to clean up groundwater to the level needed to restore it to its original condition. EPA then identifies restrictions that should remain on how the water can be used without further treatment.
+
+GQRUZ do not represent a comprehensive list of all sites where groundwater quality may not be suitable for use. Rather, they represent locations where EPA has formally recognised that groundwater is polluted, following site investigations under EPA's environmental audit program. Other sources of information on groundwater quality include EPA's Priority Sites Register, which lists sites which are currently undergoing clean-up under EPA's compliance and enforcement activities.
+
+Every effort has been made to ensure the accuracy of the GQRUZ data published. EPA will not be held liable or responsible for any errors, or for any loss incurred from reliance on this data. Further information about a GQRUZ can be found in the audit report for the selected site.
+
+This dataset mirrors the GQRUZ data available on EPA's website interaction portal, but may not be up to date due to data transfer processes. For the most up to date data, go to EPA's website interaction portal.""" ;
+    dct:identifier "6c73b50b-5577-4988-b6a1-368d5ac839b6" ;
+    dct:issued "2025-06-25T20:22:33.348466"^^xsd:dateTime ;
+    dct:modified "2025-12-20T01:47:42.108158"^^xsd:dateTime ;
+    dct:publisher <https://data.gov.au/organization/29d1998c-e1a5-4edc-807b-b5ea03d4b944> ;
+    dct:spatial [ a dct:Location ] ;
+    dct:title "EPA Victoria Groundwater Quality Restriction Use Zones (GQRUZ) - Location Points" ;
+    dcat:distribution <https://data.gov.au/dataset/6c73b50b-5577-4988-b6a1-368d5ac839b6/resource/3b14df59-ddf8-4837-8a7c-577dcf3bc5d5>,
+        <https://data.gov.au/dataset/6c73b50b-5577-4988-b6a1-368d5ac839b6/resource/69262683-235f-4868-868d-905d4937e427>,
+        <https://data.gov.au/dataset/6c73b50b-5577-4988-b6a1-368d5ac839b6/resource/80cf2614-ceed-4f0c-bbcd-06af65c057f9>,
+        <https://data.gov.au/dataset/6c73b50b-5577-4988-b6a1-368d5ac839b6/resource/a422855a-875e-4ad4-9d5f-cd5df2073234>,
+        <https://data.gov.au/dataset/6c73b50b-5577-4988-b6a1-368d5ac839b6/resource/b2fef02c-dec6-40fc-9c1a-6e0aaa0d69ea>,
+        <https://data.gov.au/dataset/6c73b50b-5577-4988-b6a1-368d5ac839b6/resource/d84b2102-d616-4443-918f-344637e6bd1e>,
+        <https://data.gov.au/dataset/6c73b50b-5577-4988-b6a1-368d5ac839b6/resource/dfd4e9a8-de9d-45e9-8228-23bda3be8e37>,
+        <https://data.gov.au/dataset/6c73b50b-5577-4988-b6a1-368d5ac839b6/resource/f74cf228-f83d-4ec7-9ab7-c1ee6f50886f>,
+        <https://data.gov.au/dataset/6c73b50b-5577-4988-b6a1-368d5ac839b6/resource/ff04d307-0954-4af3-9c9c-cfdc47b0e696> ;
+    dcat:keyword "environment" .
+
+<https://data.gov.au/dataset/6c73b50b-5577-4988-b6a1-368d5ac839b6/resource/3b14df59-ddf8-4837-8a7c-577dcf3bc5d5> a dcat:Distribution ;
+    dct:format "DWG" ;
+    dct:issued "2025-11-24T05:06:28.930684"^^xsd:dateTime ;
+    dct:modified "2025-12-20T01:47:18.888187"^^xsd:dateTime ;
+    dct:title "GQRUZPOINT DWG" ;
+    dcat:accessURL <https://datashare.maps.vic.gov.au/search?md=500beeaa-81ef-4610-b563-ade43acc02c6> .
+
+<https://data.gov.au/dataset/6c73b50b-5577-4988-b6a1-368d5ac839b6/resource/69262683-235f-4868-868d-905d4937e427> a dcat:Distribution ;
+    dct:format "WMS" ;
+    dct:issued "2025-11-24T05:06:28.930701"^^xsd:dateTime ;
+    dct:modified "2025-12-20T01:47:18.896334"^^xsd:dateTime ;
+    dct:title "GQRUZ_POINT WMS" ;
+    dcat:accessURL <https://opendata.maps.vic.gov.au/geoserver/wms?service=wms&request=getmap&format=image%2Fpng8&transparent=true&layers=open-data-platform:gqruz_point&width=512&height=512&crs=epsg%3A3857&bbox=16114148.554967716%2C-4456584.4971389165%2C16119040.524777967%2C-4451692.527328665> .
+
+<https://data.gov.au/dataset/6c73b50b-5577-4988-b6a1-368d5ac839b6/resource/80cf2614-ceed-4f0c-bbcd-06af65c057f9> a dcat:Distribution ;
+    dct:format "Extended TAB" ;
+    dct:issued "2025-11-24T05:06:28.930699"^^xsd:dateTime ;
+    dct:modified "2025-12-20T01:47:18.895174"^^xsd:dateTime ;
+    dct:title "GQRUZPOINT Extended TAB" ;
+    dcat:accessURL <https://datashare.maps.vic.gov.au/search?md=500beeaa-81ef-4610-b563-ade43acc02c6> .
+
+<https://data.gov.au/dataset/6c73b50b-5577-4988-b6a1-368d5ac839b6/resource/a422855a-875e-4ad4-9d5f-cd5df2073234> a dcat:Distribution ;
+    dct:format "DXF" ;
+    dct:issued "2025-11-24T05:06:28.930690"^^xsd:dateTime ;
+    dct:modified "2025-12-20T01:47:18.889378"^^xsd:dateTime ;
+    dct:title "GQRUZPOINT DXF" ;
+    dcat:accessURL <https://datashare.maps.vic.gov.au/search?md=500beeaa-81ef-4610-b563-ade43acc02c6> .
+
+<https://data.gov.au/dataset/6c73b50b-5577-4988-b6a1-368d5ac839b6/resource/b2fef02c-dec6-40fc-9c1a-6e0aaa0d69ea> a dcat:Distribution ;
+    dct:format "WFS" ;
+    dct:issued "2025-11-24T05:06:28.930703"^^xsd:dateTime ;
+    dct:modified "2025-12-20T01:47:18.897502"^^xsd:dateTime ;
+    dct:title "GQRUZ_POINT WFS" ;
+    dcat:accessURL <https://opendata.maps.vic.gov.au/geoserver/wfs?request=GetCapabilities&service=WFS> .
+
+<https://data.gov.au/dataset/6c73b50b-5577-4988-b6a1-368d5ac839b6/resource/d84b2102-d616-4443-918f-344637e6bd1e> a dcat:Distribution ;
+    dct:format "MIF" ;
+    dct:issued "2025-11-24T05:06:28.930696"^^xsd:dateTime ;
+    dct:modified "2025-12-20T01:47:18.892861"^^xsd:dateTime ;
+    dct:title "GQRUZPOINT MIF" ;
+    dcat:accessURL <https://datashare.maps.vic.gov.au/search?md=500beeaa-81ef-4610-b563-ade43acc02c6> .
+
+<https://data.gov.au/dataset/6c73b50b-5577-4988-b6a1-368d5ac839b6/resource/dfd4e9a8-de9d-45e9-8228-23bda3be8e37> a dcat:Distribution ;
+    dct:format "SHP" ;
+    dct:issued "2025-11-24T05:06:28.930694"^^xsd:dateTime ;
+    dct:modified "2025-12-20T01:47:18.891716"^^xsd:dateTime ;
+    dct:title "GQRUZPOINT SHP" ;
+    dcat:accessURL <https://datashare.maps.vic.gov.au/search?md=500beeaa-81ef-4610-b563-ade43acc02c6> .
+
+<https://data.gov.au/dataset/6c73b50b-5577-4988-b6a1-368d5ac839b6/resource/f74cf228-f83d-4ec7-9ab7-c1ee6f50886f> a dcat:Distribution ;
+    dct:format "GDB" ;
+    dct:issued "2025-11-24T05:06:28.930692"^^xsd:dateTime ;
+    dct:modified "2025-12-20T01:47:18.890536"^^xsd:dateTime ;
+    dct:title "GQRUZPOINT GDB" ;
+    dcat:accessURL <https://datashare.maps.vic.gov.au/search?md=500beeaa-81ef-4610-b563-ade43acc02c6> .
+
+<https://data.gov.au/dataset/6c73b50b-5577-4988-b6a1-368d5ac839b6/resource/ff04d307-0954-4af3-9c9c-cfdc47b0e696> a dcat:Distribution ;
+    dct:format "TAB" ;
+    dct:issued "2025-11-24T05:06:28.930698"^^xsd:dateTime ;
+    dct:modified "2025-12-20T01:47:18.894009"^^xsd:dateTime ;
+    dct:title "GQRUZPOINT TAB" ;
+    dcat:accessURL <https://datashare.maps.vic.gov.au/search?md=500beeaa-81ef-4610-b563-ade43acc02c6> .
+
+<https://data.gov.au/organization/29d1998c-e1a5-4edc-807b-b5ea03d4b944> a foaf:Agent ;
+    foaf:mbox "contact@dpc.vic.gov.au" ;
+    foaf:name "Environment Protection Authority Victoria" .
+

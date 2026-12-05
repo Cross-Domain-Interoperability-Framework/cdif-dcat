@@ -1,0 +1,40 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix ns1: <http://spdx.org/rdf/terms#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://data.public.lu/datasets/63b2c075cd62d66bf82ac3d1/> a dcat:Dataset ;
+    dct:accrualPeriodicity <http://publications.europa.eu/resource/authority/frequency/UNKNOWN> ;
+    dct:description "Présentation du CET - Brochure " ;
+    dct:identifier "63b2c075cd62d66bf82ac3d1" ;
+    dct:issued "2023-01-02T12:31:01.363000"^^xsd:dateTime ;
+    dct:modified "2023-01-02T12:31:15.662000"^^xsd:dateTime ;
+    dct:publisher <https://data.public.lu/organizations/58de51e8111e9b7e22af948d/> ;
+    dct:temporal [ a dct:PeriodOfTime ;
+            dcat:endDate "2023-12-31"^^xsd:date ;
+            dcat:startDate "2022-12-01"^^xsd:date ] ;
+    dct:title "Présentation du CET - Brochure " ;
+    dcat:distribution <https://data.public.lu/datasets/63b2c075cd62d66bf82ac3d1/#resource-a1d10ea2-fdf6-4766-aba9-5bd1570a49a2> .
+
+<https://data.public.lu/datasets/63b2c075cd62d66bf82ac3d1/#resource-a1d10ea2-fdf6-4766-aba9-5bd1570a49a2> a dcat:Distribution ;
+    dct:description "None" ;
+    dct:format "pdf" ;
+    dct:identifier "a1d10ea2-fdf6-4766-aba9-5bd1570a49a2" ;
+    dct:issued "2023-01-02T12:31:12.804000"^^xsd:dateTime ;
+    dct:modified "2023-01-02T12:31:15.655000"^^xsd:dateTime ;
+    dct:rights "License Not Specified" ;
+    dct:title "cet-fr.pdf" ;
+    ns1:checksum [ a ns1:Checksum ;
+            ns1:algorithm ns1:checksumAlgorithm_sha1 ;
+            ns1:checksumValue "4fdbffb1bf5a8d768db9bd3ff7159d8144307c8c" ] ;
+    dcat:accessURL <https://data.public.lu/fr/datasets/r/a1d10ea2-fdf6-4766-aba9-5bd1570a49a2> ;
+    dcat:byteSize 429309 ;
+    dcat:downloadURL <https://download.data.public.lu/resources/presentation-du-cet-brochure/20230102-123112/cet-fr.pdf> ;
+    dcat:mediaType "application/pdf" .
+
+<https://data.public.lu/organizations/58de51e8111e9b7e22af948d/> a foaf:Organization ;
+    rdfs:label "Centre pour l'égalité de traitement" ;
+    foaf:name "Centre pour l'égalité de traitement" .
+

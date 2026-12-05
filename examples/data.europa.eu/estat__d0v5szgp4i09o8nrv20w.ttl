@@ -1,0 +1,317 @@
+PREFIX adms:  <http://www.w3.org/ns/adms#>
+PREFIX dcat:  <http://www.w3.org/ns/dcat#>
+PREFIX dct:   <http://purl.org/dc/terms/>
+PREFIX foaf:  <http://xmlns.com/foaf/0.1/>
+PREFIX rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX skos:  <http://www.w3.org/2004/02/skos/core#>
+PREFIX spdx:  <http://spdx.org/rdf/terms#>
+PREFIX stat:  <http://data.europa.eu/s1n/statdcat-ap/>
+PREFIX vcard: <http://www.w3.org/2006/vcard/ns#>
+
+<http://publications.europa.eu/resource/authority/file-type/CSV>
+        rdf:type  dct:MediaTypeOrExtent .
+
+<http://ec.europa.eu/eurostat/help/support>
+        rdf:type                 foaf:Document;
+        <http://schema.org/url>  "http://ec.europa.eu/eurostat/help/support";
+        foaf:topic               <file:///usr/verticles/> .
+
+<http://publications.europa.eu/resource/authority/country/GBR>
+        rdf:type  dct:Location .
+
+<http://data.europa.eu/88u/dataset/d0v5szgp4i09o8nrv20w>
+        rdf:type                dcat:Dataset;
+        stat:attribute          <https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/codelist/ESTAT/CONF_STATUS> , <https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/codelist/ESTAT/OBS_FLAG>;
+        stat:dimension          <https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/codelist/ESTAT/SIZECLAS> , <https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/codelist/ESTAT/UNIT> , <https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/codelist/ESTAT/FREQ> , <https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/codelist/ESTAT/GEO>;
+        stat:numSeries          119;
+        stat:statUnitMeasure    <https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/codelist/ESTAT/UNIT?code=THS>;
+        dct:accessRights        <http://publications.europa.eu/resource/authority/access-right/PUBLIC>;
+        dct:accrualPeriodicity  <http://publications.europa.eu/resource/authority/frequency/ANNUAL>;
+        dct:description         "Účast na neformálním vzdělávání a odborné přípravě souvisejícím s prací podle velikosti místní jednotky (2003)"@cs-t-en-t0-mtec , "Участие в свързано с работата неформално образование и обучение по размер на местната единица (2003 г.)"@bg-t-en-t0-mtec , "Participarea la activități de educație și formare non-formală legate de locul de muncă, în funcție de dimensiunea unității locale (2003)"@ro-t-en-t0-mtec , "A munkával kapcsolatos nem formális oktatásban és képzésben való részvétel a helyi egység mérete szerint (2003)"@hu-t-en-t0-mtec , "Deltagelse i jobrelateret ikke-formel uddannelse efter den lokale enheds størrelse (2003)"@da-t-en-t0-mtec , "Účasť na neformálnom vzdelávaní a odbornej príprave v súvislosti so zamestnaním podľa veľkosti miestnej jednotky (2003)"@sk-t-en-t0-mtec , "Συμμετοχή σε μη τυπική εκπαίδευση και κατάρτιση που σχετίζεται με την εργασία κατά μέγεθος της τοπικής μονάδας (2003)"@el-t-en-t0-mtec , "Deltagande i arbetsrelaterad icke-formell utbildning efter den lokala enhetens storlek (2003)"@sv-t-en-t0-mtec , "Participation in job-related non-formal education and training by size of the local unit (2003)"@en , "Rannpháirtíocht in oideachas agus oiliúint neamhfhoirmiúil a bhaineann le poist de réir mhéid an aonaid áitiúil (2003)"@ga-t-en-t0-mtec , "Teilnahme an berufsbezogener nicht-formaler Bildung und Weiterbildung nach Größe der örtlichen Einheit (2003)"@de , "Udeležba v neformalnem izobraževanju in usposabljanju, povezanem z delom, po velikosti lokalne enote (2003)"@sl-t-en-t0-mtec , "Участь у неформальній освіті та навчанні, пов'язаному з роботою, за розміром місцевого підрозділу (2003)"@uk-t-en-t0-mtec , "Dalība ar darbu saistītā neformālā izglītībā un apmācībā pēc vietējās vienības lieluma (2003. gads)"@lv-t-en-t0-mtec , "Uczestnictwo w pozaformalnym kształceniu i szkoleniu związanym z pracą według wielkości jednostki lokalnej (2003 r.)"@pl-t-en-t0-mtec , "Partecipazione all'istruzione e alla formazione non formale in funzione delle dimensioni dell'unità locale (2003)"@it-t-en-t0-mtec , "Dalyvavimas su darbu susijusiame neformaliajame švietime ir mokyme pagal vietos padalinio dydį (2003 m.)"@lt-t-en-t0-mtec , "Parteċipazzjoni fl-edukazzjoni u t-taħriġ mhux formali relatati max-xogħol skont id-daqs tal-unità lokali (2003)"@mt-t-en-t0-mtec , "Deelname aan werkgerelateerd niet-formeel onderwijs en opleiding naar omvang van de lokale eenheid (2003)"@nl-t-en-t0-mtec , "Osallistuminen työhön liittyvään epäviralliseen koulutukseen paikallisen yksikön koon mukaan (2003)"@fi-t-en-t0-mtec , "Participation de personnes occupées à l'éducation et à la formation non-formelles liées au travail par taille de l'unité locale (2003)"@fr , "Sudjelovanje u neformalnom obrazovanju i osposobljavanju povezanom s radnim mjestom prema veličini lokalne jedinice (2003.)"@hr-t-en-t0-mtec , "Participación en la educación y formación no formal relacionada con el empleo por tamaño de la unidad local (2003)"@es-t-en-t0-mtec , "Participação em ações de educação e formação não formais relacionadas com o emprego por dimensão da unidade local (2003)"@pt-t-en-t0-mtec , "Osalemine tööga seotud mitteformaalses hariduses ja koolituses kohaliku üksuse suuruse järgi (2003)"@et-t-en-t0-mtec;
+        dct:identifier          "trng_nfe5";
+        dct:issued              "2009-09-04"^^<http://www.w3.org/2001/XMLSchema#date>;
+        dct:modified            "2009-03-27"^^<http://www.w3.org/2001/XMLSchema#date>;
+        dct:publisher           <http://publications.europa.eu/resource/authority/corporate-body/ESTAT>;
+        dct:spatial             <http://publications.europa.eu/resource/authority/country/NLD> , <http://publications.europa.eu/resource/authority/country/LVA> , <http://publications.europa.eu/resource/authority/country/SWE> , <http://publications.europa.eu/resource/authority/country/BGR> , <http://publications.europa.eu/resource/authority/country/SVN> , <http://publications.europa.eu/resource/authority/country/HUN> , <http://publications.europa.eu/resource/authority/country/AUT> , <http://publications.europa.eu/resource/authority/country/MLT> , <http://publications.europa.eu/resource/authority/country/FRA> , <http://publications.europa.eu/resource/authority/country/FIN> , <http://publications.europa.eu/resource/authority/country/ROU> , <http://publications.europa.eu/resource/authority/country/BEL> , <http://publications.europa.eu/resource/authority/country/PRT> , <http://publications.europa.eu/resource/authority/country/EST> , <http://publications.europa.eu/resource/authority/country/GRC> , <http://publications.europa.eu/resource/authority/country/IRL> , <http://publications.europa.eu/resource/authority/country/POL> , <http://publications.europa.eu/resource/authority/country/GBR> , <http://publications.europa.eu/resource/authority/country/DNK> , <http://publications.europa.eu/resource/authority/country/LTU> , <http://publications.europa.eu/resource/authority/country/DEU> , <http://publications.europa.eu/resource/authority/country/CHE> , <http://publications.europa.eu/resource/authority/country/NOR> , <http://publications.europa.eu/resource/authority/country/SVK> , <http://publications.europa.eu/resource/authority/country/LUX> , <http://publications.europa.eu/resource/authority/country/ITA> , <http://publications.europa.eu/resource/authority/country/ESP> , <http://publications.europa.eu/resource/authority/country/CYP> , <http://publications.europa.eu/resource/authority/country/CZE>;
+        dct:temporal            <http://purl.org/dc/terms/PeriodOfTime/3169a64b-f3b3-4920-b709-b32c20b97678>;
+        dct:title               "Dalyvavimas su darbu susijusiame neformaliajame švietime ir mokyme pagal vietos padalinio dydį (2003 m.)"@lt-t-en-t0-mtec , "Participation de personnes occupées à l'éducation et à la formation non-formelles liées au travail par taille de l'unité locale (2003)"@fr , "Udeležba v neformalnem izobraževanju in usposabljanju, povezanem z delom, po velikosti lokalne enote (2003)"@sl-t-en-t0-mtec , "Participarea la activități de educație și formare non-formală legate de locul de muncă, în funcție de dimensiunea unității locale (2003)"@ro-t-en-t0-mtec , "Συμμετοχή σε μη τυπική εκπαίδευση και κατάρτιση που σχετίζεται με την εργασία κατά μέγεθος της τοπικής μονάδας (2003)"@el-t-en-t0-mtec , "Osalemine tööga seotud mitteformaalses hariduses ja koolituses kohaliku üksuse suuruse järgi (2003)"@et-t-en-t0-mtec , "Participation in job-related non-formal education and training by size of the local unit (2003)"@en , "Osallistuminen työhön liittyvään epäviralliseen koulutukseen paikallisen yksikön koon mukaan (2003)"@fi-t-en-t0-mtec , "Deltagande i arbetsrelaterad icke-formell utbildning efter den lokala enhetens storlek (2003)"@sv-t-en-t0-mtec , "Dalība ar darbu saistītā neformālā izglītībā un apmācībā pēc vietējās vienības lieluma (2003. gads)"@lv-t-en-t0-mtec , "Sudjelovanje u neformalnom obrazovanju i osposobljavanju povezanom s radnim mjestom prema veličini lokalne jedinice (2003.)"@hr-t-en-t0-mtec , "Účast na neformálním vzdělávání a odborné přípravě souvisejícím s prací podle velikosti místní jednotky (2003)"@cs-t-en-t0-mtec , "A munkával kapcsolatos nem formális oktatásban és képzésben való részvétel a helyi egység mérete szerint (2003)"@hu-t-en-t0-mtec , "Участие в свързано с работата неформално образование и обучение по размер на местната единица (2003 г.)"@bg-t-en-t0-mtec , "Účasť na neformálnom vzdelávaní a odbornej príprave v súvislosti so zamestnaním podľa veľkosti miestnej jednotky (2003)"@sk-t-en-t0-mtec , "Teilnahme an berufsbezogener nicht-formaler Bildung und Weiterbildung nach Größe der örtlichen Einheit (2003)"@de , "Partecipazione all'istruzione e alla formazione non formale in funzione delle dimensioni dell'unità locale (2003)"@it-t-en-t0-mtec , "Участь у неформальній освіті та навчанні, пов'язаному з роботою, за розміром місцевого підрозділу (2003)"@uk-t-en-t0-mtec , "Deltagelse i jobrelateret ikke-formel uddannelse efter den lokale enheds størrelse (2003)"@da-t-en-t0-mtec , "Parteċipazzjoni fl-edukazzjoni u t-taħriġ mhux formali relatati max-xogħol skont id-daqs tal-unità lokali (2003)"@mt-t-en-t0-mtec , "Participação em ações de educação e formação não formais relacionadas com o emprego por dimensão da unidade local (2003)"@pt-t-en-t0-mtec , "Uczestnictwo w pozaformalnym kształceniu i szkoleniu związanym z pracą według wielkości jednostki lokalnej (2003 r.)"@pl-t-en-t0-mtec , "Rannpháirtíocht in oideachas agus oiliúint neamhfhoirmiúil a bhaineann le poist de réir mhéid an aonaid áitiúil (2003)"@ga-t-en-t0-mtec , "Deelname aan werkgerelateerd niet-formeel onderwijs en opleiding naar omvang van de lokale eenheid (2003)"@nl-t-en-t0-mtec , "Participación en la educación y formación no formal relacionada con el empleo por tamaño de la unidad local (2003)"@es-t-en-t0-mtec;
+        dct:type                <http://publications.europa.eu/resource/authority/dataset-type/STATISTICAL>;
+        adms:identifier         <https://doi.org/10.2908/TRNG_NFE5>;
+        dcat:contactPoint       <http://www.w3.org/2006/vcard/ns#Kind/9b4bd10b-2989-4f9e-9679-d871d5a6927f>;
+        dcat:distribution       <http://data.europa.eu/88u/distribution/2f24b942-f78f-44b5-ab11-eaaefc187002> , <http://data.europa.eu/88u/distribution/5e5a4d66-5460-4dc4-b86e-234e51b97d82> , <http://data.europa.eu/88u/distribution/1eb70dc6-b956-4b6c-bd4a-d499767cc179> , <http://data.europa.eu/88u/distribution/11dbab81-f9b3-42ff-b594-44e784f32352> , <http://data.europa.eu/88u/distribution/0f52d914-bdaa-4e32-a2ba-73c6215ab12c>;
+        dcat:keyword            "Fréquence (relative au temps)"@fr , "Geopolitical entity (reporting)"@en , "Unit of measure"@en , "Geopolitische Meldeeinheit"@de , "Zeitliche Frequenz"@de , "Unité de mesure"@fr , "Maßeinheit"@de , "Größenklassen nach Anzahl der Arbeitnehmer"@de , "Classes de taille en nombre de salariés"@fr , "Entité géopolitique (déclarante)"@fr , "Size classes in number of employees"@en , "Time frequency"@en;
+        dcat:landingPage        <https://ec.europa.eu/eurostat/databrowser/product/page/trng_nfe5>;
+        dcat:theme              <http://publications.europa.eu/resource/authority/data-theme/JUST> , <http://publications.europa.eu/resource/authority/data-theme/SOCI> , <http://publications.europa.eu/resource/authority/data-theme/HEAL>;
+        foaf:page               <https://ec.europa.eu/eurostat/cache/metadata/en/lfso_esms.htm> , <https://ec.europa.eu/eurostat/databrowser/product/page/trng_nfe5> , <https://ec.europa.eu/eurostat/web/user-guides/data-browser> , <https://ec.europa.eu/eurostat/api/dissemination/files?file=metadata/lfso_esms.sdmx.zip> .
+
+<https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/codelist/ESTAT/UNIT>
+        rdf:type        <http://purl.org/linked-data/cube#DimensionProperty>;
+        skos:prefLabel  "Unité de mesure"@fr , "Maßeinheit"@de , "Unit of measure"@en .
+
+<http://publications.europa.eu/resource/authority/country/GRC>
+        rdf:type  dct:Location .
+
+<http://publications.europa.eu/resource/authority/country/ROU>
+        rdf:type  dct:Location .
+
+<http://publications.europa.eu/resource/authority/country/CYP>
+        rdf:type  dct:Location .
+
+<http://publications.europa.eu/resource/authority/access-right/PUBLIC>
+        rdf:type  dct:RightsStatement .
+
+<http://publications.europa.eu/resource/authority/country/PRT>
+        rdf:type  dct:Location .
+
+<http://publications.europa.eu/resource/authority/dataset-type/STATISTICAL>
+        rdf:type  skos:Concept .
+
+<http://publications.europa.eu/resource/authority/corporate-body/ESTAT>
+        rdf:type  foaf:Agent .
+
+<http://publications.europa.eu/resource/authority/country/ITA>
+        rdf:type  dct:Location .
+
+<http://publications.europa.eu/resource/authority/country/LUX>
+        rdf:type  dct:Location .
+
+<http://data.europa.eu/88u/distribution/5e5a4d66-5460-4dc4-b86e-234e51b97d82>
+        rdf:type            dcat:Distribution;
+        dct:compressformat  <http://publications.europa.eu/resource/authority/file-type/GZIP>;
+        dct:format          <http://publications.europa.eu/resource/authority/file-type/XML>;
+        dct:license         <http://publications.europa.eu/resource/authority/licence/CC_BY_4_0>;
+        dct:rights          <http://publications.europa.eu/resource/authority/access-right/PUBLIC>;
+        dct:title           "Download metadata in SDMX 2.1 format"@en;
+        dct:type            <http://publications.europa.eu/resource/authority/distribution-type/DOWNLOADABLE_FILE>;
+        spdx:checksum       [ rdf:type            spdx:Checksum;
+                              spdx:algorithm      spdx:checksumAlgorithm_sha256;
+                              spdx:checksumValue  "8ccadce5f4629bf120762338eb5c6c21fb2b1437205362dfd8478ba30ee13493"
+                            ];
+        dcat:accessURL      <https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/dataflow/ESTAT/trng_nfe5?references=descendants&detail=referencepartial&format=sdmx_2.1_generic&compressed=true>;
+        dcat:byteSize       "7007";
+        dcat:downloadURL    <https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/dataflow/ESTAT/trng_nfe5?references=descendants&detail=referencepartial&format=sdmx_2.1_generic&compressed=true>;
+        dcat:mediaType      <http://www.iana.org/assignments/media-types/application/xml> .
+
+<http://publications.europa.eu/resource/authority/licence/CC_BY_4_0>
+        rdf:type  dct:LicenseDocument .
+
+<http://publications.europa.eu/resource/authority/country/LTU>
+        rdf:type  dct:Location .
+
+<http://publications.europa.eu/resource/authority/country/IRL>
+        rdf:type  dct:Location .
+
+<https://ec.europa.eu/eurostat/api/dissemination/files?file=metadata/lfso_esms.sdmx.zip>
+        rdf:type                 foaf:Document;
+        dct:format               <http://publications.europa.eu/resource/authority/file-type/XML>;
+        dct:title                "ESMS metadata (Euro-SDMX Metadata structure) SDMX"@en;
+        dct:type                 <http://publications.europa.eu/resource/authority/documentation-type/DOCUMENTATION_MAIN>;
+        <http://schema.org/url>  "https://ec.europa.eu/eurostat/api/dissemination/files?file=metadata/lfso_esms.sdmx.zip"@en;
+        dcat:mediaType           <http://www.iana.org/assignments/media-types/application/xml>;
+        foaf:topic               <https://ec.europa.eu/eurostat/databrowser/product/page/trng_nfe5> .
+
+<http://publications.europa.eu/resource/authority/frequency/ANNUAL>
+        rdf:type  dct:Frequency .
+
+<http://publications.europa.eu/resource/authority/data-theme/SOCI>
+        rdf:type  skos:Concept .
+
+<https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/codelist/ESTAT/OBS_FLAG>
+        rdf:type  <http://purl.org/linked-data/cube#AttributeProperty> .
+
+<http://publications.europa.eu/resource/authority/country/EST>
+        rdf:type  dct:Location .
+
+<http://www.w3.org/2006/vcard/ns#Address/447b21f5-3d1a-4cf4-a1b8-55520754099b>
+        rdf:type              vcard:Address;
+        vcard:street-address  "Joseph Bech building, 5 Rue Alphonse Weicker, L-2721 Luxembourg" .
+
+<http://data.europa.eu/88u/voice/+352430136789>
+        rdf:type        vcard:Voice;
+        vcard:hasValue  <tel:+352430136789> .
+
+<http://publications.europa.eu/resource/authority/file-type/GZIP>
+        rdf:type  dct:MediaTypeOrExtent .
+
+<http://data.europa.eu/88u/distribution/2f24b942-f78f-44b5-ab11-eaaefc187002>
+        rdf:type            dcat:Distribution;
+        dct:compressformat  <http://publications.europa.eu/resource/authority/file-type/GZIP>;
+        dct:format          <http://publications.europa.eu/resource/authority/file-type/XML>;
+        dct:license         <http://publications.europa.eu/resource/authority/licence/CC_BY_4_0>;
+        dct:rights          <http://publications.europa.eu/resource/authority/access-right/PUBLIC>;
+        dct:title           "Download dataset in SDMX 2.1 format"@en;
+        dct:type            <http://publications.europa.eu/resource/authority/distribution-type/DOWNLOADABLE_FILE>;
+        dcat:accessURL      <https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/trng_nfe5?format=sdmx_2.1_structured&compressed=true>;
+        dcat:downloadURL    <https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/trng_nfe5?format=sdmx_2.1_structured&compressed=true>;
+        dcat:mediaType      <http://www.iana.org/assignments/media-types/application/xml> .
+
+<https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/codelist/ESTAT/CONF_STATUS>
+        rdf:type  <http://purl.org/linked-data/cube#AttributeProperty> .
+
+<http://data.europa.eu/88u/distribution/11dbab81-f9b3-42ff-b594-44e784f32352>
+        rdf:type        dcat:Distribution;
+        dct:format      <http://publications.europa.eu/resource/authority/file-type/HTML>;
+        dct:license     <http://publications.europa.eu/resource/authority/licence/CC_BY_4_0>;
+        dct:rights      <http://publications.europa.eu/resource/authority/access-right/PUBLIC>;
+        dct:title       "Des visualisations sous forme de tableau, graphique et carte géographique sont aussi disponibles."@fr , "Tabellen, Grafiken und geografische Darstellungen sind ebenfalls verfügbar."@de , "Table, graphs and map visualizations are also available."@en;
+        dct:type        <http://publications.europa.eu/resource/authority/distribution-type/VISUALIZATION>;
+        dcat:accessURL  <https://ec.europa.eu/eurostat/databrowser/view/trng_nfe5/default/table>;
+        dcat:mediaType  <http://www.iana.org/assignments/media-types/text/html> .
+
+<http://publications.europa.eu/resource/authority/country/FRA>
+        rdf:type  dct:Location .
+
+<http://publications.europa.eu/resource/authority/country/FIN>
+        rdf:type  dct:Location .
+
+<http://data.europa.eu/88u/distribution/1eb70dc6-b956-4b6c-bd4a-d499767cc179>
+        rdf:type            dcat:Distribution;
+        dct:compressformat  <http://publications.europa.eu/resource/authority/file-type/GZIP>;
+        dct:format          <http://publications.europa.eu/resource/authority/file-type/CSV>;
+        dct:license         <http://publications.europa.eu/resource/authority/licence/CC_BY_4_0>;
+        dct:rights          <http://publications.europa.eu/resource/authority/access-right/PUBLIC>;
+        dct:title           "Download dataset in SDMX-CSV format"@en;
+        dct:type            <http://publications.europa.eu/resource/authority/distribution-type/DOWNLOADABLE_FILE>;
+        dcat:accessURL      <https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/trng_nfe5?format=SDMX-CSV&compressed=true>;
+        dcat:downloadURL    <https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/trng_nfe5?format=SDMX-CSV&compressed=true>;
+        dcat:mediaType      <http://www.iana.org/assignments/media-types/text/csv> .
+
+<http://publications.europa.eu/resource/authority/country/HUN>
+        rdf:type  dct:Location .
+
+<http://publications.europa.eu/resource/authority/country/NOR>
+        rdf:type  dct:Location .
+
+<https://ec.europa.eu/eurostat/web/user-guides/data-browser>
+        rdf:type                 foaf:Document;
+        dct:format               <http://publications.europa.eu/resource/authority/file-type/HTML>;
+        dct:title                "Eurostat - Statistiques européennes: aide en ligne"@fr , "Eurostat - Europäische Statistiken: Online Hilfe"@de , "Eurostat - European statistics : online help"@en;
+        dct:type                 <http://publications.europa.eu/resource/authority/documentation-type/WEBPAGE_RELATED>;
+        <http://schema.org/url>  "https://ec.europa.eu/eurostat/web/user-guides/data-browser"@en;
+        dcat:mediaType           <http://www.iana.org/assignments/media-types/text/html>;
+        foaf:topic               <https://ec.europa.eu/eurostat/databrowser/product/page/trng_nfe5> .
+
+<https://doi.org/10.2908/TRNG_NFE5>
+        rdf:type     adms:Identifier;
+        dct:creator  <http://publications.europa.eu/resource/authority/corporate-body/ESTAT>;
+        dct:issued   "2023-01-19"^^<http://www.w3.org/2001/XMLSchema#date>;
+        <http://www.w3.org/2004/02/skos/core.htmlnotation>
+                "10.2908/TRNG_NFE5"^^<http://purl.org/spar/datacite/doi> .
+
+<http://purl.org/dc/terms/PeriodOfTime/3169a64b-f3b3-4920-b709-b32c20b97678>
+        rdf:type        dct:PeriodOfTime;
+        dcat:endDate    "2003-12-31"^^<http://www.w3.org/2001/XMLSchema#date>;
+        dcat:startDate  "2003-01-01"^^<http://www.w3.org/2001/XMLSchema#date> .
+
+<http://publications.europa.eu/resource/authority/country/SWE>
+        rdf:type  dct:Location .
+
+<http://data.europa.eu/88u/distribution/0f52d914-bdaa-4e32-a2ba-73c6215ab12c>
+        rdf:type            dcat:Distribution;
+        dct:compressformat  <http://publications.europa.eu/resource/authority/file-type/GZIP>;
+        dct:format          <http://publications.europa.eu/resource/authority/file-type/TSV>;
+        dct:license         <http://publications.europa.eu/resource/authority/licence/CC_BY_4_0>;
+        dct:rights          <http://publications.europa.eu/resource/authority/access-right/PUBLIC>;
+        dct:title           "Download dataset in TSV format"@en;
+        dct:type            <http://publications.europa.eu/resource/authority/distribution-type/DOWNLOADABLE_FILE>;
+        dcat:accessURL      <https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/trng_nfe5?format=tsv&compressed=true>;
+        dcat:downloadURL    <https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/trng_nfe5?format=tsv&compressed=true>;
+        dcat:mediaType      <http://www.iana.org/assignments/media-types/text/tab-separated-values> .
+
+<http://publications.europa.eu/resource/authority/file-type/XML>
+        rdf:type  dct:MediaTypeOrExtent .
+
+<http://publications.europa.eu/resource/authority/country/SVN>
+        rdf:type  dct:Location .
+
+<http://publications.europa.eu/resource/authority/country/BGR>
+        rdf:type  dct:Location .
+
+<https://ec.europa.eu/eurostat/databrowser/product/page/trng_nfe5>
+        rdf:type                 foaf:Document;
+        dct:title                "Plus d'information sur le site web d'Eurostat"@fr , "Mehr Informationen auf der Eurostat Website"@de , "More information on Eurostat Website"@en;
+        dct:type                 <http://publications.europa.eu/resource/authority/documentation-type/WEBPAGE_RELATED>;
+        <http://schema.org/url>  "https://ec.europa.eu/eurostat/databrowser/product/page/trng_nfe5"@en .
+
+<http://publications.europa.eu/resource/authority/country/CHE>
+        rdf:type  dct:Location .
+
+<http://publications.europa.eu/resource/authority/country/MLT>
+        rdf:type  dct:Location .
+
+<http://publications.europa.eu/resource/authority/country/DNK>
+        rdf:type  dct:Location .
+
+<http://publications.europa.eu/resource/authority/file-type/TSV>
+        rdf:type  dct:MediaTypeOrExtent .
+
+<https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/codelist/ESTAT/SIZECLAS>
+        rdf:type        <http://purl.org/linked-data/cube#DimensionProperty>;
+        skos:prefLabel  "Größenklassen nach Anzahl der Arbeitnehmer"@de , "Size classes in number of employees"@en , "Classes de taille en nombre de salariés"@fr .
+
+<https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/codelist/ESTAT/GEO>
+        rdf:type        <http://purl.org/linked-data/cube#DimensionProperty>;
+        skos:prefLabel  "Entité géopolitique (déclarante)"@fr , "Geopolitical entity (reporting)"@en , "Geopolitische Meldeeinheit"@de .
+
+<http://publications.europa.eu/resource/authority/data-theme/HEAL>
+        rdf:type  skos:Concept .
+
+<http://publications.europa.eu/resource/authority/country/NLD>
+        rdf:type  dct:Location .
+
+<http://publications.europa.eu/resource/authority/country/BEL>
+        rdf:type  dct:Location .
+
+<https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/codelist/ESTAT/UNIT?code=THS>
+        rdf:type        skos:Concept;
+        skos:prefLabel  "Thousand"@en , "Millier"@fr , "Tausend"@de .
+
+<http://publications.europa.eu/resource/authority/country/CZE>
+        rdf:type  dct:Location .
+
+<http://publications.europa.eu/resource/authority/country/AUT>
+        rdf:type  dct:Location .
+
+<http://publications.europa.eu/resource/authority/country/LVA>
+        rdf:type  dct:Location .
+
+<https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/codelist/ESTAT/FREQ>
+        rdf:type        <http://purl.org/linked-data/cube#DimensionProperty>;
+        skos:prefLabel  "Time frequency"@en , "Fréquence (relative au temps)"@fr , "Zeitliche Frequenz"@de .
+
+<http://www.w3.org/2006/vcard/ns#Kind/9b4bd10b-2989-4f9e-9679-d871d5a6927f>
+        rdf:type                 vcard:Kind;
+        vcard:hasAddress         <http://www.w3.org/2006/vcard/ns#Address/447b21f5-3d1a-4cf4-a1b8-55520754099b>;
+        vcard:hasTelephone       <http://data.europa.eu/88u/voice/+352430136789>;
+        vcard:hasURL             <http://ec.europa.eu/eurostat/help/support>;
+        vcard:organisation-name  "Eurostat, the statistical office of the European Union" .
+
+<http://publications.europa.eu/resource/authority/country/POL>
+        rdf:type  dct:Location .
+
+<http://publications.europa.eu/resource/authority/country/SVK>
+        rdf:type  dct:Location .
+
+<http://publications.europa.eu/resource/authority/data-theme/JUST>
+        rdf:type  skos:Concept .
+
+<http://publications.europa.eu/resource/authority/country/ESP>
+        rdf:type  dct:Location .
+
+<http://publications.europa.eu/resource/authority/documentation-type/DOCUMENTATION_MAIN>
+        rdf:type  skos:Concept .
+
+<https://ec.europa.eu/eurostat/cache/metadata/en/lfso_esms.htm>
+        rdf:type                 foaf:Document;
+        dct:format               <http://publications.europa.eu/resource/authority/file-type/HTML>;
+        dct:title                "ESMS metadata (Euro-SDMX Metadata structure) HTML"@en;
+        dct:type                 <http://publications.europa.eu/resource/authority/documentation-type/DOCUMENTATION_MAIN>;
+        <http://schema.org/url>  "https://ec.europa.eu/eurostat/cache/metadata/en/lfso_esms.htm"@en;
+        dcat:mediaType           <http://www.iana.org/assignments/media-types/text/html>;
+        foaf:topic               <https://ec.europa.eu/eurostat/databrowser/product/page/trng_nfe5> .
+
+<http://publications.europa.eu/resource/authority/country/DEU>
+        rdf:type  dct:Location .
+
+<http://publications.europa.eu/resource/authority/documentation-type/WEBPAGE_RELATED>
+        rdf:type  skos:Concept .

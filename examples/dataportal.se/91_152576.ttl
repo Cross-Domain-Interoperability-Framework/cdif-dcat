@@ -1,0 +1,83 @@
+@prefix schema: <http://schema.org/> .
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix odrs: <http://schema.theodi.org/odrs#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
+@prefix store: <https://admin.dataportal.se/store/> .
+@prefix pubeu: <http://publications.europa.eu/resource/authority/> .
+@prefix es: <http://entrystore.org/terms/> .
+@prefix geosparql: <http://www.opengis.net/ont/geosparql#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+<https://statistikdatabasen.scb.se/dataset/TAB6377> a dcat:Dataset;
+  dcterms:modified "2026-11-26T08:00:00"^^xsd:dateTime;
+  dcterms:creator <http://dataportal.se/organisation/SE2021002684>;
+  dcterms:title "Utestående avtal efter MFI, motpart och säkerhet. Månad 2001M12 - 2026M10"@sv,
+    "Outstanding agreement by MFI, counterparty and collateral.  Month 2001M12 - 2026M10"@en;
+  dcterms:description "Utestående avtal, mnkr efter monetära finansinstitut (MFI), motpartssektor, säkerhet och månad"@sv,
+    "Outstanding agreements, SEK millions by monetary financial institutions (MFI), counterparty sector, collateral and month"@en;
+  dcterms:format "application/json";
+  dcterms:publisher <http://dataportal.se/organisation/SE2021000837>;
+  dcterms:license <http://creativecommons.org/publicdomain/zero/1.0/>;
+  dcterms:language <http://publications.europa.eu/resource/authority/language/SWE>,
+    <http://publications.europa.eu/resource/authority/language/ENG>;
+  dcat:distribution <https://statistikdatabasen.scb.se/distribution/sv/TAB6377>, <https://statistikdatabasen.scb.se/distribution/en/TAB6377>;
+  dcat:keyword "Finansmarknad"@sv, "Financial markets"@en, "Finansmarknadsstatistik"@sv,
+    "Financial Market Statistics"@en;
+  dcat:theme <http://publications.europa.eu/resource/authority/data-theme/ECON>;
+  dcat:landingPage <https://www.statistikdatabasen.scb.se/goto/sv/ssd/FM5001Sakerhet>,
+    <https://www.statistikdatabasen.scb.se/goto/en/ssd/FM5001Sakerhet>;
+  dcat:contactPoint <https://statistikdatabasen.scb.se/contactperson/1745>, <https://statistikdatabasen.scb.se/contactperson/1766>;
+  dcterms:accrualPeriodicity <http://publications.europa.eu/resource/authority/frequency/MONTHLY>;
+  dcterms:accessRights <http://publications.europa.eu/resource/authority/access-right/PUBLIC>;
+  dcterms:identifier "TAB6377" .
+
+<https://statistikdatabasen.scb.se/contactperson/1745> a vcard:Individual;
+  vcard:fn " Finansmarknadsstatistik";
+  vcard:hasEmail <mailto:fmr@scb.se> .
+
+<https://statistikdatabasen.scb.se/contactperson/1766> a vcard:Individual;
+  vcard:fn "Tove Åkerrén";
+  vcard:hasEmail <mailto:person-16@example.org> .
+
+<https://statistikdatabasen.scb.se/distribution/sv/TAB6377> a dcat:Distribution;
+  dcterms:title "Metadata (sv)"@sv;
+  dcterms:format "application/json";
+  dcterms:license <http://creativecommons.org/publicdomain/zero/1.0/>;
+  dcterms:language <http://publications.europa.eu/resource/authority/language/SWE>;
+  dcat:accessURL <https://api.scb.se/OV0104/v1/doris/sv/ssd/FM/FM5001/FM5001A/FM5001Sakerhet> .
+
+<http://dataportal.se/organisation/SE2021002684> a foaf:Agent;
+  foaf:name "Sveriges riksbank"@sv;
+  foaf:mbox <mailto:registratorn@riksbank.se>;
+  foaf:page <https://www.riksbank.se>;
+  dcterms:type <http://purl.org/adms/publishertype/NationalAuthority>;
+  dcterms:identifier "2021002684";
+  owl:sameAs <https://free.entryscape.com/store/507/resource/1> .
+
+<https://statistikdatabasen.scb.se/distribution/en/TAB6377> a dcat:Distribution;
+  dcterms:title "Metadata (en)"@en;
+  dcterms:format "application/json";
+  dcterms:license <http://creativecommons.org/publicdomain/zero/1.0/>;
+  dcterms:language <http://publications.europa.eu/resource/authority/language/ENG>;
+  dcat:accessURL <https://api.scb.se/OV0104/v1/doris/en/ssd/FM/FM5001/FM5001A/FM5001Sakerhet> .
+
+<http://dataportal.se/organisation/SE2021000837> a foaf:Agent;
+  dcterms:description "SCB tillgängliggör statistik från ett flertal datamängder inom sin avgiftsfinansierade verksamhet. Dessa datamängder skräddarsys efter kundernas behov genom sambearbetningar från SCB:s olika register. SCB tar ut avgifter för dessa tjänster enligt principen om full kostnadstäckning, vilket innebär att avgiften ska motsvara den faktiska kostnaden för att producera och handlägga uppdraget. Avgiften bestäms av SCB i enlighet med avgiftsförordningen (1992:191) och myndighetens instruktion. Storleken på avgiften varierar beroende på uppdragets omfattning och komplexitet."@sv;
+  foaf:name "Statistikmyndigheten SCB - Statistiska centralbyrån"@sv;
+  foaf:mbox <mailto:px@scb.se>, <mailto:https://www.scb.se/>;
+  foaf:page <https://www.scb.se>;
+  dcterms:type <http://purl.org/adms/publishertype/NationalAuthority>;
+  dcterms:identifier "2021000837";
+  owl:sameAs <https://bolagsverket.se/vardefulla-datamangder-bulkfil/dataset/scb>, <https://bolagsverket.se/vardefulla-datamangder-api/dataset/scb>,
+    <https://www.dataportal.se/organisations/778_1b1c866785c22474e0adb68eec49a4b2>, <https://www.dataportal.se/organisations/612_5673>,
+    <https://www.dataportal.se/organisations/612_5672>;
+  <https://www.w3.org/ns/org#classification> <https://dataportal.se/concepts/orgAspects/feeFinanzing> .

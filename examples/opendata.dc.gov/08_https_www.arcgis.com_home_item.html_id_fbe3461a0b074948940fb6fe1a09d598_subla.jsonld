@@ -1,0 +1,180 @@
+{
+ "@context": {
+  "dcat": "http://www.w3.org/ns/dcat#",
+  "dct": "http://purl.org/dc/terms/",
+  "foaf": "http://xmlns.com/foaf/0.1/",
+  "vcard": "http://www.w3.org/2006/vcard/ns#",
+  "ftype": "http://publications.europa.eu/resource/authority/file-type/",
+  "lang": "http://publications.europa.eu/resource/authority/language/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "access": "http://publications.europa.eu/resource/authority/access-right/",
+  "xsd": "http://www.w3.org/2001/XMLSchema#"
+ },
+ "@id": "https://opendata.dc.gov",
+ "@type": "dcat:Catalog",
+ "dct:description": "<p>On this site the District of Columbia government shares opportunities to explore hundreds of datasets through direct downloads, interactive applications and developer resources through APIs. Engage with the District through government open data.</p><p><br /></p>\n\n<div style='text-align:center;'>\n<div>\n\t<a href='https://opendata.dc.gov/pages/apps-and-maps' style='color:transparent;' rel='nofollow ugc'>\n<img alt='Apps and Maps' src='https://dcgis.maps.arcgis.com/sharing/rest/content/items/815aa68f23314515814edd06e0355b9d/data' />\n</a>\n</div>\n\t<h2>Apps &amp; Maps</h2>\n\t<p style='font-size:17px;'>Discover data in DC's urban landscape with these web maps &amp; apps.</p><br />\n</div>\n\n<div style='text-align:center;'>\n<div>\n\t<a style='color:transparent;' href='https://opendata.dc.gov/pages/data-stories' rel='nofollow ugc'>\n<img src='https://dcgis.maps.arcgis.com/sharing/rest/content/items/4f00dbe21855487ebc076b330b5799c2/data' alt='Data Stories' />\n</a>\n</div>\n\t<h2>Data Stories</h2>\n\t<p style='font-size:17px;'>Opportunities for all learners to read how DC is using data for operations, education and encouraging civic participation.</p><br />\n</div>\n\n<div style='text-align:center;'>\n<div>\n\t<a style='color:transparent;' href='https://opendata.dc.gov/pages/dashboards' rel='nofollow ugc'>\n  <img src='https://dcgis.maps.arcgis.com/sharing/rest/content/items/6e1e36d509ec4dbe9499a55e31b23853/data' alt='Dashboards' />\n\t</a>\n\t</div>\n\t<h2>Dashboards</h2>\n\t<p style='font-size:17px;'>Link today's data with yesterday and see patterns with these interactive web visualizations.</p><br />\n</div>\n\n<div style='text-align:center;'>\n<div>\n<a style='color:transparent;' href='https://opendata.dc.gov/search' rel='nofollow ugc'>\n<img src='https://dcgis.maps.arcgis.com/sharing/rest/content/items/cc784bf6d13d4b41b560495a384c19d3/data' alt='Data Catalog' />\n</a>\n</div>\n\t<h2>Data Catalog</h2>\n\t<p style='font-size:17px;'>Browse the data, download it as a file, analyze it with your tools, or build apps using our APIs.<br /></p><br />\n</div>",
+ "dct:title": "Open Data DC",
+ "dct:publisher": {
+  "@type": "foaf:Agent",
+  "foaf:name": "City of Washington, DC"
+ },
+ "foaf:homepage": {
+  "foaf:Document": "https://opendata.dc.gov/search",
+  "@type": "foaf:Document"
+ },
+ "dct:language": {
+  "@id": "lang/ENG"
+ },
+ "dct:creator": {
+  "@id": "https://DCGIS.maps.arcgis.com",
+  "@type": "foaf:Agent",
+  "foaf:name": "City of Washington, DC"
+ },
+ "dcat:dataset": [
+  {
+   "@type": "dcat:Dataset",
+   "@id": "https://opendata.dc.gov/datasets/fbe3461a0b074948940fb6fe1a09d598_1",
+   "dct:title": "2022 Traffic Volume",
+   "dct:description": "<div style='text-align:Left;'><div><div><p><span>Traffic volume of Roadway Blocks. The dataset contains traffic volume data, created as part of the District of Columbia, Department of Transportation (DDOT) Roads and Highways database. A database provided by the District of Columbia, Department of Transportation identified traffic volume. Count data is collected (both direction) at pre-selected locations on Highway Performance Monitoring System (HPMS) Sections on a three-year cycle. These counts are converted to Annual Average Daily Traffic (AADT).</span></p></div></div></div>",
+   "dcat:contactPoint": {
+    "@id": "https://DCGIS.maps.arcgis.com/sharing/rest/community/users/DCGISopendata?f=json",
+    "@type": "vcard:Kind",
+    "vcard:fn": "DCGISopendata",
+    "vcard:hasEmail": "mailto:gisgroup@dc.gov"
+   },
+   "dct:publisher": {
+    "@type": "foaf:Agent",
+    "foaf:name": "City of Washington, DC"
+   },
+   "dcat:theme": [
+    {
+     "@id": "streets"
+    }
+   ],
+   "dct:accessRights": {
+    "@id": "access/PUBLIC"
+   },
+   "dct:identifier": "https://www.arcgis.com/home/item.html?id=fbe3461a0b074948940fb6fe1a09d598&sublayer=1",
+   "dcat:keyword": [
+    "traffic volume",
+    "traffic",
+    "transportation",
+    "street",
+    "hpms",
+    "highway performance management system",
+    "aadt",
+    "annual average daily traffic",
+    "federal highway administration",
+    "fha",
+    "washington dc",
+    "district of columbia",
+    "dc"
+   ],
+   "dct:provenance": {
+    "@type": "dct:ProvenanceStatement",
+    "@label": {
+     "@value": "District Department of Transportation"
+    }
+   },
+   "dct:issued": {
+    "@value": "2018-05-01T00:00:00",
+    "@type": "xsd:dateTime"
+   },
+   "dct:modified": {
+    "@value": "2026-04-01T17:40:08.000Z",
+    "@type": "xsd:dateTime"
+   },
+   "dct:language": {
+    "@id": "lang/ENG"
+   },
+   "dct:spatial": {
+    "@type": "dct:Location",
+    "dct:bbox": [
+     {
+      "@value": "POLYGON((-77.1167,38.9953,-76.9094,38.9953,-76.9094,38.7932,-77.1167,38.7932,-77.1167,38.9953))",
+      "@type": "opengis:wktLiteral"
+     }
+    ]
+   },
+   "dcat:distribution": [
+    {
+     "@type": "dcat:Distribution",
+     "dcat:accessURL": {
+      "@id": "https://opendata.dc.gov/datasets/fbe3461a0b074948940fb6fe1a09d598_1"
+     },
+     "dct:format": {
+      "@id": "ftype/HTML"
+     },
+     "dct:description": "Web Page",
+     "dct:title": "ArcGIS Hub Dataset"
+    },
+    {
+     "@type": "dcat:Distribution",
+     "dcat:accessURL": {
+      "@id": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Transportation_TrafficVolume_WebMercator/MapServer/1"
+     },
+     "dct:format": {
+      "@id": "ftype/JSON"
+     },
+     "dct:description": "Esri REST",
+     "dct:title": "ArcGIS GeoService"
+    },
+    {
+     "@type": "dcat:Distribution",
+     "dcat:accessURL": {
+      "@id": "https://maps2.dcgis.dc.gov/dcgis/services/DCGIS_DATA/Transportation_TrafficVolume_WebMercator/MapServer/WMSServer?request=GetCapabilities&service=WMS"
+     },
+     "dct:format": {
+      "@id": "ftype/WMS_SRVC"
+     },
+     "dct:description": "OGC WMS",
+     "dct:title": "OGC WMS"
+    },
+    {
+     "@type": "dcat:Distribution",
+     "dcat:accessURL": {
+      "@id": "https://opendata.dc.gov/api/download/v1/items/fbe3461a0b074948940fb6fe1a09d598/csv?layers=1"
+     },
+     "dct:format": {
+      "@id": "ftype/CSV"
+     },
+     "dct:description": "CSV",
+     "dct:title": "CSV"
+    },
+    {
+     "@type": "dcat:Distribution",
+     "dcat:accessURL": {
+      "@id": "https://opendata.dc.gov/api/download/v1/items/fbe3461a0b074948940fb6fe1a09d598/shapefile?layers=1"
+     },
+     "dct:format": {
+      "@id": "ftype/ZIP"
+     },
+     "dct:description": "Shapefile",
+     "dct:title": "ZIP"
+    },
+    {
+     "@type": "dcat:Distribution",
+     "dcat:accessURL": {
+      "@id": "https://opendata.dc.gov/api/download/v1/items/fbe3461a0b074948940fb6fe1a09d598/geojson?layers=1"
+     },
+     "dct:format": {
+      "@id": "ftype/GEOJSON"
+     },
+     "dct:description": "GeoJSON",
+     "dct:title": "GeoJSON"
+    },
+    {
+     "@type": "dcat:Distribution",
+     "dcat:accessURL": {
+      "@id": "https://opendata.dc.gov/api/download/v1/items/fbe3461a0b074948940fb6fe1a09d598/kml?layers=1"
+     },
+     "dct:format": {
+      "@id": "ftype/KML"
+     },
+     "dct:description": "KML",
+     "dct:title": "KML"
+    }
+   ]
+  }
+ ]
+}

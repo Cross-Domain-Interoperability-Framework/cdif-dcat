@@ -1,0 +1,186 @@
+{
+ "@context": {
+  "dcat": "http://www.w3.org/ns/dcat#",
+  "dct": "http://purl.org/dc/terms/",
+  "foaf": "http://xmlns.com/foaf/0.1/",
+  "vcard": "http://www.w3.org/2006/vcard/ns#",
+  "ftype": "http://publications.europa.eu/resource/authority/file-type/",
+  "lang": "http://publications.europa.eu/resource/authority/language/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "access": "http://publications.europa.eu/resource/authority/access-right/",
+  "xsd": "http://www.w3.org/2001/XMLSchema#"
+ },
+ "@id": "https://opendata.dc.gov",
+ "@type": "dcat:Catalog",
+ "dct:description": "<p>On this site the District of Columbia government shares opportunities to explore hundreds of datasets through direct downloads, interactive applications and developer resources through APIs. Engage with the District through government open data.</p><p><br /></p>\n\n<div style='text-align:center;'>\n<div>\n\t<a href='https://opendata.dc.gov/pages/apps-and-maps' style='color:transparent;' rel='nofollow ugc'>\n<img alt='Apps and Maps' src='https://dcgis.maps.arcgis.com/sharing/rest/content/items/815aa68f23314515814edd06e0355b9d/data' />\n</a>\n</div>\n\t<h2>Apps &amp; Maps</h2>\n\t<p style='font-size:17px;'>Discover data in DC's urban landscape with these web maps &amp; apps.</p><br />\n</div>\n\n<div style='text-align:center;'>\n<div>\n\t<a style='color:transparent;' href='https://opendata.dc.gov/pages/data-stories' rel='nofollow ugc'>\n<img src='https://dcgis.maps.arcgis.com/sharing/rest/content/items/4f00dbe21855487ebc076b330b5799c2/data' alt='Data Stories' />\n</a>\n</div>\n\t<h2>Data Stories</h2>\n\t<p style='font-size:17px;'>Opportunities for all learners to read how DC is using data for operations, education and encouraging civic participation.</p><br />\n</div>\n\n<div style='text-align:center;'>\n<div>\n\t<a style='color:transparent;' href='https://opendata.dc.gov/pages/dashboards' rel='nofollow ugc'>\n  <img src='https://dcgis.maps.arcgis.com/sharing/rest/content/items/6e1e36d509ec4dbe9499a55e31b23853/data' alt='Dashboards' />\n\t</a>\n\t</div>\n\t<h2>Dashboards</h2>\n\t<p style='font-size:17px;'>Link today's data with yesterday and see patterns with these interactive web visualizations.</p><br />\n</div>\n\n<div style='text-align:center;'>\n<div>\n<a style='color:transparent;' href='https://opendata.dc.gov/search' rel='nofollow ugc'>\n<img src='https://dcgis.maps.arcgis.com/sharing/rest/content/items/cc784bf6d13d4b41b560495a384c19d3/data' alt='Data Catalog' />\n</a>\n</div>\n\t<h2>Data Catalog</h2>\n\t<p style='font-size:17px;'>Browse the data, download it as a file, analyze it with your tools, or build apps using our APIs.<br /></p><br />\n</div>",
+ "dct:title": "Open Data DC",
+ "dct:publisher": {
+  "@type": "foaf:Agent",
+  "foaf:name": "City of Washington, DC"
+ },
+ "foaf:homepage": {
+  "foaf:Document": "https://opendata.dc.gov/search",
+  "@type": "foaf:Document"
+ },
+ "dct:language": {
+  "@id": "lang/ENG"
+ },
+ "dct:creator": {
+  "@id": "https://DCGIS.maps.arcgis.com",
+  "@type": "foaf:Agent",
+  "foaf:name": "City of Washington, DC"
+ },
+ "dcat:dataset": [
+  {
+   "@type": "dcat:Dataset",
+   "@id": "https://opendata.dc.gov/datasets/9e32b6bea7af491cb65796144e061d51_10",
+   "dct:title": "Opioid Dependence Treatment Facilities",
+   "dct:description": "<DIV STYLE=\"text-align:Left;\"><DIV><DIV><P><SPAN>The dataset contains locations and attributes of Opioid Dependency Treatment Centers and Needle Exchange Programs.</SPAN></P></DIV></DIV></DIV>",
+   "dcat:contactPoint": {
+    "@id": "https://DCGIS.maps.arcgis.com/sharing/rest/community/users/DCGISopendata?f=json",
+    "@type": "vcard:Kind",
+    "vcard:fn": "DCGISopendata",
+    "vcard:hasEmail": "mailto:gisgroup@dc.gov"
+   },
+   "dct:publisher": {
+    "@type": "foaf:Agent",
+    "foaf:name": "City of Washington, DC"
+   },
+   "dcat:theme": [
+    {
+     "@id": "opioid"
+    },
+    {
+     "@id": "doh"
+    },
+    {
+     "@id": "Clinic"
+    },
+    {
+     "@id": "health"
+    },
+    {
+     "@id": "Open Data"
+    }
+   ],
+   "dct:accessRights": {
+    "@id": "access/PUBLIC"
+   },
+   "dct:identifier": "https://www.arcgis.com/home/item.html?id=9e32b6bea7af491cb65796144e061d51&sublayer=10",
+   "dcat:keyword": [
+    "Clinic",
+    "District of Columbia",
+    "doh",
+    "Health",
+    "Open Data",
+    "opioid",
+    "Washington DC"
+   ],
+   "dct:provenance": {
+    "@type": "dct:ProvenanceStatement",
+    "@label": {
+     "@value": "https://dchealth.dc.gov"
+    }
+   },
+   "dct:issued": {
+    "@value": "2019-02-08",
+    "@type": "xsd:dateTime"
+   },
+   "dct:modified": {
+    "@value": "2021-12-08T19:58:34.000Z",
+    "@type": "xsd:dateTime"
+   },
+   "dct:language": {
+    "@id": "lang/ENG"
+   },
+   "dct:spatial": {
+    "@type": "dct:Location",
+    "dct:bbox": [
+     {
+      "@value": "POLYGON((-77.14474152465803,38.971769387509234,-76.8999524011232,38.971769387509234,-76.8999524011232,38.80956472890744,-77.14474152465803,38.80956472890744,-77.14474152465803,38.971769387509234))",
+      "@type": "opengis:wktLiteral"
+     }
+    ]
+   },
+   "dcat:distribution": [
+    {
+     "@type": "dcat:Distribution",
+     "dcat:accessURL": {
+      "@id": "https://opendata.dc.gov/datasets/9e32b6bea7af491cb65796144e061d51_10"
+     },
+     "dct:format": {
+      "@id": "ftype/HTML"
+     },
+     "dct:description": "Web Page",
+     "dct:title": "ArcGIS Hub Dataset"
+    },
+    {
+     "@type": "dcat:Distribution",
+     "dcat:accessURL": {
+      "@id": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Health_WebMercator/MapServer/10"
+     },
+     "dct:format": {
+      "@id": "ftype/JSON"
+     },
+     "dct:description": "Esri REST",
+     "dct:title": "ArcGIS GeoService"
+    },
+    {
+     "@type": "dcat:Distribution",
+     "dcat:accessURL": {
+      "@id": "https://maps2.dcgis.dc.gov/dcgis/services/DCGIS_DATA/Health_WebMercator/MapServer/WMSServer?request=GetCapabilities&service=WMS"
+     },
+     "dct:format": {
+      "@id": "ftype/WMS_SRVC"
+     },
+     "dct:description": "OGC WMS",
+     "dct:title": "OGC WMS"
+    },
+    {
+     "@type": "dcat:Distribution",
+     "dcat:accessURL": {
+      "@id": "https://opendata.dc.gov/api/download/v1/items/9e32b6bea7af491cb65796144e061d51/csv?layers=10"
+     },
+     "dct:format": {
+      "@id": "ftype/CSV"
+     },
+     "dct:description": "CSV",
+     "dct:title": "CSV"
+    },
+    {
+     "@type": "dcat:Distribution",
+     "dcat:accessURL": {
+      "@id": "https://opendata.dc.gov/api/download/v1/items/9e32b6bea7af491cb65796144e061d51/shapefile?layers=10"
+     },
+     "dct:format": {
+      "@id": "ftype/ZIP"
+     },
+     "dct:description": "Shapefile",
+     "dct:title": "ZIP"
+    },
+    {
+     "@type": "dcat:Distribution",
+     "dcat:accessURL": {
+      "@id": "https://opendata.dc.gov/api/download/v1/items/9e32b6bea7af491cb65796144e061d51/geojson?layers=10"
+     },
+     "dct:format": {
+      "@id": "ftype/GEOJSON"
+     },
+     "dct:description": "GeoJSON",
+     "dct:title": "GeoJSON"
+    },
+    {
+     "@type": "dcat:Distribution",
+     "dcat:accessURL": {
+      "@id": "https://opendata.dc.gov/api/download/v1/items/9e32b6bea7af491cb65796144e061d51/kml?layers=10"
+     },
+     "dct:format": {
+      "@id": "ftype/KML"
+     },
+     "dct:description": "KML",
+     "dct:title": "KML"
+    }
+   ]
+  }
+ ]
+}

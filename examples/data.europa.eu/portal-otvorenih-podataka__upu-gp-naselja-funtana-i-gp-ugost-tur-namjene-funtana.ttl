@@ -1,0 +1,149 @@
+PREFIX dcat: <http://www.w3.org/ns/dcat#>
+PREFIX dct:  <http://purl.org/dc/terms/>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+<http://data.europa.eu/88u/distribution/10aaf325-4dda-4ef7-a60f-fb7c8ab25317>
+        rdf:type         dcat:Distribution;
+        dct:description  ""@hr;
+        dct:format       <http://publications.europa.eu/resource/authority/file-type/PDF>;
+        dct:identifier   "d4f484dc-bd3d-47d2-b29a-091cc5f33dff";
+        dct:license      [ rdf:type        dct:LicenseDocument;
+                           dct:identifier  "other-open";
+                           dct:title       "Other (Open)"
+                         ];
+        dct:title        "2_3_Elektroenergetika_plin_i_elek_komunikacije htrs Model"@hr;
+        dcat:accessURL   <https://data.gov.hr/ckan/dataset/39aef747-3ee5-4c72-8fd7-a92b99b4c295/resource/d4f484dc-bd3d-47d2-b29a-091cc5f33dff/download/2_3_elektroenergetika_plin_i_elek_komunikacije-htrs-model.pdf> .
+
+<http://data.europa.eu/88u/distribution/81ba4484-e428-4fb9-9efc-7ef7c6a250c9>
+        rdf:type         dcat:Distribution;
+        dct:description  ""@hr;
+        dct:format       <http://publications.europa.eu/resource/authority/file-type/PDF>;
+        dct:identifier   "8a46d0ec-90ae-478f-8a0d-bf67580c7ffe";
+        dct:license      [ rdf:type        dct:LicenseDocument;
+                           dct:identifier  "other-open";
+                           dct:title       "Other (Open)"
+                         ];
+        dct:title        "4_Uvjeti_gradnje htrs Model"@hr;
+        dcat:accessURL   <https://data.gov.hr/ckan/dataset/39aef747-3ee5-4c72-8fd7-a92b99b4c295/resource/8a46d0ec-90ae-478f-8a0d-bf67580c7ffe/download/4_uvjeti_gradnje-htrs-model.pdf> .
+
+<http://data.europa.eu/88u/distribution/8db92619-ddd0-484a-8da5-fc13a2491bb4>
+        rdf:type         dcat:Distribution;
+        dct:description  ""@hr;
+        dct:format       <http://publications.europa.eu/resource/authority/file-type/PDF>;
+        dct:identifier   "58897e6f-1569-4bf6-aaab-1bb9bb8ecda5";
+        dct:license      [ rdf:type        dct:LicenseDocument;
+                           dct:identifier  "other-open";
+                           dct:title       "Other (Open)"
+                         ];
+        dct:title        "3_1_Uvjeti_korištenja_uređenja_i_zaštite htrs Model"@hr;
+        dcat:accessURL   <https://data.gov.hr/ckan/dataset/39aef747-3ee5-4c72-8fd7-a92b99b4c295/resource/58897e6f-1569-4bf6-aaab-1bb9bb8ecda5/download/3_1_uvjeti_koritenja_ureenja_i_zatite-htrs-model.pdf> .
+
+<http://data.europa.eu/88u/distribution/b20e68d2-0f7c-4d22-ab5e-cf2ce14cef5f>
+        dct:title  "2_2_Gestión del agua_system htrs Modelo"@es-t-hr-t0-mtec , "2 _2 _Gestione dell'acqua _system htrs Modello"@it-t-hr-t0-mtec , "2_2_Ġestjoni ta' l-ilma _system htrs Mudell"@mt-t-hr-t0-mtec , "2_2_Waterbeheer_system htrs Model"@nl-t-hr-t0-mtec , "2_2_Управление на водите_system htrs Модел"@bg-t-hr-t0-mtec , "2_2_Water management_system htrs Модель"@uk-t-hr-t0-mtec , "2_2_Vodné hospodárstvo_system htrs Model"@sk-t-hr-t0-mtec , "2_2_Gestion de l'eau_system htrs Modèle"@fr-t-hr-t0-mtec , "2_2_Ūdens pārvaldība_system htrs Modelis"@lv-t-hr-t0-mtec , "2_2_Managementul apei_system htrs Model"@ro-t-hr-t0-mtec , "2_2_Zarządzanie wodą_system htrs Model"@pl-t-hr-t0-mtec , "2_2_Vandens valdymas_system htrs Modelis"@lt-t-hr-t0-mtec , "2_2_Vandforvaltning_system htrs Model"@da-t-hr-t0-mtec , "2_2_Vízkezelés_system htrs Modell"@hu-t-hr-t0-mtec , "2_2_Vedenhallinta_system htrs Malli"@fi-t-hr-t0-mtec , "2_2_Vattenhantering_system htrs Modell"@sv-t-hr-t0-mtec , "2_2_Upravljanje vode_sistem htrs Model"@sl-t-hr-t0-mtec , "2_2_Gestão de água_system htrs Modelo"@pt-t-hr-t0-mtec , "2_2_Bainistíocht uisce_Córas htrs Samhail"@ga-t-hr-t0-mtec , "2_2_Water juhtimine _system htrs mudel"@et-t-hr-t0-mtec , "2_2_Water management_system htrs Model"@en-t-hr-t0-mtec , "2_2_Wassermanagement_system htrs Modell"@de-t-hr-t0-mtec , "2_2_Διαχείριση νερού_system htrs Μοντέλο"@el-t-hr-t0-mtec , "2_2_Řízení vody_systém htrs Model"@cs-t-hr-t0-mtec .
+
+<http://data.europa.eu/88u/distribution/b1812221-e17b-432f-ba5f-7868bd595230>
+        rdf:type         dcat:Distribution;
+        dct:description  ""@hr;
+        dct:format       <http://publications.europa.eu/resource/authority/file-type/PDF>;
+        dct:identifier   "e6faf0ab-d8c6-4b73-8088-47f2e7203a83";
+        dct:license      [ rdf:type        dct:LicenseDocument;
+                           dct:identifier  "other-open";
+                           dct:title       "Other (Open)"
+                         ];
+        dct:title        "3_2_Nacin_gradjenja htrs Model"@hr;
+        dcat:accessURL   <https://data.gov.hr/ckan/dataset/39aef747-3ee5-4c72-8fd7-a92b99b4c295/resource/e6faf0ab-d8c6-4b73-8088-47f2e7203a83/download/3_2_nacin_gradjenja-htrs-model.pdf> .
+
+<http://data.europa.eu/88u/distribution/682e524c-c5cb-439b-b66c-4d45dd9e4231>
+        rdf:type         dcat:Distribution;
+        dct:description  ""@hr;
+        dct:format       <http://publications.europa.eu/resource/authority/file-type/PDF>;
+        dct:identifier   "8eb7019a-f3de-496d-b9b1-438f860ef28b";
+        dct:license      [ rdf:type        dct:LicenseDocument;
+                           dct:identifier  "other-open";
+                           dct:title       "Other (Open)"
+                         ];
+        dct:title        "2_1_Cestovni_i_morski_promet htrs Model"@hr;
+        dcat:accessURL   <https://data.gov.hr/ckan/dataset/39aef747-3ee5-4c72-8fd7-a92b99b4c295/resource/8eb7019a-f3de-496d-b9b1-438f860ef28b/download/2_1_cestovni_i_morski_promet-htrs-model.pdf> .
+
+<http://data.europa.eu/88u/distribution/9a2e4950-c4da-4cfa-b570-bf4a018884a2>
+        dct:title  "4_Podmienky_building htrs Model"@sk-t-hr-t0-mtec , "4_Feltételek_building htrs Modell"@hu-t-hr-t0-mtec , "4_Podmínky_building htrs Model"@cs-t-hr-t0-mtec , "4_Warunki_building htrs Model"@pl-t-hr-t0-mtec , "4_Voorwaarden_building htrs Model"@nl-t-hr-t0-mtec , "4_Bedingungen_building htrs Modell"@de-t-hr-t0-mtec , "4_Conditions_building htrs Модел"@bg-t-hr-t0-mtec , "4 _Condizioni _building htrs Modello"@it-t-hr-t0-mtec , "4_Nosacījumi_building htrs Modelis"@lv-t-hr-t0-mtec , "4_Conditions _ foirgneamh htrs Samhail"@ga-t-hr-t0-mtec , "4_Sąlygos_building htrs Modelis"@lt-t-hr-t0-mtec , "4_Ehdot_building htrs Malli"@fi-t-hr-t0-mtec , "4_Betingelser_building htrs Model"@da-t-hr-t0-mtec , "4_Condiții_building htrs Model"@ro-t-hr-t0-mtec , "4_Villkor_building htrs Modell"@sv-t-hr-t0-mtec , "4_Pogoji_building htrs Model"@sl-t-hr-t0-mtec , "4_Conditions_building htrs Modèle"@fr-t-hr-t0-mtec , "4_Tingimused_building htrs Mudel"@et-t-hr-t0-mtec , "4_Conditions_building htrs Mudell"@mt-t-hr-t0-mtec , "4_Conditions_building htrs Modelo"@pt-t-hr-t0-mtec , "4_Condiciones_building htrs Modelo"@es-t-hr-t0-mtec , "4_Conditions_building htrs Модель"@uk-t-hr-t0-mtec , "4_Conditions_building htrs Model"@en-t-hr-t0-mtec , "4_Conditions_building htrs Μοντέλο"@el-t-hr-t0-mtec .
+
+<http://data.europa.eu/88u/distribution/8097932e-3474-42d1-8f85-18c9e31159b1>
+        dct:title  "1_Brug_i_Brug_Area htrs Model"@da-t-hr-t0-mtec , "1_Use_i_Use_Area htrs Μοντέλο"@el-t-hr-t0-mtec , "1_Use_i_Use_Area htrs Modelis"@lv-t-hr-t0-mtec , "1_Use_i_Use_Area htrs Model"@en-t-hr-t0-mtec , "1_Uporabi_i_Uporabi_Area htrs Model"@sl-t-hr-t0-mtec , "1_Use_i_Use_Area htrs Modèle"@fr-t-hr-t0-mtec , "1_Naudoti_i_Naudoti_Area htrs Modelis"@lt-t-hr-t0-mtec , "1_Use_i_Use_Area htrs Modelo"@es-t-hr-t0-mtec , "1_Use_i_Use_Area htrs Modell"@de-t-hr-t0-mtec , "1_Use_i_Use_Żona htrs Mudell"@mt-t-hr-t0-mtec , "1_Käytä_i_Käytä_Area htrs Malli"@fi-t-hr-t0-mtec , "1_Use_i_Use_Area htrs Model"@pl-t-hr-t0-mtec , "1_Use _i _Use _Area htrs Modello"@it-t-hr-t0-mtec , "1_Use_i_Use_Area htrs Модел"@bg-t-hr-t0-mtec , "1_Úsáid_i_Úsáid_Area htrs Samhail"@ga-t-hr-t0-mtec , "1_Use_i_Use_Area htrs Model"@ro-t-hr-t0-mtec , "1_Use_i_Use_Area htrs Model"@sk-t-hr-t0-mtec , "1_Use_i_Use_Area htrs Modell"@hu-t-hr-t0-mtec , "1_Use_i_Use_Area htrs Model"@nl-t-hr-t0-mtec , "1_Use_i_Use_Area htrs Model"@cs-t-hr-t0-mtec , "1_Använd _i_Använd _Area htrs Modell"@sv-t-hr-t0-mtec , "1_Use_i_Use_Area htrs Модель"@uk-t-hr-t0-mtec , "1_Use_i_Use_Area htrs Mudel"@et-t-hr-t0-mtec , "1_Use_i_Use_Area htrs Modelo"@pt-t-hr-t0-mtec .
+
+<http://data.europa.eu/88u/distribution/6a683d71-dba0-4d9e-8ae5-28a936ce16d4>
+        dct:title  "2_3_Elektřina_plin_i_elek_komunikace htrs Model"@cs-t-hr-t0-mtec , "2_3_Electricity_plin_i_elek_communication htrs Model"@en-t-hr-t0-mtec , "2_3_Electricity_plin_i_elek_communication htrs Model"@da-t-hr-t0-mtec , "2_3_Elektra_plin_i_elek_komunikacijos htrs Modelis"@lt-t-hr-t0-mtec , "2_3_Ηλεκτρισμός_plin_i_elek_communication htrs Μοντέλο"@el-t-hr-t0-mtec , "2_3_Electricity_plin_i_elek_communication htrs Modell"@de-t-hr-t0-mtec , "2_3_Electricity_plin_i_elek_kommunikációs htrs Modell"@hu-t-hr-t0-mtec , "2_3_Electricity_plin_i_elek_komunikacja htrs Model"@pl-t-hr-t0-mtec , "2_3_Electricity_plin_i_elek_communication htrs Модель"@uk-t-hr-t0-mtec , "2_3_Sähköinen _plin_i_elek_communication htrs Malli"@fi-t-hr-t0-mtec , "2_3_Electricity_plin_i_elek_comunicação htrs Modelo"@pt-t-hr-t0-mtec , "2_3_Electricity_plin_i_elek_communication htrs Modelo"@es-t-hr-t0-mtec , "2 _3 _Elettricità _plin _i _elek _comunicazione htrs Modello"@it-t-hr-t0-mtec , "2_3_Electricity_plin_i_elek_komunikazzjoni htrs Mudell"@mt-t-hr-t0-mtec , "2_3_Electricity_plin_i_elek_communication htrs Samhail"@ga-t-hr-t0-mtec , "2_3_Elektriciteit_plin_i_elek_communicatie htrs Model"@nl-t-hr-t0-mtec , "2_3_Električna energija_plin_i_elek_komunikacijski htrs Model"@sl-t-hr-t0-mtec , "2_3_Électricité_plin_i_elek_communication htrs Modèle"@fr-t-hr-t0-mtec , "2_3_Elektrība_plin_i_elek_komunikācijas htrs Modelis"@lv-t-hr-t0-mtec , "2_3_Elektrilisus_plin_i_elek_communication htrs Mudel"@et-t-hr-t0-mtec , "2_3_Elektrina_plin_i_elek_komunikácia htrs Model"@sk-t-hr-t0-mtec , "2_3_Electricity_plin_i_elek_communication htrs Model"@ro-t-hr-t0-mtec , "2_3_Electricity_plin_i_elek_communication htrs Modell"@sv-t-hr-t0-mtec , "2_3_Electricity_plin_i_elek_communication htrs Модел"@bg-t-hr-t0-mtec .
+
+<http://data.europa.eu/88u/distribution/ba8a6031-c36d-4cc5-8141-bd16f0c43738>
+        rdf:type         dcat:Distribution;
+        dct:description  ""@hr;
+        dct:format       <http://publications.europa.eu/resource/authority/file-type/PDF>;
+        dct:identifier   "e3a85438-7a1b-4a45-88f6-8f44660d6c5d";
+        dct:license      [ rdf:type        dct:LicenseDocument;
+                           dct:identifier  "other-open";
+                           dct:title       "Other (Open)"
+                         ];
+        dct:title        "2_2_Vodnogospodarski_sustav htrs Model"@hr;
+        dcat:accessURL   <https://data.gov.hr/ckan/dataset/39aef747-3ee5-4c72-8fd7-a92b99b4c295/resource/e3a85438-7a1b-4a45-88f6-8f44660d6c5d/download/2_2_vodnogospodarski_sustav-htrs-model.pdf> .
+
+<http://data.europa.eu/88u/dataset/upu-gp-naselja-funtana-i-gp-ugost-tur-namjene-funtana-i-valkanela-i-gp-sportsko-rekr-namjene-r6>
+        rdf:type           dcat:Dataset;
+        dct:description    ""@hr;
+        dct:publisher      [ rdf:type   foaf:Agent;
+                             dct:type   <http://purl.org/adms/publishertype/NationalAuthority>;
+                             foaf:name  "Općina Funtana"
+                           ];
+        dct:title          "UPU GP naselja Funtana i GP ugost.-tur. namjene Funtana i Valkanela i GP sportsko-rekr. namjene R6"@hr;
+        dcat:distribution  <http://data.europa.eu/88u/distribution/b1812221-e17b-432f-ba5f-7868bd595230> , <http://data.europa.eu/88u/distribution/682e524c-c5cb-439b-b66c-4d45dd9e4231> , <http://data.europa.eu/88u/distribution/cae46347-6bc5-4dd4-90ae-b059b0aa7fcc> , <http://data.europa.eu/88u/distribution/8db92619-ddd0-484a-8da5-fc13a2491bb4> , <http://data.europa.eu/88u/distribution/f3e3b012-c04b-48cb-9f26-54b2aa953b6b> , <http://data.europa.eu/88u/distribution/81ba4484-e428-4fb9-9efc-7ef7c6a250c9> , <http://data.europa.eu/88u/distribution/ba8a6031-c36d-4cc5-8141-bd16f0c43738> , <http://data.europa.eu/88u/distribution/10aaf325-4dda-4ef7-a60f-fb7c8ab25317> , <http://data.europa.eu/88u/distribution/b2f60e7e-7470-44c4-bc84-187a0f347c5a> .
+
+<http://data.europa.eu/88u/distribution/cae46347-6bc5-4dd4-90ae-b059b0aa7fcc>
+        rdf:type         dcat:Distribution;
+        dct:description  ""@hr;
+        dct:format       <http://publications.europa.eu/resource/authority/file-type/PDF>;
+        dct:identifier   "096a99c4-0cf4-486e-8cf7-c8d18f272fe8";
+        dct:license      [ rdf:type        dct:LicenseDocument;
+                           dct:identifier  "other-open";
+                           dct:title       "Other (Open)"
+                         ];
+        dct:title        "3_3_Oblici_koristenja htrs Model"@hr;
+        dcat:accessURL   <https://data.gov.hr/ckan/dataset/39aef747-3ee5-4c72-8fd7-a92b99b4c295/resource/096a99c4-0cf4-486e-8cf7-c8d18f272fe8/download/3_3_oblici_koristenja-htrs-model.pdf> .
+
+<http://data.europa.eu/88u/distribution/4db24e3c-8bf6-467e-9322-19fc23ec7be0>
+        dct:title  "Διατάξεις εφαρμογής - ενοποιημένο κείμενο (SGOF, αριθ. 2/24)"@el-t-hr-t0-mtec , "Rakendamissätted – konsolideeritud tekst (SGOF, nr 2/24)"@et-t-hr-t0-mtec , "Täytäntöönpanosäännökset - konsolidoitu teksti (SGOF, nro 2/24)"@fi-t-hr-t0-mtec , "Vykonávacie ustanovenia – konsolidované znenie (SGOF, č. 2/24)"@sk-t-hr-t0-mtec , "Dispositions d'exécution - texte consolidé (SGOF, n° 2/24)"@fr-t-hr-t0-mtec , "Disposiciones de aplicación - texto consolidado (SGOF, n.o 2/24)"@es-t-hr-t0-mtec , "Положення для реалізації - зведений текст (SGOF, No 2/24)"@uk-t-hr-t0-mtec , "Végrehajtási rendelkezések – egységes szerkezetbe foglalt szöveg (SGOF, 2/24. sz.)"@hu-t-hr-t0-mtec , "Įgyvendinimo nuostatos. Konsoliduotas tekstas (SGOF, Nr. 2/24)"@lt-t-hr-t0-mtec , "Disposições de execução - texto consolidado (SGOF, n.o 2/24)"@pt-t-hr-t0-mtec , "Dispożizzjonijiet għall-implimentazzjoni tat-test konsolidat - (SGOF, Nru 2/24)"@mt-t-hr-t0-mtec , "Določbe za izvajanje – prečiščeno besedilo (SGOF, št. 2/24)"@sl-t-hr-t0-mtec , "Provisions for implementation - consolidated text (SGOF, No 2/24)"@en-t-hr-t0-mtec , "Īstenošanas noteikumi – konsolidētais teksts (SGOF, Nr. 2/24)"@lv-t-hr-t0-mtec , "Dispoziții de punere în aplicare - text consolidat (SGOF, nr. 2/24)"@ro-t-hr-t0-mtec , "Przepisy wykonawcze – tekst skonsolidowany (SGOF, nr 2/24)"@pl-t-hr-t0-mtec , "Genomförandebestämmelser - konsoliderad text (SGOF, nr 2/24)"@sv-t-hr-t0-mtec , "Durchführungsbestimmungen – konsolidierter Text (SGOF, Nr. 2/24)"@de-t-hr-t0-mtec , "Prováděcí ustanovení – konsolidované znění (SGOF, č. 2/24)"@cs-t-hr-t0-mtec , "Gennemførelsesbestemmelser - konsolideret tekst (SGOF, nr. 2/24)"@da-t-hr-t0-mtec , "Disposizioni di attuazione - testo consolidato (SGOF, n. 2/24)"@it-t-hr-t0-mtec , "Forálacha maidir le cur chun feidhme - téacs comhdhlúite (SGOF, Uimh. 2/24)"@ga-t-hr-t0-mtec , "Разпоредби за прилагане — консолидиран текст (SGOF, No 2/24)"@bg-t-hr-t0-mtec , "Uitvoeringsbepalingen - geconsolideerde tekst (SGOF, nr. 2/24)"@nl-t-hr-t0-mtec .
+
+<http://data.europa.eu/88u/distribution/985a8387-3112-4f56-b164-e38328635e1d>
+        dct:title  "2 _1 _Road _i _morski _promet htrs Modello"@it-t-hr-t0-mtec , "2_1_Road_i_morski_promet htrs Model"@en-t-hr-t0-mtec , "2_1_Road_i_morski_promet htrs Model"@nl-t-hr-t0-mtec , "2_1_Road_i_morski_promet htrs Modelo"@es-t-hr-t0-mtec , "2_1_Road_i_morski_promet htrs Samhail"@ga-t-hr-t0-mtec , "2_1_Road_i_morski_promet htrs Modelis"@lt-t-hr-t0-mtec , "2_1_Road_i_morski_promet htrs Модел"@bg-t-hr-t0-mtec , "2_1_Road_i_morski_promet htrs Model"@ro-t-hr-t0-mtec , "2_1_Road_i_morski_promet htrs Μοντέλο"@el-t-hr-t0-mtec , "2_1_Road_i_morski_promet htrs Model"@da-t-hr-t0-mtec , "2_1_Road_i_morski_promet htrs Model"@sl-t-hr-t0-mtec , "2_1_Road_i_morski_promet htrs Model"@cs-t-hr-t0-mtec , "2_1_Road_i_morski_promet htrs Modell"@sv-t-hr-t0-mtec , "2_1_Road_i_morski_predmet htrs Model"@sk-t-hr-t0-mtec , "2_1_Road_i_morski_promet htrs Модель"@uk-t-hr-t0-mtec , "2_1_Road_i_morski_promet htrs Modell"@de-t-hr-t0-mtec , "2_1_Road_i_morski_promet htrs Modell"@hu-t-hr-t0-mtec , "2_1_Road_i_morski_promet htrs Modelo"@pt-t-hr-t0-mtec , "2_1_Road_i_morski_promet htrs Model"@pl-t-hr-t0-mtec , "2_1_Road_i_morski_promet htrs Malli"@fi-t-hr-t0-mtec , "2_1_Road_i_morski_promet htrs Modelis"@lv-t-hr-t0-mtec , "2_1_Road_i_morski_promet htrs Mudell"@mt-t-hr-t0-mtec , "2_1_Road_i_morski_promet htrs mudel"@et-t-hr-t0-mtec , "2_1_Road_i_morski_promet htrs Modèle"@fr-t-hr-t0-mtec .
+
+<http://data.europa.eu/88u/distribution/a8fd2d06-566c-40e5-a727-9afbc52a1ee5>
+        dct:title  "3_1_Ehdot_Käytä_Muokkaa_i_Protect htrs Model"@fi-t-hr-t0-mtec , "3_1_Tingimused_Use_Redigeeri_i_Protect htrs Mudel"@et-t-hr-t0-mtec , "3_1_Podmienky_Use_Udit_i_Protect htrs Model"@sk-t-hr-t0-mtec , "3_1_Warunki_Użyj_Edytuj_i_Protect htrs Model"@pl-t-hr-t0-mtec , "3_1_Bedingungen_Use_Edit_i_Protect htrs Modell"@de-t-hr-t0-mtec , "3_1_Conditions_Use_Edit_i_Protect htrs Model"@en-t-hr-t0-mtec , "3_1_Conditions_Use_Edit_i_Protect htrs Модель"@uk-t-hr-t0-mtec , "3_1_Pogoji_Uporabi_Uredi_i_Protect htrs Model"@sl-t-hr-t0-mtec , "3_1_Condiciones_Uso_Editar_i_Protect htrs Modelo"@es-t-hr-t0-mtec , "3_1_Προϋποθέσεις_Χρήση_Edit_i_Protect htrs Μοντέλο"@el-t-hr-t0-mtec , "3_1_Betingelser_Brug_Rediger_i_Beskyt htrs Model"@da-t-hr-t0-mtec , "3_1_Feltételek_Használja _Szerkesztés_i_Protect htrs Modell"@hu-t-hr-t0-mtec , "3_1_Sąlygos_Naudoti_Edit_i_Protect htrs Modelis"@lt-t-hr-t0-mtec , "3_1_Nosacījumi_Izmantošana_Edit_i_Aizsargāt htrs Modelis"@lv-t-hr-t0-mtec , "3_1_Podmínky_Use_Edit_i_Protect htrs Model"@cs-t-hr-t0-mtec , "3_1_Condições_Use_Editar_i_Protect htrs Modelo"@pt-t-hr-t0-mtec , "3_1_Conditions_Use_Edit_i_Protect htrs Модел"@bg-t-hr-t0-mtec , "3_1_Conditions_Utiliser_Edit_i_Protect htrs Modèle"@fr-t-hr-t0-mtec , "3_1_Conditions_Úsáid_Edit_i_Cosaint htrs Samhail"@ga-t-hr-t0-mtec , "3_1_Condiții_Use_Edit_i_Protect htrs Model"@ro-t-hr-t0-mtec , "3_1 _Condizioni _Uso _Edit _i _Proteggere htrs Modello"@it-t-hr-t0-mtec , "3_1_Villkor_Använd_Edit_i_Protect htrs Modell"@sv-t-hr-t0-mtec , "3_1_Kundizzjonijiet_Use_Edit_i_Protect htrs Mudell"@mt-t-hr-t0-mtec , "3_1_Voorwaarden_Gebruik_Bewerken_i_Protect htrs Model"@nl-t-hr-t0-mtec .
+
+<http://data.europa.eu/88u/distribution/f3e3b012-c04b-48cb-9f26-54b2aa953b6b>
+        rdf:type         dcat:Distribution;
+        dct:description  ""@hr;
+        dct:format       <http://publications.europa.eu/resource/authority/file-type/PDF>;
+        dct:identifier   "7c9bcc81-acc6-47d0-9526-a75d965b10c4";
+        dct:license      [ rdf:type        dct:LicenseDocument;
+                           dct:identifier  "other-open";
+                           dct:title       "Other (Open)"
+                         ];
+        dct:title        "Odredbe za provedbu - pročišćeni tekst (SGOF, br. 2/24)"@hr;
+        dcat:accessURL   <https://data.gov.hr/ckan/dataset/39aef747-3ee5-4c72-8fd7-a92b99b4c295/resource/7c9bcc81-acc6-47d0-9526-a75d965b10c4/download/odredbe-za-provedbu-proieni-tekst-sgof-br.-2_24.pdf> .
+
+<http://data.europa.eu/88u/distribution/28ba5fd7-afc9-4162-9e17-b646b8973be9>
+        dct:title  "3_2_Mode_building htrs Modèle"@fr-t-hr-t0-mtec , "3_2_Mode_building htrs Modelis"@lv-t-hr-t0-mtec , "3_2_Mode_building htrs Modelis"@lt-t-hr-t0-mtec , "3_2_Mode_ foirgneamh htrs Samhail"@ga-t-hr-t0-mtec , "3_2_Mode_building htrs Model"@nl-t-hr-t0-mtec , "3_2_Mode_building htrs Modell"@de-t-hr-t0-mtec , "3_2_Mode_building htrs Modell"@sv-t-hr-t0-mtec , "3_2_Mode_building htrs Model"@da-t-hr-t0-mtec , "3_2_Mode_building htrs Mudell"@mt-t-hr-t0-mtec , "3_2_Mode _building htrs mudel"@et-t-hr-t0-mtec , "3_2 _Mode _building htrs Modello"@it-t-hr-t0-mtec , "3_2_Mode_building htrs Модел"@bg-t-hr-t0-mtec , "3_2_Mode_building htrs Μοντέλο"@el-t-hr-t0-mtec , "3_2_Mode_building htrs Model"@sl-t-hr-t0-mtec , "3_2_Mode_building htrs Model"@ro-t-hr-t0-mtec , "3_2_Mode_budovanie htrs Model"@sk-t-hr-t0-mtec , "3_2_Mode_épület htrs Modell"@hu-t-hr-t0-mtec , "3_2_Mode_building htrs Modelo"@pt-t-hr-t0-mtec , "3_2_Mode_building htrs Модель"@uk-t-hr-t0-mtec , "3_2_Mode_building htrs Model"@pl-t-hr-t0-mtec , "3_2_Mode_building htrs Modelo"@es-t-hr-t0-mtec , "3_2_Mode_building htrs Malli"@fi-t-hr-t0-mtec , "3_2_Mode_building htrs Model"@en-t-hr-t0-mtec , "3_2_Mode_building htrs Model"@cs-t-hr-t0-mtec .
+
+<http://data.europa.eu/88u/distribution/3f872b21-ff0b-49c0-b9f5-9b5a33a30497>
+        dct:title  "3_3_Shapes_Użyj modelu htrs"@pl-t-hr-t0-mtec , "3_3 _Shapes _Usa htrs Modello"@it-t-hr-t0-mtec , "3_3_Shapes_Use htrs Model"@en-t-hr-t0-mtec , "3_3_Shapes _Kasuta htrs Mudel"@et-t-hr-t0-mtec , "3_3_Shapes_Használja a htrs modellt"@hu-t-hr-t0-mtec , "3_3_Tvary_Použiť htrs Model"@sk-t-hr-t0-mtec , "3_3_Shapes_Використовуйте модель htrs"@uk-t-hr-t0-mtec , "3_3_Σχήματα_Χρήση htrs Μοντέλο"@el-t-hr-t0-mtec , "3_3_Shapes_Use htrs Model"@ro-t-hr-t0-mtec , "3_3_Shapes_Använd htrs Modell"@sv-t-hr-t0-mtec , "3_3_Shapes_Use htrs Modelo"@pt-t-hr-t0-mtec , "3_3_Veidnes_Izmantojiet htrs Modelis"@lv-t-hr-t0-mtec , "3_3_Shapes_Usar htrs Modelo"@es-t-hr-t0-mtec , "3_3_Shapes_Utiliser le modèle htrs"@fr-t-hr-t0-mtec , "3_3_Vormen_Gebruik htrs Model"@nl-t-hr-t0-mtec , "3_3_Shapes _Úsáid htrs Samhail"@ga-t-hr-t0-mtec , "3_3_Oblike_Uporabi htrs Model"@sl-t-hr-t0-mtec , "3_3_Shapes_Käytä htrs Malli"@fi-t-hr-t0-mtec , "3_3_Shapes_Naudoti htrs Modelis"@lt-t-hr-t0-mtec , "3_3_Shapes_Brug htrs Model"@da-t-hr-t0-mtec , "3_3_Shapes_Използване на htrs Модел"@bg-t-hr-t0-mtec , "3_3_Shapes_Verwenden Sie htrs Modell"@de-t-hr-t0-mtec , "3_3_Shapes_Use htrs Mudell"@mt-t-hr-t0-mtec , "3_3_Shapes_Použít htrs Model"@cs-t-hr-t0-mtec .
+
+<http://data.europa.eu/88u/distribution/b2f60e7e-7470-44c4-bc84-187a0f347c5a>
+        rdf:type         dcat:Distribution;
+        dct:description  ""@hr;
+        dct:format       <http://publications.europa.eu/resource/authority/file-type/PDF>;
+        dct:identifier   "25f6ac37-a918-4954-8fbe-5c5873f56607";
+        dct:license      [ rdf:type        dct:LicenseDocument;
+                           dct:identifier  "other-open";
+                           dct:title       "Other (Open)"
+                         ];
+        dct:title        "1_Koristenje_i_namjena_povrsina htrs Model"@hr;
+        dcat:accessURL   <https://data.gov.hr/ckan/dataset/39aef747-3ee5-4c72-8fd7-a92b99b4c295/resource/25f6ac37-a918-4954-8fbe-5c5873f56607/download/1_koristenje_i_namjena_povrsina-htrs-model.pdf> .

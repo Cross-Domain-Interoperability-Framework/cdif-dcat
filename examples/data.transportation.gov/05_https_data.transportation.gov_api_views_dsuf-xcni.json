@@ -1,0 +1,35 @@
+{
+ "@context": "https://project-open-data.cio.gov/v1.1/schema/catalog.jsonld",
+ "@id": "https://data.transportation.gov/data.json",
+ "@type": "dcat:Catalog",
+ "conformsTo": "https://project-open-data.cio.gov/v1.1/schema",
+ "describedBy": "https://project-open-data.cio.gov/v1.1/schema/catalog.json",
+ "dataset": [
+  {
+   "accessLevel": "public",
+   "landingPage": "https://data.transportation.gov/d/dsuf-xcni",
+   "issued": "2024-12-18",
+   "@type": "dcat:Dataset",
+   "modified": "2026-10-05",
+   "keyword": [
+    "railroad safety"
+   ],
+   "contactPoint": {
+    "@type": "vcard:Contact",
+    "fn": "FRA Safety Admin",
+    "hasEmail": "mailto:no-reply@data.transportation.gov"
+   },
+   "publisher": {
+    "@type": "org:Organization",
+    "name": "data.transportation.gov"
+   },
+   "identifier": "https://data.transportation.gov/api/views/dsuf-xcni",
+   "description": "This is the Rail Safety Overview Report (1.12), which contains summary level train accidents, highway-rail incidents, casualty and operational data.",
+   "title": "Rail Safety Overview Report (1.12)",
+   "license": "https://www.usa.gov/government-works",
+   "theme": [
+    "Railroads"
+   ]
+  }
+ ]
+}

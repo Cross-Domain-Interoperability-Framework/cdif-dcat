@@ -1,0 +1,106 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:adms="http://www.w3.org/ns/adms#" xmlns:bibo="http://purl.org/ontology/bibo/" xmlns:citedcat="https://w3id.org/citedcat-ap/" xmlns:dct="http://purl.org/dc/terms/" xmlns:dctype="http://purl.org/dc/dcmitype/" xmlns:dcat="http://www.w3.org/ns/dcat#" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:gsp="http://www.opengis.net/ont/geosparql#" xmlns:locn="http://www.w3.org/ns/locn#" xmlns:org="http://www.w3.org/ns/org#" xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:prov="http://www.w3.org/ns/prov#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:vcard="http://www.w3.org/2006/vcard/ns#" xmlns:wdrs="http://www.w3.org/2007/05/powder-s#">
+  <rdf:Description rdf:about="https://doi.org/10.5281/zenodo.24868610">
+    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Dataset"/>
+    <dct:type rdf:resource="http://purl.org/dc/dcmitype/Dataset"/>
+    <dct:identifier rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://doi.org/10.5281/zenodo.24868610</dct:identifier>
+    <foaf:page rdf:resource="https://doi.org/10.5281/zenodo.24868610"/>
+    <dct:creator>
+      <rdf:Description rdf:about="https://orcid.org/0000-0001-7550-0198">
+        <rdf:type rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
+        <foaf:name>Requena Rolanía, Jose María</foaf:name>
+        <foaf:givenName>Jose María</foaf:givenName>
+        <foaf:familyName>Requena Rolanía</foaf:familyName>
+        <org:memberOf>
+          <foaf:Organization rdf:about="https://ror.org/https://ror.org/03v9e8t09">
+            <dct:identifier rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://ror.org/03v9e8t09</dct:identifier>
+            <foaf:name>Centro de Biología Molecular Severo Ochoa</foaf:name>
+          </foaf:Organization>
+        </org:memberOf>
+      </rdf:Description>
+    </dct:creator>
+    <dct:title>LINF_300018200</dct:title>
+    <dct:publisher>
+      <foaf:Agent>
+        <foaf:name>Zenodo</foaf:name>
+      </foaf:Agent>
+    </dct:publisher>
+    <dct:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#gYear">2026</dct:issued>
+    <dct:subject rdf:about="http://www.eionet.europa.eu/gemet/concept/3617">
+      <skos:Concept>
+        <skos:prefLabel>Gene</skos:prefLabel>
+        <skos:inScheme>
+          <skos:ConceptScheme>
+            <dct:title>GEMET</dct:title>
+          </skos:ConceptScheme>
+        </skos:inScheme>
+      </skos:Concept>
+    </dct:subject>
+    <dcat:keyword>protein</dcat:keyword>
+    <dct:subject>
+      <skos:Concept>
+        <skos:prefLabel>Leishmania</skos:prefLabel>
+        <skos:inScheme>
+          <skos:ConceptScheme>
+            <dct:title>MeSH</dct:title>
+          </skos:ConceptScheme>
+        </skos:inScheme>
+      </skos:Concept>
+    </dct:subject>
+    <citedcat:isFundedBy>
+      <foaf:Project>
+        <dct:identifier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">AEI - PID2024-159768OB-I00</dct:identifier>
+        <dct:title/>
+        <citedcat:isAwardedBy rdf:resource="https://ror.org/003x0zc53"/>
+      </foaf:Project>
+    </citedcat:isFundedBy>
+    <citedcat:funder rdf:resource="https://ror.org/003x0zc53"/>
+    <dct:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-05</dct:issued>
+    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-05</dct:modified>
+    <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ENG"/>
+    <owl:sameAs rdf:resource="https://zenodo.org/records/24868610"/>
+    <adms:identifier>
+      <adms:Identifier>
+        <skos:notation rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://zenodo.org/records/24868610</skos:notation>
+        <adms:schemeAgency>URL</adms:schemeAgency>
+      </adms:Identifier>
+    </adms:identifier>
+    <adms:identifier>
+      <adms:Identifier>
+        <skos:notation>oai:zenodo.org:24868610</skos:notation>
+        <adms:schemeAgency>oai</adms:schemeAgency>
+      </adms:Identifier>
+    </adms:identifier>
+    <dct:isVersionOf>
+      <rdf:Description rdf:about="https://doi.org/10.5281/zenodo.24868609">
+        <dct:identifier>https://doi.org/10.5281/zenodo.24868609</dct:identifier>
+      </rdf:Description>
+    </dct:isVersionOf>
+    <dct:isPartOf>
+      <rdf:Description rdf:about="https://zenodo.org/communities/leish-esp/">
+        <dct:identifier>https://zenodo.org/communities/leish-esp/</dct:identifier>
+      </rdf:Description>
+    </dct:isPartOf>
+    <dct:description>Acyl-CoA N-acyltransferase; Leishmania infantum (strain JPCM5)</dct:description>
+    <dct:accessRights rdf:resource="http://publications.europa.eu/resource/authority/access-right/PUBLIC"/>
+    <dct:accessRights>
+      <dct:RightsStatement rdf:about="info:eu-repo/semantics/openAccess">
+        <rdfs:label/>
+      </dct:RightsStatement>
+    </dct:accessRights>
+    <dcat:distribution>
+      <dcat:Distribution>
+        <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/legalcode"/>
+        <dcat:accessURL rdf:resource="https://doi.org/10.5281/zenodo.24868610"/>
+      </dcat:Distribution>
+    </dcat:distribution>
+    <dcat:distribution>
+      <dcat:Distribution>
+        <dcat:downloadURL rdf:resource="https://zenodo.org/records/24868610/files/LINF_300018200.txt"/>
+        <dcat:mediaType>text/plain</dcat:mediaType>
+        <dcat:byteSize>3673</dcat:byteSize>
+        <dcat:accessURL rdf:resource="https://doi.org/10.5281/zenodo.24868610"/>
+      </dcat:Distribution>
+    </dcat:distribution>
+  </rdf:Description>
+</rdf:RDF>

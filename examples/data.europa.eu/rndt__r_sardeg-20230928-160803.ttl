@@ -1,0 +1,194 @@
+PREFIX adms:   <http://www.w3.org/ns/adms#>
+PREFIX dcat:   <http://www.w3.org/ns/dcat#>
+PREFIX dcatap: <http://data.europa.eu/r5r/>
+PREFIX dct:    <http://purl.org/dc/terms/>
+PREFIX dqv:    <http://www.w3.org/ns/dqv#>
+PREFIX edp:    <https://europeandataportal.eu/voc#>
+PREFIX foaf:   <http://xmlns.com/foaf/0.1/>
+PREFIX locn:   <http://www.w3.org/ns/locn#>
+PREFIX org:    <http://www.w3.org/ns/org#>
+PREFIX prov:   <http://www.w3.org/ns/prov#>
+PREFIX rdf:    <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs:   <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX skos:   <http://www.w3.org/2004/02/skos/core#>
+PREFIX spdx:   <http://spdx.org/rdf/terms#>
+PREFIX vcard:  <http://www.w3.org/2006/vcard/ns#>
+
+<https://www.sardegnasira.it/cartografia/rest/open/download?shpName=OPEN_MINIERA>
+        rdf:type  foaf:Document .
+
+<http://publications.europa.eu/resource/authority/file-type/WFS_SRVC>
+        rdf:type  dct:MediaType .
+
+<http://data.europa.eu/88u/dataset/r_sardeg-20230928-160803>
+        rdf:type                      dcat:Dataset;
+        <http://data.europa.eu/930/referenceSystem>
+                [ rdf:type        skos:Concept , dct:Standard;
+                  dct:type        <http://inspire.ec.europa.eu/metadata-codelist/SpatialReferenceSystem>;
+                  skos:prefLabel  "ROMA40/OVEST"@it
+                ];
+        <http://data.europa.eu/930/resourceType>
+                <http://inspire.ec.europa.eu/metadata-codelist/ResourceType/series>;
+        <http://data.europa.eu/930/topicCategory>
+                <http://inspire.ec.europa.eu/metadata-codelist/TopicCategory/planningCadastre> , <http://inspire.ec.europa.eu/metadata-codelist/TopicCategory/geoscientificInformation>;
+        dcatap:applicableLegislation  <http://eur-lex.europa.eu/eli/dir/2007/2/2019-06-26>;
+        dct:accrualPeriodicity        <http://inspire.ec.europa.eu/metadata-codelist/MaintenanceFrequency/notPlanned>;
+        dct:conformsTo                [ rdf:type    dct:Standard;
+                                        dct:issued  "2010-12-08"^^<http://www.w3.org/2001/XMLSchema#date>;
+                                        dct:title   "REGOLAMENTO (UE) N. 1089/2010 DELLA COMMISSIONE del 23 novembre 2010 recante attuazione della direttiva 2007/2/CE del Parlamento europeo e del Consiglio per quanto riguarda l'interoperabilità dei set di dati territoriali e dei servizi di dati territoriali"@it
+                                      ];
+        dct:description               "Het kadaster van mijnen identificeert het type verwerking dat wordt toegepast op de eerste categorie minerale stoffen en bij uitbreiding de fysieke plaats, met de werken en middelen voor de teelt en behandeling ervan. Voor eersteklas materialen is het veld in overheidshanden en in licentie gegeven. Het systeem biedt het technisch/administratieve beschrijvende kader voor de verleende vergunningen. Via de downloadservice is het mogelijk om een vereenvoudigd bestand te downloaden met betrekking tot de gegevens in de SIRA, met een reeks geselecteerde en deelbare kenmerken."@nl-t-it-t0-mtec , "Kaevanduste register määrab kindlaks esimese kategooria mineraalainete töötlemise viisi ja sellest tulenevalt füüsilise koha koos tööde ja vahenditega nende kasvatamiseks ja töötlemiseks. Esmaklassiliste materjalide puhul on väli riigi omandis ja litsentseeritud. Süsteem pakub antud lubade tehnilist/halduslikku kirjeldavat raamistikku. Allalaadimisteenuse kaudu on võimalik alla laadida SIRAs olevate andmetega seotud lihtsustatud fail, mis näitab valitud ja avalikustatavaid atribuute."@et-t-it-t0-mtec , "Das Grundbuch der Minen identifiziert die Art der Verarbeitung, die auf die erste Kategorie von Mineralstoffen und damit auf den physischen Ort angewendet wird, mit den Arbeiten und Mitteln für ihren Anbau und ihre Behandlung. Für erstklassige Materialien ist das Feld in öffentlichem Besitz und lizenziert. Das System bildet den technischen/administrativen beschreibenden Rahmen für die erteilten Genehmigungen. Über den Download-Service ist es möglich, eine vereinfachte Datei in Bezug auf die in der SIRA vorhandenen Daten herunterzuladen, die eine Reihe ausgewählter und veröffentlichbarer Attribute zeigt."@de-t-it-t0-mtec , "Земельний кадастр рудників визначає вид переробки, що застосовується до мінеральних речовин першої категорії, та подовжує фізичне місце, з роботами та засобами їх вирощування та обробки. Для першокласних матеріалів поле є публічним і ліцензованим. Система забезпечує технічну/адміністративну описову структуру наданих дозволів. За допомогою служби завантаження можна завантажити спрощений файл щодо даних, присутніх у SIRA, показуючи набір вибраних і розголошуваних атрибутів."@uk-t-it-t0-mtec , "Rejestr gruntów kopalni określa rodzaj przetwarzania zastosowany do substancji mineralnych pierwszej kategorii, a co za tym idzie miejsce fizyczne, wraz z pracami i środkami ich uprawy i przetwarzania. W przypadku materiałów pierwszej klasy pole jest własnością publiczną i jest licencjonowane. System zapewnia techniczne/administracyjne ramy opisowe udzielonych zezwoleń. Dzięki usłudze pobierania możliwe jest pobranie uproszczonego pliku w odniesieniu do danych obecnych w SIRA, pokazującego zestaw wybranych i ujawnialnych atrybutów."@pl-t-it-t0-mtec , "Zemljiška knjiga rudnikov opredeljuje vrsto predelave, ki se uporablja za prvo kategorijo mineralnih snovi, in s tem fizični kraj z deli in sredstvi za njihovo gojenje in obdelavo. Za prvovrstne materiale je področje v javni lasti in licencirano. Sistem zagotavlja tehnični/upravni opisni okvir izdanih dovoljenj. S storitvijo prenosa je mogoče prenesti poenostavljeno datoteko v zvezi s podatki v SIRA, ki prikazuje nabor izbranih in razkritih atributov."@sl-t-it-t0-mtec , "Il Catasto delle miniere individua la tipologia di lavorazione applicata alle sostanze minerali di prima categoria e per estensione il luogo fisico, con le opere e i mezzi per la loro coltivazione e trattamento. Per i materiali di prima categoria, il giacimento è di proprietà pubblica e viene dato in concessione. Il sistema fornisce il quadro descrittivo tecnico/amministrativo delle autorizzazioni rilasciate. Tramite il servizio di download è possibile scaricare un file semplificato rispetto ai dati presenti nel SIRA, riportante un set di attributi selezionati e divulgabili."@it , "Le registre foncier des mines identifie le type de traitement appliqué aux substances minérales de première catégorie et, par extension, le lieu physique, avec les travaux et les moyens de leur culture et de leur traitement. Pour les matériaux de première classe, le champ est propriété publique et sous licence. Le système fournit le cadre descriptif technique/administratif des autorisations accordées. Grâce au service de téléchargement, il est possible de télécharger un fichier simplifié par rapport aux données présentes dans le SIRA, montrant un ensemble d'attributs sélectionnés et divulgués."@fr-t-it-t0-mtec , "Ir-Reġistru tal-Artijiet tal-Minjieri jidentifika t-tip ta’ pproċessar applikat għas-sustanzi minerali tal-ewwel kategorija u b’estensjoni l-post fiżiku, bix-xogħlijiet u l-mezzi għall-kultivazzjoni u t-trattament tagħhom. Għall-materjali tal-ewwel klassi, il-qasam huwa proprjetà pubblika u liċenzjat. Is-sistema tipprovdi l-qafas deskrittiv tekniku/amministrattiv tal-awtorizzazzjonijiet mogħtija. Permezz tas-servizz ta’ tniżżil huwa possibbli li jitniżżel fajl simplifikat fir-rigward tad-data preżenti fis-SIRA, li juri sett ta’ attributi magħżula u divulgabbli."@mt-t-it-t0-mtec , "Žemės kasyklų registre nurodomas apdorojimo būdas, taikomas pirmos kategorijos mineralinėms medžiagoms, taip pat fizinė vieta, jų auginimo ir apdorojimo darbai ir priemonės. Pirmos klasės medžiagoms ši sritis priklauso valstybei ir yra licencijuota. Sistemoje nustatyta suteiktų leidimų techninio ir (arba) administracinio aprašomojo pobūdžio sistema. Naudojantis atsisiuntimo paslauga galima atsisiųsti supaprastintą rinkmeną, susijusią su SIRA esančiais duomenimis, rodančią pasirinktų ir atskleidžiamų požymių rinkinį."@lt-t-it-t0-mtec , "Sainaithnítear i gClárlann na Talún um Mianaigh an cineál próiseála a chuirtear i bhfeidhm ar an gcéad chatagóir de shubstaintí mianracha agus, dá réir sin, an áit fhisiceach, leis na hoibreacha agus na modhanna chun iad a shaothrú agus a chóireáil. Maidir le hábhair den chéad scoth, tá an réimse faoi úinéireacht phoiblí agus ceadúnaithe. Soláthraítear leis an gcóras creat tuairisciúil teicniúil/riaracháin na n-údaruithe a dheonaítear. Tríd an tseirbhís íoslódála is féidir comhad simplithe a íoslódáil maidir leis na sonraí atá i láthair in SIRA, lena léirítear tacar tréithe roghnaithe agus inmhínithe."@ga-t-it-t0-mtec , "V pozemkovom registri baní sa identifikuje druh spracovania, ktorý sa uplatňuje na prvú kategóriu minerálnych látok, a tým aj fyzické miesto, s prácami a prostriedkami na ich pestovanie a úpravu. V prípade prvotriednych materiálov je pole vo verejnom vlastníctve a je licencované. Systém poskytuje technický/administratívny opisný rámec udelených povolení. Prostredníctvom sťahovacej služby je možné sťahovať zjednodušený súbor s ohľadom na údaje nachádzajúce sa v SIRA, zobrazujúci súbor vybraných a prezraditeľných atribútov."@sk-t-it-t0-mtec , "El Registro de la Propiedad de las Minas identifica el tipo de procesamiento aplicado a la primera categoría de sustancias minerales y, por extensión, el lugar físico, con las obras y los medios para su cultivo y tratamiento. Para materiales de primera clase, el campo es de propiedad pública y tiene licencia. El sistema proporciona el marco descriptivo técnico/administrativo de las autorizaciones concedidas. A través del servicio de descarga es posible descargar un archivo simplificado con respecto a los datos presentes en el SIRA, mostrando un conjunto de atributos seleccionados y divulgables."@es-t-it-t0-mtec , "Raktuvju zemesgrāmatā ir identificēts pirmās kategorijas minerālvielām piemērotais pārstrādes veids un līdz ar to arī fiziskā vieta, kā arī darbi un līdzekļi to audzēšanai un apstrādei. Attiecībā uz pirmās klases materiāliem lauks ir valsts īpašumā un licencēts. Sistēma nodrošina piešķirto atļauju tehnisko/administratīvo aprakstošo sistēmu. Izmantojot lejupielādes pakalpojumu, ir iespējams lejupielādēt vienkāršotu datni attiecībā uz SIRA esošajiem datiem, norādot atlasītu un izpaužamu atribūtu kopumu."@lv-t-it-t0-mtec , "The Land Registry of Mines identifies the type of processing applied to the first category mineral substances and by extension the physical place, with the works and means for their cultivation and treatment. For first-class materials, the field is publicly owned and licensed. The system provides the technical/administrative descriptive framework of the authorisations granted. Through the download service it is possible to download a simplified file with respect to the data present in the SIRA, showing a set of selected and divulgable attributes."@en-t-it-t0-mtec , "Registrul funciar al minelor identifică tipul de prelucrare aplicat substanțelor minerale din prima categorie și, prin extensie, locul fizic, cu lucrările și mijloacele de cultivare și tratare a acestora. Pentru materiale de primă clasă, domeniul este deținut de stat și licențiat. Sistemul oferă cadrul descriptiv tehnic/administrativ al autorizațiilor acordate. Prin intermediul serviciului de descărcare este posibil să se descarce un fișier simplificat în ceea ce privește datele prezente în SIRA, care prezintă un set de atribute selectate și divulgabile."@ro-t-it-t0-mtec , "Το Κτηματολόγιο Ορυχείων προσδιορίζει τον τύπο επεξεργασίας που εφαρμόζεται στην πρώτη κατηγορία ορυκτών ουσιών και κατ' επέκταση τον φυσικό χώρο, με τα έργα και τα μέσα για την καλλιέργεια και επεξεργασία τους. Για πρώτης τάξεως υλικά, το πεδίο είναι δημόσιο και αδειοδοτημένο. Το σύστημα παρέχει το τεχνικό/διοικητικό περιγραφικό πλαίσιο των αδειών που χορηγούνται. Μέσω της υπηρεσίας τηλεφόρτωσης είναι δυνατή η τηλεφόρτωση ενός απλουστευμένου αρχείου σε σχέση με τα δεδομένα που υπάρχουν στο SIRA, το οποίο εμφανίζει ένα σύνολο επιλεγμένων και γνωστοποιήσιμων χαρακτηριστικών."@el-t-it-t0-mtec , "Land Registry of Mines identifierar den typ av bearbetning som tillämpas på den första kategorin mineralämnen och i förlängningen den fysiska platsen, med verk och medel för odling och behandling av dem. För förstklassigt material är fältet offentligt ägt och licensierat. Systemet tillhandahåller den tekniska/administrativa beskrivande ramen för de beviljade tillstånden. Via nedladdningstjänsten är det möjligt att ladda ner en förenklad fil med avseende på de data som finns i SIRA, som visar en uppsättning utvalda och yppbara attribut."@sv-t-it-t0-mtec , "A bányatelek-nyilvántartás azonosítja az első kategóriába tartozó ásványi anyagokra alkalmazott feldolgozás típusát, és tágabb értelemben a fizikai helyet, a művelési munkákat és azok termesztésének és kezelésének eszközeit. Az első osztályú anyagok esetében a terület állami tulajdonban van és engedéllyel rendelkezik. A rendszer biztosítja a kiadott engedélyek technikai/adminisztratív leíró keretét. A letöltési szolgáltatáson keresztül lehetőség van egy egyszerűsített fájl letöltésére a SIRA-ban szereplő adatok tekintetében, amely kiválasztott és közzétehető attribútumokat mutat be."@hu-t-it-t0-mtec , "O Registo Predial de Minas identifica o tipo de tratamento aplicado às substâncias minerais da primeira categoria e, por extensão, o local físico, com as obras e os meios para o seu cultivo e tratamento. Para materiais de primeira classe, o campo é de propriedade pública e licenciado. O sistema fornece o quadro descritivo técnico/administrativo das autorizações concedidas. Através do serviço de download é possível fazer o download de um ficheiro simplificado com relação aos dados presentes na SIRA, mostrando um conjunto de atributos selecionados e divulgáveis."@pt-t-it-t0-mtec , "Kaivosten maarekisterissä yksilöidään ensimmäisen luokan kivennäisaineisiin ja sitä kautta fyysiseen paikkaan sovellettava käsittelytapa sekä niiden viljely- ja käsittelytyöt ja -keinot. Ensiluokkaisten materiaalien osalta kenttä on julkisessa omistuksessa ja lisensoitu. Järjestelmä tarjoaa tekniset/hallinnolliset puitteet myönnettyjen lupien kuvailemiselle. Latauspalvelun kautta on mahdollista ladata SIRAssa olevia tietoja koskeva yksinkertaistettu tiedosto, jossa on joukko valittuja ja luovutettavia attribuutteja."@fi-t-it-t0-mtec , "Katastrální úřad pro hornictví identifikuje druh zpracování použitého na první kategorii nerostných látek a tím i fyzické místo, s pracemi a prostředky pro jejich pěstování a zpracování. U prvotřídních materiálů je pole ve veřejném vlastnictví a licencováno. Systém poskytuje technický/administrativní popisný rámec udělených povolení. Prostřednictvím stahovací služby je možné stáhnout zjednodušený soubor s ohledem na data obsažená v SIRA, který zobrazuje soubor vybraných a prozraditelných atributů."@cs-t-it-t0-mtec , "Land Registry of Mines identificerer den type forarbejdning, der anvendes på mineralske stoffer af første kategori, og i forlængelse heraf det fysiske sted med værker og midler til dyrkning og behandling heraf. For førsteklasses materialer er feltet offentligt ejet og licenseret. Systemet udgør den tekniske/administrative beskrivende ramme for de udstedte tilladelser. Gennem downloadtjenesten er det muligt at downloade en forenklet fil med hensyn til de data, der findes i SIRA, der viser et sæt udvalgte og røbelige attributter."@da-t-it-t0-mtec , "Поземленият регистър на мините определя вида на преработката, прилагана за първата категория минерални вещества, а оттам и физическото място, заедно с дейностите и средствата за тяхното отглеждане и третиране. За първокласни материали областта е публична собственост и лицензирана. Системата предоставя техническата/административната описателна рамка на издадените разрешения. Чрез услугата за изтегляне е възможно да се изтегли опростен файл по отношение на данните, налични в SIRA, показващ набор от избрани и разгласими атрибути."@bg-t-it-t0-mtec , "U zemljišnim knjigama rudnika utvrđuje se vrsta prerade koja se primjenjuje na mineralne tvari prve kategorije, a time i fizičko mjesto, s radovima i sredstvima za njihov uzgoj i obradu. Za prvoklasne materijale, polje je u javnom vlasništvu i licencirano. Sustav pruža tehnički/administrativni opisni okvir izdanih odobrenja. Putem usluge preuzimanja moguće je preuzeti pojednostavnjenu datoteku s obzirom na podatke prisutne u SIRA-i, koja prikazuje skup odabranih atributa koji se mogu otkriti."@hr-t-it-t0-mtec;
+        dct:identifier                "r_sardeg:20230928:160803";
+        dct:isPartOf                  [ dct:identifier
+                          "r_sardeg:20230928:160803" ];
+        dct:issued                    "2020-02-18"^^<http://www.w3.org/2001/XMLSchema#date>;
+        dct:language                  <http://publications.europa.eu/resource/authority/language/ITA>;
+        dct:modified                  "2008-01-25"^^<http://www.w3.org/2001/XMLSchema#date>;
+        dct:provenance                [ rdf:type    dct:ProvenanceStatement;
+                                        rdfs:label  "Le Informazioni sono state  recuperate dal database e dalla documentazione cartacea presente negli archivi delle Province competenti"@it
+                                      ];
+        dct:spatial                   [ rdf:type   dct:Location;
+                                        dcat:bbox  "POLYGON((8.1821761109631 41.249912269738,9.7773200092568 41.249912269738,9.7773200092568 38.91002674383,8.1821761109631 38.91002674383,8.1821761109631 41.249912269738))"^^<http://www.opengis.net/ont/geosparql#wktLiteral>
+                                      ];
+        dct:title                     "Besedilo pesmi Mine - Soil"@sl-t-it-t0-mtec , "Sol - mină"@ro-t-it-t0-mtec , "Pôda – baňa"@sk-t-it-t0-mtec , "solo - mina"@pt-t-it-t0-mtec , "Jord - Mine"@da-t-it-t0-mtec , "Tlo - rudnik"@hr-t-it-t0-mtec , "Suolo - Miniera"@it , "Maaperä - Kaivos"@fi-t-it-t0-mtec , "Έδαφος - ορυχείο"@el-t-it-t0-mtec , "Jord - gruva"@sv-t-it-t0-mtec , "Muld – kaevandus"@et-t-it-t0-mtec , "- Minjiera tal-ħamrija"@mt-t-it-t0-mtec , "Boden - Mine"@de-t-it-t0-mtec , "Půda - důl"@cs-t-it-t0-mtec , "Gleba - kopalnia"@pl-t-it-t0-mtec , "Talaj - bánya"@hu-t-it-t0-mtec , "Augsne - raktuves"@lv-t-it-t0-mtec , "Ithir - Mianach"@ga-t-it-t0-mtec , "sol-mine"@fr-t-it-t0-mtec , "Ґрунтово - шахтний"@uk-t-it-t0-mtec , "Bodem - Mijn"@nl-t-it-t0-mtec , "Dirvožemis - kasykla"@lt-t-it-t0-mtec , "Soil - Mine"@en-t-it-t0-mtec , "suelo - Mina"@es-t-it-t0-mtec , "Почвата - моя"@bg-t-it-t0-mtec;
+        dcat:contactPoint             [ rdf:type                 vcard:Individual;
+                                        vcard:fn                 "Servizio S.V.A.S.I.";
+                                        vcard:hasAddress         [ rdf:type  vcard:Address ];
+                                        vcard:hasEmail           <mailto:difesa.ambiente@regione.sardegna.it>;
+                                        vcard:hasTelephone       <tel:+39070522516>;
+                                        vcard:hasURL             <http://www.regione.sardegna.it>;
+                                        vcard:organization-name  "Regione Autonoma della Sardegna"
+                                      ];
+        dcat:distribution             <http://data.europa.eu/88u/distribution/7a0b9912-4716-4cf2-af61-9ae7a33ae157> , <http://data.europa.eu/88u/distribution/eee1b49a-9709-4533-a55a-71c915d3ca7e>;
+        dcat:keyword                  "n.d."@it , "Mineral resources"@it , "Geology"@it , "EU"@it , "Land use"@it , "Soil"@it;
+        dcat:landingPage              <https://www.arcgis.com/home/webmap/viewer.html?url=https%3A%2F%2Fwww.sardegnasira.it%2Farcgiswa%2Frest%2Fservices%2Fmetadati%2FMetadati%2FMapServer%2F1083> , <https://www.sardegnasira.it/arcgiswa/rest/services/metadati/Metadati/MapServer> , <https://www.sardegnasira.it/cartografia/rest/open/download?shpName=OPEN_MINIERA>;
+        dcat:theme                    <http://publications.europa.eu/resource/authority/data-theme/JUST> , <http://publications.europa.eu/resource/authority/data-theme/TECH>;
+        dcat:theme                    [ rdf:type        skos:Concept;
+                                        skos:inScheme   [ rdf:type    skos:ConceptScheme;
+                                                          dct:issued  "2010-01-13"^^<http://www.w3.org/2001/XMLSchema#date>;
+                                                          dct:title   "GEMET - Concepts, version 2.4"@it
+                                                        ];
+                                        skos:prefLabel  "EU"
+                                      ];
+        dcat:theme                    [ rdf:type        skos:Concept;
+                                        skos:inScheme   [ rdf:type    skos:ConceptScheme;
+                                                          dct:issued  "2008-06-01"^^<http://www.w3.org/2001/XMLSchema#date>;
+                                                          dct:title   "GEMET - INSPIRE themes, version 1.0"@it
+                                                        ];
+                                        skos:prefLabel  "EU"
+                                      ];
+        dcat:theme                    [ rdf:type        skos:Concept;
+                                        skos:inScheme   [ rdf:type    skos:ConceptScheme;
+                                                          dct:issued  "2010-01-13"^^<http://www.w3.org/2001/XMLSchema#date>;
+                                                          dct:title   "GEMET - Concepts, version 2.4"@it
+                                                        ];
+                                        skos:prefLabel  "Miniera"
+                                      ];
+        dcat:theme                    [ rdf:type        skos:Concept;
+                                        skos:inScheme   [ rdf:type    skos:ConceptScheme;
+                                                          dct:issued  "2010-01-13"^^<http://www.w3.org/2001/XMLSchema#date>;
+                                                          dct:title   "GEMET - Concepts, version 2.4"@it
+                                                        ];
+                                        skos:prefLabel  "open data"
+                                      ];
+        dqv:hasQualityMeasurement     [ rdf:type             dqv:QualityMeasurement;
+                                        dqv:isMeasurementOf  <http://data.europa.eu/930/spatialResolutionAsScale>;
+                                        dqv:value            0.000100010001
+                                      ];
+        prov:qualifiedAttribution     [ rdf:type      prov:Attribution;
+                                        dcat:hadRole  <http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/pointOfContact>;
+                                        prov:agent    [ rdf:type       foaf:Person;
+                                                        locn:address   [ rdf:type  locn:Address ];
+                                                        org:memberOf   [ rdf:type   foaf:Organization;
+                                                                         foaf:name  "Regione Autonoma della Sardegna"
+                                                                       ];
+                                                        foaf:homepage  <http://www.regione.sardegna.it>;
+                                                        foaf:mbox      <mailto:difesa.ambiente@regione.sardegna.it>;
+                                                        foaf:name      "Servizio S.V.A.S.I.";
+                                                        foaf:phone     <tel:+%2B39%20070%20522516>
+                                                      ]
+                                      ];
+        prov:wasUsedBy                [ rdf:type                   prov:Activity;
+                                        prov:generated             [ rdf:type         prov:Entity;
+                                                                     dct:description  "Fare riferimento alle specifiche indicate"@it;
+                                                                     dct:type         <http://inspire.ec.europa.eu/metadata-codelist/DegreeOfConformity/conformant>
+                                                                   ];
+                                        prov:qualifiedAssociation  [ rdf:type      prov:Association;
+                                                                     prov:hadPlan  [ rdf:type             prov:Plan;
+                                                                                     prov:wasDerivedFrom  [ rdf:type    prov:Entity;
+                                                                                                            dct:issued  "2010-12-08"^^<http://www.w3.org/2001/XMLSchema#date>;
+                                                                                                            dct:title   "REGOLAMENTO (UE) N. 1089/2010 DELLA COMMISSIONE del 23 novembre 2010 recante attuazione della direttiva 2007/2/CE del Parlamento europeo e del Consiglio per quanto riguarda l'interoperabilità dei set di dati territoriali e dei servizi di dati territoriali"@it
+                                                                                                          ]
+                                                                                   ]
+                                                                   ]
+                                      ];
+        foaf:isPrimaryTopicOf         []  .
+
+<http://data.europa.eu/88u/distribution/7a0b9912-4716-4cf2-af61-9ae7a33ae157>
+        rdf:type                      dcat:Distribution;
+        dct:accessRights              <http://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess/noLimitations>;
+        dct:format                    <http://publications.europa.eu/resource/authority/file-type/WFS_SRVC>;
+        dct:identifier                "https://www.sardegnasira.it/arcgiswa/services/metadati/Metadati/MapServer/WFSServer?request=GetCapabilities&service=WFS";
+        dct:license                   <https://creativecommons.org/licenses/by/4.0/>;
+        dct:license                   [ rdf:type    dct:LicenseDocument;
+                                        rdfs:label  "Licenza Creative Commons - Attribuzione 2.5 Italia (Testo integrale http://webgis.arpa.piemonte.it/w-metadoc/Download/RETICOLO_WFD_licenzaCC25BY.pdf )"@it
+                                      ];
+        <http://www.w3.org/2011/content#characterEncoding>
+                "UTF-8";
+        adms:representationTechnique  <http://inspire.ec.europa.eu/metadata-codelist/SpatialRepresentationType/vector>;
+        dcat:accessService            [ rdf:type                  dcat:DataService;
+                                        dct:title                 "N/A"@it;
+                                        dcat:endpointDescription  <https://www.sardegnasira.it/arcgiswa/services/metadati/Metadati/MapServer/WFSServer?request=GetCapabilities&service=WFS>;
+                                        dcat:endpointURL          <https://www.sardegnasira.it/arcgiswa/services/metadati/Metadati/MapServer/WFSServer>
+                                      ];
+        dcat:accessURL                <https://www.sardegnasira.it/arcgiswa/services/metadati/Metadati/MapServer/WFSServer?request=GetCapabilities&service=WFS> .
+
+<http://data.europa.eu/88u/record/r_sardeg-20230928-160803>
+        dct:creator        <http://piveau.io>;
+        dct:modified       "2026-04-04T16:37:53Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+        spdx:checksum      [ rdf:type            spdx:Checksum;
+                             spdx:algorithm      spdx:checksumAlgorithm_md5;
+                             spdx:checksumValue  "323b4e9b0f6d71f901ca0b5e9be1e409"
+                           ];
+        edp:transReceived  "2026-04-04T16:37:53Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+        edp:transStatus    edp:TransCompleted .
+
+<https://creativecommons.org/licenses/by/4.0/>
+        rdf:type  dct:LicenseDocument .
+
+<http://data.europa.eu/930/spatialResolutionAsScale>
+        rdf:type  dqv:Metric .
+
+<http://publications.europa.eu/resource/authority/file-type/WMS_SRVC>
+        rdf:type  dct:MediaType .
+
+<http://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess/noLimitations>
+        rdf:type  dct:RightsStatement .
+
+<https://www.arcgis.com/home/webmap/viewer.html?url=https%3A%2F%2Fwww.sardegnasira.it%2Farcgiswa%2Frest%2Fservices%2Fmetadati%2FMetadati%2FMapServer%2F1083>
+        rdf:type  foaf:Document .
+
+<http://data.europa.eu/88u/distribution/eee1b49a-9709-4533-a55a-71c915d3ca7e>
+        rdf:type                      dcat:Distribution;
+        dct:accessRights              <http://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess/noLimitations>;
+        dct:format                    <http://publications.europa.eu/resource/authority/file-type/WMS_SRVC>;
+        dct:identifier                "https://www.sardegnasira.it/arcgiswa/services/metadati/Metadati/MapServer/WMSServer?request=GetCapabilities&service=WMS";
+        dct:license                   <https://creativecommons.org/licenses/by/4.0/>;
+        dct:license                   [ rdf:type    dct:LicenseDocument;
+                                        rdfs:label  "Licenza Creative Commons - Attribuzione 2.5 Italia (Testo integrale http://webgis.arpa.piemonte.it/w-metadoc/Download/RETICOLO_WFD_licenzaCC25BY.pdf )"@it
+                                      ];
+        <http://www.w3.org/2011/content#characterEncoding>
+                "UTF-8";
+        adms:representationTechnique  <http://inspire.ec.europa.eu/metadata-codelist/SpatialRepresentationType/vector>;
+        dcat:accessService            [ rdf:type                  dcat:DataService;
+                                        dct:title                 "N/A"@it;
+                                        dcat:endpointDescription  <https://www.sardegnasira.it/arcgiswa/services/metadati/Metadati/MapServer/WMSServer?request=GetCapabilities&service=WMS>;
+                                        dcat:endpointURL          <https://www.sardegnasira.it/arcgiswa/services/metadati/Metadati/MapServer/WMSServer>
+                                      ];
+        dcat:accessURL                <https://www.sardegnasira.it/arcgiswa/services/metadati/Metadati/MapServer/WMSServer?request=GetCapabilities&service=WMS> .
+
+<https://www.sardegnasira.it/arcgiswa/rest/services/metadati/Metadati/MapServer>
+        rdf:type  foaf:Document .
+
+<http://inspire.ec.europa.eu/metadata-codelist/MaintenanceFrequency/notPlanned>
+        rdf:type  dct:Frequency .

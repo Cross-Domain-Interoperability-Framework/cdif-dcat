@@ -1,0 +1,97 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcatde: <http://dcat-ap.de/def/dcatde/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix gsp: <http://www.opengis.net/ont/geosparql#> .
+@prefix locn: <http://www.w3.org/ns/locn#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://gdk.gdi-de.org/inspire/srv/eng/xml_iso19139?uuid=e1719911-eacf-4c4e-a798-49634fd06247> a dcat:Dataset ;
+    dcatde:contributorID <http://dcat-ap.de/def/contributors/gdiDE> ;
+    dct:accessRights <http://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess/noLimitations> ;
+    dct:description "Kindergarten Martfeld (Ursprungsplan)" ;
+    dct:identifier "e1719911-eacf-4c4e-a798-49634fd06247" ;
+    dct:issued "2024-08-30"^^xsd:date ;
+    dct:language <http://publications.europa.eu/resource/authority/language/DEU> ;
+    dct:modified "2026-07-22"^^xsd:date ;
+    dct:publisher [ a foaf:Agent ;
+            foaf:homepage <https://www.bruchhausen-vilsen.de/> ;
+            foaf:mbox "info@bruchhausen-vilsen.de" ;
+            foaf:name "Samtgemeinde Bruchhausen-Vilsen" ] ;
+    dct:spatial [ a dct:Location ;
+            locn:geometry "POLYGON ((9.0612 52.8796, 9.0626 52.8796, 9.0626 52.8788, 9.0612 52.8788, 9.0612 52.8796))"^^gsp:wktLiteral ] ;
+    dct:title "Kindergarten Martfeld (Ursprungsplan)" ;
+    dct:type <http://inspire.ec.europa.eu/metadata-codelist/ResourceType/dataset> ;
+    adms:identifier "e1719911-eacf-4c4e-a798-49634fd06247" ;
+    dcat:contactPoint [ a vcard:Organization ;
+            vcard:fn "Samtgemeinde Bruchhausen-Vilsen" ;
+            vcard:hasCountryName "Deutschland" ;
+            vcard:hasEmail <mailto:info@bruchhausen-vilsen.de> ;
+            vcard:hasLocality "Bruchhausen-Vilsen" ;
+            vcard:hasPostalCode "D-27305" ;
+            vcard:hasStreetAddress "Lange Straße 11" ;
+            vcard:hasTelephone <tel:+04252/391-0> ;
+            vcard:hasURL <https://www.bruchhausen-vilsen.de/> ] ;
+    dcat:distribution <https://inspire.govconnect.de/ows/services/org.101.404d5846-2bf6-4255-b1a8-4922eeb81f19_wfs/org.101.242dff13-04b5-40db-95dc-2c86a53ecaef?SERVICE=WFS&Request=GetCapabilities#distribution>,
+        <https://inspire.govconnect.de/services/bsp/org.101.242dff13-04b5-40db-95dc-2c86a53ecaef/service/atom/id_predefined_dataset#distribution>,
+        <https://inspire.govconnect.de/store/data/buckets/org/101/242dff13-04b5-40db-95dc-2c86a53ecaef/zip#distribution> ;
+    dcat:keyword "b-plan",
+        "bruchhausen-vilsen",
+        "inspireidentifiziert",
+        "landkreis-diepholz",
+        "opendata",
+        "pminspireharvestlkdh" ;
+    dcat:theme <http://publications.europa.eu/resource/authority/data-theme/GOVE>,
+        <http://publications.europa.eu/resource/authority/data-theme/REGI> .
+
+<http://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess/noLimitations> a dct:RightsStatement .
+
+<http://publications.europa.eu/resource/authority/language/DEU> a dct:LinguisticSystem .
+
+<https://inspire.govconnect.de/ows/services/org.101.404d5846-2bf6-4255-b1a8-4922eeb81f19_wfs/org.101.242dff13-04b5-40db-95dc-2c86a53ecaef?SERVICE=WFS&Request=GetCapabilities#distribution> a dcat:Distribution ;
+    dct:description "Kindergarten Martfeld (Ursprungsplan)" ;
+    dct:format "onLine" ;
+    dct:issued "2026-11-17T23:54:48.522169"^^xsd:dateTime ;
+    dct:license <http://dcat-ap.de/def/licenses/dl-zero-de/2.0> ;
+    dct:modified "2026-11-17T23:54:48.513484"^^xsd:dateTime ;
+    dct:title "Kindergarten Martfeld (Ursprungsplan)" ;
+    dcat:accessURL <https://inspire.govconnect.de/ows/services/org.101.404d5846-2bf6-4255-b1a8-4922eeb81f19_wfs/org.101.242dff13-04b5-40db-95dc-2c86a53ecaef?SERVICE=WFS&Request=GetCapabilities> ;
+    dcat:downloadURL <https://inspire.govconnect.de/ows/services/org.101.404d5846-2bf6-4255-b1a8-4922eeb81f19_wfs/org.101.242dff13-04b5-40db-95dc-2c86a53ecaef?SERVICE=WFS&Request=GetCapabilities> ;
+    foaf:page <https://inspire.govconnect.de/ows/services/org.101.404d5846-2bf6-4255-b1a8-4922eeb81f19_wms/org.101.242dff13-04b5-40db-95dc-2c86a53ecaef?SERVICE=WMS&Request=GetCapabilities> .
+
+<https://inspire.govconnect.de/services/bsp/org.101.242dff13-04b5-40db-95dc-2c86a53ecaef/service/atom/id_predefined_dataset#distribution> a dcat:Distribution ;
+    dct:description "Kindergarten Martfeld (Ursprungsplan)" ;
+    dct:format "onLine" ;
+    dct:issued "2026-11-17T23:54:48.522171"^^xsd:dateTime ;
+    dct:license <http://dcat-ap.de/def/licenses/dl-zero-de/2.0> ;
+    dct:modified "2026-11-17T23:54:48.513598"^^xsd:dateTime ;
+    dct:title "Kindergarten Martfeld (Ursprungsplan)" ;
+    dcat:accessURL <https://inspire.govconnect.de/services/bsp/org.101.242dff13-04b5-40db-95dc-2c86a53ecaef/service/atom/id_predefined_dataset> ;
+    dcat:downloadURL <https://inspire.govconnect.de/services/bsp/org.101.242dff13-04b5-40db-95dc-2c86a53ecaef/service/atom/id_predefined_dataset> ;
+    foaf:page <https://inspire.govconnect.de/ows/services/org.101.404d5846-2bf6-4255-b1a8-4922eeb81f19_wms/org.101.242dff13-04b5-40db-95dc-2c86a53ecaef?SERVICE=WMS&Request=GetCapabilities> .
+
+<https://inspire.govconnect.de/store/data/buckets/org/101/242dff13-04b5-40db-95dc-2c86a53ecaef/zip#distribution> a dcat:Distribution ;
+    dct:description "Kindergarten Martfeld (Ursprungsplan)" ;
+    dct:format "onLine" ;
+    dct:issued "2026-11-17T23:54:48.522173"^^xsd:dateTime ;
+    dct:license <http://dcat-ap.de/def/licenses/dl-zero-de/2.0> ;
+    dct:modified "2026-11-17T23:54:48.513786"^^xsd:dateTime ;
+    dct:title "Kindergarten Martfeld (Ursprungsplan)" ;
+    dcat:accessURL <https://inspire.govconnect.de/store/data/buckets/org/101/242dff13-04b5-40db-95dc-2c86a53ecaef/zip> ;
+    dcat:downloadURL <https://inspire.govconnect.de/store/data/buckets/org/101/242dff13-04b5-40db-95dc-2c86a53ecaef/zip> ;
+    foaf:page <https://inspire.govconnect.de/ows/services/org.101.404d5846-2bf6-4255-b1a8-4922eeb81f19_wms/org.101.242dff13-04b5-40db-95dc-2c86a53ecaef?SERVICE=WMS&Request=GetCapabilities> .
+
+<https://inspire.govconnect.de/ows/services/org.101.404d5846-2bf6-4255-b1a8-4922eeb81f19_wfs/org.101.242dff13-04b5-40db-95dc-2c86a53ecaef?SERVICE=WFS&Request=GetCapabilities> a rdfs:Resource .
+
+<https://inspire.govconnect.de/services/bsp/org.101.242dff13-04b5-40db-95dc-2c86a53ecaef/service/atom/id_predefined_dataset> a rdfs:Resource .
+
+<https://inspire.govconnect.de/store/data/buckets/org/101/242dff13-04b5-40db-95dc-2c86a53ecaef/zip> a rdfs:Resource .
+
+<http://dcat-ap.de/def/licenses/dl-zero-de/2.0> a dct:LicenseDocument ;
+    dct:type <http://purl.org/adms/licencetype/UnknownIPR> .
+
+<https://inspire.govconnect.de/ows/services/org.101.404d5846-2bf6-4255-b1a8-4922eeb81f19_wms/org.101.242dff13-04b5-40db-95dc-2c86a53ecaef?SERVICE=WMS&Request=GetCapabilities> a foaf:Document .
+

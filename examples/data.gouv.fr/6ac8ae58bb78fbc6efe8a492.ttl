@@ -1,0 +1,43 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix ns1: <http://spdx.org/rdf/terms#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://www.data.gouv.fr/datasets/6ac8ae58bb78fbc6efe8a492> a dcat:Dataset ;
+    dcterms:accessRights <http://publications.europa.eu/resource/authority/access-right/PUBLIC> ;
+    dcterms:accrualPeriodicity <http://purl.org/cld/freq/annual> ;
+    dcterms:created "2026-10-09T09:05:28.267000"^^xsd:dateTime ;
+    dcterms:description "Ce jeu de données répond aux spécifications du schéma Déclaration de l'acquisition de biens issus du réemploi, de la réutilisation ou intégrant des matières recyclées" ;
+    dcterms:identifier "6ac8ae58bb78fbc6efe8a492" ;
+    dcterms:issued "2026-10-09T09:05:28.267000"^^xsd:dateTime ;
+    dcterms:modified "2026-10-09T09:05:43.536000"^^xsd:dateTime ;
+    dcterms:publisher <https://www.data.gouv.fr/organizations/6863eff878c73b13a9070524> ;
+    dcterms:title "Déclaration de l'acquisition de biens issus du réemploi, de la réutilisation ou intégrant des matières recyclées (COMMUNE DE TOULON)" ;
+    dcat:distribution <https://www.data.gouv.fr/datasets/6ac8ae58bb78fbc6efe8a492?resource_id=5393bbcd-2d5e-4324-a3d4-bb075b91f40a> ;
+    dcat:landingPage <https://www.data.gouv.fr/datasets/declaration-de-lacquisition-de-biens-issus-du-reemploi-de-la-reutilisation-ou-integrant-des-matieres-recyclees-commune-de-toulon> .
+
+<http://publications.europa.eu/resource/authority/access-right/PUBLIC> a dcterms:RightsStatement .
+
+<https://www.data.gouv.fr/datasets/6ac8ae58bb78fbc6efe8a492?resource_id=5393bbcd-2d5e-4324-a3d4-bb075b91f40a> a dcat:Distribution ;
+    dcterms:description "Données saisies via le tableur" ;
+    dcterms:format "csv" ;
+    dcterms:identifier "5393bbcd-2d5e-4324-a3d4-bb075b91f40a" ;
+    dcterms:issued "2026-10-09T09:05:28.569000"^^xsd:dateTime ;
+    dcterms:modified "2026-10-09T09:05:28.708000"^^xsd:dateTime ;
+    dcterms:rights "License Not Specified" ;
+    dcterms:title "donnees-schema-declaration-biens-reemploi-reutilisation-recycle" ;
+    ns1:checksum [ a ns1:Checksum ;
+            ns1:algorithm ns1:checksumAlgorithm_sha1 ;
+            ns1:checksumValue "14a959265e2f6e2e9066d6c7b838adca36346a2c" ] ;
+    dcat:accessURL <https://www.data.gouv.fr/api/1/datasets/r/5393bbcd-2d5e-4324-a3d4-bb075b91f40a> ;
+    dcat:byteSize 1628 ;
+    dcat:downloadURL <https://static.data.gouv.fr/resources/declaration-de-lacquisition-de-biens-issus-du-reemploi-de-la-reutilisation-ou-integrant-des-matieres-recyclees-commune-de-toulon/20261009-090528/donnees-schema-declaration-biens-reemploi-reutilisation-recycle.csv> ;
+    dcat:mediaType "text/csv" .
+
+<https://www.data.gouv.fr/organizations/6863eff878c73b13a9070524> a foaf:Organization ;
+    rdfs:label "COMMUNE DE TOULON" ;
+    foaf:homepage <https://toulon.fr/> ;
+    foaf:name "COMMUNE DE TOULON" .
+

@@ -1,0 +1,69 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://www.data.gouv.fr/datasets/6aa851cabcb8ded10bde097a> a dcat:Dataset ;
+    dcterms:accessRights <http://publications.europa.eu/resource/authority/access-right/PUBLIC> ;
+    dcterms:accrualPeriodicity <http://publications.europa.eu/resource/authority/frequency/AS_NEEDED> ;
+    dcterms:created "2026-09-14T19:58:02.794000"^^xsd:dateTime ;
+    dcterms:description """Ce jeu de données recense les mesures fiscales concernant les particuliers
+annoncées par les candidats déclarés à l'élection présidentielle française
+de 2027.
+
+Chaque mesure est documentée par : son libellé, son domaine fiscal (impôt
+sur le revenu, TVA, patrimoine, succession, CSG, cotisations, fiscalité
+locale), son effet pour un particulier, son chiffrage lorsqu'il existe avec
+son unité et son origine (candidat ou tiers), son statut (confirmée, évoquée,
+abandonnée), la date de la déclaration et l'URL de la source primaire.
+
+Les mesures relatives à la fiscalité des entreprises ne sont pas incluses.
+
+Méthodologie : seules les déclarations publiques identifiables et datées sont
+retenues. Les chiffrages sont distingués selon leur origine. Les mesures
+annoncées sans modalité précise figurent avec le statut correspondant, sans
+chiffrage attribué.
+
+Les données sont mises à jour au fil des annonces de campagne. La ressource
+pointe vers l'export JSON du site, actualisé automatiquement.
+
+Méthodologie détaillée : <https://lafacture2027.fr/methodologie>
+""" ;
+    dcterms:identifier "6aa851cabcb8ded10bde097a" ;
+    dcterms:issued "2026-09-14T19:58:02.794000"^^xsd:dateTime ;
+    dcterms:modified "2026-09-14T19:58:10.560000"^^xsd:dateTime ;
+    dcterms:publisher <https://www.data.gouv.fr/users/6aa84fd24b91219a252282df> ;
+    dcterms:temporal [ a dcterms:PeriodOfTime ;
+            dcat:endDate "2027-12-31"^^xsd:date ;
+            dcat:startDate "2026-01-01"^^xsd:date ] ;
+    dcterms:title "Mesures fiscales des candidats à l'élection présidentielle 2027" ;
+    skos:altLabel "LaFacture2027" ;
+    dcat:distribution <https://www.data.gouv.fr/datasets/6aa851cabcb8ded10bde097a?resource_id=0a352c74-2f1e-415b-821b-049d5bd6f957> ;
+    dcat:keyword "elections",
+        "fiscalite",
+        "impot",
+        "impots",
+        "presidentielle-2027",
+        "programme-politique" ;
+    dcat:landingPage <https://www.data.gouv.fr/datasets/mesures-fiscales-des-candidats-a-lelection-presidentielle-2027> .
+
+<http://publications.europa.eu/resource/authority/access-right/PUBLIC> a dcterms:RightsStatement .
+
+<https://www.data.gouv.fr/datasets/6aa851cabcb8ded10bde097a?resource_id=0a352c74-2f1e-415b-821b-049d5bd6f957> a dcat:Distribution ;
+    dcterms:description """Export JSON des mesures fiscales des candidats, mis à jour automatiquement depuis le site source. Contient la liste des candidats et l'ensemble des mesures avec leur chiffrage, leur statut, leur date de déclaration et l'URL de leur source primaire.
+""" ;
+    dcterms:format "json" ;
+    dcterms:identifier "0a352c74-2f1e-415b-821b-049d5bd6f957" ;
+    dcterms:issued "2026-09-14T19:58:03.303000"^^xsd:dateTime ;
+    dcterms:license <https://www.etalab.gouv.fr/licence-ouverte-open-licence> ;
+    dcterms:modified "2026-12-04T19:29:49.769355"^^xsd:dateTime ;
+    dcterms:title "Mesures fiscales des candidats (JSON)" ;
+    dcat:accessURL <https://www.data.gouv.fr/api/1/datasets/r/0a352c74-2f1e-415b-821b-049d5bd6f957> ;
+    dcat:downloadURL <https://lafacture2027.fr/api/donnees> .
+
+<https://www.data.gouv.fr/users/6aa84fd24b91219a252282df> a foaf:Person ;
+    rdfs:label "Nicolas MARTEL" ;
+    foaf:name "Nicolas MARTEL" .
+

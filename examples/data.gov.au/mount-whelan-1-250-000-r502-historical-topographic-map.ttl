@@ -1,0 +1,44 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix gsp: <http://www.opengis.net/ont/geosparql#> .
+@prefix locn: <http://www.w3.org/ns/locn#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://data.gov.au/dataset/9c6b9281-bcb4-48cc-ba4f-05def628ea7f> a dcat:Dataset ;
+    dct:description "The R502 series of maps has been replaced by the National Topographic Map Series (NTMS). The R502 series consists of 542 map sheets and covers Australia at a scale of 1:250,000. It was compiled from aerial photography, but only about one quarter of the series was contoured. The standard sheet size is 1 degree of latitude by 1.5 degrees of longitude. Transverse Mercator map projection and Clark 1858 datum were used. Coverage of the country was completed in 1968." ;
+    dct:identifier "9c6b9281-bcb4-48cc-ba4f-05def628ea7f" ;
+    dct:issued "2025-10-16T17:52:06.112427"^^xsd:dateTime ;
+    dct:language "eng" ;
+    dct:modified "2025-10-16T17:52:06.112434"^^xsd:dateTime ;
+    dct:publisher <https://data.gov.au/organization/91f054ec-d0c3-4d42-a89a-5daa2c7a6818> ;
+    dct:spatial [ a dct:Location ;
+            locn:geometry "POLYGON ((138.0000 -24.0000, 139.5000 -24.0000, 139.5000 -23.0000, 138.0000 -23.0000, 138.0000 -24.0000))"^^gsp:wktLiteral ] ;
+    dct:title "Mount Whelan 1:250 000, R502 historical topographic map" ;
+    dcat:distribution <https://data.gov.au/dataset/9c6b9281-bcb4-48cc-ba4f-05def628ea7f/resource/7069ee1d-f71e-4913-8404-3a7de5c76ddb>,
+        <https://data.gov.au/dataset/9c6b9281-bcb4-48cc-ba4f-05def628ea7f/resource/fe2865bb-f25a-40c3-93cb-dc95ae20c0d5> ;
+    dcat:keyword "250K scale",
+        "AU_QLD",
+        "Published_External",
+        "Topographic Map",
+        "Topology" .
+
+<https://data.gov.au/dataset/9c6b9281-bcb4-48cc-ba4f-05def628ea7f/resource/7069ee1d-f71e-4913-8404-3a7de5c76ddb> a dcat:Distribution ;
+    dct:description "Download the file (jpg)" ;
+    dct:format "JPEG" ;
+    dct:issued "2025-10-16T17:52:06.113630"^^xsd:dateTime ;
+    dct:modified "2025-10-16T17:52:06.105756"^^xsd:dateTime ;
+    dct:title "Download the file (jpg)" ;
+    dcat:accessURL <https://d28rz98at9flks.cloudfront.net/77883/SF54-13_MOUNT_WHELAN_250K_R502_ed2.jpg> .
+
+<https://data.gov.au/dataset/9c6b9281-bcb4-48cc-ba4f-05def628ea7f/resource/fe2865bb-f25a-40c3-93cb-dc95ae20c0d5> a dcat:Distribution ;
+    dct:format "HTML" ;
+    dct:issued "2025-10-16T17:52:06.113634"^^xsd:dateTime ;
+    dct:modified "2025-10-16T17:52:06.105892"^^xsd:dateTime ;
+    dct:title "Unnamed resource" ;
+    dcat:accessURL <http://www.abs.gov.au/ausstats/abs@.nsf/Latestproducts/1297.0Main%20Features32008?opendocument&tabname=Summary&prodno=1297.0&issue=2008&num=&view=> .
+
+<https://data.gov.au/organization/91f054ec-d0c3-4d42-a89a-5daa2c7a6818> a foaf:Agent ;
+    foaf:mbox "clientservices@ga.gov.au" ;
+    foaf:name "Geoscience Australia Data" .
+

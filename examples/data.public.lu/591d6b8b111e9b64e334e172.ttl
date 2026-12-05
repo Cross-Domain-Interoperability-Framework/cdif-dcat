@@ -1,0 +1,41 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://data.public.lu/datasets/591d6b8b111e9b64e334e172/> a dcat:Dataset ;
+    dct:accrualPeriodicity <http://publications.europa.eu/resource/authority/frequency/ANNUAL> ;
+    dct:description "Rapports annuels des systèmes de contrôle 2014 - Matériaux en contact avec les denrées alimentaires" ;
+    dct:identifier "591d6b8b111e9b64e334e172" ;
+    dct:issued "2017-05-18T11:38:19.930000"^^xsd:dateTime ;
+    dct:modified "2025-12-31T14:23:15.342000"^^xsd:dateTime ;
+    dct:publisher <https://data.public.lu/organizations/597ad8da111e9b6a46c105f9/> ;
+    dct:title "Rapports annuels des systèmes de contrôle 2014 - Matériaux en contact avec les denrées alimentaires" ;
+    dcat:distribution <https://data.public.lu/datasets/591d6b8b111e9b64e334e172/#resource-04fd0c79-78ea-4058-8252-f9ebe36c6dfb> ;
+    dcat:keyword "alimentation",
+        "control",
+        "controle",
+        "food",
+        "health",
+        "nutrition",
+        "sante" .
+
+<https://data.public.lu/datasets/591d6b8b111e9b64e334e172/#resource-04fd0c79-78ea-4058-8252-f9ebe36c6dfb> a dcat:Distribution ;
+    dct:description """L’objectif  de  cette  campagne  était  de  contrôler  le  respect  des  limites  maximales  dans  
+les denrées alimentaires en fonction des règlementations existantes dans le domaine.""" ;
+    dct:format "pdf" ;
+    dct:identifier "04fd0c79-78ea-4058-8252-f9ebe36c6dfb" ;
+    dct:issued "2017-05-18T11:39:11.391000"^^xsd:dateTime ;
+    dct:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
+    dct:modified "2025-12-31T14:23:15.326000"^^xsd:dateTime ;
+    dct:rights "Creative Commons Zero (CC0)" ;
+    dct:title "Rapport annuel SC16: Matériaux en contact avec les denrées alimentaires" ;
+    dcat:accessURL <https://data.public.lu/fr/datasets/r/04fd0c79-78ea-4058-8252-f9ebe36c6dfb> ;
+    dcat:downloadURL <https://securite-alimentaire.public.lu/dam-assets/fr/organisme/pcnp/rpt/2014/Rpt_sc_annuel/DOC-153-FCM.pdf> .
+
+<https://data.public.lu/organizations/597ad8da111e9b6a46c105f9/> a foaf:Organization ;
+    rdfs:label "Administration luxembourgeoise vétérinaire et alimentaire" ;
+    foaf:homepage <https://securite-alimentaire.public.lu/> ;
+    foaf:name "Administration luxembourgeoise vétérinaire et alimentaire" .
+

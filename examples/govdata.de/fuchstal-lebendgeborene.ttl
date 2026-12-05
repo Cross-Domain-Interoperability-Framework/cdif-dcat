@@ -1,0 +1,111 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcatde: <http://dcat-ap.de/def/dcatde/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://open.bydata.de/api/hub/repo/datasets/12612-003-09181121> a dcat:Dataset ;
+    dcatde:contributorID <http://dcat-ap.de/def/contributors/GenesisDestatis>,
+        <http://dcat-ap.de/def/contributors/openDataBayern> ;
+    dcatde:politicalGeocodingLevelURI <http://dcat-ap.de/def/politicalGeocoding/Level/municipality> ;
+    dct:description "Gemeinden, Lebendgeborene, Geschlecht, Jahr" ;
+    dct:identifier "12612-003-09181121" ;
+    dct:isReferencedBy <https://app.23degrees.io/view/0bi0l2jmSNHFEMhF-bar-stacked-vertical-lebendgeborene-oberfranken?filter=eyJmaWVsZE5hbWUiOiAiYTAiLCAiZmlsdGVyVmFsdWUiOiAiRnVjaHN0YWwifQ%3D%3D> ;
+    dct:issued "2024-02-14T19:41:13"^^xsd:dateTime ;
+    dct:modified "2024-02-14T19:41:13"^^xsd:dateTime ;
+    dct:publisher [ a foaf:Agent ;
+            foaf:name "Bayerisches Landesamt für Statistik" ] ;
+    dct:relation <https://open.bydata.de/datasets/12612-003-d> ;
+    dct:title "Fuchstal: Lebendgeborene" ;
+    dcat:contactPoint [ a vcard:Organization ;
+            vcard:fn "Bayerisches Landesamt für Statistik" ;
+            vcard:hasEmail <mailto:https://www.statistik.bayern.de/kontakt> ] ;
+    dcat:distribution <https://open.bydata.de/api/hub/repo/distributions/32e96466-e81a-4ecf-80b7-fec7840cdcd8>,
+        <https://open.bydata.de/api/hub/repo/distributions/73309ae4-f9c1-47a0-a906-b97d7de2d3c4>,
+        <https://open.bydata.de/api/hub/repo/distributions/bdfe974e-7238-4491-bfa0-2e7751af0085>,
+        <https://open.bydata.de/api/hub/repo/distributions/f60e1f4e-e884-4960-9847-7cc89ac41408> ;
+    dcat:keyword "berichtsjahr",
+        "fuchstal",
+        "gemeinden-bayerns-einschl.-gemeindefreie-gebiete",
+        "geschlecht",
+        "lebendgeborene",
+        "männlich",
+        "statistik-der-geburten",
+        "weiblich" ;
+    dcat:theme <http://publications.europa.eu/resource/authority/data-theme/SOCI> .
+
+<http://publications.europa.eu/resource/authority/file-type/XLS> a dct:MediaTypeOrExtent .
+
+<http://publications.europa.eu/resource/authority/file-type/XML> a dct:MediaTypeOrExtent .
+
+<https://app.23degrees.io/view/0bi0l2jmSNHFEMhF-bar-stacked-vertical-lebendgeborene-oberfranken?filter=eyJmaWVsZE5hbWUiOiAiYTAiLCAiZmlsdGVyVmFsdWUiOiAiRnVjaHN0YWwifQ%3D%3D> a rdfs:Resource .
+
+<https://open.bydata.de/api/hub/repo/distributions/32e96466-e81a-4ecf-80b7-fec7840cdcd8> a dcat:Distribution ;
+    dct:description "Lebendgeborene: Gemeinden, Lebendgeborene, Geschlecht, Jahr" ;
+    dct:format <http://publications.europa.eu/resource/authority/file-type/CSV> ;
+    dct:issued "2026-11-11T10:34:42.079483"^^xsd:dateTime ;
+    dct:language <http://publications.europa.eu/resource/authority/language/DEU> ;
+    dct:license <http://dcat-ap.de/def/licenses/cc-by/4.0> ;
+    dct:modified "2026-11-09T23:05:15"^^xsd:dateTime ;
+    dct:title "Lebendgeborene - CSV" ;
+    dcat:accessURL <https://www.statistikdaten.bayern.de/genesis/online?operation=download&code=12612-003z&option=csv&regionalschluessel=09181121&regionalmerkmal=GEMEIN> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> .
+
+<https://open.bydata.de/api/hub/repo/distributions/73309ae4-f9c1-47a0-a906-b97d7de2d3c4> a dcat:Distribution ;
+    dct:description "Lebendgeborene: Gemeinden, Lebendgeborene, Geschlecht, Jahr" ;
+    dct:format <http://publications.europa.eu/resource/authority/file-type/CSV> ;
+    dct:issued "2026-11-11T10:34:42.079492"^^xsd:dateTime ;
+    dct:language <http://publications.europa.eu/resource/authority/language/DEU> ;
+    dct:license <http://dcat-ap.de/def/licenses/cc-by/4.0> ;
+    dct:modified "2026-11-09T23:05:15"^^xsd:dateTime ;
+    dct:title "Lebendgeborene - Flat CSV" ;
+    dcat:accessURL <https://www.statistikdaten.bayern.de/genesis/online?operation=download&code=12612-003z&option=ffcsv&regionalschluessel=09181121&regionalmerkmal=GEMEIN> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> .
+
+<https://open.bydata.de/api/hub/repo/distributions/bdfe974e-7238-4491-bfa0-2e7751af0085> a dcat:Distribution ;
+    dct:description "Lebendgeborene: Gemeinden, Lebendgeborene, Geschlecht, Jahr" ;
+    dct:format <http://publications.europa.eu/resource/authority/file-type/XLS> ;
+    dct:issued "2026-11-11T10:34:42.079494"^^xsd:dateTime ;
+    dct:language <http://publications.europa.eu/resource/authority/language/DEU> ;
+    dct:license <http://dcat-ap.de/def/licenses/cc-by/4.0> ;
+    dct:modified "2026-11-09T23:05:15"^^xsd:dateTime ;
+    dct:title "Lebendgeborene - XLSX" ;
+    dcat:accessURL <https://www.statistikdaten.bayern.de/genesis/online?operation=download&code=12612-003z&option=xlsx&regionalschluessel=09181121&regionalmerkmal=GEMEIN> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/xlsx> .
+
+<https://open.bydata.de/api/hub/repo/distributions/f60e1f4e-e884-4960-9847-7cc89ac41408> a dcat:Distribution ;
+    dct:description "Lebendgeborene: Gemeinden, Lebendgeborene, Geschlecht, Jahr" ;
+    dct:format <http://publications.europa.eu/resource/authority/file-type/XML> ;
+    dct:issued "2026-11-11T10:34:42.079490"^^xsd:dateTime ;
+    dct:language <http://publications.europa.eu/resource/authority/language/DEU> ;
+    dct:license <http://dcat-ap.de/def/licenses/cc-by/4.0> ;
+    dct:modified "2026-11-09T23:05:15"^^xsd:dateTime ;
+    dct:title "Lebendgeborene - XML" ;
+    dcat:accessURL <https://www.statistikdaten.bayern.de/genesis/online?operation=download&code=12612-003z&option=xml&regionalschluessel=09181121&regionalmerkmal=GEMEIN> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/xml> .
+
+<https://open.bydata.de/datasets/12612-003-d> a rdfs:Resource .
+
+<https://www.iana.org/assignments/media-types/text/xlsx> a dct:MediaType .
+
+<https://www.iana.org/assignments/media-types/text/xml> a dct:MediaType .
+
+<https://www.statistikdaten.bayern.de/genesis/online?operation=download&code=12612-003z&option=csv&regionalschluessel=09181121&regionalmerkmal=GEMEIN> a rdfs:Resource .
+
+<https://www.statistikdaten.bayern.de/genesis/online?operation=download&code=12612-003z&option=ffcsv&regionalschluessel=09181121&regionalmerkmal=GEMEIN> a rdfs:Resource .
+
+<https://www.statistikdaten.bayern.de/genesis/online?operation=download&code=12612-003z&option=xlsx&regionalschluessel=09181121&regionalmerkmal=GEMEIN> a rdfs:Resource .
+
+<https://www.statistikdaten.bayern.de/genesis/online?operation=download&code=12612-003z&option=xml&regionalschluessel=09181121&regionalmerkmal=GEMEIN> a rdfs:Resource .
+
+<http://publications.europa.eu/resource/authority/file-type/CSV> a dct:MediaTypeOrExtent .
+
+<https://www.iana.org/assignments/media-types/text/csv> a dct:MediaType .
+
+<http://dcat-ap.de/def/licenses/cc-by/4.0> a dct:LicenseDocument ;
+    dct:type <http://purl.org/adms/licencetype/UnknownIPR> .
+
+<http://publications.europa.eu/resource/authority/language/DEU> a dct:LinguisticSystem .
+

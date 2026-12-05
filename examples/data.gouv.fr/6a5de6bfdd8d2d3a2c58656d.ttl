@@ -1,0 +1,49 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix ns1: <http://spdx.org/rdf/terms#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://www.data.gouv.fr/datasets/6a5de6bfdd8d2d3a2c58656d> a dcat:Dataset ;
+    dcterms:accessRights <http://publications.europa.eu/resource/authority/access-right/PUBLIC> ;
+    dcterms:accrualPeriodicity <http://publications.europa.eu/resource/authority/frequency/UNKNOWN> ;
+    dcterms:created "2026-07-20T09:13:34.515000"^^xsd:dateTime ;
+    dcterms:description """L'arrêté du 14 avril 2017 (https://www.legifrance.gouv.fr/eli/arrete/2017/4/14/ECFM1637256A/jo/texte), modifié par l'arrêté du 27 juillet 2018 (https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=JORFTEXT000037282994&amp;dateTexte=&amp;categorieLien=id), impose à tous les acheteurs publics la publication des données essentielles de la commande publique. Ainsi, à partir du 1er octobre 2018, les acheteurs publics doivent publier les données d'attribution au plus tard deux mois après la notification du marché.
+
+La structure des données est définie par des schémas XML et JSON (https://github.com/etalab/format-commande-publique) qui appliquent les exigences des arrêtés.
+
+Pour plus d'informations, vous pouvez consulter la page thématique (https://www.economie.gouv.fr/daj/ouverture-des-donnees-commande-publique) sur le site de la direction des affaires juridiques.""" ;
+    dcterms:identifier "6a5de6bfdd8d2d3a2c58656d" ;
+    dcterms:issued "2026-07-20T09:13:34.515000"^^xsd:dateTime ;
+    dcterms:modified "2026-07-20T09:13:37.635000"^^xsd:dateTime ;
+    dcterms:publisher <https://www.data.gouv.fr/organizations/60784425bed18cfaefe5e653> ;
+    dcterms:title "Données essentielles des marchés publics - Région Auvergne Rhône-Alpes" ;
+    dcat:distribution <https://www.data.gouv.fr/datasets/6a5de6bfdd8d2d3a2c58656d?resource_id=48a9df86-26ad-44ec-b139-ef5c06fd7af6> ;
+    dcat:keyword "commande-publique",
+        "donnees-essentielles" ;
+    dcat:landingPage <https://www.data.gouv.fr/datasets/donnees-essentielles-des-marches-publics-region-auvergne-rhone-alpes-1781> .
+
+<http://publications.europa.eu/resource/authority/access-right/PUBLIC> a dcterms:RightsStatement .
+
+<https://www.data.gouv.fr/datasets/6a5de6bfdd8d2d3a2c58656d?resource_id=48a9df86-26ad-44ec-b139-ef5c06fd7af6> a dcat:Distribution ;
+    dcterms:description "None" ;
+    dcterms:format "json" ;
+    dcterms:identifier "48a9df86-26ad-44ec-b139-ef5c06fd7af6" ;
+    dcterms:issued "2026-07-20T09:13:37.632000"^^xsd:dateTime ;
+    dcterms:license <https://www.etalab.gouv.fr/wp-content/uploads/2014/05/Licence_Ouverte.pdf> ;
+    dcterms:modified "2026-07-20T11:13:37.587000"^^xsd:dateTime ;
+    dcterms:title "decp-20005376700014-2026-07-20-01.json" ;
+    ns1:checksum [ a ns1:Checksum ;
+            ns1:algorithm ns1:checksumAlgorithm_sha1 ;
+            ns1:checksumValue "0dddb40ac0aca2be938add478ccf9fcdf0e415b7" ] ;
+    dcat:accessURL <https://www.data.gouv.fr/api/1/datasets/r/48a9df86-26ad-44ec-b139-ef5c06fd7af6> ;
+    dcat:byteSize 1305 ;
+    dcat:downloadURL <https://static.data.gouv.fr/resources/donnees-essentielles-des-marches-publics-region-auvergne-rhone-alpes-1781/20260720-091337/decp-20005376700014-2026-07-20-01.json> ;
+    dcat:mediaType "application/json" .
+
+<https://www.data.gouv.fr/organizations/60784425bed18cfaefe5e653> a foaf:Organization ;
+    rdfs:label "Région Auvergne-Rhône-Alpes" ;
+    foaf:homepage <https://www.auvergnerhonealpes.fr/> ;
+    foaf:name "Région Auvergne-Rhône-Alpes" .
+

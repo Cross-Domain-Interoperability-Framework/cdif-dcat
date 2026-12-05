@@ -1,0 +1,50 @@
+PREFIX dcat:   <http://www.w3.org/ns/dcat#>
+PREFIX dcatap: <http://data.europa.eu/r5r/>
+PREFIX dct:    <http://purl.org/dc/terms/>
+PREFIX foaf:   <http://xmlns.com/foaf/0.1/>
+PREFIX rdf:    <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX vcard:  <http://www.w3.org/2006/vcard/ns#>
+
+<https://data.gov.cz/zdroj/datové-sady/inventární-seznam/agendy/A1046/subjekty-a-objekty-údajů/1046-20/kontaktní-bod>
+        rdf:type        vcard:Organization;
+        vcard:fn        "Digitální a informační agentura"@cs;
+        vcard:hasEmail  <mailto:otevrenadata@dia.gov.cz> .
+
+<http://data.europa.eu/88u/dataset/https-data-gov-cz-zdroj-datove-sady-inventa-rni-seznam-agendy-a1046-subjekty-a-objekty-u-daju-1046-20>
+        rdf:type                      dcat:Dataset;
+        dcatap:applicableLegislation  <http://data.europa.eu/eli/reg/2022/868/oj>;
+        dct:accessRights              <http://publications.europa.eu/resource/authority/access-right/RESTRICTED>;
+        dct:accrualPeriodicity        <http://publications.europa.eu/resource/authority/frequency/UNKNOWN>;
+        dct:description               "Datová sada obsahuje informace o subjektu/objektu práva a jeho vlastnostech, který je veden v agendě A1046: Agenda řidičů.\n Základní popis: Údaje o žádosti o vydání řidičského průkazu.\nEvidované vlastnosti/údaje:\n1046-20-1: Datum žádosti\n1046-20-10: Způsob podání žádosti\n1046-20-11: Datum aktivace\n1046-20-12: Adresa výdejního místa\n1046-20-13: Identifikátor zásilky\n1046-20-14: Žádost o řidičský průkaz je reklamována\n1046-20-2: Důvod\n1046-20-3: Poplatek\n1046-20-4: Stav\n1046-20-5: Identifikátor\n1046-20-6: Má typ\n1046-20-7: Číslo dokladu, pokud byl již na základě dané žádosti vyroben\n1046-20-8: Fotografie\n1046-20-9: Podpis"@cs;
+        dct:publisher                 <https://rpp-opendata.egon.gov.cz/odrpp/zdroj/orgán-veřejné-moci/17651921>;
+        dct:spatial                   <http://publications.europa.eu/resource/authority/country/CZE> , <https://linked.cuzk.cz/resource/ruian/stat/1>;
+        dct:title                     "1046-20: Žádost o řidičský průkaz"@cs;
+        dcat:contactPoint             <https://data.gov.cz/zdroj/datové-sady/inventární-seznam/agendy/A1046/subjekty-a-objekty-údajů/1046-20/kontaktní-bod>;
+        dcat:distribution             <http://data.europa.eu/88u/distribution/2374e4b2-9bbc-4c15-b035-6b8865bb7da7>;
+        dcat:inSeries                 <http://data.europa.eu/88u/series/https-data-gov-cz-zdroj-datove-sady-inventa-rni-seznam-agendy-a1046>;
+        dcat:keyword                  "Žádost o řidičský průkaz"@cs , "Agenda řidičů"@cs;
+        dcat:theme                    <http://publications.europa.eu/resource/authority/data-theme/GOVE> .
+
+<https://data.gov.cz/zdroj/datové-sady/inventární-seznam/agendy/A1046/subjekty-a-objekty-údajů/1046-20/distribuce/1/podmínky-užití>
+        rdf:type  <https://data.gov.cz/slovník/podmínky-užití/Specifikace>;
+        <https://data.gov.cz/slovník/podmínky-užití/autorské-dílo>
+                <https://data.gov.cz/podmínky-užití/neobsahuje-autorská-díla/>;
+        <https://data.gov.cz/slovník/podmínky-užití/databáze-chráněná-zvláštními-právy>
+                <https://data.gov.cz/podmínky-užití/není-chráněna-zvláštním-právem-pořizovatele-databáze/>;
+        <https://data.gov.cz/slovník/podmínky-užití/databáze-jako-autorské-dílo>
+                <https://data.gov.cz/podmínky-užití/není-autorskoprávně-chráněnou-databází/>;
+        <https://data.gov.cz/slovník/podmínky-užití/osobní-údaje>
+                <https://data.gov.cz/podmínky-užití/není-specifikováno-zda-obsahuje-osobní-údaje/> .
+
+<http://data.europa.eu/88u/distribution/2374e4b2-9bbc-4c15-b035-6b8865bb7da7>
+        rdf:type                      dcat:Distribution;
+        dcatap:applicableLegislation  <http://data.europa.eu/eli/reg/2022/868/oj>;
+        dct:format                    <http://publications.europa.eu/resource/authority/file-type/XML>;
+        dct:license                   <https://data.gov.cz/zdroj/datové-sady/inventární-seznam/agendy/A1046/subjekty-a-objekty-údajů/1046-20/distribuce/1/podmínky-užití>;
+        dcat:accessURL                <https://data.gov.cz/dga-žádost-o-přístup/>;
+        <https://data.gov.cz/slovník/podmínky-užití/specifikace>
+                <https://data.gov.cz/zdroj/datové-sady/inventární-seznam/agendy/A1046/subjekty-a-objekty-údajů/1046-20/distribuce/1/podmínky-užití> .
+
+<https://rpp-opendata.egon.gov.cz/odrpp/zdroj/orgán-veřejné-moci/17651921>
+        rdf:type   foaf:Agent;
+        foaf:name  "Digitální a informační agentura"@cs .

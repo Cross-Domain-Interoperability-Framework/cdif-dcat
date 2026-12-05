@@ -1,0 +1,94 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://data.gov.ie/dataset/6d523f21-f8df-408b-b4f5-764bd8f070af> a dcat:Dataset ;
+    dct:created "2023-10-03T09:55:01"^^xsd:dateTime ;
+    dct:description "Speakers of foreign languages by ability to speak English"@en ;
+    dct:identifier "6d523f21-f8df-408b-b4f5-764bd8f070af" ;
+    dct:issued "2023-10-03T09:55:01"^^xsd:dateTime ;
+    dct:language <http://publications.europa.eu/resource/authority/language/ENG> ;
+    dct:modified "2024-05-15T08:31:16"^^xsd:dateTime ;
+    dct:publisher <https://data.gov.ie/organization/central-statistics-office> ;
+    dct:title "SAP2011T2T6PROV - Speakers of foreign languages by ability to speak English"@en ;
+    dcat:contactPoint [ a vcard:Organization ;
+            vcard:hasEmail <mailto:census@cso.ie> ],
+        [ a vcard:Organization ;
+            vcard:hasTelephone "(+353) 1 895 1460" ] ;
+    dcat:distribution <https://data.gov.ie/dataset/6d523f21-f8df-408b-b4f5-764bd8f070af/resource/7a73dfc9-bbbe-4483-83b3-3065aec7165f>,
+        <https://data.gov.ie/dataset/6d523f21-f8df-408b-b4f5-764bd8f070af/resource/b5e6226a-c6a8-41d5-9e71-d627b5ef08c5>,
+        <https://data.gov.ie/dataset/6d523f21-f8df-408b-b4f5-764bd8f070af/resource/dd033bda-0168-49d0-8a7e-ff2ee108ffd9>,
+        <https://data.gov.ie/dataset/6d523f21-f8df-408b-b4f5-764bd8f070af/resource/f00a8e59-5832-4676-b56f-56fbf39ed522> ;
+    dcat:keyword "SAP2011T2T6PROV",
+        "cso",
+        "sapmap-2011" ;
+    dcat:landingPage <https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/SAP2011T2T6PROV/JSON-stat/2.0/en> ;
+    dcat:theme <Government>,
+        <http://publications.europa.eu/resource/authority/data-theme/GOVE> .
+
+<http://publications.europa.eu/resource/authority/language/ENG> a dct:LinguisticSystem .
+
+<https://data.gov.ie/dataset/6d523f21-f8df-408b-b4f5-764bd8f070af/resource/7a73dfc9-bbbe-4483-83b3-3065aec7165f> a dcat:Distribution ;
+    dct:format [ a dct:MediaTypeOrExtent ;
+            rdfs:label "json-stat" ;
+            rdf:value "json-stat" ] ;
+    dct:issued "2024-05-15T08:31:16"^^xsd:dateTime ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:modified "2024-05-15T08:31:16"^^xsd:dateTime ;
+    dct:title "Speakers of foreign languages by ability to speak English" ;
+    dcat:accessURL <https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/SAP2011T2T6PROV/JSON-stat/1.0/en> ;
+    dcat:downloadURL <https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/SAP2011T2T6PROV/JSON-stat/1.0/en> .
+
+<https://data.gov.ie/dataset/6d523f21-f8df-408b-b4f5-764bd8f070af/resource/b5e6226a-c6a8-41d5-9e71-d627b5ef08c5> a dcat:Distribution ;
+    dct:format [ a dct:MediaTypeOrExtent ;
+            rdfs:label "XLSX" ;
+            rdf:value "XLSX" ] ;
+    dct:issued "2024-05-15T08:31:16"^^xsd:dateTime ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:modified "2024-05-15T08:31:16"^^xsd:dateTime ;
+    dct:title "Speakers of foreign languages by ability to speak English" ;
+    dcat:accessURL <https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/SAP2011T2T6PROV/XLSX/2007/en> ;
+    dcat:downloadURL <https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/SAP2011T2T6PROV/XLSX/2007/en> .
+
+<https://data.gov.ie/dataset/6d523f21-f8df-408b-b4f5-764bd8f070af/resource/dd033bda-0168-49d0-8a7e-ff2ee108ffd9> a dcat:Distribution ;
+    dct:format [ a dct:MediaTypeOrExtent ;
+            rdfs:label "CSV" ;
+            rdf:value "CSV" ] ;
+    dct:issued "2024-05-15T08:31:16"^^xsd:dateTime ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:modified "2024-05-15T08:31:16"^^xsd:dateTime ;
+    dct:title "Speakers of foreign languages by ability to speak English" ;
+    dcat:accessURL <https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/SAP2011T2T6PROV/CSV/1.0/en> ;
+    dcat:downloadURL <https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/SAP2011T2T6PROV/CSV/1.0/en> .
+
+<https://data.gov.ie/dataset/6d523f21-f8df-408b-b4f5-764bd8f070af/resource/f00a8e59-5832-4676-b56f-56fbf39ed522> a dcat:Distribution ;
+    dct:format [ a dct:MediaTypeOrExtent ;
+            rdfs:label "px" ;
+            rdf:value "px" ] ;
+    dct:issued "2024-05-15T08:31:16"^^xsd:dateTime ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:modified "2024-05-15T08:31:16"^^xsd:dateTime ;
+    dct:title "Speakers of foreign languages by ability to speak English" ;
+    dcat:accessURL <https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/SAP2011T2T6PROV/PX/2013/en> ;
+    dcat:downloadURL <https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/SAP2011T2T6PROV/PX/2013/en> .
+
+<https://data.gov.ie/organization/central-statistics-office> a foaf:Agent ;
+    foaf:name "Central Statistics Office" .
+
+<https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/SAP2011T2T6PROV/JSON-stat/2.0/en> a foaf:Document .
+
+<https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/SAP2011T2T6PROV/CSV/1.0/en> a rdfs:Resource .
+
+<https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/SAP2011T2T6PROV/JSON-stat/1.0/en> a rdfs:Resource .
+
+<https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/SAP2011T2T6PROV/PX/2013/en> a rdfs:Resource .
+
+<https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/SAP2011T2T6PROV/XLSX/2007/en> a rdfs:Resource .
+
+<https://creativecommons.org/licenses/by/4.0/> a dct:LicenseDocument ;
+    dct:type <http://purl.org/adms/licencetype/UnknownIPR> .
+

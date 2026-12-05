@@ -1,0 +1,82 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://open.canada.ca/dataset/ff5736fb-94e4-4bde-953a-34f43d0d47f8> a dcat:Dataset ;
+    dct:accrualPeriodicity "as_needed" ;
+    dct:description "<p>Survey of advanced technology, use of quality management practices, by North American Industry Classification System (NAICS) and enterprise size for Canada and certain provinces, in 2014.</p>"@en,
+        "<p>Enquête sur les technologies de pointe, utilisation de pratiques de gestion de la qualité, selon le système de classification des industries de l'Amérique du Nord (SCIAN) et la taille de l'entreprise pour le Canada et certaines provinces, en 2014.</p>"@fr ;
+    dct:identifier "ff5736fb-94e4-4bde-953a-34f43d0d47f8" ;
+    dct:issued "2018-06-27T14:53:05.914304"^^xsd:dateTime ;
+    dct:modified "2023-01-17T19:36:04.735733"^^xsd:dateTime ;
+    dct:publisher <https://open.canada.ca/organization/A0F0FCFC-BC3B-4696-8B6D-E7E411D55BAC> ;
+    dct:title "Use of quality management practices, by industry and enterprise size"@en,
+        "Utilisation de pratiques de gestion de la qualité, selon l'industrie et la taille de l'entreprise"@fr ;
+    dcat:contactPoint [ a vcard:Organization ;
+            vcard:hasEmail <mailto:infostats@statcan.gc.ca> ] ;
+    dcat:distribution <https://open.canada.ca/dataset/ff5736fb-94e4-4bde-953a-34f43d0d47f8/resource/22077a31-cf0d-4c13-b7f0-def82c309564>,
+        <https://open.canada.ca/dataset/ff5736fb-94e4-4bde-953a-34f43d0d47f8/resource/720b5ec7-f0ff-42c8-be14-d609810526f1>,
+        <https://open.canada.ca/dataset/ff5736fb-94e4-4bde-953a-34f43d0d47f8/resource/98c2eaad-3d81-448f-a444-4c41256549f4>,
+        <https://open.canada.ca/dataset/ff5736fb-94e4-4bde-953a-34f43d0d47f8/resource/992727d7-0999-4274-889f-94cc447c7348>,
+        <https://open.canada.ca/dataset/ff5736fb-94e4-4bde-953a-34f43d0d47f8/resource/dc5b46da-39ea-4a90-b92c-04f90734b71c> ;
+    dcat:keyword "innovation and business strategy"@en,
+        "products and processes"@en,
+        "science and technology"@en,
+        "table"@en,
+        "innovation et stratégies d'entreprise"@fr,
+        "produits et processus"@fr,
+        "sciences et technologie"@fr,
+        "tableau"@fr .
+
+<https://open.canada.ca/dataset/ff5736fb-94e4-4bde-953a-34f43d0d47f8/resource/22077a31-cf0d-4c13-b7f0-def82c309564> a dcat:Distribution ;
+    dct:format "XML" ;
+    dct:issued "2023-01-17T19:36:04.932765"^^xsd:dateTime ;
+    dct:language "en",
+        "fr" ;
+    dct:modified "2023-01-17T19:36:04.932765"^^xsd:dateTime ;
+    dct:title "Dataset"@en,
+        "Ensembles de données"@fr ;
+    dcat:accessURL <https://www150.statcan.gc.ca/n1/tbl/sdmx/27100315-SDMX.zip> .
+
+<https://open.canada.ca/dataset/ff5736fb-94e4-4bde-953a-34f43d0d47f8/resource/720b5ec7-f0ff-42c8-be14-d609810526f1> a dcat:Distribution ;
+    dct:format "CSV" ;
+    dct:issued "2023-01-17T19:36:04.932751"^^xsd:dateTime ;
+    dct:language "fr" ;
+    dct:modified "2023-01-17T19:36:04.932751"^^xsd:dateTime ;
+    dct:title "Dataset"@en,
+        "Ensembles de données"@fr ;
+    dcat:accessURL <https://www150.statcan.gc.ca/n1/tbl/csv/27100315-fra.zip> .
+
+<https://open.canada.ca/dataset/ff5736fb-94e4-4bde-953a-34f43d0d47f8/resource/98c2eaad-3d81-448f-a444-4c41256549f4> a dcat:Distribution ;
+    dct:format "HTML" ;
+    dct:issued "2023-01-17T19:36:04.932770"^^xsd:dateTime ;
+    dct:language "en" ;
+    dct:modified "2023-01-17T19:36:04.932770"^^xsd:dateTime ;
+    dct:title "Supporting Document"@en,
+        "Document connexe"@fr ;
+    dcat:accessURL <https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2710031501> .
+
+<https://open.canada.ca/dataset/ff5736fb-94e4-4bde-953a-34f43d0d47f8/resource/992727d7-0999-4274-889f-94cc447c7348> a dcat:Distribution ;
+    dct:format "HTML" ;
+    dct:issued "2023-01-17T19:36:04.932768"^^xsd:dateTime ;
+    dct:language "fr" ;
+    dct:modified "2023-01-17T19:36:04.932768"^^xsd:dateTime ;
+    dct:title "Supporting Document"@en,
+        "Document connexe"@fr ;
+    dcat:accessURL <https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=2710031501> .
+
+<https://open.canada.ca/dataset/ff5736fb-94e4-4bde-953a-34f43d0d47f8/resource/dc5b46da-39ea-4a90-b92c-04f90734b71c> a dcat:Distribution ;
+    dct:format "CSV" ;
+    dct:issued "2023-01-17T19:36:04.932761"^^xsd:dateTime ;
+    dct:language "en" ;
+    dct:modified "2023-01-17T19:36:04.932761"^^xsd:dateTime ;
+    dct:title "Dataset"@en,
+        "Ensembles de données"@fr ;
+    dcat:accessURL <https://www150.statcan.gc.ca/n1/tbl/csv/27100315-eng.zip> .
+
+<https://open.canada.ca/organization/A0F0FCFC-BC3B-4696-8B6D-E7E411D55BAC> a foaf:Organization ;
+    foaf:name "Statistics Canada"@en,
+        "Statistique Canada"@fr .
+

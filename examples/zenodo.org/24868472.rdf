@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:adms="http://www.w3.org/ns/adms#" xmlns:bibo="http://purl.org/ontology/bibo/" xmlns:citedcat="https://w3id.org/citedcat-ap/" xmlns:dct="http://purl.org/dc/terms/" xmlns:dctype="http://purl.org/dc/dcmitype/" xmlns:dcat="http://www.w3.org/ns/dcat#" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:gsp="http://www.opengis.net/ont/geosparql#" xmlns:locn="http://www.w3.org/ns/locn#" xmlns:org="http://www.w3.org/ns/org#" xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:prov="http://www.w3.org/ns/prov#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:vcard="http://www.w3.org/2006/vcard/ns#" xmlns:wdrs="http://www.w3.org/2007/05/powder-s#">
+  <rdf:Description rdf:about="https://doi.org/10.5281/zenodo.24868472">
+    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Dataset"/>
+    <dct:type rdf:resource="http://purl.org/dc/dcmitype/Dataset"/>
+    <dct:identifier rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://doi.org/10.5281/zenodo.24868472</dct:identifier>
+    <foaf:page rdf:resource="https://doi.org/10.5281/zenodo.24868472"/>
+    <dct:creator>
+      <rdf:Description>
+        <rdf:type rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
+        <foaf:name>Sam, Prasad Jones</foaf:name>
+        <foaf:givenName>Prasad Jones</foaf:givenName>
+        <foaf:familyName>Sam</foaf:familyName>
+        <org:memberOf>
+          <foaf:Organization>
+            <foaf:name>VIT Chennai</foaf:name>
+          </foaf:Organization>
+        </org:memberOf>
+      </rdf:Description>
+    </dct:creator>
+    <dct:title>S. P. Sunilkumar, P. J. C. Samuel, N. K. Adhikarakunnath, A. Konthoth, "Physics-inspired Feature-Engineered Ensemble Surrogate Modelling for Rapid Performance Prediction of an SRR-Driven Printed Yagi-Uda Antenna," PLOS ONE (under review).</dct:title>
+    <dct:publisher>
+      <foaf:Agent>
+        <foaf:name>Zenodo</foaf:name>
+      </foaf:Agent>
+    </dct:publisher>
+    <dct:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#gYear">2026</dct:issued>
+    <dct:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-05</dct:issued>
+    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-05</dct:modified>
+    <owl:sameAs rdf:resource="https://zenodo.org/records/24868472"/>
+    <adms:identifier>
+      <adms:Identifier>
+        <skos:notation rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://zenodo.org/records/24868472</skos:notation>
+        <adms:schemeAgency>URL</adms:schemeAgency>
+      </adms:Identifier>
+    </adms:identifier>
+    <adms:identifier>
+      <adms:Identifier>
+        <skos:notation>oai:zenodo.org:24868472</skos:notation>
+        <adms:schemeAgency>oai</adms:schemeAgency>
+      </adms:Identifier>
+    </adms:identifier>
+    <dct:isVersionOf>
+      <rdf:Description rdf:about="https://doi.org/10.5281/zenodo.24868471">
+        <dct:identifier>https://doi.org/10.5281/zenodo.24868471</dct:identifier>
+      </rdf:Description>
+    </dct:isVersionOf>
+    <dct:description># Dataset and code: Physics-inspired feature-engineered ensemble surrogate modelling of an SRR-driven printed Yagi-Uda antenna This repository contains the full-wave simulation dataset and the analysis code that underlie the results of the article: &gt; S. P. Sunilkumar, P. J. C. Samuel, N. K. Adhikarakunnath, A. Konthoth, "Physics-inspired Feature-Engineered Ensemble Surrogate Modelling for Rapid Performance Prediction of an SRR-Driven Printed Yagi-Uda Antenna," PLOS ONE (under review). Corresponding author: Prasad Jones Christydass Samuel, School of Electronics Engineering, Vellore Institute of Technology, Chennai, India (person-19@example.org). ## Contents | Folder / file | Description ||---|---|| `data/Data.csv` | 1308 CST Studio Suite full-wave simulation records (design-stage model, f_r = 1.968–2.060 GHz). Columns 1–13: geometrical parameters in mm (`lp`, `lf`, `sw`, `l1`, `l2`, `l3`, `l4`, `s1`, `s2`, `s3`, `s4`, `l`, `w`). Columns 14–16: `resonant_freq_GHz` (frequency of minimum S11), `min_S11_dB` (minimum reflection coefficient, dB), `gain_db` (realized gain in the end-fire direction, dBi). || `notebooks/RandomForest_models.ipynb` | Random Forest regressors for f_r, S11 and gain (Tables 4–6). || `notebooks/XGBoost_models.ipynb` | XGBoost regressors for f_r, S11 and gain (Tables 4–6). || `notebooks/XGBoost_physics_inspired_gain.ipynb` | XGBoost gain model with the seven physics-inspired features (Section 5.6, Table 7). Outputs cleared; run with `data/Data.csv`. || `scripts/fair_gain_comparison.py` | Geometry-only vs physics-inspired XGBoost gain models with identical split and tuning. || `scripts/sensitivity_analysis.py`, `scripts/fig26_sensitivity.py` | Sensitivity analysis of all design parameters (Section 5.7, Table 9, Fig. 26). || `scripts/fig28_parametric_main_effects.py` | Parametric main-effect plots (Fig. 28). || `scripts/robust_validation_RF.py`, `scripts/fig27_residuals.py` | Repeated 10 × 5-fold CV, grouped CV, bootstrap confidence intervals and residual analysis (Section 5.8, Table 10, Fig. 27). || `scripts/uncertainty_validation_RF_XGB.py` | The same validation protocol for both Random Forest and XGBoost. || `scripts/optimization_comparison.py`, `scripts/fig29_optimizer_convergence.py` | Surrogate-assisted optimization with GA, PSO, DE and random search (Section 5.9, Table 12, Fig. 29). || `figures/` | Figures generated by the scripts. | ## Requirements Python ≥ 3.9 with `numpy`, `pandas`, `scipy`, `scikit-learn`, `xgboost`, `matplotlib`. ```pip install numpy pandas scipy scikit-learn xgboost matplotlib``` ## How to reproduce Run all commands from the repository root: ```mkdir -p figurespython scripts/sensitivity_analysis.py data/Data.csvpython scripts/fig26_sensitivity.pypython scripts/fig28_parametric_main_effects.py data/Data.csvpython scripts/robust_validation_RF.py data/Data.csv        # writes res.npypython scripts/fig27_residuals.pypython scripts/optimization_comparison.py data/Data.csv 2.00  # writes opt_hist.npypython scripts/fig29_optimizer_convergence.pypython scripts/fair_gain_comparison.py                        # expects Data.csv in the working directory``` The notebooks were written for Google Colab and read `Data.csv` from the working directory. ## Licence Data: Creative Commons Attribution 4.0 International (CC BY 4.0). Code: MIT License.</dct:description>
+    <dct:accessRights rdf:resource="http://publications.europa.eu/resource/authority/access-right/PUBLIC"/>
+    <dct:accessRights>
+      <dct:RightsStatement rdf:about="info:eu-repo/semantics/openAccess">
+        <rdfs:label/>
+      </dct:RightsStatement>
+    </dct:accessRights>
+    <dcat:distribution>
+      <dcat:Distribution>
+        <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/legalcode"/>
+        <dcat:accessURL rdf:resource="https://doi.org/10.5281/zenodo.24868472"/>
+      </dcat:Distribution>
+    </dcat:distribution>
+    <dcat:distribution>
+      <dcat:Distribution>
+        <dcat:downloadURL rdf:resource="https://zenodo.org/records/24868472/files/SRR_Yagi_Surrogate_dataset_and_code.zip"/>
+        <dcat:mediaType>application/zip</dcat:mediaType>
+        <dcat:byteSize>2282905</dcat:byteSize>
+        <dcat:accessURL rdf:resource="https://doi.org/10.5281/zenodo.24868472"/>
+      </dcat:Distribution>
+    </dcat:distribution>
+  </rdf:Description>
+</rdf:RDF>

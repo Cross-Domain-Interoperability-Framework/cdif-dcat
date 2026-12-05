@@ -1,0 +1,98 @@
+PREFIX adms:  <http://www.w3.org/ns/adms#>
+PREFIX dcat:  <http://www.w3.org/ns/dcat#>
+PREFIX dct:   <http://purl.org/dc/terms/>
+PREFIX foaf:  <http://xmlns.com/foaf/0.1/>
+PREFIX owl:   <http://www.w3.org/2002/07/owl#>
+PREFIX rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX skos:  <http://www.w3.org/2004/02/skos/core#>
+PREFIX vcard: <http://www.w3.org/2006/vcard/ns#>
+
+<http://publications.europa.eu/resource/authority/frequency/UNKNOWN>
+        rdf:type       dct:Frequency;
+        skos:inScheme  <http://publications.europa.eu/resource/authority/frequency> .
+
+<http://publications.europa.eu/resource/authority/file-type/XLSX>
+        rdf:type       dct:MediaTypeOrExtent;
+        skos:inScheme  <http://publications.europa.eu/resource/authority/file-type> .
+
+<http://publications.europa.eu/resource/authority/language/ENG>
+        rdf:type       dct:LinguisticSystem;
+        skos:inScheme  <http://publications.europa.eu/resource/authority/language> .
+
+<http://publications.europa.eu/resource/authority/data-theme/REGI>
+        rdf:type        skos:Concept;
+        skos:inScheme   <http://publications.europa.eu/resource/authority/data-theme>;
+        skos:prefLabel  "Regions and cities"@en , "Regiony i miasta"@pl .
+
+<http://data.europa.eu/88u/dataset/https-dane-gov-pl-pl-dataset-4007-70e49ab3feec6f5ae3fce0200780501986fbf839f000f78a77b94ca4fdb1578b>
+        rdf:type                dcat:Dataset , foaf:Document;
+        dct:accrualPeriodicity  <http://publications.europa.eu/resource/authority/frequency/UNKNOWN>;
+        dct:description         "Zbiór danych obejmuje żłobki i kluby dziecięce prowadzone na terenie gminy. Wykaz zawiera m.in. nazwę i adres siedziby podmiotu prowadzącego żłobek lub klub dziecięcy; numer NIP i REGON oraz miejsce prowadzenia żłobka lub klubu dziecięcego."@en , "Zbiór danych obejmuje żłobki i kluby dziecięce prowadzone na terenie gminy. Wykaz zawiera m.in. nazwę i adres siedziby podmiotu prowadzącego żłobek lub klub dziecięcy; numer NIP i REGON oraz miejsce prowadzenia żłobka lub klubu dziecięcego."@pl;
+        dct:identifier          "https://dane.gov.pl/pl/dataset/4007,70e49ab3feec6f5ae3fce0200780501986fbf839f000f78a77b94ca4fdb1578b";
+        dct:issued              "2024-12-04T20:47:19.987833+00:00";
+        dct:language            <http://publications.europa.eu/resource/authority/language/ENG> , <http://publications.europa.eu/resource/authority/language/POL>;
+        dct:modified            "2025-03-31T23:04:45.673569+00:00";
+        dct:publisher           <https://dane.gov.pl/pl/institution/457,sosnowiec>;
+        dct:spatial             [ rdf:type        dct:Location;
+                                  dct:identifier  <http://sws.geonames.org/798544/>
+                                ];
+        dct:title               "Sosnowiec: Rejestr żłobków i klubów dziecięcych"@pl , "Sosnowiec: Rejestr żłobków i klubów dziecięcych"@en;
+        owl:versionInfo         "None";
+        dcat:contactPoint       [ rdf:type        vcard:Kind;
+                                  vcard:fn        "KPRM";
+                                  vcard:hasEmail  <mailto:kontakt@dane.gov.pl>
+                                ];
+        dcat:distribution       <http://data.europa.eu/88u/distribution/846d1c65-af1b-40e1-8e42-7c4f04f83b7f> , <http://data.europa.eu/88u/distribution/4f14704c-6664-4384-a554-1c94ebc053ac>;
+        dcat:keyword            "opieka nad dziećmi" , "klub dziecięcy" , "żłobek";
+        dcat:landingPage        <https://dane.gov.pl/pl/dataset/4007,70e49ab3feec6f5ae3fce0200780501986fbf839f000f78a77b94ca4fdb1578b>;
+        dcat:theme              <http://publications.europa.eu/resource/authority/data-theme/REGI> .
+
+<http://publications.europa.eu/resource/authority/data-theme>
+        rdf:type   skos:ConceptScheme;
+        dct:title  "Kategoria danych"@pl , "Data theme"@en .
+
+<http://publications.europa.eu/resource/authority/language/POL>
+        rdf:type       dct:LinguisticSystem;
+        skos:inScheme  <http://publications.europa.eu/resource/authority/language> .
+
+<http://purl.org/adms/status/Completed>
+        rdf:type        skos:Concept;
+        skos:inScheme   <http://purl.org/adms/status/1.0>;
+        skos:prefLabel  "Completed"@en .
+
+<https://dane.gov.pl/pl/institution/457,sosnowiec>
+        rdf:type   foaf:Agent;
+        foaf:mbox  "um@um.sosnowiec.pl";
+        foaf:name  "Sosnowiec"@en , "Sosnowiec"@pl .
+
+<http://data.europa.eu/88u/distribution/4f14704c-6664-4384-a554-1c94ebc053ac>
+        rdf:type          dcat:Distribution;
+        dct:description   ""@pl , ""@en;
+        dct:format        <http://publications.europa.eu/resource/authority/file-type/XLSX>;
+        dct:issued        "2021-12-02T07:25:45.193461Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+        dct:language      <http://publications.europa.eu/resource/authority/language/ENG> , <http://publications.europa.eu/resource/authority/language/POL>;
+        dct:modified      "2025-03-31T23:04:45.370463Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+        dct:title         "_sosnowiec.rdf розплідник реєстр"@uk-t-pl-t0-mtec , "_sosnowiec.rdf reġistru tal-mixtliet"@mt-t-pl-t0-mtec , "_sosnowiec.rdf bērnudārzu reģistrs"@lv-t-pl-t0-mtec , "_sosnowiec.rdf Baumschulregister"@de-t-pl-t0-mtec , "_sosnowiec.rdf lastentarharekisteri"@fi-t-pl-t0-mtec , "rejestr_zlobkow_sosnowiec.rdf"@pl , "Registro dell'asilo nido _sosnowiec.rdf"@it-t-pl-t0-mtec , "_sosnowiec.rdf clár naíolanna"@ga-t-pl-t0-mtec , "_sosnowiec.rdf vrtec register"@sl-t-pl-t0-mtec , "Μητρώο φυτωρίων _sosnowiec.rdf"@el-t-pl-t0-mtec , "_sosnowiec.rdf registrul grădinițelor"@ro-t-pl-t0-mtec , "_sosnowiec.rdf darželių registras"@lt-t-pl-t0-mtec , "rejestr_zlobkow_sosnowiec.rdf"@en , "_sosnowiec.rdf registre des pépinières"@fr-t-pl-t0-mtec , "_sosnowiec.rdf register škôlok"@sk-t-pl-t0-mtec , "_sosnowiec.rdf kwekerijregister"@nl-t-pl-t0-mtec , "_sosnowiec.rdf børnehaveregister"@da-t-pl-t0-mtec , "_sosnowiec.rdf registro de viveros"@es-t-pl-t0-mtec , "_sosnowiec.rdf dječji vrtić"@hr-t-pl-t0-mtec , "_sosnowiec.rdf lasteaedade register"@et-t-pl-t0-mtec , "_sosnowiec.rdf plantskoleregister"@sv-t-pl-t0-mtec , "Регистър на разсадниците на _sosnowiec.rdf"@bg-t-pl-t0-mtec , "_sosnowiec.rdf registr mateřských škol"@cs-t-pl-t0-mtec , "a _sosnowiec.rdf bölcsődei nyilvántartása"@hu-t-pl-t0-mtec , "_sosnowiec.rdf registo de viveiros"@pt-t-pl-t0-mtec;
+        adms:status       <http://purl.org/adms/status/Completed>;
+        dcat:accessURL    <https://dane.gov.pl/pl/dataset/4007/resource/57626>;
+        dcat:byteSize     "0"^^<http://www.w3.org/2001/XMLSchema#decimal>;
+        dcat:downloadURL  <https://api.dane.gov.pl/resources/57626,rejestr_zlobkow_sosnowiecrdf/file>;
+        dcat:license      <https://creativecommons.org/licenses/by/4.0/legalcode.pl> .
+
+<http://data.europa.eu/88u/distribution/846d1c65-af1b-40e1-8e42-7c4f04f83b7f>
+        rdf:type          dcat:Distribution;
+        dct:description   ""@en , ""@pl;
+        dct:format        <http://publications.europa.eu/resource/authority/file-type/XLSX>;
+        dct:issued        "2021-12-02T07:30:03.897697Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+        dct:language      <http://publications.europa.eu/resource/authority/language/POL> , <http://publications.europa.eu/resource/authority/language/ENG>;
+        dct:modified      "2025-03-31T23:04:45.652344Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+        dct:title         "_sosnowiec creche register.csv"@pt-t-pl-t0-mtec , "_sosnowieci lasteaedade register.csv"@et-t-pl-t0-mtec , "_sosnowiec vivero register.csv"@es-t-pl-t0-mtec , "_sosnowiec nursery register.csv"@mt-t-pl-t0-mtec , "_sosnowiec vrtec register.csv"@sl-t-pl-t0-mtec , "_sosnowiec dječji vrtić register.csv"@hr-t-pl-t0-mtec , "rejestr_zlobkow_sosnowiec.csv"@pl , "_sosnowiec детска градина register.csv"@bg-t-pl-t0-mtec , "_sosnowiec børnehave register.csv"@da-t-pl-t0-mtec , "_sosnowiec darželio registras.csv"@lt-t-pl-t0-mtec , "rejestr_zlobkow_sosnowiec.csv"@en , "_sosnowiec register škôlok.csv"@sk-t-pl-t0-mtec , "_sosnowiec розплідник register.csv"@uk-t-pl-t0-mtec , "_sosnowiec bērnudārzos register.csv"@lv-t-pl-t0-mtec , "_sosnowiec νηπιαγωγείο register.csv"@el-t-pl-t0-mtec , "_sosnowiec školka registr.csv"@cs-t-pl-t0-mtec , "_sosnowiec lastentarha register.csv"@fi-t-pl-t0-mtec , "_sosnowiec pepinieră register.csv"@ro-t-pl-t0-mtec , "_sosnowiec nursery register.csv"@fr-t-pl-t0-mtec , "_sosnowiec Kindergarten register.csv"@de-t-pl-t0-mtec , "_sosnowiec plandlann register.csv"@ga-t-pl-t0-mtec , "_sosnowiec kwekerij register.csv"@nl-t-pl-t0-mtec , "_sosnowiec plantskola register.csv"@sv-t-pl-t0-mtec , "_sosnowiec nursery register.csv"@it-t-pl-t0-mtec , "a _sosnowiec óvoda register.csv"@hu-t-pl-t0-mtec;
+        adms:status       <http://purl.org/adms/status/Completed>;
+        dcat:accessURL    <https://dane.gov.pl/pl/dataset/4007/resource/57627>;
+        dcat:byteSize     "0"^^<http://www.w3.org/2001/XMLSchema#decimal>;
+        dcat:downloadURL  <https://api.dane.gov.pl/resources/57627,rejestr_zlobkow_sosnowieccsv/file>;
+        dcat:license      <https://creativecommons.org/licenses/by/4.0/legalcode.pl> .
+
+<http://purl.org/adms/status/1.0>
+        rdf:type   skos:ConceptScheme;
+        dct:title  "Status"@en .

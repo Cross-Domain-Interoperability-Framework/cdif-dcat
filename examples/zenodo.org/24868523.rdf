@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:adms="http://www.w3.org/ns/adms#" xmlns:bibo="http://purl.org/ontology/bibo/" xmlns:citedcat="https://w3id.org/citedcat-ap/" xmlns:dct="http://purl.org/dc/terms/" xmlns:dctype="http://purl.org/dc/dcmitype/" xmlns:dcat="http://www.w3.org/ns/dcat#" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:gsp="http://www.opengis.net/ont/geosparql#" xmlns:locn="http://www.w3.org/ns/locn#" xmlns:org="http://www.w3.org/ns/org#" xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:prov="http://www.w3.org/ns/prov#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:vcard="http://www.w3.org/2006/vcard/ns#" xmlns:wdrs="http://www.w3.org/2007/05/powder-s#">
+  <rdf:Description rdf:about="https://doi.org/10.5281/zenodo.24868523">
+    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Dataset"/>
+    <dct:type rdf:resource="http://purl.org/dc/dcmitype/Dataset"/>
+    <dct:identifier rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://doi.org/10.5281/zenodo.24868523</dct:identifier>
+    <foaf:page rdf:resource="https://doi.org/10.5281/zenodo.24868523"/>
+    <dct:creator>
+      <rdf:Description rdf:about="https://orcid.org/0009-0006-3445-0060">
+        <rdf:type rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
+        <foaf:name>Francalanci, Flavio</foaf:name>
+        <foaf:givenName>Flavio</foaf:givenName>
+        <foaf:familyName>Francalanci</foaf:familyName>
+        <org:memberOf>
+          <foaf:Organization rdf:about="https://ror.org/https://ror.org/03ad39j10">
+            <dct:identifier rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://ror.org/03ad39j10</dct:identifier>
+            <foaf:name>University of Pisa</foaf:name>
+          </foaf:Organization>
+        </org:memberOf>
+      </rdf:Description>
+    </dct:creator>
+    <dct:title>Pre-specified protocol of a computational screening study of Bi-based electrodes for CO2 electroreduction to formate</dct:title>
+    <dct:publisher>
+      <foaf:Agent>
+        <foaf:name>Zenodo</foaf:name>
+      </foaf:Agent>
+    </dct:publisher>
+    <dct:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#gYear">2026</dct:issued>
+    <dct:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-05</dct:issued>
+    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-05</dct:modified>
+    <owl:sameAs rdf:resource="https://zenodo.org/records/24868523"/>
+    <adms:identifier>
+      <adms:Identifier>
+        <skos:notation rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://zenodo.org/records/24868523</skos:notation>
+        <adms:schemeAgency>URL</adms:schemeAgency>
+      </adms:Identifier>
+    </adms:identifier>
+    <adms:identifier>
+      <adms:Identifier>
+        <skos:notation>oai:zenodo.org:24868523</skos:notation>
+        <adms:schemeAgency>oai</adms:schemeAgency>
+      </adms:Identifier>
+    </adms:identifier>
+    <dct:isVersionOf>
+      <rdf:Description rdf:about="https://doi.org/10.5281/zenodo.24827420">
+        <dct:identifier>https://doi.org/10.5281/zenodo.24827420</dct:identifier>
+      </rdf:Description>
+    </dct:isVersionOf>
+    <dct:description>Rules, atomic models, job lists, and analysis code for a computational study, fixed before any production calculation was run and before the electrochemical measurements that will be compared with its predictions are made. The archive contains no electrochemical performance data. Files are restricted. SHA-256 of freeze-1a_2026-12-04d.zip: 2f45095ed966abb5dd12f7550d67a36205433fd5c47218c6791b004f828df589 Version 2 (5 December 2026): adds the amendments made after the first calculations on bare Bi and the decision protocol for the choice of the surface description, deposited before the results of the method-development case were read. SHA-256 of the archive: 7700015421d3b7d599408031b2441a3acf652566ec612c238d8bd2051049477e</dct:description>
+    <dct:accessRights rdf:resource="http://publications.europa.eu/resource/authority/access-right/RESTRICTED"/>
+    <dct:accessRights>
+      <dct:RightsStatement rdf:about="info:eu-repo/semantics/restrictedAccess">
+        <rdfs:label/>
+      </dct:RightsStatement>
+    </dct:accessRights>
+    <dcat:distribution>
+      <dcat:Distribution>
+        <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/legalcode"/>
+        <dcat:accessURL rdf:resource="https://doi.org/10.5281/zenodo.24868523"/>
+      </dcat:Distribution>
+    </dcat:distribution>
+  </rdf:Description>
+</rdf:RDF>

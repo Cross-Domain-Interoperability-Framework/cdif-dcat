@@ -1,0 +1,76 @@
+@prefix schema: <http://schema.org/> .
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix odrs: <http://schema.theodi.org/odrs#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
+@prefix store: <https://admin.dataportal.se/store/> .
+@prefix pubeu: <http://publications.europa.eu/resource/authority/> .
+@prefix es: <http://entrystore.org/terms/> .
+@prefix geosparql: <http://www.opengis.net/ont/geosparql#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+<http://api.kolada.se/v3/kpi/U07421> a dcat:Dataset, <http://entryscape.com/terms/ServedByDataService>;
+  dcterms:title "Samverkan - utför kommunen IVPA (i väntan på ambulans)? (1=Ja, 0=Nej) (-2025)"@sv;
+  dcterms:description "MSB sammanställer årligen, i samverkan med länsstyrelserna, i vilken omfattning kommunerna anser att lagen om skydd efterföljs. Samtliga kommuner eller kommunalförbund har tillfrågats om räddningstjänsterna genomför någon form av insats i väntan på ambulans (IVPA) "@sv;
+  dcterms:format "application/json";
+  dcterms:publisher <http://dataportal.se/organisation/SE2220000315>;
+  dcterms:license <http://creativecommons.org/licenses/by/4.0/>;
+  dcterms:language <http://publications.europa.eu/resource/authority/language/SWE>;
+  dcat:distribution <http://api.kolada.se/v3/kpi/U07421_json>;
+  dcat:keyword "Kommun"@sv, "Rådet för främjande av kommunala analyser - Kolada";
+  dcat:theme <http://publications.europa.eu/resource/authority/data-theme/GOVE>, <http://publications.europa.eu/resource/authority/data-theme/ENVI>,
+    <http://publications.europa.eu/resource/authority/data-theme/REGI>, _:693837f43af3de2ee4c839d9008c5d9444b16012345;
+  dcat:contactPoint <https://rka.entryscape.net/resource/contactpoint/kolada>;
+  dcterms:accrualPeriodicity <http://publications.europa.eu/resource/authority/frequency/ANNUAL>;
+  dcterms:accessRights <http://publications.europa.eu/resource/authority/access-right/PUBLIC>;
+  dcterms:identifier "U07421";
+  dcterms:provenance _:593837f43af3de2ee4c839d9008c5d9444b1601234;
+  <http://entryscape.com/terms/servedByDataService> <http://api.kolada.se/v3/> .
+
+_:593837f43af3de2ee4c839d9008c5d9444b1601234 a dcterms:ProvenanceStatement;
+  dcterms:description "Källa: MCF (tidigare MSB)"@sv .
+
+<https://rka.entryscape.net/resource/contactpoint/kolada> a vcard:Organization;
+  vcard:fn "Rådet för främjande av kommunala analyser";
+  vcard:hasEmail <mailto:rka@rka.nu>;
+  vcard:hasAddress _:2ce986b8f37c492b9369fd409d07f3442698 .
+
+_:2ce986b8f37c492b9369fd409d07f3442698 a vcard:Address;
+  vcard:country-name "Sverige";
+  vcard:street-address "Hornsgatan 15";
+  vcard:locality "Stockholm";
+  vcard:postal-code "118 20";
+  vcard:hasURL <https://rka.nu> .
+
+<http://api.kolada.se/v3/kpi/U07421_json> a dcat:Distribution, <http://entryscape.com/terms/ServiceDistribution>;
+  dcterms:title "Datatjänst med information på svenska"@sv;
+  dcterms:format "application/json";
+  dcterms:license <http://creativecommons.org/licenses/by/4.0/>;
+  dcat:accessURL <http://api.kolada.se/v3/kpi/U07421>;
+  <http://data.europa.eu/r5r/availability> <http://data.europa.eu/r5r/availability/stable>;
+  dcat:accessService <http://api.kolada.se/v3/> .
+
+<http://api.kolada.se/v3/> a dcat:DataService, <http://entryscape.com/terms/IndependentDataService>;
+  dcterms:title "Kolada API"@sv;
+  dcterms:publisher <http://dataportal.se/organisation/SE2220000315>;
+  dcterms:license <http://creativecommons.org/licenses/by/4.0/>;
+  foaf:page <https://api.kolada.se/v3/docs>;
+  dcat:landingPage <https://www.kolada.se/om-oss/api/>;
+  dcat:contactPoint <https://rka.entryscape.net/resource/contactpoint/kolada>;
+  dcterms:accessRights <http://publications.europa.eu/resource/authority/access-right/PUBLIC>;
+  dcterms:type <http://www.wikidata.org/entity/Q749568>;
+  dcat:endpointURL <http://api.kolada.se/v3/kpi> .
+
+<http://dataportal.se/organisation/SE2220000315> a foaf:Agent;
+  foaf:name "Rådet för främjande av kommunala analyser - Kolada"@sv, "The Council for Advocacy of Municipal Analysis - Kolada"@en;
+  foaf:mbox <mailto:rka@rka.nu>;
+  foaf:homepage <https://rka.nu/>;
+  dcterms:type <http://purl.org/adms/publishertype/NonGovernmentalOrganisation> .

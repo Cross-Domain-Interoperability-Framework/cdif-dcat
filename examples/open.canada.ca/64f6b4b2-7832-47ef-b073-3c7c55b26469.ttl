@@ -1,0 +1,120 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix gsp: <http://www.opengis.net/ont/geosparql#> .
+@prefix locn: <http://www.w3.org/ns/locn#> .
+@prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://open.canada.ca/dataset/64f6b4b2-7832-47ef-b073-3c7c55b26469> a dcat:Dataset ;
+    dct:accrualPeriodicity "continual" ;
+    dct:description "This GIS dataset is part of a digital compilation of the bedrock geology of NTS areas 72E, 72L, 73D, and 73E. It is one of the datasets used to produce Alberta Geological Survey (AGS) Maps 567, 568, 569, and 570. This dataset represents the compilation of existing geological maps and original geological mapping by AGS staff. Mapping included field observations and creating three-dimensional models of subsurface stratigraphy based on the interpretation of geophysical logs from oil and gas wells. Each three-dimensional formation surface was projected to a model of the bedrock surface, and the intersection formed the first approximation of the position of the geological contact at the base of the surficial deposits. We adjusted these preliminary contacts to honour outcrop data and the interpretation of the bedrock unit immediately below surficial deposits in individual wells. The data were created in file geodatabase format and output for public distribution in shapefile format. AGS Open File Reports 2010-10 and 2011-13 present additional information on data sources related to this dataset."@en,
+        """Ce jeu de données SIG fait partie d'une compilation numérique de la géologie du socle rocheux des zones 72E, 72L, 73D et 73E du NTS. Il s'agit de l'un des ensembles de données utilisés pour produire les cartes 567, 568, 569 et 570 de l'Alberta Geological Survey (AGS). Ce jeu de données représente la compilation de cartes géologiques existantes et de cartes géologiques originales par le personnel de l'AGS. La cartographie comprenait des observations sur le terrain et la création de modèles tridimensionnels de stratigraphie souterraine basés sur l'interprétation des journaux géophysiques provenant de puits de pétrole et de gaz. Chaque surface de formation tridimensionnelle a été projetée sur un modèle de la surface du substrat rocheux, et l'intersection a constitué la première approximation de la position du contact géologique à la base des dépôts de surface. Nous avons ajusté ces contacts préliminaires afin de respecter les données relatives aux affleurements et l'interprétation de l'unité du socle rocheux située juste en dessous des dépôts de surface dans les puits individuels. Les données ont été créées au format fichier de géodatabase et sorties pour distribution publique au format shapefile. Les rapports AGS Open File 2010-10 et 2011-13 présentent des informations supplémentaires sur les sources de données liées à cet ensemble de données.
+
+** Cet élément de métadonnées provenant d’une tierce partie a été traduit à l'aide d'un outil de traduction automatisée (Amazon Translate).**"""@fr-t-en ;
+    dct:identifier "64f6b4b2-7832-47ef-b073-3c7c55b26469" ;
+    dct:issued "2022-03-30T00:48:24.320705"^^xsd:dateTime ;
+    dct:modified "2026-03-04T15:06:48.742519"^^xsd:dateTime ;
+    dct:publisher <https://open.canada.ca/organization/436939fc-d6f6-43fc-b00e-dc134654469c> ;
+    dct:spatial [ a dct:Location ;
+            locn:geometry "POLYGON ((-112.0000 49.0157, -110.0000 49.0157, -110.0000 53.8452, -112.0000 53.8452, -112.0000 49.0157))"^^gsp:wktLiteral,
+                "{\"type\": \"Polygon\", \"coordinates\": [[[-112, 49.015663], [-110, 49.015663], [-110, 53.845206], [-112, 53.845206], [-112, 49.015663]]]}"^^<https://www.iana.org/assignments/media-types/application/vnd.geo+json> ] ;
+    dct:title "Extents of Bedrock Units in Southeastern Alberta (NTS 72E, 72L, 73D, and 73E) (GIS data, line features)"@en,
+        "Étendue des unités du socle rocheux dans le sud-est de l'Alberta (NTS 72E, 72L, 73D et 73E) (données SIG, caractéristiques linéaires)"@fr-t-en ;
+    dcat:contactPoint [ a vcard:Organization ;
+            vcard:hasEmail <mailto:geodiscoveralberta@gov.ab.ca> ] ;
+    dcat:distribution <https://open.canada.ca/dataset/64f6b4b2-7832-47ef-b073-3c7c55b26469/resource/159a946b-45a6-476a-b0e2-f50c971b2c7a>,
+        <https://open.canada.ca/dataset/64f6b4b2-7832-47ef-b073-3c7c55b26469/resource/89f7dab8-20aa-4e3c-952e-bdb9dc5b0ed3>,
+        <https://open.canada.ca/dataset/64f6b4b2-7832-47ef-b073-3c7c55b26469/resource/a5dad522-4b35-4bda-920b-63d576db4967>,
+        <https://open.canada.ca/dataset/64f6b4b2-7832-47ef-b073-3c7c55b26469/resource/cfe2be28-a5e2-40d7-bec3-e369cdd0e6c7> ;
+    dcat:keyword "72E"@en,
+        "72L"@en,
+        "72M"@en,
+        "73D"@en,
+        "73E"@en,
+        "ALBERTA"@en,
+        "BEDROCK-GEOLOGY"@en,
+        "BIRCH-LAKE-MEMBER"@en,
+        "BROSSEAU-MEMBER"@en,
+        "CANADA"@en,
+        "FOREMOST"@en,
+        "GEOSCIENTIFICINFORMATION"@en,
+        "GIS-DATA"@en,
+        "GRIZZLY-BEAR-MEMBER"@en,
+        "Government information"@en,
+        "LLOYDMINSTER"@en,
+        "MEDICINE-HAT"@en,
+        "MULGA-MEMBER"@en,
+        "SANDSTONE"@en,
+        "SHALE"@en,
+        "SHANDRO-MEMBER"@en,
+        "VANESTI-MEMBER"@en,
+        "VERMILION"@en,
+        "VICTORIA-MEMBER"@en,
+        "WAINWRIGHT"@en,
+        "72 LITRES"@fr-t-en,
+        "72 M"@fr-t-en,
+        "72E"@fr-t-en,
+        "73 E"@fr-t-en,
+        "73E"@fr-t-en,
+        "ALBERTA"@fr-t-en,
+        "AVANT TOUT"@fr-t-en,
+        "CANADA"@fr-t-en,
+        "CHAPEAU DE MÉDECINE"@fr-t-en,
+        "DONNÉES SIG"@fr-t-en,
+        "GRÈS"@fr-t-en,
+        "GÉOLOGIE DU SOCLE"@fr-t-en,
+        "INFORMATIONS GÉOSCIENTIFIQUES"@fr-t-en,
+        "Information gouvernementale"@fr-t-en,
+        "LLOYDMINSTER"@fr-t-en,
+        "MEMBRE DE BIRCH-LAKE"@fr-t-en,
+        "MEMBRE DE VICTORIA"@fr-t-en,
+        "MEMBRE DU BROSSEAU"@fr-t-en,
+        "MEMBRE DU MULGA"@fr-t-en,
+        "MEMBRE DU SHANDRO"@fr-t-en,
+        "MEMBRE GRIZZLY"@fr-t-en,
+        "MEMBRE VANESTI-"@fr-t-en,
+        "SCHISTE"@fr-t-en,
+        "VERMILLON"@fr-t-en,
+        "WAINWRIGHT"@fr-t-en .
+
+<https://open.canada.ca/dataset/64f6b4b2-7832-47ef-b073-3c7c55b26469/resource/159a946b-45a6-476a-b0e2-f50c971b2c7a> a dcat:Distribution ;
+    dct:format "HTML" ;
+    dct:issued "2026-03-04T15:06:48.798444"^^xsd:dateTime ;
+    dct:language "en" ;
+    dct:modified "2026-03-04T15:06:48.738418"^^xsd:dateTime ;
+    dct:title "Original metadata (https://open.alberta.ca/opendata)"@en,
+        "Métadonnées originales (https://open.alberta.ca/opendata)"@fr-t-en ;
+    dcat:accessURL <https://open.alberta.ca/opendata/64f6b4b2-7832-47ef-b073-3c7c55b26469> .
+
+<https://open.canada.ca/dataset/64f6b4b2-7832-47ef-b073-3c7c55b26469/resource/89f7dab8-20aa-4e3c-952e-bdb9dc5b0ed3> a dcat:Distribution ;
+    dct:format "HTML" ;
+    dct:issued "2026-03-04T15:06:48.798436"^^xsd:dateTime ;
+    dct:language "en" ;
+    dct:modified "2026-03-04T15:06:48.738329"^^xsd:dateTime ;
+    dct:title "Extents of Bedrock Units in Southeastern Alberta (NTS 72E, 72L, 73D, and 73E) (GIS data, line features) - (HTML)"@en,
+        "Étendue des unités du socle rocheux dans le sud-est de l'Alberta (NTS 72E, 72L, 73D et 73E) (données SIG, entités linéaires) - (HTML)"@fr-t-en ;
+    dcat:accessURL <https://geodiscover.alberta.ca/geoportal/rest/metadata/item/818a05563066484790c094e322753583/html> .
+
+<https://open.canada.ca/dataset/64f6b4b2-7832-47ef-b073-3c7c55b26469/resource/a5dad522-4b35-4bda-920b-63d576db4967> a dcat:Distribution ;
+    dct:format "XML" ;
+    dct:issued "2026-03-04T15:06:48.798446"^^xsd:dateTime ;
+    dct:language "en" ;
+    dct:modified "2026-03-04T15:06:48.738492"^^xsd:dateTime ;
+    dct:title "Extents of Bedrock Units in Southeastern Alberta (NTS 72E, 72L, 73D, and 73E) (GIS data, line features) - (XML)"@en,
+        "Étendue des unités du socle rocheux dans le sud-est de l'Alberta (NTS 72E, 72L, 73D et 73E) (données SIG, entités linéaires) - (XML)"@fr-t-en ;
+    dcat:accessURL <https://geodiscover.alberta.ca/geoportal/rest/metadata/item/818a05563066484790c094e322753583/xml> .
+
+<https://open.canada.ca/dataset/64f6b4b2-7832-47ef-b073-3c7c55b26469/resource/cfe2be28-a5e2-40d7-bec3-e369cdd0e6c7> a dcat:Distribution ;
+    dct:format "ZIP" ;
+    dct:issued "2026-03-04T15:06:48.798447"^^xsd:dateTime ;
+    dct:language "en" ;
+    dct:modified "2026-03-04T15:06:48.738564"^^xsd:dateTime ;
+    dct:title "SHP (From Alberta Geodiscover Portal metadata)"@en,
+        "SHP (à partir des métadonnées du portail Alberta Geodiscover)"@fr-t-en ;
+    dcat:accessURL <https://static.ags.aer.ca/files/document/DIG/DIG_2014_0010.zip> .
+
+<https://open.canada.ca/organization/436939fc-d6f6-43fc-b00e-dc134654469c> a foaf:Organization ;
+    foaf:name "Government of Alberta"@en,
+        "Gouvernement de l'Alberta"@fr .
+

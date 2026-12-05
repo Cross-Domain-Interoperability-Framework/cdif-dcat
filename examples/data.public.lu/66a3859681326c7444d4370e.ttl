@@ -1,0 +1,91 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix ns1: <http://spdx.org/rdf/terms#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://data.public.lu/datasets/66a3859681326c7444d4370e/> a dcat:Dataset ;
+    dct:accrualPeriodicity <http://publications.europa.eu/resource/authority/frequency/UNKNOWN> ;
+    dct:description """- Pollution by particles with a diameter of less than 10 micrometres (PM10): annual mean values for 2023 in µg/m3 (micrograms per cubic metre) for each station 
+
+- Data sources:  ATMO Grand Est, Agence Wallonne de l'Air et du Climat - AWAC, Landesamt für Umwelt- und Arbeitsschutz Saarland - IMMESA, Landesamt für Umwelt Rheinland-Pfalz - ZIMEN, Administration de l'environnement Luxembourg. Harmonization: ATMO Grand Est and GIS-GR 2024
+
+Link to interactive map: https://map.gis-gr.eu/theme/main?version=3&zoom=8&X=708580&Y=6429642&lang=fr&rotation=0&layers=2397&opacities=1&bgLayer=basemap_2015_global
+
+Link to Geocatalog: https://geocatalogue.gis-gr.eu/geonetwork/srv/eng/catalog.search#/metadata/63987bcd-0470-406c-9cb9-c0746ade31f5
+
+WMS link: https://ws.geoportail.lu/wss/service/GR_Air_Quality_WMS/guest
+with layer name(s):
+-PM10_annual_mean_2023""" ;
+    dct:identifier "66a3859681326c7444d4370e" ;
+    dct:issued "2024-07-26T13:16:38.221000"^^xsd:dateTime ;
+    dct:modified "2025-01-16T11:03:34.614000"^^xsd:dateTime ;
+    dct:publisher <https://data.public.lu/organizations/5e3d6ce5f176a138049e892b/> ;
+    dct:title "Particulate matter PM10: annual mean value 2023" ;
+    dcat:distribution <https://data.public.lu/datasets/66a3859681326c7444d4370e/#resource-946f3c0a-9a28-4824-b28b-33788ab69e31>,
+        <https://data.public.lu/datasets/66a3859681326c7444d4370e/#resource-ade68374-8b28-4824-8539-8774ae94b81c>,
+        <https://data.public.lu/datasets/66a3859681326c7444d4370e/#resource-e632614f-8dac-4690-996b-8934833ed969> ;
+    dcat:keyword "air",
+        "environment-airquality",
+        "gis-gr-eu",
+        "greaterregion",
+        "pm10",
+        "quality" .
+
+<https://data.public.lu/datasets/66a3859681326c7444d4370e/#resource-946f3c0a-9a28-4824-b28b-33788ab69e31> a dcat:Distribution ;
+    dct:description "None" ;
+    dct:format "geojson" ;
+    dct:identifier "946f3c0a-9a28-4824-b28b-33788ab69e31" ;
+    dct:issued "2024-07-26T13:16:57.647000"^^xsd:dateTime ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:modified "2024-07-26T13:16:57"^^xsd:dateTime ;
+    dct:rights "Creative Commons Attribution 4.0" ;
+    dct:title "pm10-annual-mean-2023.geojson" ;
+    ns1:checksum [ a ns1:Checksum ;
+            ns1:algorithm ns1:checksumAlgorithm_sha1 ;
+            ns1:checksumValue "d6c0aee5e252509d730dba90ba81449d89c2ea67" ] ;
+    dcat:accessURL <https://data.public.lu/fr/datasets/r/946f3c0a-9a28-4824-b28b-33788ab69e31> ;
+    dcat:byteSize 28498 ;
+    dcat:downloadURL <https://download.data.public.lu/resources/particulate-matter-pm10-annual-mean-value-2023/20240726-131657/pm10-annual-mean-2023.geojson> ;
+    dcat:mediaType "application/geo+json" .
+
+<https://data.public.lu/datasets/66a3859681326c7444d4370e/#resource-ade68374-8b28-4824-8539-8774ae94b81c> a dcat:Distribution ;
+    dct:description "None" ;
+    dct:format "shp.zip" ;
+    dct:identifier "ade68374-8b28-4824-8539-8774ae94b81c" ;
+    dct:issued "2024-07-26T13:16:58.963000"^^xsd:dateTime ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:modified "2024-07-26T13:16:58"^^xsd:dateTime ;
+    dct:rights "Creative Commons Attribution 4.0" ;
+    dct:title "pm10-annual-mean-2023.shp.zip" ;
+    ns1:checksum [ a ns1:Checksum ;
+            ns1:algorithm ns1:checksumAlgorithm_sha1 ;
+            ns1:checksumValue "98d314ebc7ca41f46f3c6f033887177b471f6544" ] ;
+    dcat:accessURL <https://data.public.lu/fr/datasets/r/ade68374-8b28-4824-8539-8774ae94b81c> ;
+    dcat:byteSize 4888 ;
+    dcat:downloadURL <https://download.data.public.lu/resources/particulate-matter-pm10-annual-mean-value-2023/20240726-131658/pm10-annual-mean-2023.shp.zip> ;
+    dcat:mediaType "application/zip" .
+
+<https://data.public.lu/datasets/66a3859681326c7444d4370e/#resource-e632614f-8dac-4690-996b-8934833ed969> a dcat:Distribution ;
+    dct:description "None" ;
+    dct:format "gpkg" ;
+    dct:identifier "e632614f-8dac-4690-996b-8934833ed969" ;
+    dct:issued "2024-07-26T13:16:58.473000"^^xsd:dateTime ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:modified "2024-07-26T13:16:58"^^xsd:dateTime ;
+    dct:rights "Creative Commons Attribution 4.0" ;
+    dct:title "pm10-annual-mean-2023.gpkg" ;
+    ns1:checksum [ a ns1:Checksum ;
+            ns1:algorithm ns1:checksumAlgorithm_sha1 ;
+            ns1:checksumValue "117c651a15d67e68b26f8a252d2362cd7abd5fb4" ] ;
+    dcat:accessURL <https://data.public.lu/fr/datasets/r/e632614f-8dac-4690-996b-8934833ed969> ;
+    dcat:byteSize 102400 ;
+    dcat:downloadURL <https://download.data.public.lu/resources/particulate-matter-pm10-annual-mean-value-2023/20240726-131658/pm10-annual-mean-2023.gpkg> ;
+    dcat:mediaType "application/geopackage+sqlite3" .
+
+<https://data.public.lu/organizations/5e3d6ce5f176a138049e892b/> a foaf:Organization ;
+    rdfs:label "SIG-GR @ Ministère du Logement et de l'Aménagement du territoire - Département de l’aménagement du territoire" ;
+    foaf:homepage <https://www.sig-gr.eu> ;
+    foaf:name "SIG-GR @ Ministère du Logement et de l'Aménagement du territoire - Département de l’aménagement du territoire" .
+

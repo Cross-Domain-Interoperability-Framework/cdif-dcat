@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:adms="http://www.w3.org/ns/adms#" xmlns:bibo="http://purl.org/ontology/bibo/" xmlns:citedcat="https://w3id.org/citedcat-ap/" xmlns:dct="http://purl.org/dc/terms/" xmlns:dctype="http://purl.org/dc/dcmitype/" xmlns:dcat="http://www.w3.org/ns/dcat#" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:gsp="http://www.opengis.net/ont/geosparql#" xmlns:locn="http://www.w3.org/ns/locn#" xmlns:org="http://www.w3.org/ns/org#" xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:prov="http://www.w3.org/ns/prov#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:vcard="http://www.w3.org/2006/vcard/ns#" xmlns:wdrs="http://www.w3.org/2007/05/powder-s#">
+  <rdf:Description rdf:about="https://doi.org/10.5281/zenodo.24868618">
+    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Dataset"/>
+    <dct:type rdf:resource="http://purl.org/dc/dcmitype/Dataset"/>
+    <dct:identifier rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://doi.org/10.5281/zenodo.24868618</dct:identifier>
+    <foaf:page rdf:resource="https://doi.org/10.5281/zenodo.24868618"/>
+    <dct:creator>
+      <rdf:Description rdf:about="https://orcid.org/0009-0003-2201-5131">
+        <rdf:type rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
+        <foaf:name>Zhi, Peng</foaf:name>
+        <foaf:givenName>Peng</foaf:givenName>
+        <foaf:familyName>Zhi</foaf:familyName>
+      </rdf:Description>
+    </dct:creator>
+    <dct:creator>
+      <rdf:Description>
+        <rdf:type rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
+        <foaf:name>Yan, Xiaohe</foaf:name>
+        <foaf:givenName>Xiaohe</foaf:givenName>
+        <foaf:familyName>Yan</foaf:familyName>
+      </rdf:Description>
+    </dct:creator>
+    <dct:creator>
+      <rdf:Description>
+        <rdf:type rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
+        <foaf:name>Zhang, Chaofan</foaf:name>
+        <foaf:givenName>Chaofan</foaf:givenName>
+        <foaf:familyName>Zhang</foaf:familyName>
+      </rdf:Description>
+    </dct:creator>
+    <dct:title>GIPR E354Q, urinary sodium handling, and kidney biomarker discordance: analysis package</dct:title>
+    <dct:publisher>
+      <foaf:Agent>
+        <foaf:name>Zenodo</foaf:name>
+      </foaf:Agent>
+    </dct:publisher>
+    <dct:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#gYear">2026</dct:issued>
+    <dcat:keyword>GIPR</dcat:keyword>
+    <dcat:keyword>E354Q</dcat:keyword>
+    <dcat:keyword>rs1800437</dcat:keyword>
+    <dcat:keyword>kidney function</dcat:keyword>
+    <dcat:keyword>blood urea nitrogen</dcat:keyword>
+    <dcat:keyword>urinary sodium</dcat:keyword>
+    <dcat:keyword>Mendelian randomisation</dcat:keyword>
+    <dcat:keyword>single-nucleus RNA sequencing</dcat:keyword>
+    <dct:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-06</dct:issued>
+    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-05</dct:modified>
+    <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ENG"/>
+    <owl:sameAs rdf:resource="https://zenodo.org/records/24868618"/>
+    <adms:identifier>
+      <adms:Identifier>
+        <skos:notation rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://zenodo.org/records/24868618</skos:notation>
+        <adms:schemeAgency>URL</adms:schemeAgency>
+      </adms:Identifier>
+    </adms:identifier>
+    <adms:identifier>
+      <adms:Identifier>
+        <skos:notation>oai:zenodo.org:24868618</skos:notation>
+        <adms:schemeAgency>oai</adms:schemeAgency>
+      </adms:Identifier>
+    </adms:identifier>
+    <dct:isVersionOf>
+      <rdf:Description rdf:about="https://doi.org/10.5281/zenodo.24868617">
+        <dct:identifier>https://doi.org/10.5281/zenodo.24868617</dct:identifier>
+      </rdf:Description>
+    </dct:isVersionOf>
+    <owl:versionInfo>v0.3</owl:versionInfo>
+    <dct:description>Analysis package for the manuscript GIPR E354Q, Urinary Sodium Handling, and Kidney Biomarker Discordance. The release contains the manuscript draft, supplementary material, figures, figure source data, selected derived result tables, analysis scripts, and quality-control reports. It integrates public summary-level genetic association data with public, de-identified kidney single-nucleus RNA-sequencing atlases. Controlled-access individual participant data and large raw sequence matrices are not redistributed.</dct:description>
+    <dct:description>Analysis code is additionally available under the MIT License. Single-cell RNA detection is not evidence of receptor protein abundance or function.</dct:description>
+    <dct:accessRights rdf:resource="http://publications.europa.eu/resource/authority/access-right/PUBLIC"/>
+    <dct:accessRights>
+      <dct:RightsStatement rdf:about="info:eu-repo/semantics/openAccess">
+        <rdfs:label/>
+      </dct:RightsStatement>
+    </dct:accessRights>
+    <dcat:distribution>
+      <dcat:Distribution>
+        <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/legalcode"/>
+        <dcat:accessURL rdf:resource="https://doi.org/10.5281/zenodo.24868618"/>
+      </dcat:Distribution>
+    </dcat:distribution>
+    <dcat:distribution>
+      <dcat:Distribution>
+        <dcat:downloadURL rdf:resource="https://zenodo.org/records/24868618/files/GIPR_kidney_KIR_v0.3_2026-12-06.zip"/>
+        <dcat:mediaType>application/zip</dcat:mediaType>
+        <dcat:byteSize>13358278</dcat:byteSize>
+        <dcat:accessURL rdf:resource="https://doi.org/10.5281/zenodo.24868618"/>
+      </dcat:Distribution>
+    </dcat:distribution>
+  </rdf:Description>
+</rdf:RDF>

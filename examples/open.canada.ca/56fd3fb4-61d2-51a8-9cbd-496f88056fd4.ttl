@@ -1,0 +1,81 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix gsp: <http://www.opengis.net/ont/geosparql#> .
+@prefix locn: <http://www.w3.org/ns/locn#> .
+@prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://open.canada.ca/dataset/56fd3fb4-61d2-51a8-9cbd-496f88056fd4> a dcat:Dataset ;
+    dct:accrualPeriodicity "as_needed" ;
+    dct:description "An archive of 2D regional seismic and long period magnetotelluric data collected during 20 years of work under the LITHOPROBE project. Data are primarily onshore and cover widespread regions of Canada. Available data types include raw digital data, processed sections, and images of final sections, as well as auxiliary information required for analysis of the data."@en,
+        "Archives de données sismiques régionales 2D et de données magnétotelluriques de longue période issues de travaux menés pendant 20 ans dans le cadre du projet LITHOPROBE. Les données couvrent de grandes régions du Canada, principalement dans les terres. Parmi les types de données disponibles mentionnons des données numériques brutes, des coupes traitées et des images de coupes finales ainsi que l’information accessoire nécessaire à l’analyse des données."@fr ;
+    dct:identifier "56fd3fb4-61d2-51a8-9cbd-496f88056fd4" ;
+    dct:issued "2016-09-24T13:54:04.695341"^^xsd:dateTime ;
+    dct:modified "2022-02-22T20:44:03.453276"^^xsd:dateTime ;
+    dct:publisher <https://open.canada.ca/organization/9391E0A2-9717-4755-B548-4499C21F917B> ;
+    dct:spatial [ a dct:Location ;
+            locn:geometry "POLYGON ((-117.4500 57.0428, -117.4500 56.0428, -118.4500 56.0428, -118.4500 57.0428, -117.4500 57.0428))"^^gsp:wktLiteral,
+                "{\"type\": \"Polygon\", \"coordinates\": [[[-117.45, 57.0428], [-117.45, 56.0428], [-118.45, 56.0428], [-118.45, 57.0428], [-117.45, 57.0428]]]}"^^<https://www.iana.org/assignments/media-types/application/vnd.geo+json> ] ;
+    dct:title "Alberta Basement magnetotelluric site abt279.dat"@en,
+        "Alberta Basement magnetotelluric site abt279.dat"@fr ;
+    dcat:contactPoint [ a vcard:Organization ;
+            vcard:hasEmail <mailto:NRCan.geogratis-geogratis.RNCan@canada.ca> ] ;
+    dcat:distribution <https://open.canada.ca/dataset/56fd3fb4-61d2-51a8-9cbd-496f88056fd4/resource/2edd3ee6-f0b9-4aa6-b78d-0aaf32623d01>,
+        <https://open.canada.ca/dataset/56fd3fb4-61d2-51a8-9cbd-496f88056fd4/resource/c61c9302-68d5-449c-b064-bccfee17b3ce>,
+        <https://open.canada.ca/dataset/56fd3fb4-61d2-51a8-9cbd-496f88056fd4/resource/fb12dcd8-b0f0-44f8-a3b5-a2109bea8cc1> ;
+    dcat:keyword "apparent resistivity"@en,
+        "conductivity"@en,
+        "crustal structure"@en,
+        "earth sciences"@en,
+        "electromagnetic"@en,
+        "geophysics"@en,
+        "magnetics"@en,
+        "magnetism"@en,
+        "magnetotelluric"@en,
+        "tectonics"@en,
+        "conductivité"@fr,
+        "géophysique"@fr,
+        "magnétiques"@fr,
+        "magnétisme"@fr,
+        "magnétotellurique"@fr,
+        "résistivité apparente"@fr,
+        "sciences de la terre"@fr,
+        "structure de la crustale"@fr,
+        "tectonique"@fr,
+        "électromagnétique"@fr .
+
+<https://open.canada.ca/dataset/56fd3fb4-61d2-51a8-9cbd-496f88056fd4/resource/2edd3ee6-f0b9-4aa6-b78d-0aaf32623d01> a dcat:Distribution ;
+    dct:format "HTML" ;
+    dct:issued "2017-01-30T01:00:44.384417"^^xsd:dateTime ;
+    dct:language "en",
+        "fr" ;
+    dct:modified "2017-01-30T01:00:44.384417"^^xsd:dateTime ;
+    dct:title "Download Processing history through HTTP"@en,
+        "Télécharger l'histoire de traitement via HTTP"@fr ;
+    dcat:accessURL <https://ftp.geogratis.gc.ca/pub/nrcan_rncan/vector/lithoprobe/links/ab/mt/abt96.txt> .
+
+<https://open.canada.ca/dataset/56fd3fb4-61d2-51a8-9cbd-496f88056fd4/resource/c61c9302-68d5-449c-b064-bccfee17b3ce> a dcat:Distribution ;
+    dct:format "EDI" ;
+    dct:issued "2017-01-30T01:00:44.384368"^^xsd:dateTime ;
+    dct:language "en",
+        "fr" ;
+    dct:modified "2017-01-30T01:00:44.384368"^^xsd:dateTime ;
+    dct:title "Download EDI through HTTP"@en,
+        "Télécharger le fichier en format EDI via HTTP"@fr ;
+    dcat:accessURL <https://ftp.geogratis.gc.ca/pub/nrcan_rncan/vector/lithoprobe/links/ab/mt/abt96.edi> .
+
+<https://open.canada.ca/dataset/56fd3fb4-61d2-51a8-9cbd-496f88056fd4/resource/fb12dcd8-b0f0-44f8-a3b5-a2109bea8cc1> a dcat:Distribution ;
+    dct:format "other" ;
+    dct:issued "2017-01-30T01:00:44.384404"^^xsd:dateTime ;
+    dct:language "en",
+        "fr" ;
+    dct:modified "2017-01-30T01:00:44.384404"^^xsd:dateTime ;
+    dct:title "Download Acquistion history through HTTP"@en,
+        "Télécharger le Acquisition histoire via HTTP"@fr ;
+    dcat:accessURL <https://ftp.geogratis.gc.ca/pub/nrcan_rncan/vector/lithoprobe/links/ab/mt/abt96.txt> .
+
+<https://open.canada.ca/organization/9391E0A2-9717-4755-B548-4499C21F917B> a foaf:Organization ;
+    foaf:name "Natural Resources Canada"@en,
+        "Ressources naturelles Canada"@fr .
+

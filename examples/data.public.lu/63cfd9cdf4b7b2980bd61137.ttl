@@ -1,0 +1,55 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix ns1: <http://spdx.org/rdf/terms#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://data.public.lu/datasets/63cfd9cdf4b7b2980bd61137/> a dcat:Dataset ;
+    dct:accrualPeriodicity <http://publications.europa.eu/resource/authority/frequency/UNKNOWN> ;
+    dct:description """Le plan d’aménagement général (« PAG ») se compose d’une partie graphique et écrite.
+
+D’une manière générale, les données sont mis à disposition sous forme de fichier « ZIP ».
+
+La partie graphique du PAG est fournie au format « GML » et ce conformément aux dispositions du règlement ministériel du 1er juillet 2016. La partie graphique est constituée à partir de différentes zones telles que définies par le règlement grand-ducal du 28 juillet 2011 concernant le contenu du plan d’aménagement général d’une commune.
+
+La partie écrite du PAG, quant à elle, est fournie en format « DOCX ».
+
+Les schémas directeurs couvrant l’ensemble des zones soumises à l’élaboration d’un plan d’aménagement particulier „nouveau quartier“ sont également mis à disposition tout comme les plans d'aménagement particulier (PAP) maintenus en vigueur. Ces documents sont fournis en format « PDF ».
+
+Sur le site https://pag-upload.mi.public.lu, vous trouverez d’avantage d’informations concernant la structure « GML » ainsi qu’un outil plugin développé pour le programme « QGIS » permettant de télécharger, visualiser (selon la légende type) et éditer la partie graphique du PAG.""" ;
+    dct:identifier "63cfd9cdf4b7b2980bd61137" ;
+    dct:issued "2023-01-24T14:14:53.149000"^^xsd:dateTime ;
+    dct:modified "2026-08-14T22:03:17.880000"^^xsd:dateTime ;
+    dct:publisher <https://data.public.lu/organizations/57b5a66e6cd582792be2a86b/> ;
+    dct:title "PAG Rosport-Mompach" ;
+    dcat:distribution <https://data.public.lu/datasets/63cfd9cdf4b7b2980bd61137/#resource-7c90b270-f8b6-4c91-9930-34f6d23cac17> ;
+    dcat:keyword "amenagement",
+        "commune",
+        "pag",
+        "pap",
+        "rosport-mompach",
+        "urbanisme" .
+
+<https://data.public.lu/datasets/63cfd9cdf4b7b2980bd61137/#resource-7c90b270-f8b6-4c91-9930-34f6d23cac17> a dcat:Distribution ;
+    dct:description "Fichier prégénéré en provenance de lURL suivante: https://data.geoportail.lu/pag?commune=070" ;
+    dct:format "zip" ;
+    dct:identifier "7c90b270-f8b6-4c91-9930-34f6d23cac17" ;
+    dct:issued "2023-01-24T14:16:27.555000"^^xsd:dateTime ;
+    dct:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
+    dct:modified "2026-02-17T23:52:29"^^xsd:dateTime ;
+    dct:rights "Creative Commons Zero (CC0)" ;
+    dct:title "pag-c070.zip" ;
+    ns1:checksum [ a ns1:Checksum ;
+            ns1:algorithm ns1:checksumAlgorithm_md5 ;
+            ns1:checksumValue "4b9a215d9a881f549b51792aa3ecee89" ] ;
+    dcat:accessURL <https://data.public.lu/fr/datasets/r/7c90b270-f8b6-4c91-9930-34f6d23cac17> ;
+    dcat:byteSize 748821160 ;
+    dcat:downloadURL <https://download.data.public.lu/resources/pag-rosport-mompach/20260814-220306/pag-c070.zip> ;
+    dcat:mediaType "application/zip" .
+
+<https://data.public.lu/organizations/57b5a66e6cd582792be2a86b/> a foaf:Organization ;
+    rdfs:label "Ministère des Affaires intérieures" ;
+    foaf:homepage <https://www.maint.gouvernement.lu> ;
+    foaf:name "Ministère des Affaires intérieures" .
+

@@ -1,0 +1,33 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://dados.gov.pt/datasets/69af4d8416fbfee6d0108de9> a dcat:Dataset ;
+    dcterms:accessRights <http://publications.europa.eu/resource/authority/access-right/PUBLIC> ;
+    dcterms:description "Cientes da relevância da educação ambiental e da necessidade de atingir novos públicos, foi criada uma nova componente no REA, o REA 2025 Júnior. Esta componente é destinada aos alunos do ensino preparatório e inclui 15 infografias dedicadas às temáticas da Economia circular, do Índice de Qualidade do Ar, das Emissões de gases com efeito de estufa, do Sistema Nacional de Áreas Classificadas, da Área agrícola em produção biológica, da Água para consumo humano, das Águas balneares, do Uso sustentável dos stocks pesqueiros, do Lixo marinho em praias, das Energias renováveis, do Transporte de passageiros, dos Resíduos urbanos, da Reciclagem de resíduos, da Seca e cheias e dos Incêndios rurais." ;
+    dcterms:identifier "69af4d8416fbfee6d0108de9" ;
+    dcterms:publisher <https://dados.gov.pt/organizations/5f7f3d7e454ae38aec383dec> ;
+    dcterms:title "REA Júnior – REA 2025 – E2 – Águas balneares" ;
+    dcat:distribution <https://dados.gov.pt/datasets/69af4d8416fbfee6d0108de9?resource_id=c6be4647-7883-400d-bbd0-afe04b1c68bb> ;
+    dcat:keyword "apambiente-pt" ;
+    dcat:landingPage <https://dados.gov.pt/datasets/rea-junior-rea-2025-e2-aguas-balneares> .
+
+<http://publications.europa.eu/resource/authority/access-right/PUBLIC> a dcterms:RightsStatement .
+
+<https://dados.gov.pt/datasets/69af4d8416fbfee6d0108de9?resource_id=c6be4647-7883-400d-bbd0-afe04b1c68bb> a dcat:Distribution ;
+    dcterms:description "None" ;
+    dcterms:format "pdf" ;
+    dcterms:identifier "c6be4647-7883-400d-bbd0-afe04b1c68bb" ;
+    dcterms:issued "2026-08-17T22:45:01.321000"^^xsd:dateTime ;
+    dcterms:modified "2026-08-17T22:45:01.321000"^^xsd:dateTime ;
+    dcterms:title "REA Júnior – REA 2025 – E2 – Águas balneares" ;
+    dcat:accessURL <https://dados.gov.pt/api/1/datasets/r/c6be4647-7883-400d-bbd0-afe04b1c68bb> ;
+    dcat:downloadURL <https://sniambgeoviewer.apambiente.pt/GeoDocs/geoportaldocs/rea/reajr2025_e2_ag_balnear.pdf> .
+
+<https://dados.gov.pt/organizations/5f7f3d7e454ae38aec383dec> a foaf:Organization ;
+    rdfs:label "Agência Portuguesa do Ambiente" ;
+    foaf:homepage <https://www.apambiente.pt/> ;
+    foaf:name "Agência Portuguesa do Ambiente" .
+

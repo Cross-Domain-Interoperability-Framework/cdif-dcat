@@ -1,0 +1,61 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix ns1: <http://www.w3.org/ns/adms#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://publications.europa.eu/resource/authority/access-right/PUBLIC> a dcterms:RightsStatement .
+
+<https://dados.gov.pt/datasets/687854730c307ce88cc8e65c?resource_id=c8e3a4b2-6aff-418c-86f9-b9aff46a032d> a dcat:Distribution ;
+    dcterms:description "Metainfo em formato json" ;
+    dcterms:format "json" ;
+    dcterms:identifier "c8e3a4b2-6aff-418c-86f9-b9aff46a032d" ;
+    dcterms:issued "2026-06-01T13:07:09.671000"^^xsd:dateTime ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-06-01T13:07:09.671000"^^xsd:dateTime ;
+    dcterms:title "Metainfo (JSON)" ;
+    dcat:accessURL <https://dados.gov.pt/api/1/datasets/r/c8e3a4b2-6aff-418c-86f9-b9aff46a032d> ;
+    dcat:downloadURL <https://www.ine.pt/ine/json_indicador/pindicaMeta.jsp?varcd=0014497&lang=PT> .
+
+<https://dados.gov.pt/datasets/687854730c307ce88cc8e65c?resource_id=cddb8448-857b-416b-8a05-e7e3ff96fb99> a dcat:Distribution ;
+    dcterms:description "Dataset em formato json" ;
+    dcterms:format "json" ;
+    dcterms:identifier "cddb8448-857b-416b-8a05-e7e3ff96fb99" ;
+    dcterms:issued "2026-06-01T13:07:09.671000"^^xsd:dateTime ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-06-01T13:07:09.671000"^^xsd:dateTime ;
+    dcterms:title "Dados (JSON)" ;
+    dcat:accessURL <https://dados.gov.pt/api/1/datasets/r/cddb8448-857b-416b-8a05-e7e3ff96fb99> ;
+    dcat:downloadURL <https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014497&lang=PT> .
+
+<https://dados.gov.pt/organizations/5ae97fa2c8d8c915d5faa3c0> a foaf:Organization ;
+    rdfs:label "Instituto Nacional de Estatística" ;
+    foaf:homepage <https://www.ine.pt> ;
+    foaf:name "Instituto Nacional de Estatística" .
+
+<https://www.ine.pt/xurl/indx/0014497> a dcat:Dataset ;
+    dcterms:accessRights <http://publications.europa.eu/resource/authority/access-right/PUBLIC> ;
+    dcterms:accrualPeriodicity <http://purl.org/cld/freq/annual> ;
+    dcterms:created "2026-02-11T10:19:33.953000"^^xsd:dateTime ;
+    dcterms:description """Câmaras Municipais que disponibilizam meios de autenticação eletrónica em websites ou sistemas informáticos (N.º) por Localização geográfica (NUTS - 2024); Anual - DGEEC, Inquérito à utilização de TIC nas câmaras municipais (2021 a 2024)
+https://www.ine.pt/xurl/indx/0014497""" ;
+    dcterms:identifier "ine:0014497" ;
+    dcterms:modified "2026-07-22T00:00:00"^^xsd:dateTime ;
+    dcterms:publisher <https://dados.gov.pt/organizations/5ae97fa2c8d8c915d5faa3c0> ;
+    dcterms:title "Câmaras Municipais que disponibilizam meios de autenticação eletrónica em websites ou sistemas informáticos (N.º)" ;
+    ns1:identifier [ a ns1:Identifier ;
+            dcterms:creator "dados.gov - Plataforma aberta de dados abertos da Administração Pública" ;
+            skos:notation "https://dados.gov.pt/datasets/687854730c307ce88cc8e65c" ] ;
+    dcat:distribution <https://dados.gov.pt/datasets/687854730c307ce88cc8e65c?resource_id=c8e3a4b2-6aff-418c-86f9-b9aff46a032d>,
+        <https://dados.gov.pt/datasets/687854730c307ce88cc8e65c?resource_id=cddb8448-857b-416b-8a05-e7e3ff96fb99> ;
+    dcat:keyword "2024",
+        "camaras",
+        "ine",
+        "inovacao-e-conhecimento",
+        "que",
+        "sociedade-da-informacao",
+        "www-ine-pt" ;
+    dcat:landingPage <https://www.ine.pt/xurl/indx/0014497> .
+

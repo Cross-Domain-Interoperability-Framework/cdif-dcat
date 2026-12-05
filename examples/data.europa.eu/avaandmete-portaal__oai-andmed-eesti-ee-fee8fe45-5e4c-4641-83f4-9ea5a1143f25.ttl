@@ -1,0 +1,106 @@
+PREFIX adms:   <http://www.w3.org/ns/adms#>
+PREFIX dcat:   <http://www.w3.org/ns/dcat#>
+PREFIX dcatap: <http://data.europa.eu/r5r/>
+PREFIX dct:    <http://purl.org/dc/terms/>
+PREFIX foaf:   <http://xmlns.com/foaf/0.1/>
+PREFIX prov:   <http://www.w3.org/ns/prov#>
+PREFIX rdf:    <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs:   <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX skos:   <http://www.w3.org/2004/02/skos/core#>
+PREFIX vcard:  <http://www.w3.org/2006/vcard/ns#>
+
+<http://data.europa.eu/eli/ODD_LEGAL_ACT>
+        rdf:type  <http://data.europa.eu/eli/ontology#LegalResource> .
+
+<https://andmed.eesti.ee/api/organizations/e1d3e5d4-f10d-487a-bbe0-5d45da3c0b87>
+        rdf:type   foaf:Agent;
+        foaf:name  "Statistikaamet" .
+
+<http://publications.europa.eu/resource/authority/language/EST>
+        rdf:type  dct:LinguisticSystem .
+
+<http://publications.europa.eu/resource/authority/data-theme/HEAL>
+        rdf:type        skos:Concept;
+        skos:prefLabel  "HEAL" .
+
+<https://andmed.eesti.ee/api/v2/core/classifiers/REGION#0000>
+        rdf:type        dct:Location;
+        dct:identifier  "0000";
+        skos:prefLabel  "All of Estonia"@en .
+
+<http://purl.org/adms/status/Completed>
+        rdf:type        skos:Concept;
+        skos:prefLabel  "Completed" .
+
+<http://publications.europa.eu/resource/authority/data-theme/TECH>
+        rdf:type        skos:Concept;
+        skos:prefLabel  "TECH" .
+
+<http://publications.europa.eu/resource/authority/access-right/PUBLIC>
+        rdf:type  dct:RightsStatement .
+
+<https://inspire.ec.europa.eu/metadata-codelist/ResourceType/DATASET>
+        rdf:type        skos:Concept;
+        skos:prefLabel  "DATASET" .
+
+<http://publications.europa.eu/resource/authority/frequency/NEVER>
+        rdf:type  dct:Frequency .
+
+<http://data.europa.eu/88u/dataset/oai-andmed-eesti-ee-fee8fe45-5e4c-4641-83f4-9ea5a1143f25>
+        rdf:type                      dcat:Dataset;
+        dcatap:applicableLegislation  <http://data.europa.eu/eli/ODD_LEGAL_ACT>;
+        dct:accessRights              <http://publications.europa.eu/resource/authority/access-right/PUBLIC>;
+        dct:accrualPeriodicity        <http://publications.europa.eu/resource/authority/frequency/NEVER>;
+        dct:created                   "2025-02-12";
+        dct:description               "Andmestikus on psüühika- ja käitumishäiretega esmakordselt arvele võetud haigete arv, haigete arv aasta lõpus, aasta jooksul konsulteeritud haigusjuhtude arv ja aasta jooksul konsulteeriutd uute haigusjuhtude arv, vaimse alaarengu haigusjuhtude arv ja vaimse alaarengu uute haigusjuhtude arv ning psüühika- ja käitumishäirete esmahaigestumuskordaja, levimusmäär ja haigusjuhud 100 000 elaniku kohta."@et , "Mental and behavioural disorders (1965−2015)."@en;
+        dct:identifier                "fee8fe45-5e4c-4641-83f4-9ea5a1143f25";
+        dct:issued                    "2025-02-12"^^<http://www.w3.org/2001/XMLSchema#date>;
+        dct:language                  <http://publications.europa.eu/resource/authority/language/EST>;
+        dct:publisher                 <https://andmed.eesti.ee/api/organizations/e1d3e5d4-f10d-487a-bbe0-5d45da3c0b87>;
+        dct:spatial                   <https://andmed.eesti.ee/api/v2/core/classifiers/REGION#0000>;
+        dct:temporal                  [ rdf:type        dct:PeriodOfTime;
+                                        dcat:endDate    "2015-12-31"^^<http://www.w3.org/2001/XMLSchema#date>;
+                                        dcat:startDate  "1965-01-01"^^<http://www.w3.org/2001/XMLSchema#date>
+                                      ];
+        dct:title                     "Mental and behavioural disorders (1965−2015)"@en , "Psüühika- ja käitumishäired (1965−2015)"@et;
+        dct:type                      <https://inspire.ec.europa.eu/metadata-codelist/ResourceType/DATASET>;
+        adms:status                   <http://purl.org/adms/status/Completed>;
+        dcat:contactPoint             [ rdf:type                 vcard:Organization;
+                                        vcard:hasEmail           <mailto:stat@stat.ee>;
+                                        vcard:organization-name  "Statistikaamet"
+                                      ];
+        dcat:contactPoint             [ rdf:type        vcard:Individual;
+                                        vcard:fn        "Veiko Berendsen";
+                                        vcard:hasEmail  <mailto:stat@stat.ee>
+                                      ];
+        dcat:distribution             <http://data.europa.eu/88u/distribution/284bd17e-9a0a-4e09-802c-e1344211d2e8>;
+        dcat:keyword                  "käitumishäired"@et , "mental health"@en , "vaimne tervis"@et , "haiged"@et , "diseases"@en , "ill persons"@en , "behavior disorders"@en , "mental disorders"@en , "psüühikahäired"@et , "haigused"@et;
+        dcat:record                   <https://andmed.eesti.ee/datasets/psuuhika-ja-kaitumishaired-(19652015)>;
+        dcat:theme                    <http://publications.europa.eu/resource/authority/data-theme/TECH> , <http://publications.europa.eu/resource/authority/data-theme/HEAL>;
+        prov:qualifiedAttribution     [ rdf:type      prov:Attribution;
+                                        dcat:hadRole  <https://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/pointOfContact>;
+                                        prov:agent    [ rdf:type                 vcard:Organization;
+                                                        vcard:hasEmail           <mailto:stat@stat.ee>;
+                                                        vcard:organization-name  "Statistikaamet"
+                                                      ]
+                                      ];
+        foaf:page                     <https://andmed.eesti.ee/datasets/psuuhika-ja-kaitumishaired-(19652015)> .
+
+<http://publications.europa.eu/resource/authority/file-type/OTHER>
+        rdf:type  dct:MediaTypeOrExtent .
+
+<http://data.europa.eu/88u/distribution/284bd17e-9a0a-4e09-802c-e1344211d2e8>
+        rdf:type        dcat:Distribution;
+        dct:format      <http://publications.europa.eu/resource/authority/file-type/OTHER>;
+        dct:issued      "2025-02-12"^^<http://www.w3.org/2001/XMLSchema#date>;
+        dct:language    <http://publications.europa.eu/resource/authority/language/EST>;
+        dct:license     [ rdf:type    dct:LicenseDocument;
+                          rdfs:label  "CC_BY_4.0"
+                        ];
+        dct:title       "TH03: PSÜÜHIKA- JA KÄITUMISHÄIRED (1965−2015)"@en;
+        dcat:accessURL  <https://andmed.stat.ee/et/stat/TH03> .
+
+<https://andmed.eesti.ee/datasets/psuuhika-ja-kaitumishaired-(19652015)>
+        rdf:type           foaf:Document , dcat:CatalogRecord;
+        dct:modified       "2025-02-12"^^<http://www.w3.org/2001/XMLSchema#date>;
+        foaf:primaryTopic  <http://data.europa.eu/88u/dataset/oai-andmed-eesti-ee-fee8fe45-5e4c-4641-83f4-9ea5a1143f25> .

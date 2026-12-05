@@ -1,0 +1,71 @@
+PREFIX dcat: <http://www.w3.org/ns/dcat#>
+PREFIX dct:  <http://purl.org/dc/terms/>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+PREFIX locn: <http://www.w3.org/ns/locn#>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+
+<http://data.europa.eu/88u/dataset/509ea90d-9d59-4431-93df-8a070e53d106>
+        rdf:type                   dcat:Dataset;
+        rdfs:comment               "Spatial resolution (equivalent scale): 1:26000"@en;
+        dct:accrualPeriodicity     <http://inspire.ec.europa.eu/metadata-codelist/MaintenanceFrequencyCode/notPlanned>;
+        dct:conformsTo             [ dct:type        <http://inspire.ec.europa.eu/metadata-codelist/SpatialReferenceSystem>;
+                                     skos:inScheme   [ rdf:type   skos:ConceptScheme;
+                                                       dct:title  "EPSG"@pl
+                                                     ];
+                                     skos:prefLabel  "2180"@pl
+                                   ];
+        dct:description            "A fényképek az Opolskie vajdaság azon területeit mutatják be, amelyeket 1997-ben az évszázad áradása során elárasztottak."@hu-t-pl-t0-mtec , "Снимките показват районите на Ополското войводство, които са наводнени по време на наводнението на века през 1997 г."@bg-t-pl-t0-mtec , "Die Fotografien zeigen die Gebiete der Woiwodschaft Opolskie, die während der Jahrhundertflut 1997 überschwemmt wurden."@de-t-pl-t0-mtec , "Léiríonn na grianghraif na limistéir den Voivodeship Opolskie, a bhí faoi uisce le linn thuilte an chéid i 1997."@ga-t-pl-t0-mtec , "Fotografije prikazujejo območja Opolskega vojvodstva, ki so bila poplavljena med poplavo stoletja leta 1997."@sl-t-pl-t0-mtec , "De foto’s tonen de gebieden van het woiwodschap Opolskie, die tijdens de vloed van de eeuw in 1997 werden overstroomd."@nl-t-pl-t0-mtec , "Les photographies montrent les zones de la voïvodie d’Opolskie, qui ont été inondées lors de l’inondation du siècle en 1997."@fr-t-pl-t0-mtec , "Fotografie zobrazujú oblasti Opolského vojvodstva, ktoré boli zaplavené počas povodní storočia v roku 1997."@sk-t-pl-t0-mtec , "Fotografie zobrazují oblasti Opolského vojvodství, které byly zaplaveny během povodně století v roce 1997."@cs-t-pl-t0-mtec , "Ir-ritratti juru ż-żoni tal-Opolskie Voivodeship, li ġew mgħarrqa matul l-għargħar tas-seklu fl-1997."@mt-t-pl-t0-mtec , "Fotografierne viser de områder af Opolskie Voivodeship, som blev oversvømmet under oversvømmelsen af ​​århundredet i 1997."@da-t-pl-t0-mtec , "Οι φωτογραφίες δείχνουν τις περιοχές του Opolskie Voivodeship, οι οποίες πλημμύρισαν κατά τη διάρκεια της πλημμύρας του αιώνα το 1997."@el-t-pl-t0-mtec , "Las fotografías muestran las áreas del Voivodato Opolskie, que se inundaron durante la inundación del siglo en 1997."@es-t-pl-t0-mtec , "Fotogrāfijas parāda Opolskie vojevodistes teritorijas, kas tika appludinātas gadsimta plūdos 1997. gadā."@lv-t-pl-t0-mtec , "На фотографіях видно райони Опольського воєводства, які були затоплені під час повені століття в 1997 році."@uk-t-pl-t0-mtec , "Fotografiile prezintă zonele din Voievodatul Opolskie, care au fost inundate în timpul potopului secolului din 1997."@ro-t-pl-t0-mtec , "Valokuvissa näkyvät Opolskien voivodikunnan alueet, jotka tulvivat vuosisadan tulvan aikana vuonna 1997."@fi-t-pl-t0-mtec , "Fotografije prikazuju područja Opoljskog vojvodstva, koja su poplavljena tijekom poplave stoljeća 1997. godine."@hr-t-pl-t0-mtec , "Le fotografie mostrano le aree del Voivodato di Opolskie, che sono state allagate durante l'alluvione del secolo nel 1997."@it-t-pl-t0-mtec , "Nuotraukose pavaizduotos Opoliškių vaivadijos teritorijos, kurios 1997 m. buvo užtvindytos per šimtmečio potvynį."@lt-t-pl-t0-mtec , "The photographs show the areas of the Opolskie Voivodeship, which were flooded during the flood of the century in 1997."@en-t-pl-t0-mtec , "Fotografierna visar områdena i Opolskie Voivodeship, som översvämmade under översvämningen av seklet 1997."@sv-t-pl-t0-mtec , "As fotografias mostram as áreas da voivodia de Opolskie, que foram inundadas durante a inundação do século em 1997."@pt-t-pl-t0-mtec , "Zdjęcia przedstawiają obszary woj. opolskiego, które uległy zalaniu podczas powodzi stulecia w 1997r."@pl , "Fotod näitavad Opolskie vojevoodkonna piirkondi, mis olid üleujutatud sajandi üleujutuse ajal 1997. aastal."@et-t-pl-t0-mtec;
+        dct:identifier             "brak danych";
+        dct:isPartOf               [ dct:identifier
+                          "a324E4fC-3e27-4E77-A761-cf1A12b83E3c" ];
+        dct:language               <http://publications.europa.eu/resource/authority/language/POL>;
+        dct:modified               "1997-12-31"^^<http://www.w3.org/2001/XMLSchema#date>;
+        dct:provenance             [ rdf:type    dct:ProvenanceStatement;
+                                     rdfs:label  "Zdjęcia lotnicze terenów zalanych powodzią dostępne są w skali 1:26 000. Dane źródłowe skalibrowano do układu 1992, dostępne są w formie cyfrowej."@pl
+                                   ];
+        dct:rightsHolder           [ rdf:type      foaf:Organization;
+                                     locn:address  [ rdf:type  locn:Address ];
+                                     foaf:name     "Marszałek Województwa Opolskiego"
+                                   ];
+        dct:spatial                [ rdf:type       dct:Location;
+                                     locn:geometry  "<gml:Envelope srsName=\"http://www.opengis.net/def/EPSG/0/4326\"><gml:lowerCorner>50.2575 18.1855</gml:lowerCorner><gml:upperCorner>50.3019 18.2085</gml:upperCorner></gml:Envelope>"^^<http://www.opengis.net/ont/geosparql#gmlLiteral> , "POLYGON((18.1855 50.3019,18.2085 50.3019,18.2085 50.2575,18.1855 50.2575,18.1855 50.3019))"^^<http://www.opengis.net/ont/geosparql#wktLiteral>
+                                   ];
+        dct:subject                <http://inspire.ec.europa.eu/metadata-codelist/TopicCategory/imageryBaseMapsEarthCover>;
+        dct:title                  "Φωτογραφίες «Πλημμύρα 1997», πανχρωματικός, σειρά 9, φωτογραφία 3086"@el-t-pl-t0-mtec , "Fotod „Flood 1997“, pankromaatiline, seeria 9, foto 3086"@et-t-pl-t0-mtec , "Fotografie „Flood 1997“, panchromatic, séria 9, foto 3086"@sk-t-pl-t0-mtec , "Fotók „Flood 1997”, panchromatic, sorozat 9, fotó 3086"@hu-t-pl-t0-mtec , "Фото \"Потоп 1997\", панхроматична, серія 9, фото 3086"@uk-t-pl-t0-mtec , "Nuotraukos „Potvynis 1997“, panchromatic, serija 9, nuotrauka 3086"@lt-t-pl-t0-mtec , "Ritratti “għargħar 1997”, pankromatiċi, serje 9, ritratt 3086"@mt-t-pl-t0-mtec , "Grianghraif “Flood 1997”, panchromatic, sraith 9, grianghraf 3086"@ga-t-pl-t0-mtec , "Photos “Flood 1997”, panchromatic, series 9, photo 3086"@en-t-pl-t0-mtec , "Photos «Flood 1997», panchromatique, série 9, photo 3086"@fr-t-pl-t0-mtec , "Fotografii „Flood 1997”, pancromatică, seria 9, fotografie 3086"@ro-t-pl-t0-mtec , "Снимки „Flood 1997“, панхроматичен, серия 9, снимка 3086"@bg-t-pl-t0-mtec , "Foto \"Flood 1997\", pancromatico, serie 9, foto 3086"@it-t-pl-t0-mtec , "Fotos «Flood 1997», pancromático, serie 9, foto 3086"@es-t-pl-t0-mtec , "Fotografije „Flood 1997”, panchromatski, serija 9, fotografija 3086"@hr-t-pl-t0-mtec , "Fotografie „Povodeň 1997“, panchromatická, série 9, foto 3086"@cs-t-pl-t0-mtec , "Kuvat ”Flood 1997”, pankromaattinen, sarja 9, kuva 3086"@fi-t-pl-t0-mtec , "Fotoattēli “Flood 1997”, panhromatisks, 9. sērija, foto 3086"@lv-t-pl-t0-mtec , "Foto’s „Vloed 1997”, panchromatisch, serie 9, foto 3086"@nl-t-pl-t0-mtec , "Fotografije „Flood 1997“, pankromatski, serija 9, fotografija 3086"@sl-t-pl-t0-mtec , "Fotos «Flood 1997», pancromática, série 9, foto 3086"@pt-t-pl-t0-mtec , "Zdjęcia „Powódź 1997”, panchromatyczne, szereg 9, zdjęcie 3086"@pl , "Fotos „Flood 1997“, panchromatisch, Serie 9, Foto 3086"@de-t-pl-t0-mtec , "Fotos \"Flood 1997\", pankromatisk, serie 9, foto 3086"@da-t-pl-t0-mtec , "Bilder ”Flood 1997”, pankromatisk, serie 9, foto 3086"@sv-t-pl-t0-mtec;
+        dct:type                   <http://inspire.ec.europa.eu/metadata-codelist/ResourceType/dataset>;
+        dcat:keyword               "aerial photographs"@pl , "meteorological geographical features"@pl , "zagrożenie powodziowe"@pl , "human health and safety"@pl , "flood"@pl , "warunki meteorologiczno-geograficzne"@pl , "powódź"@pl , "zdrowie i bezpieczeństwo ludzi"@pl , "aerial orthophotomap"@pl , "flood risk"@pl , "fotografia terenu"@pl , "Orthoimagery"@pl , "sporządzanie ortoobrazów"@pl , "obraz terenu"@pl , "Natural risk zones"@pl , "zdjęcia lotnicze"@pl;
+        dcat:landingPage           <http://www.wodgik.opolskie.pl> , <http://www.mapy.opolskie.pl>;
+        dcat:theme                 [ rdf:type        skos:Concept;
+                                     skos:inScheme   [ rdf:type    skos:ConceptScheme;
+                                                       rdfs:label  "GEMET - INSPIRE themes, version 2.4"@pl;
+                                                       dct:issued  "2010-01-13"^^<http://www.w3.org/2001/XMLSchema#date>
+                                                     ];
+                                     skos:prefLabel  "strefy zagrożenia naturalnego"
+                                   ];
+        prov:qualifiedAttribution  [ rdf:type    prov:Attribution;
+                                     dct:type    <http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/distributor>;
+                                     prov:agent  [ rdf:type       foaf:Organization;
+                                                   locn:address   [ rdf:type       locn:Address;
+                                                                    locn:postName  "Opole"
+                                                                  ];
+                                                   foaf:homepage  <http://www.wodgik.opolskie.pl>;
+                                                   foaf:mbox      <mailto:wodgik@opolskie.pl>;
+                                                   foaf:name      "Urząd Marszałkowski Województwa Opolskiego, Departament Geodezji, Kartografii i Gospodarki Nieruchomościami, Referat Geodezji i Kartografii - Wojewódzki Ośrodek Dokumentacji Geodezyjnej i Kartograficznej";
+                                                   foaf:phone     <tel:+%2B48774412765>
+                                                 ]
+                                   ];
+        prov:wasUsedBy             [ rdf:type                   prov:Activity;
+                                     prov:generated             [ dct:description  "brak oceny zgodności"@pl;
+                                                                  dct:type         <http://inspire.ec.europa.eu/metadata-codelist/DegreeOfConformity/notConformant>
+                                                                ];
+                                     prov:qualifiedAssociation  [ prov:hadPlan  [ prov:wasDerivedFrom  [ dct:title  "brak danych"@pl ]
+                                                                                ]
+                                                                ]
+                                   ];
+        foaf:isPrimaryTopicOf      []  .
+
+<http://www.mapy.opolskie.pl>
+        rdf:type  foaf:Document .

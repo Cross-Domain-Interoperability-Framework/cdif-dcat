@@ -1,0 +1,190 @@
+PREFIX dcat:   <http://www.w3.org/ns/dcat#>
+PREFIX dcatap: <http://data.europa.eu/r5r/>
+PREFIX dct:    <http://purl.org/dc/terms/>
+PREFIX foaf:   <http://xmlns.com/foaf/0.1/>
+PREFIX locn:   <http://www.w3.org/ns/locn#>
+PREFIX prov:   <http://www.w3.org/ns/prov#>
+PREFIX rdf:    <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs:   <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX skos:   <http://www.w3.org/2004/02/skos/core#>
+
+<urn:edp-geo-harvest:dd1970b8-2d74-4778-b98a-497bbde7d9d8_ds>
+        rdf:type                  dcat:DataService;
+        <http://data.europa.eu/930/serviceProtocol>
+                <http://www.opengeospatial.org/standards/wms>;
+        <http://data.europa.eu/930/serviceType>
+                <http://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceType/view>;
+        dct:title                 "WMS"@en;
+        dcat:endpointDescription  <https://vmpzp.igeomap.pl/cgi-bin/plany/020905>;
+        dcat:endpointURL          <https://vmpzp.igeomap.pl/cgi-bin/plany/020905> .
+
+<http://data.europa.eu/88u/dataset/dd1970b8-2d74-4778-b98a-497bbde7d9d8>
+        rdf:type                      dcat:Dataset;
+        <http://data.europa.eu/930/custodian>
+                [ rdf:type       foaf:Organization;
+                  locn:address   [ rdf:type           locn:Address;
+                                   locn:adminUnitL1   "Polska";
+                                   locn:postCode      "59-241";
+                                   locn:postName      "Legnickie Pole";
+                                   locn:thoroughfare  "ul. Klasztorna 20"
+                                 ];
+                  foaf:homepage  <https://www.legnickiepole.pl>;
+                  foaf:mbox      <mailto:sekretariat@legnickiepole.pl>;
+                  foaf:name      "Urząd Gminy Legnickie Pole";
+                  foaf:phone     <tel:+%2B48768582810>
+                ];
+        <http://data.europa.eu/930/resourceType>
+                <http://inspire.ec.europa.eu/metadata-codelist/ResourceType/dataset>;
+        dcatap:applicableLegislation  <http://data.europa.eu/eli/dir/2007/2/oj>;
+        dct:conformsTo                [ rdf:type    dct:Standard;
+                                        dct:issued  "2010-12-08"^^<http://www.w3.org/2001/XMLSchema#date>;
+                                        dct:title   "Rozporządzenie Komisji (UE) nr 1089/2010 z dnia 23 listopada 2010 r. w sprawie wykonania dyrektywy 2007/2/WE Parlamentu Europejskiego i Rady w zakresie interoperacyjności zbiorów i usług danych przestrzennych"@pl
+                                      ];
+        dct:conformsTo                [ rdf:type    dct:Standard;
+                                        dct:issued  "2009-10-20"^^<http://www.w3.org/2001/XMLSchema#date>;
+                                        dct:title   "Rozporządzenie Komisji (WE) nr 976/2009 z dnia 19 października 2009 r. w sprawie wykonania dyrektywy 2007/2/WE Parlamentu Europejskiego i Rady w zakresie usług sieciowych"@pl
+                                      ];
+        dct:conformsTo                [ rdf:type    dct:Standard;
+                                        dct:issued  "2013-04-04"^^<http://www.w3.org/2001/XMLSchema#date>;
+                                        dct:title   "Technical Guidance for the implementation of INSPIRE View Services"@pl
+                                      ];
+        dct:description               "Service de visualisation OGC WMS pour la publication de la partie graphique (dessin) des plans locaux d'aménagement du territoire de la commune de Legnickie Pole (020905_2). Le service vous permet d'afficher des données sous forme de cartes matricielles."@fr-t-pl-t0-mtec , "Сервіс перегляду OGC WMS для публікації графічної частини (креслення) планів місцевого просторового розвитку муніципалітету Легницьке Поле (020905_2). Сервіс дозволяє переглядати дані у вигляді растрових карт."@uk-t-pl-t0-mtec , "OGC WMS usluga gledanja za objavu grafičkog dijela (crteža) lokalnih prostornih razvojnih planova općine Legnickie Pole (020905_2). Usluga vam omogućuje pregled podataka u obliku rasterskih karata."@hr-t-pl-t0-mtec , "OGC WMS -katselupalvelu Legnickie Polen kunnan paikallisten aluekehityssuunnitelmien graafisen osan (piirustus) julkaisemista varten (020905_2). Palvelun avulla voit tarkastella tietoja rasterikarttojen muodossa."@fi-t-pl-t0-mtec , "Seirbhís féachana OGC WMS chun an chuid ghrafach (líníocht) de phleananna forbartha spásúla áitiúla bhardas Legnickie Pole a fhoilsiú (020905_2). Ligeann an tseirbhís duit sonraí a fheiceáil i bhfoirm léarscáileanna raster."@ga-t-pl-t0-mtec , "OGC WMS viewing service for the publication of the graphic part (drawing) of the local spatial development plans of the municipality of Legnickie Pole (020905_2) (Услуга за преглед на OGC WMS за публикуване на графичната част (чертеж) на местните устройствени планове на община Legnickie Pole (0209052). Услугата ви позволява да преглеждате данни под формата на растерни карти."@bg-t-pl-t0-mtec , "OGC WMS-Besichtigungsdienst für die Veröffentlichung des grafischen Teils (Zeichnung) der lokalen Raumentwicklungspläne der Gemeinde Legnickie Pole (020905_2). Mit dem Dienst können Sie Daten in Form von Rasterkarten anzeigen."@de-t-pl-t0-mtec , "OGC WMS skatīšanās pakalpojums Legnickie Pole pašvaldības vietējo teritoriālās attīstības plānu grafiskās daļas (rasējuma) publicēšanai (020905_2). Pakalpojums ļauj apskatīt datus rastra karšu veidā."@lv-t-pl-t0-mtec , "Servizio di visualizzazione OGC WMS per la pubblicazione della parte grafica (disegno) dei piani di sviluppo territoriale locale del comune di Legnickie Pole (020905 _2). Il servizio permette di visualizzare i dati sotto forma di mappe raster."@it-t-pl-t0-mtec , "OGC WMS servicio de visualización para la publicación de la parte gráfica (dibujo) de los planes de desarrollo espacial local del municipio de Legnickie Pole (020905_2). El servicio le permite ver los datos en forma de mapas rasterizados."@es-t-pl-t0-mtec , "OGC WMS peržiūros paslauga Legnickie Pole savivaldybės vietos teritorijų plėtros planų grafinei daliai (brėžiniui) publikuoti (020905_2). Paslauga leidžia peržiūrėti duomenis rastrinių žemėlapių pavidalu."@lt-t-pl-t0-mtec , "Usługa przeglądania w standardzie OGC WMS służąca do publikacji części graficznej (rysunek) miejscowych planów zagospodarowania przestrzennego gminy Legnickie Pole (020905_2). Usługa pozwala na przeglądanie danych w postaci map rastrowych."@pl , "OGC WMS-visningstjeneste til offentliggørelse af den grafiske del (tegning) af de lokale fysiske udviklingsplaner for Legnickie Pole kommune (020905_2). Tjenesten giver dig mulighed for at se data i form af rasterkort."@da-t-pl-t0-mtec , "OGC WMS megtekintési szolgáltatás Legnickie Pole település helyi területfejlesztési tervei grafikai részének (rajzának) közzétételére (020905_2). A szolgáltatás lehetővé teszi az adatok megtekintését raszteres térképek formájában."@hu-t-pl-t0-mtec , "Serviciul de vizualizare OGC WMS pentru publicarea părții grafice (desen) a planurilor locale de amenajare a teritoriului ale municipalității Legnickie Pole (020905_2). Serviciul vă permite să vizualizați date sub formă de hărți raster."@ro-t-pl-t0-mtec , "Zobrazovacia služba OGC WMS na uverejnenie grafickej časti (kresby) plánov miestneho územného rozvoja obce Legnickie Pole (020905_2). Služba umožňuje zobraziť údaje vo forme rastrových máp."@sk-t-pl-t0-mtec , "OGC WMS servizz ta' wiri għall-pubblikazzjoni tal-parti grafika (tpinġija) tal-pjanijiet ta' żvilupp spazjali lokali tal-muniċipalità ta' Legnickie Pole (020905_2). Is-servizz jippermettilek tara data fil-forma ta 'mapep raster."@mt-t-pl-t0-mtec , "Pregledna storitev OGC WMS za objavo grafičnega dela (risbe) lokalnih prostorskih razvojnih načrtov občine Legnickie Pole (020905_2). Storitev vam omogoča ogled podatkov v obliki rastrskih zemljevidov."@sl-t-pl-t0-mtec , "Serviço de visualização OGC WMS para a publicação da parte gráfica (desenho) dos planos de ordenamento do território do município de Legnickie Pole (020905_2). O serviço permite-lhe visualizar dados na forma de mapas raster."@pt-t-pl-t0-mtec , "OGC WMS vaatamisteenus Legnickie Pole valla (020905_2) kohaliku ruumilise arengukava graafilise osa (joonise) avaldamiseks. Teenus võimaldab teil vaadata andmeid rasterkaartide kujul."@et-t-pl-t0-mtec , "OGC WMS-visningstjänst för publicering av den grafiska delen (ritningen) av de lokala planerna för fysisk planering i kommunen Legnickie Pole (020905_2). Tjänsten låter dig visa data i form av rasterkartor."@sv-t-pl-t0-mtec , "OGC WMS viewing service for the publication of the graphic part (drawing) of the local spatial development plans of the municipality of Legnickie Pole (020905_2). The service allows you to view data in the form of raster maps."@en-t-pl-t0-mtec , "Prohlížecí služba OGC WMS pro publikaci grafické části (kresby) územního plánu obce Legnickie Pole (020905_2). Služba umožňuje zobrazit data ve formě rastrových map."@cs-t-pl-t0-mtec , "OGC WMS-kijkdienst voor de publicatie van het grafische gedeelte (tekening) van de lokale ruimtelijke ontwikkelingsplannen van de gemeente Legnickie Pole (020905_2). Met de service kunt u gegevens bekijken in de vorm van rasterkaarten."@nl-t-pl-t0-mtec , "Υπηρεσία OGC WMS για τη δημοσίευση του γραφικού μέρους (σχέδιο) των τοπικών χωροταξικών σχεδίων του δήμου Legnickie Pole (020905_2). Η υπηρεσία σας επιτρέπει να δείτε τα δεδομένα με τη μορφή χαρτών ράστερ."@el-t-pl-t0-mtec;
+        dct:spatial                   [ rdf:type   dct:Location;
+                                        dcat:bbox  "POLYGON((16.1520328 51.1962841,16.328401 51.1962841,16.328401 51.0989622,16.1520328 51.0989622,16.1520328 51.1962841))"^^<http://www.opengis.net/ont/geosparql#wktLiteral>
+                                      ];
+        dct:title                     "Legnickie Pole település MPZP-nyilvántartása WMS-ének megtekintésére szolgáló szolgáltatás (020905_2, iVMPZP)"@hu-t-pl-t0-mtec , "Услуга за разглеждане на WMS от регистъра на MPZP на община Legnickie Pole (020905_2, iVMPZP)"@bg-t-pl-t0-mtec , "Tjänst för visning av WMS i registret över MPZP i kommunen Legnickie Pole (020905_2, iVMPZP)"@sv-t-pl-t0-mtec , "Servicio de visualización del WMS del registro de MPZP del municipio de Legnickie Pole (020905_2, iVMPZP)"@es-t-pl-t0-mtec , "Сервіс для перегляду WMS реєстру MPZP муніципалітету Легницьке Поле (020905_2, iVMPZP)"@uk-t-pl-t0-mtec , "Servizio per la visualizzazione del WMS del registro MPZP del comune di Legnickie Pole (020905 _2, iVMPZP)"@it-t-pl-t0-mtec , "Dienst voor het raadplegen van het WMS van het register van MPZP van de gemeente Legnickie Pole (020905_2, iVMPZP)"@nl-t-pl-t0-mtec , "Servizz għall-wiri tal-WMS tar-reġistru tal-MPZP tal-muniċipalità ta’ Legnickie Pole (020905_2, iVMPZP)"@mt-t-pl-t0-mtec , "Legnickie Polen kunnan MPZP-rekisterin WMS:n katselupalvelu (020905_2, iVMPZP)"@fi-t-pl-t0-mtec , "Tjeneste til visning af WMS i MPZP-registret i kommunen Legnickie Pole (020905_2, iVMPZP)"@da-t-pl-t0-mtec , "Serviciu de vizualizare a WMS din registrul MPZP al municipalității Legnickie Pole (020905_2, iVMPZP)"@ro-t-pl-t0-mtec , "Služba prezerania WMS registra MPZP obce Legnickie Pole (020905_2, iVMPZP)"@sk-t-pl-t0-mtec , "Dienst zur Einsicht in das WMS des Registers der MPZP der Gemeinde Legnickie Pole (020905_2, iVMPZP)"@de-t-pl-t0-mtec , "Service for viewing the WMS of the register of MPZP of the municipality of Legnickie Pole (020905_2, iVMPZP)"@en-t-pl-t0-mtec , "Seirbhís chun breathnú ar WMS chlár MPZP bhardas Legnickie Pole (020905_2, iVMPZP)"@ga-t-pl-t0-mtec , "Serviço de visualização do WMS do registo de MPZP do município de Legnickie Pole (020905_2, iVMPZP)"@pt-t-pl-t0-mtec , "Legnickie Pole savivaldybės MPZP registro WMS peržiūros paslauga (020905_2, iVMPZP)"@lt-t-pl-t0-mtec , "Legnickie Pole pašvaldības MPZP reģistra WMS skatīšanas pakalpojums (020905_2, iVMPZP)"@lv-t-pl-t0-mtec , "Služba prohlížení WMS registru MPZP obce Legnickie Pole (020905_2, iVMPZP)"@cs-t-pl-t0-mtec , "Storitev vpogleda v WMS registra MPZP občine Legnickie Pole (020905_2, iVMPZP)"@sl-t-pl-t0-mtec , "Usluga pregleda WMS-a registra MPZP-a općine Legnickie Pole (020905_2, iVMPZP)"@hr-t-pl-t0-mtec , "Service de consultation du WMS du registre MPZP de la commune de Legnickie Pole (020905_2, iVMPZP)"@fr-t-pl-t0-mtec , "Υπηρεσία για την παρακολούθηση του WMS του μητρώου MPZP του δήμου Legnickie Pole (020905_2, iVMPZP)"@el-t-pl-t0-mtec , "Legnickie Pole omavalitsusüksuse MPZP registri WMSi vaatamise teenus (020905_2, iVMPZP)"@et-t-pl-t0-mtec , "Usługa przeglądania WMS rejestru MPZP gminy Legnickie Pole (020905_2, iVMPZP)"@pl;
+        dcat:distribution             <http://data.europa.eu/88u/distribution/2948cd0b-0a19-4881-ba89-efe77e9c80df>;
+        dcat:theme                    <http://publications.europa.eu/resource/authority/data-theme/AGRI>;
+        dcat:theme                    [ rdf:type        skos:Concept;
+                                        skos:inScheme   [ rdf:type    skos:ConceptScheme;
+                                                          dct:issued  "2008-06-01"^^<http://www.w3.org/2001/XMLSchema#date>;
+                                                          dct:title   "GEMET - INSPIRE themes, version 1.0"@pl
+                                                        ];
+                                        skos:prefLabel  "Zagospodarowanie przestrzenne"
+                                      ];
+        dcat:theme                    [ rdf:type        skos:Concept;
+                                        skos:inScheme   [ rdf:type    skos:ConceptScheme;
+                                                          dct:issued  "2017-06-17"^^<http://www.w3.org/2001/XMLSchema#date>;
+                                                          dct:title   "Polski Tezaurus Planistyczny POLPLAN"@pl
+                                                        ];
+                                        skos:prefLabel  "Struktura funkcjonalna"
+                                      ];
+        dcat:theme                    [ rdf:type        skos:Concept;
+                                        skos:inScheme   [ rdf:type    skos:ConceptScheme;
+                                                          dct:issued  "2008-12-03"^^<http://www.w3.org/2001/XMLSchema#date>;
+                                                          dct:title   "Rozporządzenie Komisji (WE) nr 1205/2008 z dnia 3 grudnia 2008 r. w sprawie wykonania dyrektywy 2007/2/WE Parlamentu Europejskiego i Rady w zakresie metadanych, Część D 4"@pl
+                                                        ];
+                                        skos:prefLabel  "infoMapAccessService"
+                                      ];
+        dcat:theme                    [ rdf:type        skos:Concept;
+                                        skos:inScheme   [ rdf:type    skos:ConceptScheme;
+                                                          dct:issued  "2017-06-17"^^<http://www.w3.org/2001/XMLSchema#date>;
+                                                          dct:title   "Polski Tezaurus Planistyczny POLPLAN"@pl
+                                                        ];
+                                        skos:prefLabel  "Akt planowania przestrzennego"
+                                      ];
+        dcat:theme                    [ rdf:type        skos:Concept;
+                                        skos:inScheme   [ rdf:type    skos:ConceptScheme;
+                                                          dct:issued  "2017-06-17"^^<http://www.w3.org/2001/XMLSchema#date>;
+                                                          dct:title   "Polski Tezaurus Planistyczny POLPLAN"@pl
+                                                        ];
+                                        skos:prefLabel  "Zasięg aktu planowania przestrzennego"
+                                      ];
+        dcat:theme                    [ rdf:type        skos:Concept;
+                                        skos:inScheme   [ rdf:type    skos:ConceptScheme;
+                                                          dct:issued  "2017-06-17"^^<http://www.w3.org/2001/XMLSchema#date>;
+                                                          dct:title   "Polski Tezaurus Planistyczny POLPLAN"@pl
+                                                        ];
+                                        skos:prefLabel  "#INSPIRE"
+                                      ];
+        dcat:theme                    [ rdf:type        skos:Concept;
+                                        skos:inScheme   [ rdf:type    skos:ConceptScheme;
+                                                          dct:issued  "2017-06-17"^^<http://www.w3.org/2001/XMLSchema#date>;
+                                                          dct:title   "Polski Tezaurus Planistyczny POLPLAN"@pl
+                                                        ];
+                                        skos:prefLabel  "Struktura przestrzenna"
+                                      ];
+        dcat:theme                    [ rdf:type        skos:Concept;
+                                        skos:inScheme   [ rdf:type    skos:ConceptScheme;
+                                                          dct:issued  "2017-06-17"^^<http://www.w3.org/2001/XMLSchema#date>;
+                                                          dct:title   "Polski Tezaurus Planistyczny POLPLAN"@pl
+                                                        ];
+                                        skos:prefLabel  "#PSDI"
+                                      ];
+        prov:qualifiedAttribution     [ rdf:type      prov:Attribution;
+                                        dcat:hadRole  <http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/custodian>;
+                                        prov:agent    [ rdf:type       foaf:Organization;
+                                                        locn:address   [ rdf:type           locn:Address;
+                                                                         locn:adminUnitL1   "Polska";
+                                                                         locn:postCode      "59-241";
+                                                                         locn:postName      "Legnickie Pole";
+                                                                         locn:thoroughfare  "ul. Klasztorna 20"
+                                                                       ];
+                                                        foaf:homepage  <https://www.legnickiepole.pl>;
+                                                        foaf:mbox      <mailto:sekretariat@legnickiepole.pl>;
+                                                        foaf:name      "Urząd Gminy Legnickie Pole";
+                                                        foaf:phone     <tel:+%2B48768582810>
+                                                      ]
+                                      ];
+        prov:wasUsedBy                [ rdf:type                   prov:Activity;
+                                        prov:generated             [ rdf:type         prov:Entity;
+                                                                     dct:description  "Zasób opracowany zgodnie ze specyfikacją"@pl;
+                                                                     dct:type         <http://inspire.ec.europa.eu/metadata-codelist/DegreeOfConformity/conformant>
+                                                                   ];
+                                        prov:qualifiedAssociation  [ rdf:type      prov:Association;
+                                                                     prov:hadPlan  [ rdf:type             prov:Plan;
+                                                                                     prov:wasDerivedFrom  [ rdf:type    prov:Entity;
+                                                                                                            dct:issued  "2009-10-20"^^<http://www.w3.org/2001/XMLSchema#date>;
+                                                                                                            dct:title   "Rozporządzenie Komisji (WE) nr 976/2009 z dnia 19 października 2009 r. w sprawie wykonania dyrektywy 2007/2/WE Parlamentu Europejskiego i Rady w zakresie usług sieciowych"@pl
+                                                                                                          ]
+                                                                                   ]
+                                                                   ]
+                                      ];
+        prov:wasUsedBy                [ rdf:type                   prov:Activity;
+                                        prov:generated             [ rdf:type         prov:Entity;
+                                                                     dct:description  "Zasób opracowany zgodnie ze specyfikacją"@pl;
+                                                                     dct:type         <http://inspire.ec.europa.eu/metadata-codelist/DegreeOfConformity/conformant>
+                                                                   ];
+                                        prov:qualifiedAssociation  [ rdf:type      prov:Association;
+                                                                     prov:hadPlan  [ rdf:type             prov:Plan;
+                                                                                     prov:wasDerivedFrom  [ rdf:type    prov:Entity;
+                                                                                                            dct:issued  "2013-04-04"^^<http://www.w3.org/2001/XMLSchema#date>;
+                                                                                                            dct:title   "Technical Guidance for the implementation of INSPIRE View Services"@pl
+                                                                                                          ]
+                                                                                   ]
+                                                                   ]
+                                      ];
+        prov:wasUsedBy                [ rdf:type                   prov:Activity;
+                                        prov:generated             [ rdf:type         prov:Entity;
+                                                                     dct:description  "Zasób opracowany zgodnie ze specyfikacją"@pl;
+                                                                     dct:type         <http://inspire.ec.europa.eu/metadata-codelist/DegreeOfConformity/conformant>
+                                                                   ];
+                                        prov:qualifiedAssociation  [ rdf:type      prov:Association;
+                                                                     prov:hadPlan  [ rdf:type             prov:Plan;
+                                                                                     prov:wasDerivedFrom  [ rdf:type    prov:Entity;
+                                                                                                            dct:issued  "2010-12-08"^^<http://www.w3.org/2001/XMLSchema#date>;
+                                                                                                            dct:title   "Rozporządzenie Komisji (UE) nr 1089/2010 z dnia 23 listopada 2010 r. w sprawie wykonania dyrektywy 2007/2/WE Parlamentu Europejskiego i Rady w zakresie interoperacyjności zbiorów i usług danych przestrzennych"@pl
+                                                                                                          ]
+                                                                                   ]
+                                                                   ]
+                                      ];
+        foaf:isPrimaryTopicOf         []  .
+
+<http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/custodian>
+        rdf:type  dcat:Role .
+
+<http://publications.europa.eu/resource/authority/file-type/WMS_SRVC>
+        rdf:type  dct:MediaType .
+
+<http://www.opengeospatial.org/standards/wms>
+        rdf:type  dct:Standard .
+
+<http://data.europa.eu/88u/distribution/2948cd0b-0a19-4881-ba89-efe77e9c80df>
+        rdf:type            dcat:Distribution;
+        dct:format          <http://publications.europa.eu/resource/authority/file-type/WMS_SRVC>;
+        dct:rights          [ rdf:type    dct:RightsStatement;
+                              rdfs:label  "brak ograniczeń"@pl
+                            ];
+        dct:title           "vizualizare"@ro-t-en-t0-mtec , "Blick"@de-t-en-t0-mtec , "view"@en , "Visualizza"@it-t-en-t0-mtec , "il-viżwalizzazzjoni"@mt-t-en-t0-mtec , "amharc"@ga-t-en-t0-mtec , "pohľad"@sk-t-en-t0-mtec , "pogled"@hr-t-en-t0-mtec , "udsigt"@da-t-en-t0-mtec , "näkymä"@fi-t-en-t0-mtec , "vy"@sv-t-en-t0-mtec , "widok"@pl-t-en-t0-mtec , "vaade"@et-t-en-t0-mtec , "Bekijk"@nl-t-en-t0-mtec , "peržiūrėti"@lt-t-en-t0-mtec , "vista"@es-t-en-t0-mtec , "Zobrazit"@cs-t-en-t0-mtec , "apskatīt"@lv-t-en-t0-mtec , "pogled"@sl-t-en-t0-mtec , "vue"@fr-t-en-t0-mtec , "Вид з вікна"@uk-t-en-t0-mtec , "vista"@pt-t-en-t0-mtec , "kilátás"@hu-t-en-t0-mtec , "προβολή"@el-t-en-t0-mtec , "изглед"@bg-t-en-t0-mtec;
+        dcat:accessService  <urn:edp-geo-harvest:dd1970b8-2d74-4778-b98a-497bbde7d9d8_ds>;
+        dcat:accessURL      <https://vmpzp.igeomap.pl/cgi-bin/plany/020905> .

@@ -1,0 +1,44 @@
+PREFIX adms:  <http://www.w3.org/ns/adms#>
+PREFIX dcat:  <http://www.w3.org/ns/dcat#>
+PREFIX dct:   <http://purl.org/dc/terms/>
+PREFIX foaf:  <http://xmlns.com/foaf/0.1/>
+PREFIX rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX vcard: <http://www.w3.org/2006/vcard/ns#>
+
+<https://creativecommons.org/licenses/by/4.0/>
+        rdf:type  dct:LicenseDocument .
+
+<http://data.europa.eu/88u/dataset/874d201d-0763-46c1-8c58-d56b8aaeb214>
+        rdf:type               dcat:Dataset;
+        dct:characterEncoding  "utf8";
+        dct:description        "Rahoituksen myöntäminen vuoden 2007 uuden rakennusasetuksen mukaisesti"@fi-t-de-t0-mtec , "Χορήγηση χρηματοδότησης σύμφωνα με το νέο κατασκευαστικό διάταγμα του 2007"@el-t-de-t0-mtec , "Надання фінансування згідно з Новою будівельною постановою 2007 року"@uk-t-de-t0-mtec , "Beviljande av finansiering enligt den nya byggförordningen 2007"@sv-t-de-t0-mtec , "Poskytovanie finančných prostriedkov v súlade s novou vyhláškou o výstavbe z roku 2007"@sk-t-de-t0-mtec , "Acordarea finanțării în conformitate cu Noua Ordonanță de Construcții 2007"@ro-t-de-t0-mtec , "Granting of funding in accordance with the New Construction Ordinance 2007"@en-t-de-t0-mtec , "Przyznanie finansowania zgodnie z nowym rozporządzeniem w sprawie budowy z 2007 r."@pl-t-de-t0-mtec , "Gewährung einer Förderung gemäß Neubauverordnung 2007"@de , "Dodelitev sredstev v skladu z novim odlokom o gradnji iz leta 2007"@sl-t-de-t0-mtec , "Finanszírozás nyújtása a 2007. évi új építési rendelettel összhangban"@hu-t-de-t0-mtec , "Maoiniú a dheonú i gcomhréir leis an Reacht Nua Foirgníochta 2007"@ga-t-de-t0-mtec , "Tildeling af midler i overensstemmelse med bekendtgørelsen om nybyggeri 2007"@da-t-de-t0-mtec , "Għoti ta’ finanzjament f’konformità mal-Ordinanza l-Ġdida dwar il-Kostruzzjoni tal-2007"@mt-t-de-t0-mtec , "Concessão de financiamento em conformidade com a nova portaria relativa à construção de 2007"@pt-t-de-t0-mtec , "Предоставяне на финансиране в съответствие с Наредбата за ново строителство от 2007 г."@bg-t-de-t0-mtec , "Finansējuma piešķiršana saskaņā ar 2007. gada Jauno būvniecības rīkojumu"@lv-t-de-t0-mtec , "Concesión de fondos de conformidad con la Nueva Ordenanza de Construcción de 2007"@es-t-de-t0-mtec , "Dodjela financijskih sredstava u skladu s Novim pravilnikom o gradnji iz 2007."@hr-t-de-t0-mtec , "Octroi d’une aide au titre du règlement de 2007 sur les nouvelles constructions"@fr-t-de-t0-mtec , "Rahastamise andmine vastavalt 2007. aasta uuele ehitusmäärusele"@et-t-de-t0-mtec , "Finansavimo skyrimas pagal 2007 m. Naująjį statybos potvarkį"@lt-t-de-t0-mtec , "Poskytnutí finančních prostředků v souladu s novým stavebním nařízením z roku 2007"@cs-t-de-t0-mtec , "Concessione di finanziamenti in conformità della nuova ordinanza sulla costruzione 2007"@it-t-de-t0-mtec , "Toekenning van financiering overeenkomstig de New Construction Ordinance 2007"@nl-t-de-t0-mtec;
+        dct:identifier         "874d201d-0763-46c1-8c58-d56b8aaeb214";
+        dct:issued             "2026-10-01T14:44:04.008847"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+        dct:license            <https://creativecommons.org/licenses/by/4.0/>;
+        dct:modified           "2026-10-01T14:44:04.008850"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+        dct:publisher          [ rdf:type   foaf:Organization;
+                                 foaf:name  "Stadt Wien"
+                               ];
+        dct:temporal           [ <http://schema.org/startDate>
+                          "2026-10-01" ];
+        dct:title              "Ангажимент за финансиране на изграждането на жилищен комплекс (1270401-2023)"@bg-t-de-t0-mtec , "Engagement de financement pour la construction d’un complexe résidentiel (1270401-2023)"@fr-t-de-t0-mtec , "Gealltanas cistiúcháin chun coimpléasc cónaithe a thógáil (1270401-2023)"@ga-t-de-t0-mtec , "Obveznosti financiranja za gradnjo stanovanjskega kompleksa (1270401-2023)"@sl-t-de-t0-mtec , "Finansieringsforpligtelse til opførelse af et boligkompleks (1270401-2023)"@da-t-de-t0-mtec , "Finansieringsåtagande för uppförande av ett bostadskomplex (1270401-2023)"@sv-t-de-t0-mtec , "Záväzok financovania výstavby obytného komplexu (1270401-2023)"@sk-t-de-t0-mtec , "Impenn ta’ finanzjament għall-kostruzzjoni ta’ kumpless residenzjali (1270401-2023)"@mt-t-de-t0-mtec , "Elamukompleksi ehitamise rahastamiskohustus (1270401-2023)"@et-t-de-t0-mtec , "Obveza financiranja izgradnje stambenog kompleksa (1270401-2023)"@hr-t-de-t0-mtec , "Finanční závazek na výstavbu rezidenčního komplexu (1270401–2023)"@cs-t-de-t0-mtec , "Förderzusage für die Errichtung einer Wohnhausanlage (1270401-2023)"@de , "Finansavimo įsipareigojimas gyvenamojo komplekso statybai (1270401-2023)"@lt-t-de-t0-mtec , "Δέσμευση χρηματοδότησης για την κατασκευή συγκροτήματος κατοικιών (1270401-2023)"@el-t-de-t0-mtec , "Compromisso de financiamento para a construção de um complexo residencial (1270401-2023)"@pt-t-de-t0-mtec , "Financieringstoezegging voor de bouw van een wooncomplex (1270401-2023)"@nl-t-de-t0-mtec , "Zobowiązanie do finansowania budowy kompleksu mieszkalnego (1270401-2023)"@pl-t-de-t0-mtec , "Impegno di finanziamento per la costruzione di un complesso residenziale (1270401-2023)"@it-t-de-t0-mtec , "Зобов'язання з фінансування будівництва житлового комплексу (1270401-2023)"@uk-t-de-t0-mtec , "Rahoitussitoumus asuinkompleksin rakentamiseen (1270401-2023)"@fi-t-de-t0-mtec , "Angajament de finanțare pentru construirea unui complex rezidențial (1270401-2023)"@ro-t-de-t0-mtec , "Finansējuma saistības dzīvojamā kompleksa būvniecībai (1270401-2023)"@lv-t-de-t0-mtec , "Lakóépület építésére vonatkozó finanszírozási kötelezettségvállalás (1270401-2023)"@hu-t-de-t0-mtec , "Funding commitment for the construction of a residential complex (1270401-2023)"@en-t-de-t0-mtec , "Compromiso de financiación para la construcción de un complejo residencial (1270401-2023)"@es-t-de-t0-mtec;
+        adms:status            "active";
+        dcat:contactPoint      [ rdf:type  vcard:Organization;
+                                 vcard:fn  "Magistrat Wien - Magistratsabteilung 50 - Wohnbauförderung und Schlichtungsstelle für wohnrechtliche Angelegenheiten"
+                               ];
+        dcat:distribution      <http://data.europa.eu/88u/distribution/7ab08b82-a44a-4606-9581-b0e831496af6>;
+        dcat:keyword           "IFG"@de , "F-rderung"@de , "Vertrag"@de;
+        dcat:theme             <http://publications.europa.eu/resource/authority/data-theme/ECON>;
+        <https://example.org/ns/ckanext#datasetType>
+                "dataset" .
+
+<http://data.europa.eu/88u/distribution/7ab08b82-a44a-4606-9581-b0e831496af6>
+        rdf:type         dcat:Distribution;
+        dct:description  "Dokumente für \"1270401-2023\"";
+        dct:identifier   "http://ckan-app:5000/dataset/874d201d-0763-46c1-8c58-d56b8aaeb214/resource/662d4723-aef3-4903-809b-568570d235b5";
+        dct:issued       "2026-10-01T14:44:04.009436"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+        dct:language     "ger";
+        dct:license      <https://creativecommons.org/licenses/by/4.0/>;
+        dct:modified     "2026-10-01T14:44:04.005312"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+        dct:title        "1270401-2023";
+        dcat:accessURL   <https://dms.wien.gv.at/share/ifg/N2Q5NzkwYTItODAzOC00MTlkLWJmOGYtYWRkOGYyNTBkNGJmLThkYWVkMGU5LTRmOWQtNGVlOC04MGI5LWZiMDhlYTdlYTg1Zg> .

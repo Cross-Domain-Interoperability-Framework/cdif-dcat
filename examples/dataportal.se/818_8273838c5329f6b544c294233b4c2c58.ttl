@@ -1,0 +1,53 @@
+@prefix schema: <http://schema.org/> .
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix odrs: <http://schema.theodi.org/odrs#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
+@prefix store: <https://admin.dataportal.se/store/> .
+@prefix pubeu: <http://publications.europa.eu/resource/authority/> .
+@prefix es: <http://entrystore.org/terms/> .
+@prefix geosparql: <http://www.opengis.net/ont/geosparql#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+<https://admin.dataportal.se/store/818/resource/8273838c5329f6b544c294233b4c2c58>
+  a dcat:Dataset;
+  dcterms:modified "2026-11-26T00:00:00Z"^^xsd:dateTime;
+  dcterms:title "ETC footprint product from Svartberget, 2024-10-20"@en;
+  dcterms:description """Daily NetCDF file containing the Flux Footprint Prediction (FFP) spatial array (x, y, time) at 30-minute temporal resolution, together with the 70% isopleth boundary.
+Ecosystem Thematic Centre (2026). ETC footprint product from Svartberget, 2024-10-20, ICOS RI, https://hdl.handle.net/11676/QxOCFQhR-D-b7KXoaCIPIU6W"""@en;
+  dcterms:publisher <https://ror.org/01d0fc168>;
+  dcterms:license <https://dataportal.se/concepts/licensecategories/nolicense>;
+  dcterms:language <http://publications.europa.eu/resource/authority/language/ENG>;
+  dcterms:issued "2026-11-26T00:00:00Z"^^xsd:dateTime;
+  dcat:keyword "Ecosystem Thematic Centre"@en, "Integrated Carbon Observation System",
+    "ICOS"@en;
+  dcat:theme <http://publications.europa.eu/resource/authority/data-theme/ENVI>;
+  dcterms:temporal _:792827f43af3de2ee4c839d9008c5d9444b160123456;
+  prov:qualifiedAttribution _:892827f43af3de2ee4c839d9008c5d9444b1601234567 .
+
+_:792827f43af3de2ee4c839d9008c5d9444b160123456 a dcterms:PeriodOfTime;
+  dcat:startDate "2024-10-19"^^xsd:dateTime;
+  dcat:endDate "2024-10-20"^^xsd:dateTime .
+
+_:892827f43af3de2ee4c839d9008c5d9444b1601234567 a prov:Attribution;
+  dcat:hadRole <http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/author>;
+  prov:agent <https://admin.dataportal.se/store/818/resource/a780e7b2f749f189a3f30cafb8f37ba0> .
+
+<https://ror.org/01d0fc168> a foaf:Agent;
+  foaf:name "Integrated Carbon Observation System"@en, "Integrated Carbon Observation System"@sv;
+  foaf:homepage <https://www.icos-ri.eu>;
+  dcterms:type <http://purl.org/adms/publishertype/Academia-ScientificOrganisation>;
+  dcterms:source <https://ror.org/01d0fc168> .
+
+<https://admin.dataportal.se/store/818/resource/a780e7b2f749f189a3f30cafb8f37ba0>
+  a foaf:Agent;
+  foaf:name "Ecosystem Thematic Centre"@en;
+  dcterms:type <http://purl.org/adms/publishertype/Academia-ScientificOrganisation> .

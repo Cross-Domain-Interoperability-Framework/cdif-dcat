@@ -1,0 +1,97 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcatde: <http://dcat-ap.de/def/dcatde/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix gsp: <http://www.opengis.net/ont/geosparql#> .
+@prefix locn: <http://www.w3.org/ns/locn#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://gdk.gdi-de.org/inspire/srv/eng/xml_iso19139?uuid=51128a59-65f9-4ecf-895e-675d66dc1498> a dcat:Dataset ;
+    dcatde:contributorID <http://dcat-ap.de/def/contributors/gdiDE> ;
+    dct:accessRights [ a dct:RightsStatement ;
+            rdfs:label "Dieser Datensatz kann gemäß der \"Datenlizenz Deutschland – Namensnennung – Version 2.0\" (www.govdata.de/dl-de/by-2-0) genutzt werden." ] ;
+    dct:accrualPeriodicity <http://inspire.ec.europa.eu/metadata-codelist/MaintenanceFrequencyCode/asNeeded> ;
+    dct:description "Zeitserien des Luftdrucks aus dem MARNET-Messnetz. Das MARNET-Messnetz besteht aus 11 Stationen in der Nord- und Ostsee" ;
+    dct:identifier "51128a59-65f9-4ecf-895e-675d66dc1498" ;
+    dct:issued "2024-04-24"^^xsd:date ;
+    dct:language <http://publications.europa.eu/resource/authority/language/DEU> ;
+    dct:modified "2026-03-19T09:03:00.337800"^^xsd:dateTime ;
+    dct:publisher [ a foaf:Agent ;
+            foaf:mbox "dod@bsh.de" ;
+            foaf:name "Bundesamt für Seeschifffahrt und Hydrographie (BSH)" ] ;
+    dct:spatial [ a dct:Location ;
+            locn:geometry "POLYGON ((7.0475 54.8479, 14.2545 54.8479, 14.2545 53.3405, 7.0475 53.3405, 7.0475 54.8479))"^^gsp:wktLiteral ] ;
+    dct:temporal [ a dct:PeriodOfTime ;
+            dcat:endDate "2017-12-31"^^xsd:date ;
+            dcat:startDate "2017-01-01"^^xsd:date ] ;
+    dct:title "Zeitreihen des Luftdrucks 2001" ;
+    dct:type <http://inspire.ec.europa.eu/metadata-codelist/ResourceType/dataset> ;
+    adms:identifier "51128a59-65f9-4ecf-895e-675d66dc1498" ;
+    dcat:contactPoint [ a vcard:Organization ;
+            vcard:fn "Bundesamt für Seeschifffahrt und Hydrographie (BSH)" ;
+            vcard:hasCountryName "Deutschland" ;
+            vcard:hasEmail <mailto:dod@bsh.de> ;
+            vcard:hasLocality "Hamburg" ;
+            vcard:hasPostalCode "20359" ;
+            vcard:hasStreetAddress "Bernhard-Nocht-Str. 78" ] ;
+    dcat:distribution <https://gdi.bsh.de/de/data/Timeseries-air-pressure-2001.txt#distribution>,
+        <https://gdi.bsh.de/de/feed/Timeseries-air-pressure-2001.xml#distribution> ;
+    dcat:keyword "air-pressure",
+        "baltic-sea",
+        "bsh",
+        "bundesamt-für-seeschifffahrt-und-hydrographie",
+        "federal-maritime-and-hydrographic-agency",
+        "hourly-data",
+        "luftdruck",
+        "national",
+        "nordsee",
+        "north-sea",
+        "open-data",
+        "opendata",
+        "ostsee",
+        "stundenwerte",
+        "timeseries",
+        "wasseroberfläche",
+        "water-sureface",
+        "zeitreihe" ;
+    dcat:theme <http://publications.europa.eu/resource/authority/data-theme/ENVI>,
+        <http://publications.europa.eu/resource/authority/data-theme/TECH> .
+
+<http://inspire.ec.europa.eu/metadata-codelist/MaintenanceFrequencyCode/asNeeded> a dct:Frequency .
+
+<http://publications.europa.eu/resource/authority/language/DEU> a dct:LinguisticSystem .
+
+<https://gdi.bsh.de/de/data/Timeseries-air-pressure-2001.txt#distribution> a dcat:Distribution ;
+    dcatde:licenseAttributionByText "Quelle: Bundesamt für Seeschifffahrt und Hydrographie" ;
+    dct:description "Zeitreihen des Luftdrucks 2001" ;
+    dct:format "TXT" ;
+    dct:issued "2026-11-04T06:35:14.781435"^^xsd:dateTime ;
+    dct:license <http://dcat-ap.de/def/licenses/dl-by-de/2.0> ;
+    dct:modified "2026-11-13T10:03:24.328936"^^xsd:dateTime ;
+    dct:title "Zeitreihen des Luftdrucks 2001" ;
+    dcat:accessURL <https://gdi.bsh.de/de/data/Timeseries-air-pressure-2001.txt> ;
+    dcat:downloadURL <https://gdi.bsh.de/de/data/Timeseries-air-pressure-2001.txt> ;
+    dcat:mediaType "text/plain" .
+
+<https://gdi.bsh.de/de/feed/Timeseries-air-pressure-2001.xml#distribution> a dcat:Distribution ;
+    dcatde:licenseAttributionByText "Quelle: Bundesamt für Seeschifffahrt und Hydrographie" ;
+    dct:description "Zeitreihen des Luftdrucks 2001" ;
+    dct:format "XML" ;
+    dct:issued "2026-11-04T06:35:14.781432"^^xsd:dateTime ;
+    dct:license <http://dcat-ap.de/def/licenses/dl-by-de/2.0> ;
+    dct:modified "2026-11-13T10:03:24.328857"^^xsd:dateTime ;
+    dct:title "Zeitreihen des Luftdrucks 2001" ;
+    dcat:accessURL <https://gdi.bsh.de/de/feed/Timeseries-air-pressure-2001.xml> ;
+    dcat:downloadURL <https://gdi.bsh.de/de/feed/Timeseries-air-pressure-2001.xml> ;
+    dcat:mediaType "application/xml" .
+
+<http://dcat-ap.de/def/licenses/dl-by-de/2.0> a dct:LicenseDocument ;
+    dct:type <http://purl.org/adms/licencetype/UnknownIPR> .
+
+<https://gdi.bsh.de/de/data/Timeseries-air-pressure-2001.txt> a rdfs:Resource .
+
+<https://gdi.bsh.de/de/feed/Timeseries-air-pressure-2001.xml> a rdfs:Resource .
+

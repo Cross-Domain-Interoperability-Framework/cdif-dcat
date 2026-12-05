@@ -1,0 +1,54 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix gsp: <http://www.opengis.net/ont/geosparql#> .
+@prefix locn: <http://www.w3.org/ns/locn#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://data.gov.au/dataset/549075ff-9386-44fa-bd20-aeb879f3d4b5> a dcat:Dataset ;
+    dct:description "Product Specifications Coverage: Partial coverage, predominantly in northern Australia, along major transport routes, and other selected areas. About 1000 maps have been published to date. Currency: Ranges from 1968 to 2006. Coordinates: Geographical and UTM. Datum: AGD66, new edition WGS84; AHD. Projection: Universal Transverse Mercator UTM. Medium: Paper, flat copies only." ;
+    dct:identifier "549075ff-9386-44fa-bd20-aeb879f3d4b5" ;
+    dct:issued "2025-10-16T11:27:05.451949"^^xsd:dateTime ;
+    dct:language "eng" ;
+    dct:modified "2025-10-16T11:27:05.451957"^^xsd:dateTime ;
+    dct:publisher <https://data.gov.au/organization/91f054ec-d0c3-4d42-a89a-5daa2c7a6818> ;
+    dct:spatial [ a dct:Location ;
+            locn:geometry "POLYGON ((142.5000 -16.5000, 142.7500 -16.5000, 142.7500 -16.2500, 142.5000 -16.2500, 142.5000 -16.5000))"^^gsp:wktLiteral ] ;
+    dct:title "Onion Creek 1:50 000 topographic map" ;
+    dcat:distribution <https://data.gov.au/dataset/549075ff-9386-44fa-bd20-aeb879f3d4b5/resource/5aec1e2d-ecfe-4728-bcd9-8e1274524bf1>,
+        <https://data.gov.au/dataset/549075ff-9386-44fa-bd20-aeb879f3d4b5/resource/8b47b00f-3ece-4916-9543-d47dd0752c97>,
+        <https://data.gov.au/dataset/549075ff-9386-44fa-bd20-aeb879f3d4b5/resource/fb7dd44c-4894-4828-9956-7b2d71ae05af> ;
+    dcat:keyword "50K scale",
+        "AU-QLD",
+        "Published_External",
+        "Topographic Map",
+        "Topology",
+        "topography" .
+
+<https://data.gov.au/dataset/549075ff-9386-44fa-bd20-aeb879f3d4b5/resource/5aec1e2d-ecfe-4728-bcd9-8e1274524bf1> a dcat:Distribution ;
+    dct:description "Download the map (tif)" ;
+    dct:format "tif" ;
+    dct:issued "2025-10-16T11:27:05.453350"^^xsd:dateTime ;
+    dct:modified "2025-10-16T11:27:05.439152"^^xsd:dateTime ;
+    dct:title "Download the map (tif)" ;
+    dcat:accessURL <https://d28rz98at9flks.cloudfront.net/57425/7465_3_Onion_Creek.tif> .
+
+<https://data.gov.au/dataset/549075ff-9386-44fa-bd20-aeb879f3d4b5/resource/8b47b00f-3ece-4916-9543-d47dd0752c97> a dcat:Distribution ;
+    dct:description "Product unavailable for purchase" ;
+    dct:format "HTML" ;
+    dct:issued "2025-10-16T11:27:05.453346"^^xsd:dateTime ;
+    dct:modified "2025-10-16T11:27:05.439010"^^xsd:dateTime ;
+    dct:title "Product unavailable for purchase" ;
+    dcat:accessURL <http://geoscienceaustr.neto.com.au/7465-3-onion-creek-topographic-map-50k-scale> .
+
+<https://data.gov.au/dataset/549075ff-9386-44fa-bd20-aeb879f3d4b5/resource/fb7dd44c-4894-4828-9956-7b2d71ae05af> a dcat:Distribution ;
+    dct:format "HTML" ;
+    dct:issued "2025-10-16T11:27:05.453352"^^xsd:dateTime ;
+    dct:modified "2025-10-16T11:27:05.439254"^^xsd:dateTime ;
+    dct:title "Unnamed resource" ;
+    dcat:accessURL <http://www.abs.gov.au/ausstats/abs@.nsf/Latestproducts/1297.0Main%20Features32008?opendocument&tabname=Summary&prodno=1297.0&issue=2008&num=&view=> .
+
+<https://data.gov.au/organization/91f054ec-d0c3-4d42-a89a-5daa2c7a6818> a foaf:Agent ;
+    foaf:mbox "clientservices@ga.gov.au" ;
+    foaf:name "Geoscience Australia Data" .
+

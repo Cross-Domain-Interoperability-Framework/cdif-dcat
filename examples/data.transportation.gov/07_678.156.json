@@ -1,0 +1,61 @@
+{
+ "@context": "https://project-open-data.cio.gov/v1.1/schema/catalog.jsonld",
+ "@id": "https://data.transportation.gov/data.json",
+ "@type": "dcat:Catalog",
+ "conformsTo": "https://project-open-data.cio.gov/v1.1/schema",
+ "describedBy": "https://project-open-data.cio.gov/v1.1/schema/catalog.json",
+ "dataset": [
+  {
+   "accessLevel": "public",
+   "landingPage": "https://data.transportation.gov/d/7j9v-i3nv",
+   "issued": "2018-12-18",
+   "@type": "dcat:Dataset",
+   "collectionInstrument": "Transportation",
+   "modified": "2026-09-17",
+   "keyword": [
+    "travel",
+    "traffic",
+    "performance",
+    "pavement",
+    "ownership",
+    "iri",
+    "highway",
+    "condition",
+    "aadt",
+    "vmt",
+    "use"
+   ],
+   "contactPoint": {
+    "@type": "vcard:Contact",
+    "fn": "FHWA-Data Team",
+    "hasEmail": "mailto:no-reply@data.transportation.gov"
+   },
+   "publisher": {
+    "@type": "org:Organization",
+    "name": "data.transportation.gov"
+   },
+   "identifier": "678.156",
+   "description": "HPMS compiles data on highway network extent, use, condition, and performance.  The system consists of a geospatially-enabled database that is used to generate reports and provides tools for data analysis.  Information from HPMS is used by many stakeholders across the US DOT, the Administration, Congress, and the transportation community.",
+   "title": "Highway Performance Monitoring System (HPMS) - 2012 National Highway System",
+   "agencyProgramURL": "https://www.fhwa.dot.gov/policyinformation/",
+   "distribution": [
+    {
+     "mediaType": "application/zip",
+     "downloadURL": "http://www.fhwa.dot.gov/policyinformation/hpms/shapefiles/pa_nhs_2012.zip",
+     "description": "2012 National Highway System Shapefile",
+     "@type": "dcat:Distribution",
+     "title": "2012 National Highway System"
+    }
+   ],
+   "license": "https://www.usa.gov/government-works",
+   "agencyDataSeriesURL": "https://www.fhwa.dot.gov/policyinformation/hpms.cfm",
+   "theme": [
+    "Roadways and Bridges"
+   ],
+   "accrualPeriodicity": "R/P1Y",
+   "categoryDesignation": "Research/Administrative",
+   "analysisUnit": "RoadwaySegment",
+   "phone": "202-366-5035"
+  }
+ ]
+}

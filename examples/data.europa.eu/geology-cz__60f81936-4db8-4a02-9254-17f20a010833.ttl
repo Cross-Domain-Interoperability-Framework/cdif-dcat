@@ -1,0 +1,61 @@
+PREFIX dcat:   <http://www.w3.org/ns/dcat#>
+PREFIX dcatap: <http://data.europa.eu/r5r/>
+PREFIX dct:    <http://purl.org/dc/terms/>
+PREFIX foaf:   <http://xmlns.com/foaf/0.1/>
+PREFIX locn:   <http://www.w3.org/ns/locn#>
+PREFIX prov:   <http://www.w3.org/ns/prov#>
+PREFIX rdf:    <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs:   <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX vcard:  <http://www.w3.org/2006/vcard/ns#>
+
+<http://www.opengis.net/def/crs/EPSG/0/4258>
+        rdf:type  dct:Standard;
+        dct:type  <http://inspire.ec.europa.eu/metadata-codelist/SpatialReferenceSystem> .
+
+<http://publications.europa.eu/resource/authority/language/ENG>
+        rdf:type  dct:LinguisticSystem .
+
+<http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/pointOfContact>
+        rdf:type  dcat:Role .
+
+<http://inspire.ec.europa.eu/metadata-codelist/MaintenanceFrequency/notPlanned>
+        rdf:type  dct:Frequency .
+
+<http://data.europa.eu/88u/dataset/60f81936-4db8-4a02-9254-17f20a010833>
+        rdf:type                      dcat:Dataset;
+        <http://data.europa.eu/930/purpose>
+                ""@en;
+        <http://data.europa.eu/930/referenceSystem>
+                <http://www.opengis.net/def/crs/EPSG/0/4258>;
+        <http://data.europa.eu/930/resourceType>
+                <http://inspire.ec.europa.eu/metadata-codelist/ResourceType/dataset>;
+        <http://data.europa.eu/930/topicCategory>
+                <http://inspire.ec.europa.eu/metadata-codelist/TopicCategory/environment>;
+        dcatap:applicableLegislation  <http://data.europa.eu/eli/dir/2007/2/oj>;
+        dct:accrualPeriodicity        <http://inspire.ec.europa.eu/metadata-codelist/MaintenanceFrequency/notPlanned>;
+        dct:description               "Site with proven contamination of the underground."@en , "Lokalitet med dokumenteret forurening af undergrunden."@da-t-en-t0-mtec , "Miesto s preukázanou kontamináciou podzemia."@sk-t-en-t0-mtec , "Site met bewezen besmetting van de ondergrond."@nl-t-en-t0-mtec , "Suíomh le héilliú cruthaithe ar an faoi thalamh."@ga-t-en-t0-mtec , "Maa-aluse ala tõendatud saastatus."@et-t-en-t0-mtec , "Local com contaminação comprovada do subsolo."@pt-t-en-t0-mtec , "Plats med bevisad förorening av underjorden."@sv-t-en-t0-mtec , "Miejsce z udowodnionym zanieczyszczeniem podziemia."@pl-t-en-t0-mtec , "Vieta ar pierādītu pazemes piesārņojumu."@lv-t-en-t0-mtec , "Kraj z dokazano kontaminacijo podzemlja."@sl-t-en-t0-mtec , "Site-ul cu contaminare dovedită a subteranului."@ro-t-en-t0-mtec , "Místo s prokázanou kontaminací podzemí."@cs-t-en-t0-mtec , "Site présentant une contamination avérée du sous-sol."@fr-t-en-t0-mtec , "Mjesto s dokazanom kontaminacijom podzemlja."@hr-t-en-t0-mtec , "Paikka, jossa on todistetusti maanalaista saastumista."@fi-t-en-t0-mtec , "Χώρος με αποδεδειγμένη μόλυνση του υπεδάφους."@el-t-en-t0-mtec , "A föld alatti terület bizonyítottan szennyezett."@hu-t-en-t0-mtec , "Teritorija su įrodytu požeminiu užteršimu."@lt-t-en-t0-mtec , "Sitio con contaminación comprobada del subsuelo."@es-t-en-t0-mtec , "Standort mit nachgewiesener Kontamination des Untergrunds."@de-t-en-t0-mtec , "Sit b’kontaminazzjoni ppruvata ta’ taħt l-art."@mt-t-en-t0-mtec , "Място с доказано замърсяване на подземното пространство."@bg-t-en-t0-mtec , "Ділянка з доведеним забрудненням під землею."@uk-t-en-t0-mtec , "Sito con comprovata contaminazione del sottosuolo."@it-t-en-t0-mtec;
+        dct:issued                    "2021-02-08"^^<http://www.w3.org/2001/XMLSchema#date>;
+        dct:language                  <http://publications.europa.eu/resource/authority/language/ENG>;
+        dct:provenance                [ rdf:type    dct:ProvenanceStatement;
+                                        rdfs:label  "Dataset compiled by the Geological Survey Organisations participating in MUSE"@en
+                                      ];
+        dct:spatial                   [ rdf:type   dct:Location;
+                                        dcat:bbox  "POLYGON((-13.301 71.335,23.965 71.335,23.965 34.684,-13.301 34.684,-13.301 71.335))"^^<http://www.opengis.net/ont/geosparql#wktLiteral>
+                                      ];
+        dct:title                     "Užteršta teritorija"@lt-t-en-t0-mtec , "Site contaminé"@fr-t-en-t0-mtec , "Kontaminierter Standort"@de-t-en-t0-mtec , "Kontaminované místo"@cs-t-en-t0-mtec , "Saastunut alue"@fi-t-en-t0-mtec , "Zanieczyszczony teren"@pl-t-en-t0-mtec , "Sit Kontaminat"@mt-t-en-t0-mtec , "Zagađeno mjesto"@hr-t-en-t0-mtec , "Sitio contaminado"@es-t-en-t0-mtec , "Site-ul contaminat"@ro-t-en-t0-mtec , "Забруднений об'єкт"@uk-t-en-t0-mtec , "Kontaminovaná lokalita"@sk-t-en-t0-mtec , "Forurenet område"@da-t-en-t0-mtec , "Saastunud ala"@et-t-en-t0-mtec , "Kontaminirano območje"@sl-t-en-t0-mtec , "Sito contaminato"@it-t-en-t0-mtec , "Contaminated Site"@en , "Sítio contaminado"@pt-t-en-t0-mtec , "Piesārņota vieta"@lv-t-en-t0-mtec , "Замърсен обект"@bg-t-en-t0-mtec , "Szennyezett terület"@hu-t-en-t0-mtec , "Μολυσμένη τοποθεσία"@el-t-en-t0-mtec , "Suíomh éillithe"@ga-t-en-t0-mtec , "Verontreinigde locatie"@nl-t-en-t0-mtec , "Förorenat område"@sv-t-en-t0-mtec;
+        dcat:contactPoint             [ rdf:type          vcard:Organization;
+                                        vcard:fn          "Geological Survey of Austria";
+                                        vcard:hasAddress  [ rdf:type  vcard:Address ];
+                                        vcard:hasEmail    <mailto:person-05@example.org>
+                                      ];
+        dcat:keyword                  "shallow geothermal energy"@en;
+        dcat:theme                    <https://data.geoscience.earth/ncl/egdi/keyword/1601> , <https://data.geoscience.earth/ncl/project/21> , <http://inspire.ec.europa.eu/metadata-codelist/SpatialScope/european> , <https://data.geoscience.earth/ncl/egdi/keyword/1462> , <http://inspire.ec.europa.eu/theme/lu>;
+        prov:qualifiedAttribution     [ rdf:type      prov:Attribution;
+                                        dcat:hadRole  <http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/pointOfContact>;
+                                        prov:agent    [ rdf:type      foaf:Organization;
+                                                        locn:address  [ rdf:type  locn:Address ];
+                                                        foaf:mbox     <mailto:person-05@example.org>;
+                                                        foaf:name     "Geological Survey of Austria"
+                                                      ]
+                                      ];
+        foaf:isPrimaryTopicOf         []  .

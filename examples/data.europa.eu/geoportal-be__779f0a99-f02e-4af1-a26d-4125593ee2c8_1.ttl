@@ -1,0 +1,300 @@
+PREFIX adms:   <http://www.w3.org/ns/adms#>
+PREFIX dcat:   <http://www.w3.org/ns/dcat#>
+PREFIX dcatap: <http://data.europa.eu/r5r/>
+PREFIX dct:    <http://purl.org/dc/terms/>
+PREFIX dqv:    <http://www.w3.org/ns/dqv#>
+PREFIX foaf:   <http://xmlns.com/foaf/0.1/>
+PREFIX rdf:    <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX skos:   <http://www.w3.org/2004/02/skos/core#>
+PREFIX vcard:  <http://www.w3.org/2006/vcard/ns#>
+
+<https://codex.vlaanderen.be/PrintDocument.ashx?id=1019561>
+        rdf:type   dct:RightsStatement;
+        dct:title  "Toegang\n                                en\n                                gebruik voor het uitvoeren van taken van algemeen belang, op niveau van Vlaamse\n                                overheidsinstanties is geregeld door het Besluit van de Vlaamse Regering met de regels\n                                voor\n                                toegang en gebruik van geografische gegevensbronnen toegevoegd aan de GDI, door\n                                deelnemers\n                                GDI-Vlaanderen. Dit gebruik is kosteloos."@nl , "Accès\net\nutilisation pour l'exécution de tâches d'intérêt général, au niveau flamand\nles autorités publiques sont régies par le décret du gouvernement flamand avec les règles\npour\nl'accès et l'utilisation des sources de données géographiques ajoutées à l'IDG, par\nparticipants\nGDI-Flandre. Cette utilisation est gratuite."@fr-t-nl , "Toegang en gebruik voor het uitvoeren van taken van algemeen belang, op niveau van Vlaamse overheidsinstanties is geregeld door het Besluit van de Vlaamse Regering met de regels voor toegang en gebruik van geografische gegevensbronnen toegevoegd aan de GDI, door deelnemers GDI-Vlaanderen. Dit gebruik is kosteloos."@nl , "Toegang en gebruik voor het uitvoeren van taken van algemeen belang, op niveau van Vlaamseoverheidsinstanties is geregeld door het Besluit van de Vlaamse Regering met de regels\nvoor toegang en gebruik van geografische gegevensbronnen toegevoegd aan de GDI, door deelnemers GDI-Vlaanderen. Dit gebruik is kosteloos."@nl , "Toegang\n                        en\n                        gebruik voor het uitvoeren van taken van algemeen belang, op niveau van Vlaamse\n                        overheidsinstanties is geregeld door het Besluit van de Vlaamse Regering met de regels\n                        voor\n                        toegang en gebruik van geografische gegevensbronnen toegevoegd aan de GDI, door\n                        deelnemers\n                        GDI-Vlaanderen. Dit gebruik is kosteloos."@nl , "Toegang en\n                            gebruik voor het uitvoeren van taken van algemeen belang, op niveau van Vlaamse\n                            overheidsinstanties is geregeld door het Besluit van de Vlaamse Regering met de regels voor\n                            toegang en gebruik van geografische gegevensbronnen toegevoegd aan de GDI, door deelnemers\n                            GDI-Vlaanderen. Dit gebruik is kosteloos."@nl , "Zugang\nund\nVerwendung zur Erfüllung von Aufgaben von allgemeinem Interesse auf flämischer Ebene\nBehörden werden durch das Dekret der flämischen Regierung mit den Regeln geregelt\nfür\nZugang zu und Nutzung geografischer Datenquellen, die der GDI hinzugefügt wurden, durch\nTeilnehmer\nGDI-Flandern. Diese Nutzung ist kostenlos."@de-t-nl , "Access\nand\nuse for the performance of tasks of general interest, at Flemish level\npublic authorities is regulated by the Decree of the Flemish Government with the rules\nfor\naccess and use of geographical data sources added to the GDI, by\nparticipants\nGDI-Flanders. This use is free of charge."@en-t-nl , "Toegang\n                            en\n                            gebruik voor het uitvoeren van taken van algemeen belang, op niveau van Vlaamse\n                            overheidsinstanties is geregeld door het Besluit van de Vlaamse Regering met de regels\n                            voor\n                            toegang en gebruik van geografische gegevensbronnen toegevoegd aan de GDI, door\n                            deelnemers\n                            GDI-Vlaanderen. Dit gebruik is kosteloos."@nl .
+
+<https://www.dov.vlaanderen.be/geoserver/erosie/wms?SERVICE=WMS&version=1.3.0&request=GetMap>
+        rdf:type  foaf:Document .
+
+<https://www.iana.org/assignments/media-types/application/vnd.google-earth.kml+xml>
+        rdf:type        skos:Concept , dct:MediaType;
+        skos:prefLabel  "application/vnd.google-earth.kml+xml" .
+
+<http://data.gov.be/.well-known/genid/rights/e7e752b73cc084d95754ba222e0032b385a880ac>
+        rdf:type   dct:RightsStatement;
+        dct:title  "Lors de l'utilisation des informations fournies par DOV, la référence standard suivante doit toujours être utilisée: Substrat Flanders database - (indication de l’administrateur et des données spécifiques consultées) - Consulté le jj/mm/aaaa, à l’adresse https://www.dov.vlaanderen.be"@fr-t-nl , "When using the information offered by DOV, the following standard reference should always be used: Substrate Flanders database - (indication of the administrator and the specific data consulted) - Accessed on dd/mm/yyyy, at https://www.dov.vlaanderen.be"@en-t-nl , "Bei der Verwendung der von DOV angebotenen Informationen sollte immer die folgende Standardreferenz verwendet werden: Datenbank Substrate Flanders - (Angabe des Administrators und der konsultierten spezifischen Daten) - Zugriff am TT/MM/JJJJ, https://www.dov.vlaanderen.be"@de-t-nl , "Bij het gebruik van de informatie die DOV aanbiedt, dient steeds volgende standaardreferentie gebruikt te worden: Databank Ondergrond Vlaanderen - (vermelding van de beheerder en de specifieke geraadpleegde gegevens) - Geraadpleegd op dd/mm/jjjj, op https://www.dov.vlaanderen.be"@nl .
+
+<http://publications.europa.eu/resource/authority/access-right/PUBLIC>
+        rdf:type  dct:RightsStatement , skos:Concept .
+
+<http://publications.europa.eu/resource/authority/file-type/WFS_SRVC>
+        rdf:type        skos:Concept , dct:MediaTypeOrExtent;
+        skos:inScheme   <http://publications.europa.eu/resource/authority/file-type>;
+        skos:prefLabel  "WFS"@de , "WFS"@nl , "WFS" , "WFS"@en , "WFS"@fr .
+
+<https://codex.vlaanderen.be/PrintDocument.ashx?id=1020931>
+        rdf:type   dct:RightsStatement;
+        dct:title  "Der Zugang und die Nutzung für die Wahrnehmung von Aufgaben von allgemeinem Interesse durch nichtflämische Behörden wird durch das Dekret der flämischen Regierung mit den Regeln für den Zugang und die Nutzung geografischer Datenquellen geregelt, die dem GDI von Behörden hinzugefügt werden, die nicht an GDI-Flandern teilnehmen. Diese Nutzung ist kostenlos."@de-t-nl , "L’accès et l’utilisation pour l’exécution de tâches d’intérêt général par des autorités publiques non flamandes sont régis par le décret du gouvernement flamand, les règles d’accès et d’utilisation des sources de données géographiques étant ajoutées au GDI, par des autorités publiques qui ne participent pas au GDI-Flandre. Cette utilisation est gratuite."@fr-t-nl , "Toegang en gebruik voor het uitvoeren van taken van algemeen belang door niet-Vlaamse overheidsinstanties is geregeld door het Besluit van de Vlaamse Regering met de regels\nvoor toegang en gebruik van geografische gegevensbronnen toegevoegd aan de GDI, door overheidsdiensten die geen deelnemer zijn aan GDI-Vlaanderen. Dit gebruik is kosteloos."@nl , "Toegang\n                                en\n                                gebruik voor het uitvoeren van taken van algemeen belang door niet-Vlaamse\n                                overheidsinstanties is geregeld door het Besluit van de Vlaamse Regering met de regels\n                                voor\n                                toegang en gebruik van geografische gegevensbronnen toegevoegd aan de GDI, door\n                                overheidsdiensten die geen deelnemer zijn aan GDI-Vlaanderen. Dit gebruik is kosteloos."@nl , "Toegang en\n                            gebruik voor het uitvoeren van taken van algemeen belang door niet-Vlaamse\n                            overheidsinstanties is geregeld door het Besluit van de Vlaamse Regering met de regels voor\n                            toegang en gebruik van geografische gegevensbronnen toegevoegd aan de GDI, door\n                            overheidsdiensten die geen deelnemer zijn aan GDI-Vlaanderen. Dit gebruik is kosteloos."@nl , "Access and use for the performance of tasks of general interest by non-Flemish public authorities is regulated by the Decree of the Flemish Government with the rules for access and use of geographical data sources added to the GDI, by public authorities that are not participants in GDI-Flanders. This use is free of charge."@en-t-nl , "Toegang\n                        en\n                        gebruik voor het uitvoeren van taken van algemeen belang door niet-Vlaamse\n                        overheidsinstanties is geregeld door het Besluit van de Vlaamse Regering met de regels\n                        voor\n                        toegang en gebruik van geografische gegevensbronnen toegevoegd aan de GDI, door\n                        overheidsdiensten die geen deelnemer zijn aan GDI-Vlaanderen. Dit gebruik is kosteloos."@nl , "Toegang en gebruik voor het uitvoeren van taken van algemeen belang door niet-Vlaamse overheidsinstanties is geregeld door het Besluit van de Vlaamse Regering met de regels voor toegang en gebruik van geografische gegevensbronnen toegevoegd aan de GDI, door overheidsdiensten die geen deelnemer zijn aan GDI-Vlaanderen. Dit gebruik is kosteloos."@nl , "Toegang\n                            en\n                            gebruik voor het uitvoeren van taken van algemeen belang door niet-Vlaamse\n                            overheidsinstanties is geregeld door het Besluit van de Vlaamse Regering met de regels\n                            voor\n                            toegang en gebruik van geografische gegevensbronnen toegevoegd aan de GDI, door\n                            overheidsdiensten die geen deelnemer zijn aan GDI-Vlaanderen. Dit gebruik is kosteloos."@nl .
+
+<https://data.vlaanderen.be/id/concept/dataserviceprotocol/GLG:KML-2.0-http-get-map>
+        rdf:type  dct:Standard .
+
+<http://data.europa.eu/88u/distribution/a93f8f33-039b-4ae5-b997-ee593e753ee4>
+        rdf:type             dcat:Distribution;
+        dcatap:availability  <http://publications.europa.eu/resource/authority/planned-availability/AVAILABLE>;
+        dct:conformsTo       <https://data.vlaanderen.be/id/concept/dataserviceprotocol/OGC:WFS-2.0.0-http-get-feature>;
+        dct:description      "Gné WFS Forais eile a bhaineann le creimeadh (2018) (Tagraíonn an accessURL do thacar teoranta sonraí, de réir chomhaontuithe INSPIRE)"@ga-t-nl-t0-mtec , "Inne przyczyny związane z erozją (2018 r.) (dostępURL odnosi się do ograniczonego zbioru danych, zgodnie z umowami INSPIRE)"@pl-t-nl-t0-mtec , "Karatteristika tad-WFS Raġunijiet oħra relatati mal-erożjoni (2018) (L-aċċessURL jirreferi għal sett limitat ta’ data, skont il-ftehimiet INSPIRE)"@mt-t-nl-t0-mtec , "WFS feature Other erosion-related grounds (2018) (The accessURL refers to a limited set of data, according to the INSPIRE agreements)"@en-t-nl-t0-mtec , "Altri motivi legati all'erosione (2018) (L'accessURL si riferisce a una serie limitata di dati, secondo gli accordi INSPIRE)"@it-t-nl-t0-mtec , "WFS feature Other erosion-related grounds (2018) (accessURL henviser til et begrænset sæt data i henhold til Inspire-aftalerne)"@da-t-nl-t0-mtec , "WFS-feature Andere erosiegerelateerde gronden (2018) (De accessURL verwijst naar een gelimiteerde set van data, volgens de INSPIRE afspraken)"@nl , "WFS funkcija „Kitos su erozija susijusios priežastys“ (2018 m.) (pagal INSPIRE susitarimus „AccessURL“ reiškia ribotą duomenų rinkinį)"@lt-t-nl-t0-mtec , "Χαρακτηριστικό WFS Άλλοι λόγοι που σχετίζονται με τη διάβρωση (2018) (Το accessURL αναφέρεται σε περιορισμένο σύνολο δεδομένων, σύμφωνα με τις συμφωνίες INSPIRE)"@el-t-nl-t0-mtec , "Други основания, свързани с ерозията (2018 г.) (URL адресът за достъп се отнася до ограничен набор от данни съгласно споразуменията INSPIRE)"@bg-t-nl-t0-mtec , "Autres motifs liés à l'érosion (2018) (L'accessURL fait référence à un ensemble limité de données, selon les accords INSPIRE)"@fr-t-nl-t0-mtec , "WFS ominaisuus Muut eroosioon liittyvät perusteet (2018) (AccessURL viittaa rajoitettuun tietojoukkoon INSPIRE-sopimusten mukaisesti)"@fi-t-nl-t0-mtec , "Outros motivos relacionados com a erosão (2018) (O AccessURL refere-se a um conjunto limitado de dados, de acordo com os acordos INSPIRE)"@pt-t-nl-t0-mtec , "WFS feature Egyéb erózióval kapcsolatos okok (2018) (Az accessURL az INSPIRE-megállapodások szerint korlátozott adatkészletre utal)"@hu-t-nl-t0-mtec , "WFS ir citi ar eroziju saistīti iemesli (2018. gads) (AccessURL attiecas uz ierobežotu datu kopumu saskaņā ar INSPIRE nolīgumiem)"@lv-t-nl-t0-mtec , "Funkcia WFS Iné dôvody súvisiace s eróziou (2018) (prístupová adresa URL odkazuje na obmedzený súbor údajov podľa dohôd INSPIRE)"@sk-t-nl-t0-mtec , "WFS-Funktion Sonstige erosionsbedingte Gründe (2018) (Die accessURL bezieht sich auf einen begrenzten Datensatz gemäß den INSPIRE-Vereinbarungen)"@de-t-nl-t0-mtec , "Caracteristica WFS Alte motive legate de eroziune (2018) (AccessURL se referă la un set limitat de date, în conformitate cu acordurile INSPIRE)"@ro-t-nl-t0-mtec , "Інші підстави, пов'язані з ерозією (2018) (ДоступURL відноситься до обмеженого набору даних, відповідно до угод INSPIRE)"@uk-t-nl-t0-mtec , "WFS funktsioon Muud erosiooniga seotud põhjused (2018) (AccessURL viitab piiratud hulgale andmetele vastavalt INSPIRE lepingutele)"@et-t-nl-t0-mtec , "WFS ima druge osnove povezane s erozijom (2018.) (AccessURL se odnosi na ograničeni skup podataka, prema sporazumima INSPIRE)"@hr-t-nl-t0-mtec , "Funkce WFS Další důvody související s erozí (2018) (přístupové URL odkazuje na omezený soubor údajů podle dohod INSPIRE)"@cs-t-nl-t0-mtec , "WFS feature Other erosion-related grounds (2018) (AccessURL avser en begränsad uppsättning data, enligt Inspire-avtalen)"@sv-t-nl-t0-mtec , "WFS feature Otros motivos relacionados con la erosión (2018) (El accessURL se refiere a un conjunto limitado de datos, según los acuerdos INSPIRE)"@es-t-nl-t0-mtec , "Funkcija WFS Drugi razlogi, povezani z erozijo (2018) (AccessURL se nanaša na omejen nabor podatkov v skladu s sporazumi INSPIRE)"@sl-t-nl-t0-mtec;
+        dct:format           <http://publications.europa.eu/resource/authority/file-type/WFS_SRVC>;
+        dct:identifier       "57b9cce0-db3d-3772-996c-a9f6ddb06eda";
+        dct:license          <http://data.vlaanderen.be/id/licentie/modellicentie-gratis-hergebruik/v1.0>;
+        dct:rights           <http://data.gov.be/.well-known/genid/rights/2bb89575e52efc0cea1e386319eadcf3d7480c86> , <https://www.dov.vlaanderen.be/page/disclaimer> , <http://data.gov.be/.well-known/genid/rights/859e3f20909d550830c1390e9433b9279bd86592> , <http://data.gov.be/.well-known/genid/rights/e7e752b73cc084d95754ba222e0032b385a880ac> , <https://codex.vlaanderen.be/PrintDocument.ashx?id=1019561> , <https://codex.vlaanderen.be/PrintDocument.ashx?id=1020931>;
+        dct:title            "erosie:so_a_grndn_2018"@pt-t-nl-t0-mtec , "erosie:so_a_grndn_2018"@cs-t-nl-t0-mtec , "erosie:so_a_grndn_2018"@sl-t-nl-t0-mtec , "erosie:so_a_grndn_2018"@en-t-nl-t0-mtec , "erosie:so_a_grndn_2018"@es-t-nl-t0-mtec , "erosie:so_a_grndn_2018"@fi-t-nl-t0-mtec , "erosie:so_a_grndn_2018"@it-t-nl-t0-mtec , "erosie:so_a_grndn_2018"@da-t-nl-t0-mtec , "erosie:so_a_grndn_2018"@mt-t-nl-t0-mtec , "erosie:so_a_grndn_2018"@hu-t-nl-t0-mtec , "erosie:so_a_grndn_2018"@sv-t-nl-t0-mtec , "erosie:so_a_grndn_2018"@lt-t-nl-t0-mtec , "erosie:so_a_grndn_2018"@ro-t-nl-t0-mtec , "erosie:so_a_grndn_2018"@de-t-nl-t0-mtec , "erosie:so_a_grndn_2018"@bg-t-nl-t0-mtec , "erosie:so_a_grndn_2018"@lv-t-nl-t0-mtec , "erosie:so_a_grndn_2018"@pl-t-nl-t0-mtec , "erosie:so_a_grndn_2018"@sk-t-nl-t0-mtec , "erosie:so_a_grndn_2018"@nl , "erosie:so_a_grndn_2018"@el-t-nl-t0-mtec , "erosie:so_a_grndn_2018"@hr-t-nl-t0-mtec , "erosie:so_a_grndn_2018"@et-t-nl-t0-mtec , "erosie:so_a_grndn_2018"@fr-t-nl-t0-mtec , "erosie:so_a_grndn_2018"@uk-t-nl-t0-mtec , "erosie:so_a_grndn_2018"@ga-t-nl-t0-mtec;
+        adms:identifier      [ rdf:type       adms:Identifier;
+                               skos:notation  "erosie:so_a_grndn_2018"^^<http://www.opengis.net/wfs#FeatureType>
+                             ];
+        adms:identifier      [ rdf:type       adms:Identifier;
+                               skos:notation  "erosie:so_a_grndn_2018"^^<http://www.opengis.net/wfs#FeatureType>
+                             ];
+        dcat:accessURL       <https://metadata.vlaanderen.be/srv/dut/catalog.search#/metadata/f9544d8c-70f2-47ac-926d-1aaa2c606fa0>;
+        dcat:downloadURL     <https://www.dov.vlaanderen.be/geoserver/erosie/wfs?SERVICE=WFS&version=2.0.0&request=GetFeature&count=1&typeName=so_a_grndn_2018>;
+        dcat:mediaType       <https://www.iana.org/assignments/media-types/application/xml> .
+
+<http://data.europa.eu/88u/distribution/69a218ba-065e-4464-b0d2-8e6fd68df653>
+        rdf:type             dcat:Distribution;
+        dcatap:availability  <http://publications.europa.eu/resource/authority/planned-availability/AVAILABLE>;
+        dct:conformsTo       <https://data.vlaanderen.be/id/concept/dataserviceprotocol/OGC:WMS-1.3.0-http-get-map>;
+        dct:description      "WMS-térkép Egyéb erózióval kapcsolatos okok (2018) (Az accessURL az INSPIRE-megállapodások szerint korlátozott adatkészletre vonatkozik)"@hu-t-nl-t0-mtec , "Mapa WMS Iné dôvody súvisiace s eróziou (2018) (prístupová adresa URL odkazuje na obmedzený súbor údajov podľa dohôd INSPIRE)"@sk-t-nl-t0-mtec , "WMS-karta Andra erosionsrelaterade skäl (2018) (accessURL hänvisar till en begränsad uppsättning data, enligt Inspire-avtalen)"@sv-t-nl-t0-mtec , "Mapa WMS Další důvody související s erozí (2018) (přístupové URL odkazuje na omezený soubor údajů podle dohod INSPIRE)"@cs-t-nl-t0-mtec , "WMS map Other erosion-related grounds (2018) (The accessURL refers to a limited set of data, according to the INSPIRE agreements)"@en-t-nl-t0-mtec , "Carte WMS Autres motifs liés à l'érosion (2018) (L'accessURL fait référence à un ensemble limité de données, selon les accords INSPIRE)"@fr-t-nl-t0-mtec , "Mapa WMS Otros motivos relacionados con la erosión (2018) (El accessURL se refiere a un conjunto limitado de datos, según los acuerdos INSPIRE)"@es-t-nl-t0-mtec , "WMS map Muud erosiooniga seotud põhjused (2018) (AccessURL viitab piiratud hulgale andmetele vastavalt INSPIRE lepingutele)"@et-t-nl-t0-mtec , "Mappa WMS Altri motivi legati all'erosione (2018) (L'accessURL si riferisce a una serie limitata di dati, secondo gli accordi INSPIRE)"@it-t-nl-t0-mtec , "Karta WMS-a Ostali temelji povezani s erozijom (2018.) (AccessURL se odnosi na ograničeni skup podataka, prema sporazumima INSPIRE)"@hr-t-nl-t0-mtec , "Léarscáil WMS Forais eile a bhaineann le creimeadh (2018) (Tagraíonn an accessURL do thacar teoranta sonraí, de réir chomhaontuithe INSPIRE)"@ga-t-nl-t0-mtec , "Mappa tad-WMS Raġunijiet oħra relatati mal-erożjoni (2018) (L-aċċessURL jirreferi għal sett limitat ta’ data, skont il-ftehimiet INSPIRE)"@mt-t-nl-t0-mtec , "WMS žemėlapis „Kitos su erozija susijusios priežastys“ (2018 m.) („AccessURL“ nurodo ribotą duomenų rinkinį pagal INSPIRE susitarimus)"@lt-t-nl-t0-mtec , "Χάρτης WMS Άλλοι λόγοι που σχετίζονται με τη διάβρωση (2018) (Το accessURL αναφέρεται σε περιορισμένο σύνολο δεδομένων, σύμφωνα με τις συμφωνίες INSPIRE)"@el-t-nl-t0-mtec , "WMS-map Andere erosiegerelateerde gronden (2018) (De accessURL verwijst naar een gelimiteerde set van data, volgens de INSPIRE afspraken)"@nl , "Zemljevid WMS Drugi razlogi, povezani z erozijo (2018) (AccessURL se nanaša na omejen nabor podatkov v skladu s sporazumi INSPIRE)"@sl-t-nl-t0-mtec , "Mapa WMS Outros motivos relacionados com a erosão (2018) (O AccessURL refere-se a um conjunto limitado de dados, de acordo com os acordos INSPIRE)"@pt-t-nl-t0-mtec , "WMS-kort Andre erosionsrelaterede grunde (2018) (accessURL henviser til et begrænset sæt data i henhold til Inspire-aftalerne)"@da-t-nl-t0-mtec , "Mapa WMS Inne przyczyny związane z erozją (2018) (dostępURL odnosi się do ograniczonego zestawu danych, zgodnie z umowami INSPIRE)"@pl-t-nl-t0-mtec , "WMS kartta Muut eroosioon liittyvät perusteet (2018) (AccessURL viittaa rajoitettuun tietojoukkoon INSPIRE-sopimusten mukaisesti)"@fi-t-nl-t0-mtec , "WMS karte Citi ar eroziju saistīti iemesli (2018. gads) (AccessURL attiecas uz ierobežotu datu kopumu saskaņā ar INSPIRE nolīgumiem)"@lv-t-nl-t0-mtec , "Harta WMS Alte motive legate de eroziune (2018) (AccessURL se referă la un set limitat de date, în conformitate cu acordurile INSPIRE)"@ro-t-nl-t0-mtec , "Карта на WMS Други основания, свързани с ерозията (2018 г.) (URL адресът за достъп се отнася до ограничен набор от данни съгласно споразуменията INSPIRE)"@bg-t-nl-t0-mtec , "WMS-Karte Sonstige erosionsbedingte Gründe (2018) (Die accessURL bezieht sich auf einen begrenzten Datensatz gemäß den INSPIRE-Vereinbarungen)"@de-t-nl-t0-mtec , "Інші підстави, пов'язані з ерозією (2018) (ДоступURL відноситься до обмеженого набору даних, відповідно до угод INSPIRE)"@uk-t-nl-t0-mtec;
+        dct:format           <http://publications.europa.eu/resource/authority/file-type/WMS_SRVC>;
+        dct:identifier       "9f65d778-05d6-3edc-b127-e594c4efb7f3";
+        dct:license          <http://data.vlaanderen.be/id/licentie/modellicentie-gratis-hergebruik/v1.0>;
+        dct:rights           <http://data.gov.be/.well-known/genid/rights/e7e752b73cc084d95754ba222e0032b385a880ac> , <https://www.dov.vlaanderen.be/page/disclaimer> , <http://data.gov.be/.well-known/genid/rights/859e3f20909d550830c1390e9433b9279bd86592> , <https://codex.vlaanderen.be/PrintDocument.ashx?id=1019561> , <https://codex.vlaanderen.be/PrintDocument.ashx?id=1020931> , <http://data.gov.be/.well-known/genid/rights/2bb89575e52efc0cea1e386319eadcf3d7480c86>;
+        dct:title            "so_a_grndn_2018"@pt-t-nl-t0-mtec , "so_a_grndn_2018"@et-t-nl-t0-mtec , "so_a_grndn_2018"@sk-t-nl-t0-mtec , "so_a_grndn_2018"@sl-t-nl-t0-mtec , "so_a_grndn_2018"@de-t-nl-t0-mtec , "so_a_grndn_2018"@pl-t-nl-t0-mtec , "so_a_grndn_2018"@uk-t-nl-t0-mtec , "so_a_grndn_2018"@mt-t-nl-t0-mtec , "so_a_grndn_2018"@hr-t-nl-t0-mtec , "so_a_grndn_2018"@lv-t-nl-t0-mtec , "οπότε_a_grndn_2018"@el-t-nl-t0-mtec , "so_a_grndn_2018"@nl , "so_a_grndn_2018"@lt-t-nl-t0-mtec , "so_a_grndn_2018"@da-t-nl-t0-mtec , "so_a_grndn_2018"@en-t-nl-t0-mtec , "so_a_grndn_2018"@ga-t-nl-t0-mtec , "so_a_grndn_2018"@fi-t-nl-t0-mtec , "so_a_grndn_2018"@bg-t-nl-t0-mtec , "so_a_grndn_2018"@sv-t-nl-t0-mtec , "so_a_grndn_2018"@es-t-nl-t0-mtec , "so_a_grndn_2018"@hu-t-nl-t0-mtec , "so_a_grndn_2018"@ro-t-nl-t0-mtec , "so_a_grndn_2018"@fr-t-nl-t0-mtec , "so_a_grndn_2018"@it-t-nl-t0-mtec , "so_a_grndn_2018"@cs-t-nl-t0-mtec;
+        adms:identifier      [ rdf:type       adms:Identifier;
+                               skos:notation  "so_a_grndn_2018"^^<http://www.opengis.net/wms#Layer>
+                             ];
+        adms:identifier      [ rdf:type       adms:Identifier;
+                               skos:notation  "so_a_grndn_2018"^^<http://www.opengis.net/wms#Layer>
+                             ];
+        dcat:accessURL       <https://metadata.vlaanderen.be/srv/dut/catalog.search#/metadata/f9544d8c-70f2-47ac-926d-1aaa2c606fa0>;
+        dcat:downloadURL     <https://www.dov.vlaanderen.be/geoserver/erosie/wms?SERVICE=WMS&version=1.3.0&request=GetMap>;
+        dcat:mediaType       <https://www.iana.org/assignments/media-types/application/xml> .
+
+<https://www.dov.vlaanderen.be/geoserver/ogc/features/v1/collections/erosie:so_a_grndn_2018>
+        rdf:type  foaf:Document .
+
+<http://publications.europa.eu/resource/authority/data-theme/TECH>
+        rdf:type  skos:Concept .
+
+<http://publications.europa.eu/resource/authority/file-type/PNG>
+        rdf:type        dct:MediaTypeOrExtent , skos:Concept;
+        skos:inScheme   <http://publications.europa.eu/resource/authority/file-type>;
+        skos:prefLabel  "PNG"@nl , "PNG" .
+
+<https://data.vlaanderen.be/id/concept/dataserviceprotocol/OGC:WMS-1.3.0-http-get-map>
+        rdf:type  dct:Standard .
+
+<http://data.gov.be/.well-known/genid/rights/2bb89575e52efc0cea1e386319eadcf3d7480c86>
+        rdf:type   dct:RightsStatement;
+        dct:title  "Obwohl hier nicht angegeben, kann es Bedingungen für den Zugriff auf und die Nutzung dieses Webdienstes / API geben, die es Ihnen ermöglichen, auf die Daten aus diesem Datensatz zuzugreifen. \nBitte konsultieren Sie die Metadaten des jeweiligen Dienstes/API oder wenden Sie sich an den Anbieter der Datenquelle oder des Dienstes/API."@de-t-nl , "Bien que cela ne soit pas spécifié ici, il peut y avoir des conditions attachées à l'accès et à l'utilisation de ce service Web / API qui vous permettent d'accéder aux données de cet ensemble de données. \nVeuillez consulter les métadonnées du service/API concerné ou contacter le fournisseur de la source de données ou du service/API."@fr-t-nl , "Hoewel deze hier niet zijn opgegeven, kunnen er voorwaarden verbonden zijn aan de toegang tot en het gebruik van deze webservice/API waarmee u toegang kunt krijgen tot de gegevens van deze dataset.\nGelieve de metadata van de betreffende service/API te raadplegen, of contact op te nemen met de aanbieder van de de gegevensbron of de service/API."@nl , "Although not specified here, there may be conditions attached to accessing and using this web service/API that allow you to access the data from this dataset. \nPlease consult the metadata of the relevant service/API, or contact the provider of the data source or service/API."@en-t-nl .
+
+<http://data.gov.be/.well-known/genid/0d22a5eb0aad4df7aa842a78a87c77a51355-16afb22471f859a4>
+        rdf:type             dcat:Distribution;
+        dcatap:availability  <http://publications.europa.eu/resource/authority/planned-availability/AVAILABLE>;
+        dct:format           <http://publications.europa.eu/resource/authority/file-type/PNG>;
+        dcat:accessURL       <https://metadata.vlaanderen.be/srv/dut/catalog.search#/metadata/f9544d8c-70f2-47ac-926d-1aaa2c606fa0>;
+        dcat:downloadURL     <https://www.dov.vlaanderen.be/geoserver/erosie/wms?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&FORMAT=image%2Fpng&TRANSPARENT=false&STYLES&SRS=EPSG%3A31370&WIDTH=858&HEIGHT=330&BBOX=126000,175000,155000,187000&layers=so_a_grndn_2018>;
+        dcat:mediaType       <https://www.iana.org/assignments/media-types/image/png> .
+
+<http://www.opengis.net/def/crs/EPSG/0/31370>
+        rdf:type  dct:Standard .
+
+<http://publications.europa.eu/resource/authority/data-theme/REGI>
+        rdf:type  skos:Concept .
+
+<http://data.vlaanderen.be/id/licentie/modellicentie-gratis-hergebruik/v1.0>
+        rdf:type  dct:LicenseDocument .
+
+<https://org.belgif.be/id/CbeEstablishmentUnit/2199336923>
+        rdf:type   foaf:Organization , foaf:Agent;
+        dct:type   <http://purl.org/adms/publishertype/RegionalAuthority>;
+        foaf:name  "Departement Omgeving"@nl .
+
+<https://data.vlaanderen.be/id/concept/dataserviceprotocol/OGC:WFS-2.0.0-http-get-feature>
+        rdf:type  dct:Standard .
+
+<https://www.iana.org/assignments/media-types/image/png>
+        rdf:type        skos:Concept , dct:MediaType;
+        skos:inScheme   <https://www.iana.org/assignments/media-types>;
+        skos:prefLabel  "image/png"@nl , "image/png"@de , "image/png"@en , "image/png"@fr , "image/png" .
+
+<http://data.gov.be/.well-known/genid/prov/53ba533eb2b32d17d50e75269dd6339bfcce8148>
+        rdf:type   dct:ProvenanceStatement;
+        dct:title  "Landbouwers, erosiecoördinatoren of bedrijfsplanners kunnen een aanvraag indienen voor het toekennnen van code A (andere erosiegerelateerde gronden) aan geografische eenheden of aan percelen met zeer lage tot verwaarloosbare bodemerosie. Bij een positieve beoordeling door ALBON wordt de (eventueel aangepaste) geografische eenheid toegevoegd aan de bestaande kaart van de 'Andere erosiegerelateerde gronden'."@nl .
+
+<https://metadata.vlaanderen.be/srv/dut/catalog.search#/metadata/f9544d8c-70f2-47ac-926d-1aaa2c606fa0>
+        rdf:type  foaf:Document .
+
+<http://data.europa.eu/88u/distribution/04f90d3f-e8fa-43bd-8c97-41aff29659cf>
+        rdf:type             dcat:Distribution;
+        dcatap:availability  <http://publications.europa.eu/resource/authority/planned-availability/AVAILABLE>;
+        dct:conformsTo       <https://data.vlaanderen.be/id/concept/dataserviceprotocol/OGC:OGC-API-Features>;
+        dct:description      "OGC Features API Altri motivi legati all'erosione (2018) (L'accessURL si riferisce a un insieme limitato di dati, secondo gli accordi INSPIRE)"@it-t-nl-t0-mtec , "API Muud erosiooniga seotud põhjused (2018) (AccessURL viitab piiratud hulgale andmetele vastavalt INSPIRE lepingutele)"@et-t-nl-t0-mtec , "OGC Features API Outros motivos relacionados com a erosão (2018) (O accessURL refere-se a um conjunto limitado de dados, de acordo com os acordos INSPIRE)"@pt-t-nl-t0-mtec , "Caracteristici OGC API Alte motive legate de eroziune (2018) (AccessURL se referă la un set limitat de date, în conformitate cu acordurile INSPIRE)"@ro-t-nl-t0-mtec , "OGC Features API Sonstige Erosionsgründe (2018) (Die accessURL bezieht sich gemäß den INSPIRE-Vereinbarungen auf einen begrenzten Datensatz)"@de-t-nl-t0-mtec , "OGC Features API Інші підстави, пов'язані з ерозією (2018) (ДоступURL відноситься до обмеженого набору даних, відповідно до угод INSPIRE)"@uk-t-nl-t0-mtec , "OGC Features API Citi ar eroziju saistīti iemesli (2018) (AccessURL attiecas uz ierobežotu datu kopumu saskaņā ar INSPIRE nolīgumiem)"@lv-t-nl-t0-mtec , "OGC Features API Andre erosionsrelaterede grunde (2018) (accessURL henviser til et begrænset sæt data i henhold til Inspire-aftalerne)"@da-t-nl-t0-mtec , "Други основания, свързани с ерозията (2018 г.) (URL адресът за достъп се отнася до ограничен набор от данни съгласно споразуменията INSPIRE)"@bg-t-nl-t0-mtec , "Lastnosti OGC API Drugi razlogi, povezani z erozijo (2018) (AccessURL se nanaša na omejen nabor podatkov v skladu s sporazumi INSPIRE)"@sl-t-nl-t0-mtec , "OGC Karatteristiċi API Raġunijiet oħra relatati mal-erożjoni (2018) (L-aċċessURL jirreferi għal sett limitat ta’ data, skont il-ftehimiet INSPIRE)"@mt-t-nl-t0-mtec , "OGC Features API Egyéb erózióval kapcsolatos okok (2018) (Az accessURL az INSPIRE-megállapodások szerint korlátozott adatkészletre vonatkozik)"@hu-t-nl-t0-mtec , "OGC Features API Other erosion-related grounds (Druge osnove povezane s erozijom) (2018.) (AccessURL se odnosi na ograničeni skup podataka, u skladu sa sporazumima INSPIRE)"@hr-t-nl-t0-mtec , "OGC Features API Other erosion-related grounds (2018) (The accessURL refers to a limited set of data, according to the INSPIRE agreements)"@en-t-nl-t0-mtec , "OGC Features API Muut eroosioon liittyvät perusteet (2018) (AccessURL viittaa rajoitettuun tietojoukkoon INSPIRE-sopimusten mukaisesti)"@fi-t-nl-t0-mtec , "OGC Features API Iné dôvody súvisiace s eróziou (2018) (prístupová adresa URL odkazuje na obmedzený súbor údajov podľa dohôd INSPIRE)"@sk-t-nl-t0-mtec , "OGC Features API Andra erosionsrelaterade skäl (2018) (AccessURL hänvisar till en begränsad uppsättning data, enligt Inspire-avtalen)"@sv-t-nl-t0-mtec , "API Forais eile a bhaineann le creimeadh (2018) (Tagraíonn an accessURL do thacar teoranta sonraí, de réir chomhaontuithe INSPIRE)"@ga-t-nl-t0-mtec , "OGC Features API Inne przyczyny związane z erozją (2018) (dostępURL odnosi się do ograniczonego zestawu danych, zgodnie z umowami INSPIRE)"@pl-t-nl-t0-mtec , "OGC Features API Andere erosiegerelateerde gronden (2018) (De accessURL verwijst naar een gelimiteerde set van data, volgens de INSPIRE afspraken)"@nl , "OGC Features API Other erosion-related grounds (2018) (Το accessURL αναφέρεται σε ένα περιορισμένο σύνολο δεδομένων, σύμφωνα με τις συμφωνίες INSPIRE)"@el-t-nl-t0-mtec , "API Autres motifs liés à l'érosion (2018) (L'accessURL fait référence à un ensemble limité de données, selon les accords INSPIRE)"@fr-t-nl-t0-mtec , "OGC Features API Other erosion-related grounds (2018 m.) („AccessURL“ nurodo ribotą duomenų rinkinį pagal INSPIRE susitarimus)"@lt-t-nl-t0-mtec , "OGC Features API Otros motivos relacionados con la erosión (2018) (El accessURL se refiere a un conjunto limitado de datos, según los acuerdos de INSPIRE)"@es-t-nl-t0-mtec , "OGC Features API Jiné důvody související s erozí (2018) (přístupové URL odkazuje na omezený soubor údajů podle dohod INSPIRE)"@cs-t-nl-t0-mtec;
+        dct:identifier       "bb15b384-97ef-3d3a-bcd2-c9901829f294";
+        dct:license          <http://data.vlaanderen.be/id/licentie/modellicentie-gratis-hergebruik/v1.0>;
+        dct:rights           <http://data.gov.be/.well-known/genid/rights/2bb89575e52efc0cea1e386319eadcf3d7480c86> , <http://data.gov.be/.well-known/genid/rights/e7e752b73cc084d95754ba222e0032b385a880ac> , <https://codex.vlaanderen.be/PrintDocument.ashx?id=1020931> , <http://data.gov.be/.well-known/genid/rights/859e3f20909d550830c1390e9433b9279bd86592> , <https://codex.vlaanderen.be/PrintDocument.ashx?id=1019561> , <https://www.dov.vlaanderen.be/page/disclaimer>;
+        dct:title            "erosie:so_a_grndn_2018"@et-t-nl-t0-mtec , "erosie:so_a_grndn_2018"@fi-t-nl-t0-mtec , "erosie:so_a_grndn_2018"@nl , "erosie:so_a_grndn_2018"@mt-t-nl-t0-mtec , "erosie:so_a_grndn_2018"@da-t-nl-t0-mtec , "erosie:so_a_grndn_2018"@cs-t-nl-t0-mtec , "erosie:so_a_grndn_2018"@pl-t-nl-t0-mtec , "erosie:so_a_grndn_2018"@es-t-nl-t0-mtec , "erosie:so_a_grndn_2018"@uk-t-nl-t0-mtec , "erosie:so_a_grndn_2018"@bg-t-nl-t0-mtec , "erosie:so_a_grndn_2018"@ga-t-nl-t0-mtec , "erosie:so_a_grndn_2018"@de-t-nl-t0-mtec , "erosie:so_a_grndn_2018"@el-t-nl-t0-mtec , "erosie:so_a_grndn_2018"@lt-t-nl-t0-mtec , "erosie:so_a_grndn_2018"@fr-t-nl-t0-mtec , "erosie:so_a_grndn_2018"@ro-t-nl-t0-mtec , "erosie:so_a_grndn_2018"@sv-t-nl-t0-mtec , "erosie:so_a_grndn_2018"@hr-t-nl-t0-mtec , "erosie:so_a_grndn_2018"@sk-t-nl-t0-mtec , "erosie:so_a_grndn_2018"@it-t-nl-t0-mtec , "erosie:so_a_grndn_2018"@en-t-nl-t0-mtec , "erosie:so_a_grndn_2018"@hu-t-nl-t0-mtec , "erosie:so_a_grndn_2018"@pt-t-nl-t0-mtec , "erosie:so_a_grndn_2018"@lv-t-nl-t0-mtec , "erosie:so_a_grndn_2018"@sl-t-nl-t0-mtec;
+        adms:identifier      [ rdf:type       adms:Identifier;
+                               skos:notation  "erosie:so_a_grndn_2018"^^<http://www.opengis.net/ogcapi-features-1/1.0#Collection>
+                             ];
+        adms:identifier      [ rdf:type       adms:Identifier;
+                               skos:notation  "erosie:so_a_grndn_2018"^^<http://www.opengis.net/ogcapi-features-1/1.0#Collection>
+                             ];
+        dcat:accessURL       <https://metadata.vlaanderen.be/srv/dut/catalog.search#/metadata/f9544d8c-70f2-47ac-926d-1aaa2c606fa0>;
+        dcat:downloadURL     <https://www.dov.vlaanderen.be/geoserver/ogc/features/v1/collections/erosie:so_a_grndn_2018> .
+
+<http://inspire.ec.europa.eu/metadata-codelist/TopicCategory/geoscientificInformation>
+        rdf:type  skos:Concept .
+
+<https://www.dov.vlaanderen.be/geoserver/erosie/wfs?SERVICE=WFS&version=2.0.0&request=GetFeature&count=1&typeName=so_a_grndn_2018>
+        rdf:type  foaf:Document .
+
+<http://data.gov.be/.well-known/genid/rights/859e3f20909d550830c1390e9433b9279bd86592>
+        rdf:type   dct:RightsStatement;
+        dct:title  "See \"Other Limitations\""@en-t-nl , "Siehe \"Sonstige Einschränkungen\""@de-t-nl , "Zie 'overige beperkingen'"@nl , "Voir \"Autres limitations\""@fr-t-nl .
+
+<https://data.vlaanderen.be/id/concept/dataserviceprotocol/OGC:OGC-API-Features>
+        rdf:type  dct:Standard .
+
+<http://data.europa.eu/88u/dataset/779f0a99-f02e-4af1-a26d-4125593ee2c8~~1>
+        rdf:type                      dcat:Dataset;
+        <http://data.europa.eu/930/referenceSystem>
+                <http://www.opengis.net/def/crs/EPSG/0/31370>;
+        <http://data.europa.eu/930/resourceType>
+                <http://inspire.ec.europa.eu/metadata-codelist/ResourceType/dataset> , <http://inspire.ec.europa.eu/metadata-codelist/ResourceType/service>;
+        <http://data.europa.eu/930/topicCategory>
+                <http://inspire.ec.europa.eu/metadata-codelist/TopicCategory/geoscientificInformation>;
+        dct:accessRights              <http://publications.europa.eu/resource/authority/access-right/PUBLIC>;
+        dct:accrualPeriodicity        <http://publications.europa.eu/resource/authority/frequency/ANNUAL_2>;
+        dct:conformsTo                <http://www.opengis.net/def/crs/EPSG/0/31370> , <http://inspire.ec.europa.eu/id/citation/ir/reg-1089-2010>;
+        dct:description               "Certaines parcelles présentant une faible sensibilité à l’érosion sur la carte de l’érosion potentielle des sols peuvent néanmoins jouer un rôle important dans les problèmes d’érosion des sols en raison de leur emplacement spécifique. Par exemple, des sols légèrement inclinés au sommet d'un plateau (sols de plateaux) peuvent être à l'origine de l'érosion des sols sur les parcelles ci-dessous car ils génèrent des eaux de ruissellement. Les sols des vallées, en revanche, reçoivent beaucoup d'eau des parcelles plus élevées et peuvent donc être affectés par une forte érosion des sols malgré leur sensibilité intrinsèquement faible à l'érosion. Ces parcelles peuvent être classées comme «autres terres liées à l'érosion» sur demande. Ces lots se verront ensuite attribuer un code A. Cela permet de conclure un accord de gestion sur la lutte contre l'érosion. Cette couche de données contient les démarcations les plus récentes d'autres sols liés à l'érosion sous forme d'unités géographiques. La démarcation est indépendante de la modification annuelle des limites des parcelles. Toutes les parcelles actuelles et futures dont l’érosion des sols est très faible à négligeable et qui relèvent des «autres terres liées à l’érosion» se voient automatiquement attribuer le code A."@fr-t-nl , "Bepaalde percelen met een lage erosiegevoeligheid op de potentiële bodemerosiekaart kunnen door hun specifieke ligging toch een belangrijke rol spelen in de bodemerosieproblematiek. Zo kunnen licht hellende gronden bovenop een plateau (plateaugronden) aan de bron liggen van bodemerosie op de eronder liggende percelen doordat zij afstromend water genereren. Valleigronden daarentegen ontvangen veel water van hoger gelegen percelen en kunnen daardoor getroffen worden door ernstige bodemerosie ondanks hun intrinsieke lage erosiegevoeligheid. Dergelijke percelen kunnen op aanvraag ingedeeld worden als 'andere erosiegerelateerde gronden'. Aan deze percelen wordt dan een code A toegekend. Daardoor wordt het mogelijk een beheerovereenkomst erosiebestrijding af te sluiten. Deze datalaag bevat de meest recente afbakeningen van andere erosiegerelateerde gronden in de vorm van geografische eenheden. De afbakening is onafhankelijk van de jaarlijks wijzigende perceelsgrenzen. Alle huidige en toekomstige percelen met een zeer lage tot verwaarloosbare bodemerosie die binnen de 'andere erosiegerelateerde gronden' vallen, krijgen automatisch de code A toegewezen."@nl , "Bestimmte Parzellen mit einer geringen Erosionsempfindlichkeit auf der potenziellen Bodenerosionskarte können aufgrund ihrer spezifischen Lage dennoch eine wichtige Rolle bei Bodenerosionsproblemen spielen. Zum Beispiel können leicht abfallende Böden auf einem Plateau (Plateauböden) an der Quelle der Bodenerosion auf den darunter liegenden Parzellen sein, weil sie Abflusswasser erzeugen. Talböden hingegen erhalten viel Wasser aus höheren Parzellen und können daher trotz ihrer an sich geringen Erosionsempfindlichkeit von starker Bodenerosion betroffen sein. Solche Parzellen können auf Antrag als „sonstige erosionsbedingte Flächen“ eingestuft werden. Diesen Losen wird dann ein Code A zugewiesen. Dies ermöglicht den Abschluss einer Bewirtschaftungsvereinbarung zur Erosionsbekämpfung. Diese Datenschicht enthält die jüngsten Abgrenzungen anderer erosionsbedingter Böden in Form von geografischen Einheiten. Die Abgrenzung ist unabhängig von den jährlich wechselnden Parzellengrenzen. Alle aktuellen und zukünftigen Parzellen mit sehr geringer bis vernachlässigbarer Bodenerosion, die zu den „sonstigen erosionsbedingten Flächen“ gehören, erhalten automatisch den Code A."@de-t-nl , "Certain parcels with a low erosion sensitivity on the potential soil erosion map can nevertheless play an important role in soil erosion problems due to their specific location. For example, slightly sloping soils on top of a plateau (plateau soils) may be at the source of soil erosion on the parcels below because they generate run-off water. Valley soils, on the other hand, receive a lot of water from higher plots and can therefore be affected by severe soil erosion despite their intrinsically low erosion sensitivity. Such parcels can be classified as 'other erosion-related land' on request. These lots will then be assigned a code A. This makes it possible to conclude a management agreement on erosion control. This data layer contains the most recent demarcations of other erosion-related soils in the form of geographical units. The demarcation is independent of the annually changing parcel boundaries. All current and future parcels with very low to negligible soil erosion falling within the 'other erosion-related land' are automatically assigned the code A."@en-t-nl;
+        dct:identifier                "779f0a99-f02e-4af1-a26d-4125593ee2c8";
+        dct:issued                    "2017-10-09"^^<http://www.w3.org/2001/XMLSchema#date>;
+        dct:language                  <http://publications.europa.eu/resource/authority/language/NLD>;
+        dct:modified                  "2017-12-14"^^<http://www.w3.org/2001/XMLSchema#date>;
+        dct:provenance                <http://data.gov.be/.well-known/genid/prov/53ba533eb2b32d17d50e75269dd6339bfcce8148>;
+        dct:publisher                 <https://org.belgif.be/id/CbeEstablishmentUnit/2143719695>;
+        dct:relation                  <https://www.dov.vlaanderen.be/geonetwork/srv/resources/services/a87ac2bd-b062-3f0c-87b1-292a573ac514> , <https://www.dov.vlaanderen.be/geonetwork/srv/resources/services/08698081-b578-34d3-81e5-4d7eb845083a>;
+        dct:rightsHolder              <https://org.belgif.be/id/CbeEstablishmentUnit/2199336923>;
+        dct:spatial                   <https://sws.geonames.org/3337388/>;
+        dct:subject                   <http://inspire.ec.europa.eu/metadata-codelist/SpatialScope/regional> , <http://inspire.ec.europa.eu/theme/nz>;
+        dct:temporal                  [ rdf:type        dct:PeriodOfTime;
+                                        dcat:endDate    "2018-12-31"^^<http://www.w3.org/2001/XMLSchema#date>;
+                                        dcat:startDate  "2018-01-01"^^<http://www.w3.org/2001/XMLSchema#date>
+                                      ];
+        dct:title                     "Druga zemljišča, povezana z erozijo (2018)"@sl-t-nl-t0-mtec , "Ostatní pozemky související s erozí (2018)"@cs-t-nl-t0-mtec , "Inne grunty związane z erozją (2018 r.)"@pl-t-nl-t0-mtec , "Інші землі, пов'язані з ерозією (2018)"@uk-t-nl-t0-mtec , "Annan erosionsrelaterad mark (2018)"@sv-t-nl-t0-mtec , "Други земи, свързани с ерозията (2018 г.)"@bg-t-nl-t0-mtec , "Andere erosiegerelateerde gronden (2018)"@nl , "Andre erosionsrelaterede arealer (2018)"@da-t-nl-t0-mtec , "Artijiet oħra relatati mal-erożjoni (2018)"@mt-t-nl-t0-mtec , "Autres sols liés à l'érosion (2018)"@fr-t-nl , "Alte terenuri legate de eroziune (2018)"@ro-t-nl-t0-mtec , "Kita su erozija susijusi žemė (2018 m.)"@lt-t-nl-t0-mtec , "Az erózióval kapcsolatos egyéb földterületek (2018)"@hu-t-nl-t0-mtec , "Other erosion-related soils (2018)"@en-t-nl , "Ostala zemljišta povezana s erozijom (2018.)"@hr-t-nl-t0-mtec , "Citas ar eroziju saistītas zemes (2018. gads)"@lv-t-nl-t0-mtec , "Muud erosiooniga seotud maa-alad (2018)"@et-t-nl-t0-mtec , "Outras terras relacionadas com a erosão (2018)"@pt-t-nl-t0-mtec , "Otras tierras relacionadas con la erosión (2018)"@es-t-nl-t0-mtec , "Iné pozemky súvisiace s eróziou (2018)"@sk-t-nl-t0-mtec , "Tailte eile a bhaineann le creimeadh (2018)"@ga-t-nl-t0-mtec , "Sonstige erosionsbedingte Böden (2018)"@de-t-nl , "Άλλα εδάφη που σχετίζονται με τη διάβρωση (2018)"@el-t-nl-t0-mtec , "Altri terreni legati all'erosione (2018)"@it-t-nl-t0-mtec , "Muut eroosioon liittyvät maat (2018)"@fi-t-nl-t0-mtec;
+        adms:identifier               [ rdf:type       adms:Identifier;
+                                        skos:notation  "https://www.dov.vlaanderen.be/geonetwork/srv/resources/datasets/779f0a99-f02e-4af1-a26d-4125593ee2c8"
+                                      ];
+        adms:identifier               [ rdf:type       adms:Identifier;
+                                        skos:notation  "https://www.dov.vlaanderen.be/geonetwork/srv/resources/datasets/779f0a99-f02e-4af1-a26d-4125593ee2c8"
+                                      ];
+        adms:representationTechnique  <http://inspire.ec.europa.eu/metadata-codelist/SpatialRepresentationType/vector>;
+        adms:sample                   <http://data.gov.be/.well-known/genid/0d22a5eb0aad4df7aa842a78a87c77a51355-16afb22471f859a4> , <http://data.gov.be/.well-known/genid/6821d95eff2447909620690ae8222d38734-5b2232876ce27732>;
+        dcat:contactPoint             [ rdf:type        vcard:Kind;
+                                        vcard:fn        "Departement Omgeving"@nl , "Vlaamse overheid, Departement Omgeving, Afdeling Beleid"@nl , "Vlaamse overheid, Departement Omgeving"@nl;
+                                        vcard:hasEmail  <mailto:beleid.omgeving@vlaanderen.be> , <mailto:omgeving@vlaanderen.be>;
+                                        vcard:hasURL    <https://www.omgevingvlaanderen.be> , <https://omgeving.vlaanderen.be/nl/contact> , <https://omgeving.vlaanderen.be>
+                                      ];
+        dcat:distribution             <http://data.europa.eu/88u/distribution/a93f8f33-039b-4ae5-b997-ee593e753ee4> , <http://data.europa.eu/88u/distribution/89cfdc79-2976-4a49-ae2d-f9558f8afa6d> , <http://data.europa.eu/88u/distribution/04f90d3f-e8fa-43bd-8c97-41aff29659cf> , <http://data.europa.eu/88u/distribution/69a218ba-065e-4464-b0d2-8e6fd68df653>;
+        dcat:keyword                  "Databank Ondergrond Vlaanderen"@nl , "Vlaanderen"@nl , "DOV"@nl , "bodemerosie"@nl , "watererosie"@nl , "Ondergrond"@nl , "Departement Omgeving"@nl , "ondergrond"@nl , "koppen"@nl;
+        dcat:landingPage              <https://www.vlaanderen.be/DataCatalogRecord/f9544d8c-70f2-47ac-926d-1aaa2c606fa0>;
+        dcat:theme                    <http://publications.europa.eu/resource/authority/data-theme/REGI> , <http://publications.europa.eu/resource/authority/data-theme/TECH>;
+        dcat:version                  "2017";
+        dqv:hasQualityMeasurement     [ rdf:type             dqv:QualityMeasurement;
+                                        dqv:isMeasurementOf  <http://data.europa.eu/930/spatialResolutionAsScale>;
+                                        dqv:value            0.0001
+                                      ];
+        dqv:hasQualityMeasurement     [ rdf:type             dqv:QualityMeasurement;
+                                        dqv:isMeasurementOf  <http://data.europa.eu/930/spatialResolutionAsScale>;
+                                        dqv:value            0.0001
+                                      ] .
+
+<https://www.dov.vlaanderen.be/page/disclaimer>
+        rdf:type   dct:RightsStatement;
+        dct:title  "Les dispositions suivantes en matière de responsabilité s'appliquent:"@fr-t-nl , "Volgende aansprakelijkheidsbepalingen gelden"@nl , "The following liability provisions apply"@en-t-nl , "Volgende aansprakelijkheidsbepalingen gelden."@nl , "Es gelten folgende Haftungsbestimmungen:"@de-t-nl .
+
+<http://publications.europa.eu/resource/authority/file-type/WMS_SRVC>
+        rdf:type        dct:MediaTypeOrExtent , skos:Concept;
+        skos:inScheme   <http://publications.europa.eu/resource/authority/file-type>;
+        skos:prefLabel  "WMS" , "WMS"@de , "WMS"@en , "WMS"@fr , "WMS"@nl .
+
+<http://data.europa.eu/88u/distribution/89cfdc79-2976-4a49-ae2d-f9558f8afa6d>
+        rdf:type             dcat:Distribution;
+        dcatap:availability  <http://publications.europa.eu/resource/authority/planned-availability/AVAILABLE>;
+        dct:conformsTo       <https://data.vlaanderen.be/id/concept/dataserviceprotocol/GLG:KML-2.0-http-get-map>;
+        dct:description      "KML Andra erosionsrelaterade skäl (2018) (accessURL avser en begränsad uppsättning data, enligt Inspire-avtalen)"@sv-t-nl-t0-mtec , "KML Jiné důvody související s erozí (2018) (přístupové URL odkazuje na omezený soubor údajů podle dohod INSPIRE)"@cs-t-nl-t0-mtec , "KML Autres motifs liés à l'érosion (2018) (L'accessURL fait référence à un ensemble limité de données, selon les accords INSPIRE)"@fr-t-nl-t0-mtec , "KML Інші підстави, пов'язані з ерозією (2018) (ДоступURL відноситься до обмеженого набору даних, відповідно до угод INSPIRE)"@uk-t-nl-t0-mtec , "KML Drugi razlogi, povezani z erozijo (2018) (AccessURL se nanaša na omejen nabor podatkov v skladu s sporazumi INSPIRE)"@sl-t-nl-t0-mtec , "KML Other erosion-related grounds (2018) (Το accessURL αναφέρεται σε περιορισμένο σύνολο δεδομένων, σύμφωνα με τις συμφωνίες INSPIRE)"@el-t-nl-t0-mtec , "KML Other erosion-related grounds (2018) (The accessURL refers to a limited set of data, according to the INSPIRE agreements)"@en-t-nl-t0-mtec , "KML Otros motivos relacionados con la erosión (2018) (El accessURL se refiere a un conjunto limitado de datos, según los acuerdos INSPIRE)"@es-t-nl-t0-mtec , "KML Andre erosionsrelaterede grunde (2018) (accessURL henviser til et begrænset sæt data i henhold til Inspire-aftalerne)"@da-t-nl-t0-mtec , "KML Raġunijiet oħra relatati mal-erożjoni (2018) (L-aċċessURL jirreferi għal sett limitat ta’ data, skont il-ftehimiet INSPIRE)"@mt-t-nl-t0-mtec , "KML Forais eile a bhaineann le creimeadh (2018) (Tagraíonn an accessURL do thacar teoranta sonraí, de réir chomhaontuithe INSPIRE)"@ga-t-nl-t0-mtec , "KML Other erosion-related grounds (Druge osnove povezane s erozijom) (2018.) (AccessURL se odnosi na ograničeni skup podataka, prema sporazumima INSPIRE)"@hr-t-nl-t0-mtec , "KML Kitos su erozija susijusios priežastys (2018 m.) (pagal INSPIRE susitarimus „AccessURL“ reiškia ribotą duomenų rinkinį)"@lt-t-nl-t0-mtec , "KML Muud erosiooniga seotud põhjused (2018) (AccessURL viitab piiratud hulgale andmetele vastavalt INSPIRE lepingutele)"@et-t-nl-t0-mtec , "KML Outros motivos relacionados com a erosão (2018) (O accessURL refere-se a um conjunto limitado de dados, de acordo com os acordos INSPIRE)"@pt-t-nl-t0-mtec , "KML Altri motivi legati all'erosione (2018) (L'accessURL si riferisce a una serie limitata di dati, secondo gli accordi INSPIRE)"@it-t-nl-t0-mtec , "KML Citi ar eroziju saistīti iemesli (2018. gads) (AccessURL attiecas uz ierobežotu datu kopumu saskaņā ar INSPIRE nolīgumiem)"@lv-t-nl-t0-mtec , "KML Iné dôvody súvisiace s eróziou (2018) (prístupová adresa URL odkazuje na obmedzený súbor údajov podľa dohôd INSPIRE)"@sk-t-nl-t0-mtec , "KML Egyéb erózióval kapcsolatos okok (2018) (Az accessURL az INSPIRE-megállapodások szerint korlátozott adatkészletre vonatkozik)"@hu-t-nl-t0-mtec , "KML Andere erosiegerelateerde gronden (2018) (De accessURL verwijst naar een gelimiteerde set van data, volgens de INSPIRE afspraken)"@nl , "KML Други основания, свързани с ерозията (2018 г.) (URL адресът за достъп се отнася до ограничен набор от данни съгласно споразуменията INSPIRE)"@bg-t-nl-t0-mtec , "KML Sonstige Erosionsgründe (2018) (Die accessURL bezieht sich auf einen begrenzten Datensatz gemäß den INSPIRE-Vereinbarungen)"@de-t-nl-t0-mtec , "KML Alte motive legate de eroziune (2018) (AccessURL se referă la un set limitat de date, în conformitate cu acordurile INSPIRE)"@ro-t-nl-t0-mtec , "KML Inne przyczyny związane z erozją (2018) (dostępURL odnosi się do ograniczonego zestawu danych, zgodnie z umowami INSPIRE)"@pl-t-nl-t0-mtec , "KML Muut eroosioon liittyvät perusteet (2018) (AccessURL viittaa rajoitettuun tietojoukkoon INSPIRE-sopimusten mukaisesti)"@fi-t-nl-t0-mtec;
+        dct:format           <http://publications.europa.eu/resource/authority/file-type/KML>;
+        dct:identifier       "e8517515-d84a-3968-b19b-efc256daed6c";
+        dct:license          <http://data.vlaanderen.be/id/licentie/modellicentie-gratis-hergebruik/v1.0>;
+        dct:rights           <https://codex.vlaanderen.be/PrintDocument.ashx?id=1020931> , <https://www.dov.vlaanderen.be/page/disclaimer> , <http://data.gov.be/.well-known/genid/rights/859e3f20909d550830c1390e9433b9279bd86592> , <http://data.gov.be/.well-known/genid/rights/e7e752b73cc084d95754ba222e0032b385a880ac> , <https://codex.vlaanderen.be/PrintDocument.ashx?id=1019561> , <http://data.gov.be/.well-known/genid/rights/2bb89575e52efc0cea1e386319eadcf3d7480c86>;
+        dct:title            "so_a_grndn_2018"@es-t-nl-t0-mtec , "so_a_grndn_2018"@pt-t-nl-t0-mtec , "so_a_grndn_2018"@fr-t-nl-t0-mtec , "so_a_grndn_2018"@hu-t-nl-t0-mtec , "so_a_grndn_2018"@sv-t-nl-t0-mtec , "so_a_grndn_2018"@en-t-nl-t0-mtec , "so_a_grndn_2018"@ga-t-nl-t0-mtec , "so_a_grndn_2018"@de-t-nl-t0-mtec , "so_a_grndn_2018"@et-t-nl-t0-mtec , "so_a_grndn_2018"@da-t-nl-t0-mtec , "so_a_grndn_2018"@mt-t-nl-t0-mtec , "so_a_grndn_2018"@lv-t-nl-t0-mtec , "so_a_grndn_2018"@lt-t-nl-t0-mtec , "so_a_grndn_2018"@fi-t-nl-t0-mtec , "so_a_grndn_2018"@pl-t-nl-t0-mtec , "so_a_grndn_2018"@sk-t-nl-t0-mtec , "οπότε_a_grndn_2018"@el-t-nl-t0-mtec , "so_a_grndn_2018"@cs-t-nl-t0-mtec , "so_a_grndn_2018"@hr-t-nl-t0-mtec , "so_a_grndn_2018"@ro-t-nl-t0-mtec , "so_a_grndn_2018"@bg-t-nl-t0-mtec , "so_a_grndn_2018"@sl-t-nl-t0-mtec , "so_a_grndn_2018"@uk-t-nl-t0-mtec , "so_a_grndn_2018"@nl , "so_a_grndn_2018"@it-t-nl-t0-mtec;
+        adms:identifier      [ rdf:type       adms:Identifier;
+                               skos:notation  "so_a_grndn_2018"
+                             ];
+        adms:identifier      [ rdf:type       adms:Identifier;
+                               skos:notation  "so_a_grndn_2018"
+                             ];
+        dcat:accessURL       <https://metadata.vlaanderen.be/srv/dut/catalog.search#/metadata/f9544d8c-70f2-47ac-926d-1aaa2c606fa0>;
+        dcat:downloadURL     <https://www.dov.vlaanderen.be/geoserver/erosie/wms/kml?layers=so_a_grndn_2018>;
+        dcat:mediaType       <https://www.iana.org/assignments/media-types/application/vnd.google-earth.kml+xml> .
+
+<http://publications.europa.eu/resource/authority/file-type/KML>
+        rdf:type        dct:MediaTypeOrExtent , skos:Concept;
+        skos:inScheme   <http://publications.europa.eu/resource/authority/file-type>;
+        skos:prefLabel  "KML"@nl , "KML"@fr , "KML"@en , "KML"@de , "KML" .
+
+<http://publications.europa.eu/resource/authority/language/NLD>
+        rdf:type  dct:LinguisticSystem , skos:Concept .
+
+<http://inspire.ec.europa.eu/id/citation/ir/reg-1089-2010>
+        rdf:type  dct:Standard .
+
+<http://data.gov.be/.well-known/genid/6821d95eff2447909620690ae8222d38734-5b2232876ce27732>
+        rdf:type             dcat:Distribution;
+        dcatap:availability  <http://publications.europa.eu/resource/authority/planned-availability/AVAILABLE>;
+        dct:format           <http://publications.europa.eu/resource/authority/file-type/PNG>;
+        dcat:accessURL       <https://metadata.vlaanderen.be/srv/dut/catalog.search#/metadata/f9544d8c-70f2-47ac-926d-1aaa2c606fa0>;
+        dcat:downloadURL     <https://www.dov.vlaanderen.be/geoserver/erosie/wms?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&FORMAT=image%2Fpng&TRANSPARENT=false&STYLES&SRS=EPSG%3A31370&WIDTH=858&HEIGHT=330&BBOX=126000,175000,155000,187000&layers=so_a_grndn_2018>;
+        dcat:mediaType       <https://www.iana.org/assignments/media-types/image/png> .
+
+<https://org.belgif.be/id/CbeEstablishmentUnit/2143719695>
+        rdf:type   foaf:Agent , foaf:Organization;
+        dct:type   <http://purl.org/adms/publishertype/RegionalAuthority>;
+        foaf:name  "Databank Ondergrond Vlaanderen (DOV)"@nl .
+
+<http://inspire.ec.europa.eu/metadata-codelist/SpatialScope/regional>
+        rdf:type  skos:Concept .
+
+<http://publications.europa.eu/resource/authority/frequency/ANNUAL_2>
+        rdf:type  dct:Frequency , skos:Concept .
+
+<https://www.iana.org/assignments/media-types/application/xml>
+        rdf:type        dct:MediaType , skos:Concept;
+        skos:inScheme   <https://www.iana.org/assignments/media-types>;
+        skos:prefLabel  "application/xml" , "application/xml"@nl .
+
+<http://purl.org/adms/publishertype/RegionalAuthority>
+        rdf:type        skos:Concept;
+        skos:inScheme   <http://purl.org/adms/publishertype/1.0>;
+        skos:prefLabel  "Regionaal bestuur"@nl , "Regional Authority"@en .
+
+<https://www.dov.vlaanderen.be/geoserver/erosie/wms/kml?layers=so_a_grndn_2018>
+        rdf:type  foaf:Document .
+
+<http://inspire.ec.europa.eu/theme/nz>
+        rdf:type  skos:Concept .
+
+<https://www.vlaanderen.be/DataCatalogRecord/f9544d8c-70f2-47ac-926d-1aaa2c606fa0>
+        rdf:type  foaf:Document .
+
+<https://www.dov.vlaanderen.be/geoserver/erosie/wms?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&FORMAT=image%2Fpng&TRANSPARENT=false&STYLES&SRS=EPSG%3A31370&WIDTH=858&HEIGHT=330&BBOX=126000,175000,155000,187000&layers=so_a_grndn_2018>
+        rdf:type  foaf:Document .

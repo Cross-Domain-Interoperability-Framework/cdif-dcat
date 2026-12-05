@@ -1,0 +1,131 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://www.data.gouv.fr/datasets/6ac36594d0a6680e6053025f> a dcat:Dataset ;
+    dcterms:accessRights <http://publications.europa.eu/resource/authority/access-right/PUBLIC> ;
+    dcterms:accrualPeriodicity <http://purl.org/cld/freq/monthly> ;
+    dcterms:created "2026-10-05T08:53:39.970000"^^xsd:dateTime ;
+    dcterms:creator <https://www.data.gouv.fr/api/1/contacts/6ac364396eb89eb6c1dc6332/> ;
+    dcterms:description """Nombre de développeurs actifs sur GitHub, par pays, ville, technologie et rôle, avec la part qui publie une adresse email et la part qui se déclare ouverte à une opportunité. Données agrégées, mises à jour chaque mois, pour la France, le Royaume-Uni et les États-Unis.
+
+## À quoi servent ces données
+
+* Mesurer la présence des compétences numériques par territoire : combien de développeurs Python à Lyon, de développeurs TypeScript à Toulouse, de profils data à Paris etc.
+* Comparer les villes et les technologies pour un projet de formation, d'attractivité ou d'implantation.
+* Documenter le marché de l'emploi des développeurs à partir de leur activité réelle, et non de déclarations.
+
+## Comment les données sont produites
+
+Les profils proviennent de l'index de StarHunt, construit à partir des contributeurs de projets open source de référence pour chaque technologie, et de la recherche publique de GitHub. Seules des informations publiques sont utilisées.
+
+* **Pays et ville** : lus dans le champ « localisation » que chaque développeur renseigne librement sur son profil, puis normalisés : « Paris, France » et « Paris » comptent pour la même ville.
+* **Technologies** : déduites des dépôts publics de la personne et des projets auxquels elle contribue, pas d'une liste de compétences déclarée.
+* **Rôles** (développement logiciel, infrastructure, data engineering, data science, IA) : déduits du contenu de ses dépôts publics. Un profil peut avoir deux rôles.
+* **Email public** : le profil affiche une adresse email.
+* **Ouvert à une opportunité** : le développeur a activé l'indicateur « disponible pour un emploi » de GitHub.
+
+## Protection des données
+
+Le fichier ne contient que des comptages. Aucun identifiant, nom, adresse ou email n'est publié, et aucun n'est lu lors de la production. Toute combinaison qui concerne moins de 50 développeurs est supprimée du fichier, pour qu'aucune ligne ne puisse désigner un petit groupe de personnes.
+
+## Limites
+
+* Les chiffres décrivent les développeurs présents dans l'index, actifs en open source : c'est un plancher, pas un recensement de tous les développeurs d'un pays.
+* La localisation est déclarative et souvent absente : les lignes par ville ne couvrent que les profils localisables.
+* Un développeur compte dans chaque technologie qu'il utilise : les lignes par technologie ne s'additionnent pas.
+
+## Dictionnaire des colonnes
+
+| Colonne             | Description                                                                                                                                     | Exemple      |
+| :------------------ | :---------------------------------------------------------------------------------------------------------------------------------------------- | :----------- |
+| country             | Pays (nom anglais)                                                                                                                              | France       |
+| metro               | Ville ou agglomération, ou `*` pour tout le pays                                                                                                | Lyon         |
+| technology          | Technologie, ou `*` pour toutes                                                                                                                 | Python       |
+| role                | Rôle déduit du travail public, ou `*` pour tous : Software engineering, Infrastructure, Data engineering, Data science, AI product, AI research | Data science |
+| developers          | Nombre de développeurs dans la cellule (50 au minimum)                                                                                          | 1245         |
+| public\\_email\\_pct  | Part, en %, qui affiche un email public                                                                                                         | 31           |
+| open\\_to\\_work\\_pct | Part, en %, qui se déclare disponible pour un emploi                                                                                            | 19           |
+
+Les valeurs sont en anglais, comme les noms de technologies. Le signe `*` signifie « toutes valeurs confondues ». Pour obtenir le total d'un pays, filtrer `metro = *`, `technology = *` et `role = *`.
+
+## Mise à jour
+
+Le fichier est régénéré le 2 de chaque mois. Les ressources ci-dessous pointent vers la version à jour.
+
+Documentation complète et chiffres clés : <https://www.getstarhunt.com/developer-dataset.html>
+""" ;
+    dcterms:identifier "6ac36594d0a6680e6053025f" ;
+    dcterms:issued "2026-10-05T08:53:39.970000"^^xsd:dateTime ;
+    dcterms:modified "2026-10-05T08:53:44.240000"^^xsd:dateTime ;
+    dcterms:publisher <https://www.data.gouv.fr/organizations/6ac3628edaaceda376bcc508> ;
+    dcterms:temporal [ a dcterms:PeriodOfTime ;
+            dcat:startDate "2026-10-01"^^xsd:date ] ;
+    dcterms:title "Développeurs open source sur GitHub par ville, technologie et rôle (France, Royaume-Uni, États-Unis)" ;
+    dcat:distribution <https://www.data.gouv.fr/datasets/6ac36594d0a6680e6053025f?resource_id=479eca1b-7456-4536-b4d2-cbf50d217d0e>,
+        <https://www.data.gouv.fr/datasets/6ac36594d0a6680e6053025f?resource_id=f777ffbb-5950-43f3-9e3b-0f3cd8243350>,
+        <https://www.data.gouv.fr/datasets/6ac36594d0a6680e6053025f?resource_id=fe34d5ad-0fb8-415e-9f14-1ec02a4efe4d> ;
+    dcat:keyword "competences-numeriques",
+        "developpeurs",
+        "emploi",
+        "github",
+        "logiciel-libre",
+        "marche-du-travail",
+        "numerique",
+        "open-source",
+        "recrutement",
+        "recrutements" ;
+    dcat:landingPage <https://www.data.gouv.fr/datasets/developpeurs-open-source-sur-github-par-ville-technologie-et-role-france-royaume-uni-etats-unis> .
+
+<http://publications.europa.eu/resource/authority/access-right/PUBLIC> a dcterms:RightsStatement .
+
+<https://www.data.gouv.fr/api/1/contacts/6ac364396eb89eb6c1dc6332/> a foaf:Agent ;
+    foaf:mbox <mailto:person-06@example.org> ;
+    foaf:name "StarHunt" ;
+    foaf:page <https://www.getstarhunt.com> .
+
+<https://www.data.gouv.fr/datasets/6ac36594d0a6680e6053025f?resource_id=479eca1b-7456-4536-b4d2-cbf50d217d0e> a dcat:Distribution ;
+    dcterms:description """Les trois pays mentionnés (France, Royaume Uni, États-Unis, réunis en un seul fichier. \\
+Mêmes colonnes que dans le fichier concernant la France. \\
+Chiffres toujours basés sur les développeurs actifs publiquement sur la plateforme GitHub.
+""" ;
+    dcterms:format "csv" ;
+    dcterms:identifier "479eca1b-7456-4536-b4d2-cbf50d217d0e" ;
+    dcterms:issued "2026-10-05T08:53:40.913000"^^xsd:dateTime ;
+    dcterms:license <http://www.opendefinition.org/licenses/cc-by> ;
+    dcterms:modified "2026-11-29T06:44:15"^^xsd:dateTime ;
+    dcterms:title "Développeurs GitHub en France, au Royaume-Uni et aux États-Unis" ;
+    dcat:accessURL <https://www.data.gouv.fr/api/1/datasets/r/479eca1b-7456-4536-b4d2-cbf50d217d0e> ;
+    dcat:downloadURL <https://www.getstarhunt.com/data/starhunt-developers.csv> .
+
+<https://www.data.gouv.fr/datasets/6ac36594d0a6680e6053025f?resource_id=f777ffbb-5950-43f3-9e3b-0f3cd8243350> a dcat:Distribution ;
+    dcterms:description """Méthode de production et chiffres clés par ville.
+""" ;
+    dcterms:format "csv" ;
+    dcterms:identifier "f777ffbb-5950-43f3-9e3b-0f3cd8243350" ;
+    dcterms:issued "2026-10-05T08:53:40.817000"^^xsd:dateTime ;
+    dcterms:license <http://www.opendefinition.org/licenses/cc-by> ;
+    dcterms:modified "2026-12-05T06:13:52"^^xsd:dateTime ;
+    dcterms:title "Documentation et chiffres clés" ;
+    dcat:accessURL <https://www.data.gouv.fr/api/1/datasets/r/f777ffbb-5950-43f3-9e3b-0f3cd8243350> ;
+    dcat:downloadURL <https://www.getstarhunt.com/developer-dataset.html> .
+
+<https://www.data.gouv.fr/datasets/6ac36594d0a6680e6053025f?resource_id=fe34d5ad-0fb8-415e-9f14-1ec02a4efe4d> a dcat:Distribution ;
+    dcterms:description """Données agrégées pour la France sur la répartition des développeurs actifs publiquement sur la plateforme GitHub. Une ligne par combinaison pays, ville, technologie et rôle comptant au moins 50 développeurs.
+""" ;
+    dcterms:format "csv" ;
+    dcterms:identifier "fe34d5ad-0fb8-415e-9f14-1ec02a4efe4d" ;
+    dcterms:issued "2026-10-05T08:53:40.794000"^^xsd:dateTime ;
+    dcterms:license <http://www.opendefinition.org/licenses/cc-by> ;
+    dcterms:modified "2026-12-05T07:26:38"^^xsd:dateTime ;
+    dcterms:title "Développeurs GitHub en France par ville, technologie et rôle" ;
+    dcat:accessURL <https://www.data.gouv.fr/api/1/datasets/r/fe34d5ad-0fb8-415e-9f14-1ec02a4efe4d> ;
+    dcat:downloadURL <https://www.getstarhunt.com/data/starhunt-developers-fr.csv> .
+
+<https://www.data.gouv.fr/organizations/6ac3628edaaceda376bcc508> a foaf:Organization ;
+    rdfs:label "StarHunt" ;
+    foaf:homepage <https://www.getstarhunt.com> ;
+    foaf:name "StarHunt" .
+

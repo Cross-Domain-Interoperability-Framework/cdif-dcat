@@ -1,0 +1,66 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcatde: <http://dcat-ap.de/def/dcatde/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix gsp: <http://www.opengis.net/ont/geosparql#> .
+@prefix locn: <http://www.w3.org/ns/locn#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://opendata.schleswig-holstein.de/dataset/951d8874-9629-4fbd-ae1b-20650c897aa5> a dcat:Dataset ;
+    dcatde:contributorID <http://dcat-ap.de/def/contributors/schleswigHolstein> ;
+    dct:accessRights <http://publications.europa.eu/resource/authority/access-right/PUBLIC> ;
+    dct:description """Auf Deutschlands Autobahnen und außerörtlichen Bundesstraßen werden an automatischen Zählstellen alle Fahrzeuge permanent gezählt. Je nach eingesetztem Gerätetyp können bis zu neun Fahrzeugarten unterschieden werden.
+
+Die Daten werden von den Bundesländern erhoben und der BASt quartalsweise übermittelt. Auf dieser Basis werden Jahresfahrleistungen und durchschnittliche tägliche Verkehrsstärken (DTV) berechnet. Die Daten bilden eine wichtige Grundlage für verkehrs- oder bautechnische Entscheidungen und Maßnahmen
+
+
+Informationen zu den verwendeten Erfassungsarten und Abkürzungen:
+
+ -   [Erfassungsarten nach TLS (PDF)](https://www.bast.de/BASt_2017/DE/Verkehrstechnik/Fachthemen/v2-verkehrszaehlung/pdf-dateien/erfassungsarten.pdf?__blob=publicationFile)
+ -   [Abkürzungen und CSV-Datensatzbeschreibung (PDF)](https://www.bast.de/BASt_2017/DE/Verkehrstechnik/Fachthemen/v2-verkehrszaehlung/pdf-dateien/abkuerzungen.pdf?__blob=publicationFile)
+
+[Informationsseite zur Zählstelle](https://www.bast.de/DE/Verkehrstechnik/Fachthemen/v2-verkehrszaehlung/Aktuell/zaehl_aktuell_node.html?nn=1819516&cms_detail=1162&cms_map=0)""" ;
+    dct:identifier <https://opendata.schleswig-holstein.de/dataset/automatische-zahlstelle-melsdorf-2003> ;
+    dct:issued "2021-12-02T00:00:00"^^xsd:dateTime ;
+    dct:modified "2021-12-02"^^xsd:date ;
+    dct:publisher <https://opendata.schleswig-holstein.de/organization/1982b7c4-fb92-42aa-a25a-6ddb492d7e5d> ;
+    dct:spatial [ a dct:Location ;
+            locn:geometry "POINT (10.0298 54.3064)"^^gsp:wktLiteral ] ;
+    dct:temporal [ a dct:PeriodOfTime ;
+            dcat:endDate "2003-12-31T00:00:00"^^xsd:dateTime ;
+            dcat:startDate "2003-01-01T00:00:00"^^xsd:dateTime ] ;
+    dct:title "Automatische Zählstelle Melsdorf 2003" ;
+    dcat:distribution <https://www.bast.de/videos/2003/zst1162.zip> ;
+    dcat:keyword "a210",
+        "autobahn",
+        "lkw",
+        "pkw",
+        "verkehrszählung" ;
+    dcat:theme <http://publications.europa.eu/resource/authority/data-theme/TRAN> .
+
+<http://publications.europa.eu/resource/authority/access-right/PUBLIC> a dct:RightsStatement .
+
+<http://publications.europa.eu/resource/authority/file-type/CSV> a dct:MediaTypeOrExtent .
+
+<https://opendata.schleswig-holstein.de/organization/1982b7c4-fb92-42aa-a25a-6ddb492d7e5d> a foaf:Agent ;
+    foaf:name "Bundesanstalt für Straßenwesen (BASt) " .
+
+<http://dcat-ap.de/def/licenses/dl-by-de/2.0> a dct:LicenseDocument,
+        dct:RightsStatement ;
+    dct:type <http://purl.org/adms/licencetype/UnknownIPR> .
+
+<https://www.bast.de/videos/2003/zst1162.zip> a rdfs:Resource,
+        dcat:Distribution ;
+    dcatde:licenseAttributionByText "Bundesanstalt für Straßenwesen (BASt)" ;
+    dct:format <http://publications.europa.eu/resource/authority/file-type/CSV> ;
+    dct:issued "2022-04-11T11:18:19.006159"^^xsd:dateTime ;
+    dct:license <http://dcat-ap.de/def/licenses/dl-by-de/2.0> ;
+    dct:modified "2022-04-11T11:18:19.006159"^^xsd:dateTime ;
+    dct:rights <http://dcat-ap.de/def/licenses/dl-by-de/2.0> ;
+    dct:title "zst1162.zip" ;
+    dcat:accessURL <https://www.bast.de/videos/2003/zst1162.zip> ;
+    dcat:byteSize 213573.0 ;
+    dcat:downloadURL <https://www.bast.de/videos/2003/zst1162.zip> ;
+    dcat:mediaType "application/zip" .
+

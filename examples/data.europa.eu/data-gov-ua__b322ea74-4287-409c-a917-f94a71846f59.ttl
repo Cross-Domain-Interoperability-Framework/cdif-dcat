@@ -1,0 +1,60 @@
+PREFIX dcat:  <http://www.w3.org/ns/dcat#>
+PREFIX dct:   <http://purl.org/dc/terms/>
+PREFIX foaf:  <http://xmlns.com/foaf/0.1/>
+PREFIX rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs:  <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX vcard: <http://www.w3.org/2006/vcard/ns#>
+
+<http://publications.europa.eu/resource/authority/language/UKR>
+        rdf:type  dct:LinguisticSystem .
+
+<https://data.gov.ua/dataset/b322ea74-4287-409c-a917-f94a71846f59/resource/6407829b-69e3-4f9f-b501-1f16f037891d/download/remont_dorig.xlsx>
+        rdf:type  rdfs:Resource .
+
+<https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.spreadsheetml.sheet>
+        rdf:type  dct:MediaType .
+
+<https://data.gov.ua/organization/b1625865-25a8-4d42-817a-f6c5b4b986c9>
+        rdf:type   foaf:Agent;
+        foaf:name  "Виконавчий комітет Новокаховської міської ради" .
+
+<http://data.europa.eu/88u/distribution/e8c2eeee-500f-4084-966d-3a1010abdd56>
+        rdf:type          dcat:Distribution;
+        dct:description   "Станом на 2021-07-01";
+        dct:format        <http://publications.europa.eu/resource/authority/file-type/XLSX>;
+        dct:issued        "2019-06-13T13:34:25.942632"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+        dct:modified      "2019-06-13T13:34:25.942632"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+        dct:title         "remont_dorig.xlsx";
+        dcat:accessURL    <https://data.gov.ua/dataset/b322ea74-4287-409c-a917-f94a71846f59/resource/6407829b-69e3-4f9f-b501-1f16f037891d/download/remont_dorig.xlsx>;
+        dcat:byteSize     "19130"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger>;
+        dcat:downloadURL  <https://data.gov.ua/dataset/b322ea74-4287-409c-a917-f94a71846f59/resource/6407829b-69e3-4f9f-b501-1f16f037891d/download/remont_dorig.xlsx>;
+        dcat:mediaType    <https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.spreadsheetml.sheet> .
+
+<http://data.europa.eu/88u/dataset/b322ea74-4287-409c-a917-f94a71846f59>
+        rdf:type                dcat:Dataset , foaf:Document;
+        dct:accessRights        <http://publications.europa.eu/resource/authority/access-right/PUBLIC>;
+        dct:accrualPeriodicity  <http://publications.europa.eu/resource/authority/frequency/QUARTERLY>;
+        dct:description         "Bunachair sonraí maidir le deisiú bóithre"@ga-t-uk-t0-mtec , "Kelių remonto duomenų bazės"@lt-t-uk-t0-mtec , "Databáze oprav silnic"@cs-t-uk-t0-mtec , "Útjavítási adatbázisok"@hu-t-uk-t0-mtec , "Bażijiet tad-data għat-tiswija tat-toroq"@mt-t-uk-t0-mtec , "Vejreparationsdatabaser"@da-t-uk-t0-mtec , "Βάσεις δεδομένων οδικών επισκευών"@el-t-uk-t0-mtec , "Bases de données sur la réparation des routes"@fr-t-uk-t0-mtec , "Podatkovne zbirke o popravilih cest"@sl-t-uk-t0-mtec , "Tienkorjaustietokannat"@fi-t-uk-t0-mtec , "Baze de date privind reparațiile rutiere"@ro-t-uk-t0-mtec , "Straßenreparaturdatenbanken"@de-t-uk-t0-mtec , "Teeparanduse andmebaasid"@et-t-uk-t0-mtec , "Бази данни за ремонт на пътища"@bg-t-uk-t0-mtec , "Road repair databases"@en-t-uk-t0-mtec , "Baze podataka za popravak cesta"@hr-t-uk-t0-mtec , "Banche dati per le riparazioni stradali"@it-t-uk-t0-mtec , "Databaser för vägreparationer"@sv-t-uk-t0-mtec , "Bases de datos de reparación de carreteras"@es-t-uk-t0-mtec , "Bases de dados de reparação rodoviária"@pt-t-uk-t0-mtec , "Databanken voor wegreparatie"@nl-t-uk-t0-mtec , "Бази даних щодо ремонту доріг" , "Ceļu remonta datubāzes"@lv-t-uk-t0-mtec , "Bazy danych dotyczące napraw dróg"@pl-t-uk-t0-mtec , "Databázy opráv ciest"@sk-t-uk-t0-mtec;
+        dct:identifier          "b322ea74-4287-409c-a917-f94a71846f59";
+        dct:issued              "2019-06-13T13:34:12.525187"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+        dct:language            <http://publications.europa.eu/resource/authority/language/UKR>;
+        dct:modified            "2021-07-01T07:37:28.140554"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+        dct:publisher           <https://data.gov.ua/organization/b1625865-25a8-4d42-817a-f6c5b4b986c9>;
+        dct:title               "Бази даних щодо ремонту доріг: точне зазначення ділянки відремонтованої дороги (від кілометра до кілометра), ширина та довжина дороги, довжина ділянки, товщина дорожнього покриття, матеріали, види робіт, вартість робіт, гарантійний строк, виконавці робіт" , "Bazy danych dotyczące napraw dróg: dokładne wskazanie naprawionego odcinka drogi (od kilometra do kilometra), szerokość i długość drogi, długość terenu, grubość nawierzchni drogi, materiały, rodzaje prac, koszt prac, okres gwarancji, wykonawcy prac"@pl-t-uk-t0-mtec , "Databases on road repairs: exact indication of the repaired road section (from kilometer to kilometer), width and length of the road, length of the site, thickness of the road surface, materials, types of work, cost of work, warranty period, performers of work"@en-t-uk-t0-mtec , "Βάσεις δεδομένων για τις επισκευές οδών: ακριβής ένδειξη του επισκευασμένου οδικού τμήματος (από χιλιόμετρο σε χιλιόμετρο), πλάτος και μήκος του δρόμου, μήκος του χώρου, πάχος του οδοστρώματος, υλικά, τύποι εργασιών, κόστος εργασίας, περίοδος εγγύησης, εκτελεστές εργασιών"@el-t-uk-t0-mtec , "Bases de datos sobre reparaciones de carreteras: indicación exacta del tramo de carretera reparado (de kilómetro a kilómetro), anchura y longitud de la carretera, longitud del emplazamiento, grosor de la superficie de la carretera, materiales, tipos de trabajo, coste del trabajo, período de garantía, artistas intérpretes o ejecutantes del trabajo"@es-t-uk-t0-mtec , "Teeparanduse andmebaasid: remonditud teelõigu täpne tähis (kilomeetrist kilomeetrini), tee laius ja pikkus, objekti pikkus, teepinna paksus, materjalid, tööde liigid, tööde maksumus, garantiiaeg, tööde tegijad"@et-t-uk-t0-mtec , "Databaser om vägreparationer: exakt angivelse av den reparerade vägsträckan (från kilometer till kilometer), vägens bredd och längd, platsens längd, vägytans tjocklek, material, typer av arbete, arbetskostnad, garantiperiod, utförande av arbete"@sv-t-uk-t0-mtec , "Databaser over vejreparationer: nøjagtig angivelse af den reparerede vejstrækning (fra kilometer til kilometer), bredde og længde af vejen, længden af stedet, tykkelsen af vejoverfladen, materialer, typer af arbejde, omkostninger til arbejde, garantiperiode, udøvere af arbejde"@da-t-uk-t0-mtec , "Baze de date privind reparațiile rutiere: indicarea exactă a tronsonului de drum reparat (de la kilometru la kilometru), lățimea și lungimea drumului, lungimea amplasamentului, grosimea suprafeței drumului, materialele, tipurile de lucrări, costul lucrărilor, perioada de garanție, executanții de lucrări"@ro-t-uk-t0-mtec , "Bunachair sonraí maidir le deisiúcháin bóthair: léiriú cruinn ar an gcuid bóthair deisithe (ó chiliméadar go ciliméadar), leithead agus fad an bhóthair, fad an láithreáin, tiús dhromchla an bhóthair, ábhair, cineálacha oibre, costas oibre, tréimhse bharánta, taibheoirí oibre"@ga-t-uk-t0-mtec , "Útjavítási adatbázisok: a javított útszakasz pontos megjelölése (kilométertől kilométerig), az út szélessége és hossza, a helyszín hossza, az útfelület vastagsága, anyagok, munkatípusok, munkaköltség, jótállási idő, a munkát végzők"@hu-t-uk-t0-mtec , "Banche dati sulle riparazioni stradali: indicazione esatta del tratto stradale riparato (da chilometro a chilometro), larghezza e lunghezza della strada, lunghezza del sito, spessore del manto stradale, materiali, tipi di lavoro, costo del lavoro, periodo di garanzia, esecutori di lavoro"@it-t-uk-t0-mtec , "Бази данни за ремонтите на пътища: точно посочване на ремонтирания пътен участък (от километър до километър), ширина и дължина на пътя, дължина на обекта, дебелина на пътната настилка, материали, видове работа, разходи за работа, гаранционен срок, изпълнители на работа"@bg-t-uk-t0-mtec , "Kelių remonto duomenų bazės: tikslus remontuojamos kelio atkarpos (nuo kilometro iki kilometro) nurodymas, kelio plotis ir ilgis, aikštelės ilgis, kelio dangos storis, medžiagos, darbų rūšys, darbo sąnaudos, garantinis laikotarpis, darbų atlikėjai"@lt-t-uk-t0-mtec , "Databanken over wegreparaties: exacte aanduiding van het gerepareerde weggedeelte (van kilometer tot kilometer), breedte en lengte van de weg, lengte van de locatie, dikte van het wegdek, materialen, soorten werk, kosten van werk, garantieperiode, uitvoerders van werk"@nl-t-uk-t0-mtec , "Databázy o opravách ciest: presné označenie opraveného úseku cesty (z kilometra na kilometer), šírka a dĺžka cesty, dĺžka areálu, hrúbka povrchu cesty, materiály, typy prác, náklady na prácu, záručná doba, výkonní umelci"@sk-t-uk-t0-mtec , "Podatkovne zbirke o popravilih cest: natančna navedba popravljenega cestnega odseka (od kilometra do kilometra), širina in dolžina ceste, dolžina lokacije, debelina površine ceste, materiali, vrste dela, stroški dela, garancijski rok, izvajalci dela"@sl-t-uk-t0-mtec , "Bases de dados sobre reparações rodoviárias: indicação exacta do troço de estrada reparado (de quilómetro a quilómetro), largura e comprimento da estrada, comprimento do local, espessura da superfície da estrada, materiais, tipos de trabalho, custo do trabalho, período de garantia, executantes do trabalho"@pt-t-uk-t0-mtec , "Ceļu remontdarbu datubāzes: precīza norāde par remontēto ceļa posmu (no kilometra līdz kilometram), ceļa platums un garums, vietas garums, ceļa seguma biezums, materiāli, darbu veidi, darba izmaksas, garantijas periods, darbu veicēji"@lv-t-uk-t0-mtec , "Datenbanken zu Straßenreparaturen: genaue Angabe des reparierten Straßenabschnitts (von Kilometer zu Kilometer), Breite und Länge der Straße, Länge des Geländes, Dicke der Straßenoberfläche, Materialien, Arbeitsarten, Arbeitskosten, Garantiezeit, Arbeitsleistung"@de-t-uk-t0-mtec , "Bases de données sur les réparations routières: indication exacte de la section de route réparée (du kilomètre au kilomètre), largeur et longueur de la route, longueur du site, épaisseur de la surface de la route, matériaux, types de travaux, coût des travaux, période de garantie, exécutants des travaux"@fr-t-uk-t0-mtec , "Databáze oprav silnic: přesný údaj o opraveném silničním úseku (od kilometru do kilometru), šířka a délka silnice, délka místa, tloušťka povrchu vozovky, materiály, druhy práce, náklady na práci, záruční doba, výkonní pracovníci práce"@cs-t-uk-t0-mtec , "Tienkorjaustietokannat: tarkat tiedot korjatusta tieosuudesta (kilometristä kilometriin), tien leveys ja pituus, työmaan pituus, tienpinnan paksuus, materiaalit, työtyypit, työkustannukset, takuuaika, työn suorittajat"@fi-t-uk-t0-mtec , "Baze podataka o popravcima cesta: točan prikaz popravljene dionice ceste (od kilometra do kilometra), širina i duljina ceste, duljina gradilišta, debljina površine ceste, materijali, vrste radova, troškovi rada, jamstveni rok, izvođači radova"@hr-t-uk-t0-mtec , "Bażijiet tad-data dwar it-tiswijiet fit-toroq: indikazzjoni eżatta tas-sezzjoni tat-triq imsewwija (minn kilometru għal kilometru), il-wisa’ u t-tul tat-triq, it-tul tas-sit, il-ħxuna tal-wiċċ tat-triq, il-materjali, it-tipi ta’ xogħol, l-ispiża tax-xogħol, il-perjodu ta’ garanzija, l-artisti tax-xogħol"@mt-t-uk-t0-mtec;
+        dcat:contactPoint       [ rdf:type        vcard:Organization , vcard:Kind;
+                                  vcard:fn        "Кіпрушева Г. Я.";
+                                  vcard:hasEmail  <mailto:vd-jkg2@novakahovka.com.ua>
+                                ];
+        dcat:distribution       <http://data.europa.eu/88u/distribution/e8c2eeee-500f-4084-966d-3a1010abdd56>;
+        dcat:keyword            "ремонт доріг";
+        dcat:landingPage        <https://data.gov.ua/dataset/b322ea74-4287-409c-a917-f94a71846f59>;
+        dcat:version            "1.0" .
+
+<http://publications.europa.eu/resource/authority/frequency/QUARTERLY>
+        rdf:type  dct:Frequency .
+
+<http://publications.europa.eu/resource/authority/file-type/XLSX>
+        rdf:type  dct:MediaTypeOrExtent .
+
+<http://publications.europa.eu/resource/authority/access-right/PUBLIC>
+        rdf:type  dct:RightsStatement .

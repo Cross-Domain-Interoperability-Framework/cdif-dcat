@@ -1,0 +1,46 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix gsp: <http://www.opengis.net/ont/geosparql#> .
+@prefix locn: <http://www.w3.org/ns/locn#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://data.gov.au/dataset/d14787a8-00a2-4540-83af-c2797e271ac2> a dcat:Dataset ;
+    dct:description """The Portsea Hole bathymetry survey was acquired by Deakin University Marine Mapping lab onboard the Motor Vessel Yolla over two days in 2018 (20/01/2018-21/01/2018) using a Kongsberg EM2040c. This survey was collected as part of Parks Victoria project to map all the marine parks within Victorian state waters.
+
+Not to be used for navigational purposes""" ;
+    dct:identifier "d14787a8-00a2-4540-83af-c2797e271ac2" ;
+    dct:issued "2026-05-05T00:37:28.576121"^^xsd:dateTime ;
+    dct:language "eng" ;
+    dct:modified "2026-05-05T00:37:28.576127"^^xsd:dateTime ;
+    dct:publisher <https://data.gov.au/organization/0143757a-86ab-43e4-bba6-4a3a2a02b6c4> ;
+    dct:spatial [ a dct:Location ;
+            locn:geometry "POLYGON ((144.7093 -38.3135, 144.7142 -38.3135, 144.7142 -38.3095, 144.7093 -38.3095, 144.7093 -38.3135))"^^gsp:wktLiteral ] ;
+    dct:title "Portsea Hole Port Phillip Bay Bathymetry 2018 (4895/20180003S)" ;
+    dcat:distribution <https://data.gov.au/dataset/d14787a8-00a2-4540-83af-c2797e271ac2/resource/cfe61c8e-f983-49e3-81af-ff02111b706c> ;
+    dcat:keyword "AusSeabed",
+        "Australia-wide geoscience data",
+        "Bass Strait (Great Australian Bight)",
+        "Bathymetry",
+        "EARTH SCIENCES",
+        "Great Australian Bight",
+        "MV Yolla",
+        "Marine",
+        "Offshore Mapping",
+        "Published_External",
+        "Resourcing Australia’s Prosperity",
+        "Southern Ocean",
+        "multi-beam echosounders" .
+
+<https://data.gov.au/dataset/d14787a8-00a2-4540-83af-c2797e271ac2/resource/cfe61c8e-f983-49e3-81af-ff02111b706c> a dcat:Distribution ;
+    dct:description "Portsea Hole Port Phillip Bay Bathymetry 2018 (4895/20180003S) (zip) [201.4 KB]" ;
+    dct:format "ZIP" ;
+    dct:issued "2026-05-05T00:37:28.577621"^^xsd:dateTime ;
+    dct:modified "2026-05-05T00:37:28.560334"^^xsd:dateTime ;
+    dct:title "Portsea Hole Port Phillip Bay Bathymetry 2018 (4895/20180003S) (zip) [201.4 KB]" ;
+    dcat:accessURL <https://files.ausseabed.gov.au/survey/20180003S_PortseaHolePortPhillipBay.zip> .
+
+<https://data.gov.au/organization/0143757a-86ab-43e4-bba6-4a3a2a02b6c4> a foaf:Agent ;
+    foaf:mbox "info@aodn.org.au" ;
+    foaf:name "Australian Ocean Data Network" .
+

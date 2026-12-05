@@ -1,0 +1,53 @@
+{
+ "@context": "https://project-open-data.cio.gov/v1.1/schema/catalog.jsonld",
+ "@id": "https://healthdata.gov/data.json",
+ "@type": "dcat:Catalog",
+ "conformsTo": "https://project-open-data.cio.gov/v1.1/schema",
+ "describedBy": "https://project-open-data.cio.gov/v1.1/schema/catalog.json",
+ "dataset": [
+  {
+   "accessLevel": "public",
+   "landingPage": "https://healthdata.gov/d/ez9q-5fny",
+   "bureauCode": [
+    "009:25"
+   ],
+   "issued": "2025-07-14",
+   "@type": "dcat:Dataset",
+   "modified": "2025-09-06",
+   "keyword": [
+    "intensive-care",
+    "nih",
+    "critical-care-medicine",
+    "medical-specialties",
+    "healthcare-policy"
+   ],
+   "contactPoint": {
+    "@type": "vcard:Contact",
+    "fn": "NIH",
+    "hasEmail": "mailto:info@nih.gov"
+   },
+   "publisher": {
+    "@type": "org:Organization",
+    "name": "National Institutes of Health"
+   },
+   "identifier": "https://healthdata.gov/api/views/ez9q-5fny",
+   "description": "Speciality status for intensive care medicine?",
+   "title": "Speciality status for intensive care medicine?",
+   "programCode": [
+    "009:048"
+   ],
+   "distribution": [
+    {
+     "mediaType": "text/html",
+     "downloadURL": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC137233/",
+     "description": "Visit the original government dataset for complete information, documentation, and data access.",
+     "@type": "dcat:Distribution",
+     "title": "Official Government Data Source"
+    }
+   ],
+   "theme": [
+    "NIH"
+   ]
+  }
+ ]
+}

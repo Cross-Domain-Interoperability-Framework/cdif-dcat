@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:adms="http://www.w3.org/ns/adms#" xmlns:bibo="http://purl.org/ontology/bibo/" xmlns:citedcat="https://w3id.org/citedcat-ap/" xmlns:dct="http://purl.org/dc/terms/" xmlns:dctype="http://purl.org/dc/dcmitype/" xmlns:dcat="http://www.w3.org/ns/dcat#" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:gsp="http://www.opengis.net/ont/geosparql#" xmlns:locn="http://www.w3.org/ns/locn#" xmlns:org="http://www.w3.org/ns/org#" xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:prov="http://www.w3.org/ns/prov#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:vcard="http://www.w3.org/2006/vcard/ns#" xmlns:wdrs="http://www.w3.org/2007/05/powder-s#">
+  <rdf:Description rdf:about="https://doi.org/10.5281/zenodo.24868194">
+    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Dataset"/>
+    <dct:type rdf:resource="http://purl.org/dc/dcmitype/Dataset"/>
+    <dct:identifier rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://doi.org/10.5281/zenodo.24868194</dct:identifier>
+    <foaf:page rdf:resource="https://doi.org/10.5281/zenodo.24868194"/>
+    <dct:creator>
+      <rdf:Description>
+        <rdf:type rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
+        <foaf:name>Khisamutdinova, Nadezhda</foaf:name>
+        <foaf:givenName>Nadezhda</foaf:givenName>
+        <foaf:familyName>Khisamutdinova</foaf:familyName>
+      </rdf:Description>
+    </dct:creator>
+    <dct:title>Data and code for: Can amino-acid convergence methods detect molecular correlates of a complex behavioral phenotype? A test using pair-living in Euarchontoglires</dct:title>
+    <dct:publisher>
+      <foaf:Agent>
+        <foaf:name>Zenodo</foaf:name>
+      </foaf:Agent>
+    </dct:publisher>
+    <dct:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#gYear">2026</dct:issued>
+    <dcat:keyword>convergent evolution</dcat:keyword>
+    <dcat:keyword>pair-living</dcat:keyword>
+    <dcat:keyword>monogamy</dcat:keyword>
+    <dcat:keyword>pcoc</dcat:keyword>
+    <dcat:keyword>molecular evolution</dcat:keyword>
+    <citedcat:supervisor>
+      <rdf:Description rdf:about="https://orcid.org/0000-0003-3993-4479">
+        <rdf:type rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
+        <foaf:name>Nowick, Katja</foaf:name>
+        <foaf:givenName>Katja</foaf:givenName>
+        <foaf:familyName>Nowick</foaf:familyName>
+        <org:memberOf>
+          <foaf:Organization rdf:about="https://ror.org/https://ror.org/046ak2485">
+            <dct:identifier rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://ror.org/046ak2485</dct:identifier>
+            <foaf:name>Freie Universität Berlin</foaf:name>
+          </foaf:Organization>
+        </org:memberOf>
+      </rdf:Description>
+    </citedcat:supervisor>
+    <dct:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-05</dct:issued>
+    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-05</dct:modified>
+    <owl:sameAs rdf:resource="https://zenodo.org/records/24868194"/>
+    <adms:identifier>
+      <adms:Identifier>
+        <skos:notation rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://zenodo.org/records/24868194</skos:notation>
+        <adms:schemeAgency>URL</adms:schemeAgency>
+      </adms:Identifier>
+    </adms:identifier>
+    <adms:identifier>
+      <adms:Identifier>
+        <skos:notation>oai:zenodo.org:24868194</skos:notation>
+        <adms:schemeAgency>oai</adms:schemeAgency>
+      </adms:Identifier>
+    </adms:identifier>
+    <dct:isVersionOf>
+      <rdf:Description rdf:about="https://doi.org/10.5281/zenodo.24868193">
+        <dct:identifier>https://doi.org/10.5281/zenodo.24868193</dct:identifier>
+      </rdf:Description>
+    </dct:isVersionOf>
+    <dct:description>This record contains the input data, results and scripts supporting the paper "Can amino-acid convergence methods detect molecular correlates of a complex behavioral phenotype? A test using pair-living in Euarchontoglires". The study looks for convergent amino acid evolution associated with pair-living in five candidate proteins (AVPR1a, OXTR, DRD2, DRD4, CD38) across 111 species of Euarchontoglires (18 classified as pair-living), using PCOC. The archive contains: protein sequences and multiple sequence alignments for each protein; phylogenetic trees; a table of species, genome assemblies and sequence IDs; PCOC results at posterior probability thresholds 0.8 and 0.7; the negative-control scenarios (100 random scenarios per protein) with the number of candidate positions per control run; and the scripts used for sequence retrieval (miniprot), alignment, PCOC analysis, control generation and plotting. See README.txt for the file structure.</dct:description>
+    <dct:accessRights rdf:resource="http://publications.europa.eu/resource/authority/access-right/PUBLIC"/>
+    <dct:accessRights>
+      <dct:RightsStatement rdf:about="info:eu-repo/semantics/openAccess">
+        <rdfs:label/>
+      </dct:RightsStatement>
+    </dct:accessRights>
+    <dcat:distribution>
+      <dcat:Distribution>
+        <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/legalcode"/>
+        <dcat:accessURL rdf:resource="https://doi.org/10.5281/zenodo.24868194"/>
+      </dcat:Distribution>
+    </dcat:distribution>
+    <dcat:distribution>
+      <dcat:Distribution>
+        <dcat:downloadURL rdf:resource="https://zenodo.org/records/24868194/files/README.txt"/>
+        <dcat:mediaType>text/plain</dcat:mediaType>
+        <dcat:byteSize>3172</dcat:byteSize>
+        <dcat:accessURL rdf:resource="https://doi.org/10.5281/zenodo.24868194"/>
+      </dcat:Distribution>
+    </dcat:distribution>
+    <dcat:distribution>
+      <dcat:Distribution>
+        <dcat:downloadURL rdf:resource="https://zenodo.org/records/24868194/files/eua_dataset.zip"/>
+        <dcat:mediaType>application/zip</dcat:mediaType>
+        <dcat:byteSize>10556992</dcat:byteSize>
+        <dcat:accessURL rdf:resource="https://doi.org/10.5281/zenodo.24868194"/>
+      </dcat:Distribution>
+    </dcat:distribution>
+  </rdf:Description>
+</rdf:RDF>

@@ -1,0 +1,38 @@
+{
+ "@context": "https://project-open-data.cio.gov/v1.1/schema/catalog.jsonld",
+ "@id": "https://data.transportation.gov/data.json",
+ "@type": "dcat:Catalog",
+ "conformsTo": "https://project-open-data.cio.gov/v1.1/schema",
+ "describedBy": "https://project-open-data.cio.gov/v1.1/schema/catalog.json",
+ "dataset": [
+  {
+   "accessLevel": "public",
+   "landingPage": "https://data.transportation.gov/d/k798-qm7g",
+   "issued": "2020-02-12",
+   "@type": "dcat:Dataset",
+   "modified": "2025-06-16",
+   "keyword": [
+    "transportation",
+    "economics",
+    "contribution of transportation",
+    "transportation satellite accounts"
+   ],
+   "contactPoint": {
+    "@type": "vcard:Contact",
+    "fn": "BTS Transportation Economic Trends Program",
+    "hasEmail": "mailto:no-reply@data.bts.gov"
+   },
+   "publisher": {
+    "@type": "org:Organization",
+    "name": "data.transportation.gov"
+   },
+   "identifier": "https://data.transportation.gov/api/views/k798-qm7g",
+   "description": "Economic concepts related to the contribution of transportation to the economy",
+   "title": "Transportation Economic Concepts: Contribution of Transportation",
+   "license": "https://www.usa.gov/government-works",
+   "theme": [
+    "Research and Statistics"
+   ]
+  }
+ ]
+}

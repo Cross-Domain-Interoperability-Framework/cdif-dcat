@@ -1,0 +1,53 @@
+{
+ "@context": "https://project-open-data.cio.gov/v1.1/schema/catalog.jsonld",
+ "@id": "https://data.transportation.gov/data.json",
+ "@type": "dcat:Catalog",
+ "conformsTo": "https://project-open-data.cio.gov/v1.1/schema",
+ "describedBy": "https://project-open-data.cio.gov/v1.1/schema/catalog.json",
+ "dataset": [
+  {
+   "accessLevel": "public",
+   "landingPage": "https://data.transportation.gov/d/kbii-m57p",
+   "issued": "2019-05-05",
+   "@type": "dcat:Dataset",
+   "modified": "2026-09-29",
+   "keyword": [
+    "nonrecurrent congestion",
+    "traveler information and communication systems",
+    "travel time",
+    "messages (communications)",
+    "state of the practice",
+    "shrp2 project l14",
+    "intelligent transportation systems",
+    "information dissemination",
+    "travel time reliability",
+    "human factors",
+    "definitions",
+    "traffic delays",
+    "strategic highway research program 2"
+   ],
+   "contactPoint": {
+    "@type": "vcard:Contact",
+    "fn": "National Transportation Library",
+    "hasEmail": "mailto:no-reply@data.bts.gov"
+   },
+   "publisher": {
+    "@type": "org:Organization",
+    "name": "data.transportation.gov"
+   },
+   "identifier": "https://data.transportation.gov/api/views/kbii-m57p",
+   "description": "Travel time reliability information includes static data about traffic speeds or trip times that capture historic variations from day to day, and it can help individuals understand the level of variation in traffic. Unlike real-time travel time information, which provides a current snapshot of trip conditions and travel time, reliability information can be used to plan and budget in advance for a trip. Travel time reliability information can improve urban mobility by conveying reliability-related information to system users so that they can make informed decisions about their travel.  Data files in this zipped package include macro-enabled Microsoft Excel spreadsheets. These spreadsheets operate as interactive games. To save them into open formats would destroy this functionality. Therefore the macro-enabled spreadsheets are left as-is. There were opened prior to ingest in this repository using Microsoft Excel 2010. This dataset supports SHRP 2 report S2-L14-RW-1, Effectiveness of different approaches to disseminating traveler information on travel time reliability. Zip contains 628 MB. Files were accessed with Microsoft Excel 2016. Data will be preserved as it is. For the publication see: https://rosap.ntl.bts.gov/view/dot/3607",
+   "title": "Effectiveness of Different Approaches to Disseminating Traveler Information on Travel Time Reliability [supporting datasets]",
+   "distribution": [
+    {
+     "mediaType": "application/zip",
+     "downloadURL": "https://doi.org/10.21949/1503763",
+     "description": "Travel time reliability information includes static data about traffic speeds or trip times that capture historic variations from day to day, and it can help individuals understand the level of variation in traffic. Unlike real-time travel time information, which provides a current snapshot of trip conditions and travel time, reliability information can be used to plan and budget in advance for a trip. Travel time reliability information can improve urban mobility by conveying reliability-related information to system users so that they can make informed decisions about their travel.  Data files in this zipped package include macro-enabled Microsoft Excel spreadsheets. These spreadsheets operate as interactive games. To save them into open formats would destroy this functionality. Therefore the macro-enabled spreadsheets are left as-is. There were opened prior to ingest in this repository using Microsoft Excel 2010. This dataset supports SHRP 2 report S2-L14-RW-1, Effectiveness of different approaches to disseminating traveler information on travel time reliability. Zip contains 628 MB. Files were accessed with Microsoft Excel 2016. Data will be preserved as it is. For the publication see: https://rosap.ntl.bts.gov/view/dot/3607",
+     "@type": "dcat:Distribution",
+     "title": "Effectiveness of Different Approaches to Disseminating Traveler Information on Travel Time Reliability [supporting datasets]"
+    }
+   ],
+   "license": "https://www.usa.gov/government-works"
+  }
+ ]
+}

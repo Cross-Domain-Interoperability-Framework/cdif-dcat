@@ -1,0 +1,95 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix spdx: <http://spdx.org/rdf/terms#> .
+@prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://data.gov.ie/dataset/9800321d-0622-439a-b903-7ee6cc20d11a> a dcat:Dataset ;
+    dct:accrualPeriodicity "Never" ;
+    dct:created "2026-11-16T16:19:33"^^xsd:dateTime ;
+    dct:description """Under Section 20 of the Electoral Act 1992 (as amended by Section 97 (a) of the Electoral Reform Act 2022), registration authorities are responsible for compiling and maintaining a complete and accurate Register of Electors. Each of the 31 registration authorities in Ireland are responsible for the maintenance of the Register of Electors in their functional area. The Department of Housing, Local Government and Heritage requests Register of Electors statistics from registration authorities, compiles and publishes the data. Prior to 2023, the Registers of Electors statistics were compiled annually in February (when the registers were finalised). Following modernisation of the registration process through the Electoral Reform Act 2022, the Registers of Electors became continuous or “rolling”, with no deadlines for registration except before electoral events. As a result, Register of Electors statistics can now be compiled as required. \r
+\r
+This dataset provides a breakdown of the number of Presidential electors, Dáil electors, European electors and local electors on a local authority basis. Presidential electors are entitled to vote at all elections and referendums. Dáil electors are entitled to vote in Dáil elections. This includes British electors registered to vote in Ireland. European electors are entitled to vote in European Parliament elections. This includes citizens of other EU countries who are ordinarily resident in Ireland. Local electors are entitled to vote in local elections. This includes all persons who are ordinarily resident in Ireland. The dataset also shows the number of postal and special voters in each local authority area registered to vote. Postal voters vote in elections and referendums by postal ballot, while special voters vote in nursing homes, mental health or similar care facilities, where they are resident. \r
+\r
+It should be noted that the Department of Housing, Local Government and Heritage is not responsible for the accuracy of this data, which is a compilation of data supplied by local authorities. \r
+"""@en,
+        """Faoi Alt 20 den Acht Toghcháin, 1992 (arna leasú le hAlt 97(a) den Acht um Athchóiriú Toghcháin, 2022), tá údaráis chlárúcháin freagrach as Clár na dToghthóirí atá iomlán agus cruinn a thiomsú agus a chothabháil. Tá gach ceann de na 31 údarás clárúcháin in Éirinn freagrach as Clár na dToghthóirí a chothabháil ina limistéar feidhme féin. Iarrann an Roinn Tithíochta, Rialtais Áitiúil agus Oidhreachta staitisticí maidir le Clár na dToghthóirí ó údaráis chlárúcháin, agus tiomsaíonn agus foilsíonn sí na sonraí. Roimh 2023, tiomsaíodh staitisticí Chlár na dToghthóirí ar bhonn bliantúil i mí Feabhra (nuair a tugadh na cláir chun críche). Tar éis an próiseas clárúcháin a nuachóiriú tríd an Acht um Athchóiriú Toghcháin, 2022, rinneadh Clár na dToghthóirí a chlárú ar bhonn leanúnach nó mar “chlár rollach”, gan aon spriocdhátaí maidir le clárú ach amháin roimh imeachtaí toghcháin. Mar thoradh air sin, is féidir staitisticí Chlár na dToghthóirí a thiomsú anois de réir mar is gá.\r
+\r
+Soláthraíonn an tacar sonraí seo miondealú ar líon na dtoghthóirí Uachtaránachta, na dtoghthóirí Dála, na dtoghthóirí Eorpacha agus na dtoghthóirí áitiúla ar bhonn údaráis áitiúil. Tá toghthóirí Uachtaránachta i dteideal vóta a chaitheamh i ngach toghchán agus reifreann. Tá toghthóirí Dála i dteideal vóta a chaitheamh i dtoghcháin Dála. Áirítear leis sin toghthóirí na Breataine atá cláraithe chun vóta a chaitheamh in Éirinn. Tá toghthóirí Eorpacha i dteideal vóta a chaitheamh i dtoghcháin Pharlaimint na hEorpa. Áirítear leis sin saoránaigh de thíortha eile an AE a bhfuil gnáthchónaí orthu in Éirinn. Tá toghthóirí áitiúla i dteideal vóta a chaitheamh i dtoghcháin áitiúla. Áirítear leis sin gach duine a bhfuil gnáthchónaí orthu in Éirinn. Léirítear sa tacar sonraí freisin líon na vótálaithe poist agus vótálaithe speisialta atá cláraithe chun vóta a chaitheamh i ngach limistéar údaráis áitiúil. Caitheann toghthóirí poist a vóta i dtoghcháin agus i reifrinn trí bhallóid poist, agus caitheann toghthóirí speisialta a vóta i dtithe altranais, in áiseanna meabhairshláinte nó in áiseanna cúraim comhchosúla ina bhfuil gnáthchónaí orthu.\r
+\r
+Ba chóir a thabhairt faoi deara nach bhfuil an Roinn Tithíochta, Rialtais Áitiúil agus Oidhreachta freagrach as cruinneas na sonraí seo, ar tiomsú iad de shonraí arna soláthar ag na húdaráis áitiúla.\r
+"""@ga ;
+    dct:identifier "9800321d-0622-439a-b903-7ee6cc20d11a" ;
+    dct:issued "2026-11-16T16:19:33"^^xsd:dateTime ;
+    dct:language <http://publications.europa.eu/resource/authority/language/ENG> ;
+    dct:modified "2026-11-16T16:19:33"^^xsd:dateTime ;
+    dct:publisher <https://data.gov.ie/organization/department-of-housing-planning-community-and-local-government> ;
+    dct:temporal [ a dct:PeriodOfTime ;
+            dcat:endDate "2026-07-08"^^xsd:date ;
+            dcat:startDate "1998-02-01"^^xsd:date ] ;
+    dct:title "Register of Electors statistics 1998 - 2026"@en,
+        "Clár na dToghthóirí 1998 - 2026"@ga ;
+    dcat:contactPoint [ a vcard:Organization ;
+            vcard:fn "Franchise section- Department of Housing, Local Government and Heritage" ;
+            vcard:hasEmail <mailto:franchise@housing.gov.ie> ] ;
+    dcat:distribution <https://data.gov.ie/dataset/9800321d-0622-439a-b903-7ee6cc20d11a/resource/9d71a6b7-8b43-4e90-a079-024bc79afafe>,
+        <https://data.gov.ie/dataset/9800321d-0622-439a-b903-7ee6cc20d11a/resource/c3de043f-dab5-4e09-8e2c-09f73c48e19b> ;
+    dcat:keyword "Register of Electors",
+        "elections",
+        "electors",
+        "registration authority",
+        "statistics" ;
+    dcat:theme <Housing>,
+        <http://publications.europa.eu/resource/authority/data-theme/SOCI> .
+
+<http://publications.europa.eu/resource/authority/language/ENG> a dct:LinguisticSystem .
+
+<https://data.gov.ie/dataset/9800321d-0622-439a-b903-7ee6cc20d11a/resource/9d71a6b7-8b43-4e90-a079-024bc79afafe> a dcat:Distribution ;
+    dct:format [ a dct:IMT,
+                dct:MediaTypeOrExtent ;
+            rdfs:label "CSV" ;
+            rdf:value <https://www.iana.org/assignments/media-types/text/csv> ] ;
+    dct:issued "2026-11-09T14:33:51"^^xsd:dateTime ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:modified "2026-11-16T16:19:33"^^xsd:dateTime ;
+    dct:title "Clár na dtoghthóirí 1998 - 2026" ;
+    spdx:checksum [ a spdx:Checksum ;
+            spdx:checksumValue "eb36b11cc05f4de2d7f6f326b5e0eed5"^^xsd:hexBinary ] ;
+    dcat:accessURL <https://opendata.housing.gov.ie/dataset/9800321d-0622-439a-b903-7ee6cc20d11a/resource/9d71a6b7-8b43-4e90-a079-024bc79afafe/download/clar-na-dtoghthoiri-98-26.csv> ;
+    dcat:byteSize "66633"^^xsd:nonNegativeInteger ;
+    dcat:downloadURL <https://opendata.housing.gov.ie/dataset/9800321d-0622-439a-b903-7ee6cc20d11a/resource/9d71a6b7-8b43-4e90-a079-024bc79afafe/download/clar-na-dtoghthoiri-98-26.csv> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> .
+
+<https://data.gov.ie/dataset/9800321d-0622-439a-b903-7ee6cc20d11a/resource/c3de043f-dab5-4e09-8e2c-09f73c48e19b> a dcat:Distribution ;
+    dct:format [ a dct:IMT,
+                dct:MediaTypeOrExtent ;
+            rdfs:label "CSV" ;
+            rdf:value <https://www.iana.org/assignments/media-types/text/csv> ] ;
+    dct:issued "2026-11-09T13:06:11"^^xsd:dateTime ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:modified "2026-11-16T16:19:33"^^xsd:dateTime ;
+    dct:title "Register of Electors statistics 1998 - 2026" ;
+    spdx:checksum [ a spdx:Checksum ;
+            spdx:checksumValue "928b7fcef3ed32df301f157724075c85"^^xsd:hexBinary ] ;
+    dcat:accessURL <https://opendata.housing.gov.ie/dataset/9800321d-0622-439a-b903-7ee6cc20d11a/resource/c3de043f-dab5-4e09-8e2c-09f73c48e19b/download/register-of-electors-1998-2026.csv> ;
+    dcat:byteSize "71542"^^xsd:nonNegativeInteger ;
+    dcat:downloadURL <https://opendata.housing.gov.ie/dataset/9800321d-0622-439a-b903-7ee6cc20d11a/resource/c3de043f-dab5-4e09-8e2c-09f73c48e19b/download/register-of-electors-1998-2026.csv> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> .
+
+<https://data.gov.ie/organization/department-of-housing-planning-community-and-local-government> a foaf:Agent ;
+    foaf:name "Department of Housing, Local Government and Heritage" .
+
+"Never" a dct:Frequency .
+
+<https://creativecommons.org/licenses/by-sa/4.0/> a dct:LicenseDocument ;
+    dct:type <http://purl.org/adms/licencetype/UnknownIPR> .
+
+<https://opendata.housing.gov.ie/dataset/9800321d-0622-439a-b903-7ee6cc20d11a/resource/9d71a6b7-8b43-4e90-a079-024bc79afafe/download/clar-na-dtoghthoiri-98-26.csv> a rdfs:Resource .
+
+<https://opendata.housing.gov.ie/dataset/9800321d-0622-439a-b903-7ee6cc20d11a/resource/c3de043f-dab5-4e09-8e2c-09f73c48e19b/download/register-of-electors-1998-2026.csv> a rdfs:Resource .
+
+<https://www.iana.org/assignments/media-types/text/csv> a dct:MediaType .
+

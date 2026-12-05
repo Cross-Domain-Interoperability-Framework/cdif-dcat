@@ -1,0 +1,76 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://www.data.gouv.fr/datasets/6aea907e722c66a76c450d6f> a dcat:Dataset ;
+    dcterms:accessRights <http://publications.europa.eu/resource/authority/access-right/PUBLIC> ;
+    dcterms:accrualPeriodicity <http://purl.org/cld/freq/quarterly> ;
+    dcterms:created "2026-11-04T01:55:10.253000"^^xsd:dateTime ;
+    dcterms:description """Ce jeu de données suit, depuis mai 2024, ce que permet l'offre payante la moins chère de 15 outils d'intelligence artificielle pour la vidéo générative, la vidéo avec avatar, le montage à partir d'un script et la voix (Runway, Kling, Luma, Pika, Hailuo, HeyGen, Synthesia, Colossyan, ElevenLabs, Murf, InVideo AI, Descript, D-ID, Vidu, PixVerse) : prix mensuel et annuel, crédits ou minutes inclus, modèle le plus récent et durée de vidéo ou de voix obtenue chaque mois.
+
+Les relevés proviennent des pages de prix officielles archivées par la Wayback Machine (Internet Archive), aux dates les plus proches de juin et décembre 2024, juin et décembre 2025, avril 2026 et de chaque changement, puis des pages en ligne le 05/10/2026 (16/10/2026 pour Kling 4.0). Chaque ligne porte l'URL de sa source et un niveau de confiance (haute, moyenne, basse).
+
+Contenu : 128 relevés, du 20/05/2024 au 16/10/2026, 17 colonnes, décrites dans le dictionnaire joint (français et anglais). Prix tels qu'affichés, sans conversion : en dollars pour 122 relevés, en euros pour 1 ; 5 relevés sans prix d'offre ne donnent que le barème en crédits.
+
+Limites : il s'agit de tarifs d'abonnement, pas de tarifs d'API ; les durées sont calculées en résolution standard, sans option payante ; elles ne mesurent ni la qualité des vidéos ni le nombre d'essais nécessaires. Méthode complète et graphiques : voir la ressource « Méthodologie ».
+
+Mise à jour prévue chaque trimestre (prochaine : janvier 2027). Également publié sur Zenodo (DOI 10.5281/zenodo.23582450), GitHub et Hugging Face.
+""" ;
+    dcterms:identifier "6aea907e722c66a76c450d6f" ;
+    dcterms:issued "2026-11-04T01:55:10.253000"^^xsd:dateTime ;
+    dcterms:modified "2026-11-04T01:59:22.208000"^^xsd:dateTime ;
+    dcterms:publisher <https://www.data.gouv.fr/users/6ad69a0abc0f0013c38f8c38> ;
+    dcterms:temporal [ a dcterms:PeriodOfTime ;
+            dcat:endDate "2026-10-16"^^xsd:date ;
+            dcat:startDate "2024-05-20"^^xsd:date ] ;
+    dcterms:title "Historique des prix de 15 outils d’IA vidéo, avatar et voix (2024-2026)" ;
+    dcat:distribution <https://www.data.gouv.fr/datasets/6aea907e722c66a76c450d6f?resource_id=37b82a64-ac8d-4c16-a1fa-20ec5750cc48>,
+        <https://www.data.gouv.fr/datasets/6aea907e722c66a76c450d6f?resource_id=4ccf7588-dee1-4ba3-8863-e1425885850e>,
+        <https://www.data.gouv.fr/datasets/6aea907e722c66a76c450d6f?resource_id=ef807d23-34b5-49b9-a042-0bbda0fb0495> ;
+    dcat:keyword "abonnement",
+        "intelligence-artificielle",
+        "prix",
+        "video" ;
+    dcat:landingPage <https://www.data.gouv.fr/datasets/historique-des-prix-de-15-outils-dia-video-avatar-et-voix-2024-2026> .
+
+<http://publications.europa.eu/resource/authority/access-right/PUBLIC> a dcterms:RightsStatement .
+
+<https://www.data.gouv.fr/datasets/6aea907e722c66a76c450d6f?resource_id=37b82a64-ac8d-4c16-a1fa-20ec5750cc48> a dcat:Distribution ;
+    dcterms:description "None" ;
+    dcterms:format "csv" ;
+    dcterms:identifier "37b82a64-ac8d-4c16-a1fa-20ec5750cc48" ;
+    dcterms:issued "2026-11-04T01:55:10.721000"^^xsd:dateTime ;
+    dcterms:license <http://www.opendefinition.org/licenses/cc-by> ;
+    dcterms:modified "2026-11-04T01:55:10.721000"^^xsd:dateTime ;
+    dcterms:title "Dictionnaire des colonnes (CSV)" ;
+    dcat:accessURL <https://www.data.gouv.fr/api/1/datasets/r/37b82a64-ac8d-4c16-a1fa-20ec5750cc48> ;
+    dcat:downloadURL <https://www.genie-artificiel.com/media/donnees/historique-prix-outils-ia-dictionary.csv> .
+
+<https://www.data.gouv.fr/datasets/6aea907e722c66a76c450d6f?resource_id=4ccf7588-dee1-4ba3-8863-e1425885850e> a dcat:Distribution ;
+    dcterms:description "None" ;
+    dcterms:format "html" ;
+    dcterms:identifier "4ccf7588-dee1-4ba3-8863-e1425885850e" ;
+    dcterms:issued "2026-11-04T01:55:10.821000"^^xsd:dateTime ;
+    dcterms:license <http://www.opendefinition.org/licenses/cc-by> ;
+    dcterms:modified "2026-11-17T12:07:21.812833"^^xsd:dateTime ;
+    dcterms:title "Méthodologie et graphiques" ;
+    dcat:accessURL <https://www.data.gouv.fr/api/1/datasets/r/4ccf7588-dee1-4ba3-8863-e1425885850e> ;
+    dcat:downloadURL <https://www.genie-artificiel.com/fr/donnees-ia/evolution-prix-video-ia/> .
+
+<https://www.data.gouv.fr/datasets/6aea907e722c66a76c450d6f?resource_id=ef807d23-34b5-49b9-a042-0bbda0fb0495> a dcat:Distribution ;
+    dcterms:description "None" ;
+    dcterms:format "csv" ;
+    dcterms:identifier "ef807d23-34b5-49b9-a042-0bbda0fb0495" ;
+    dcterms:issued "2026-11-04T01:55:10.748000"^^xsd:dateTime ;
+    dcterms:license <http://www.opendefinition.org/licenses/cc-by> ;
+    dcterms:modified "2026-11-04T01:55:10.748000"^^xsd:dateTime ;
+    dcterms:title "Relevés de prix (CSV)" ;
+    dcat:accessURL <https://www.data.gouv.fr/api/1/datasets/r/ef807d23-34b5-49b9-a042-0bbda0fb0495> ;
+    dcat:downloadURL <https://www.genie-artificiel.com/media/donnees/historique-prix-outils-ia.csv> .
+
+<https://www.data.gouv.fr/users/6ad69a0abc0f0013c38f8c38> a foaf:Person ;
+    rdfs:label "Nael Al Khalaf" ;
+    foaf:name "Nael Al Khalaf" .
+

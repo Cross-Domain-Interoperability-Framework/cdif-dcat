@@ -1,0 +1,82 @@
+{
+ "conformsTo": "https://project-open-data.cio.gov/v1.1/schema",
+ "describedBy": "https://project-open-data.cio.gov/v1.1/schema/catalog.json",
+ "@context": "https://project-open-data.cio.gov/v1.1/schema/catalog.jsonld",
+ "@type": "dcat:Catalog",
+ "dataset": [
+  {
+   "@type": "dcat:Dataset",
+   "title": "Annual 2018 Electric Generator Report",
+   "description": "Annual U.S. generator level data about generators at electric power plants owned and operated by electric utilities and nonutilities (including independent power producers, combined heat and power producers, and other industrials). Based on EIA Form-860 data. Data contained in a zip file.                                                                                                                                                        The zip file contains generator-specific information such as initial date of commercial operation, prime movers, generating capacity, energy sources, status of existing and proposed generators, proposed changes to existing generators, county and State location (including power plant address), ownership, and FERC qualifying facility status. The file also includes data on the ability to use multiple fuels; specifically, data on co-firing and fuel switching are included.",
+   "modified": "2019-09-03",
+   "accessLevel": "public",
+   "identifier": "DOE-019-6358888819",
+   "dataQuality": true,
+   "describedBy": "http://www.eia.gov/survey/form/eia_860/form.pdf",
+   "landingPage": "http://www.eia.gov/electricity/data/eia860/index.html",
+   "license": "http://creativecommons.org/publicdomain/mark/1.0/other-pd",
+   "spatial": "United States",
+   "temporal": "2018-01-01/2018-12-31",
+   "publisher": {
+    "@type": "org:Organization",
+    "name": "U.S. Energy Information Administration"
+   },
+   "accrualPeriodicity": "R/P1Y",
+   "isPartOf": "DOE-019-EIA-AEGR-COLL1",
+   "contactPoint": {
+    "@type": "vcard:Contact",
+    "fn": "William Jeffers",
+    "hasEmail": "mailto:data@eia.gov"
+   },
+   "distribution": [
+    {
+     "@type": "dcat:Distribution",
+     "mediaType": "application/zip",
+     "title": "Annual 2018 Electric Generator Report",
+     "downloadURL": "https://www.eia.gov/electricity/data/eia860/xls/eia8602018.zip"
+    }
+   ],
+   "keyword": [
+    "EIA-860",
+    "annual data",
+    "capacity",
+    "combined heat and power generator",
+    "electric generator",
+    "electric utility",
+    "energy source",
+    "fuel switching",
+    "generator",
+    "generator retirement date",
+    "in-service date",
+    "nameplate capacity",
+    "nonutility",
+    "nonutility capacity",
+    "planned capacity",
+    "plants",
+    "proposed capacity",
+    "proposed generators",
+    "proposed plants",
+    "summer capability",
+    "summer capacity",
+    "utility",
+    "winter capability",
+    "winter capacity"
+   ],
+   "bureauCode": [
+    "019:20"
+   ],
+   "programCode": [
+    "019:022"
+   ],
+   "language": [
+    "en-US"
+   ],
+   "references": [
+    "http://www.eia.gov/survey/form/eia_860/form.pdf"
+   ],
+   "theme": [
+    "energy"
+   ]
+  }
+ ]
+}

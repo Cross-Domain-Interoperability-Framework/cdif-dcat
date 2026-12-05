@@ -1,0 +1,113 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix gsp: <http://www.opengis.net/ont/geosparql#> .
+@prefix locn: <http://www.w3.org/ns/locn#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://open.canada.ca/dataset/2dab2fca-8f3f-4a0c-bb4d-a1a967267c9e> a dcat:Dataset ;
+    dct:accrualPeriodicity "not_planned" ;
+    dct:description """Canadian Wetlands Inventory (CWI) data for the lake Saint-Pierre region. Created according to the method developed by the Canadian Wildlife Service, Quebec Region. \r
+\r
+Between 2003 and 2007, the Canadian Wildlife Service, Quebec Region (CWS-QC) produced wetland maps for several sites in Quebec. This mapping was carried out as part of the Canadian Wetland Inventory (CWI), an initiative launched in 2002 in order to classify wetlands into the five major classes of the Canadian Wetlands Classification System, namely: bogs, fens, marshes, swamps and shallow open water. The selected approach combines Landsat-TM/ETM and RADARSAT-1 satellite imagery with object-oriented image classification.\r
+\r
+The mapped sites are situated in a variety of ecozones and represent different types of landscapes and ecosystems. These sites include Lac Saint-Pierre, Lac Brome, Montérégie, Lac Saint-François (Appalachians), Grande-Plée-Bleue, Montmagny, Cap Tourmente, Baie de l’Isle-Verte, La Mauricie National Park, Îles-de-la-Madeleine, Radisson and Eastmain. These twelve sites represent 4% of Quebec’s land mass. The method was tested in British Columbia (Vancouver) and in the Northwest Territories (Kendall Island).\r
+\r
+A total of 8% of the territory constituted by the twelve sites is covered by wetlands, with the percentage for each site ranging from 2% to 15%. The classifications were validated using a method developed by CWS-QC which involves the visual interpretation of Landsat colour composites. Validation was performed in two ways: between wetlands and dry areas and between the five different types of wetlands. The overall accuracy for the first validation method ranges between 61% and 91%; for the second method, accuracy ranges between 47% and 98%.\r
+\r
+For the methodology used to do the classifications, please refer to the following reference :\r
+\r
+Grenier, M., Demers, A.-M., Labrecque, S., Benoit, M., Fournier R., and Drolet B. 2007. An object-oriented method to map wetland using RADARSAT-1 and Landsat-ETM images: test case on two sites in Quebec, Canada. Canadian Journal of Remote Sensing, Vol. 33, Suppl. 1, pp. S28-S45. \r
+"""@en,
+        """Données de l'Inventaire canadien des terres humides (ICTH) pour la région du lac Saint-Pierre et créées selon la méthode développée par le Service canadien de la faune - région du Québec.\r
+\r
+Le Service canadien de la faune d’Environnement Canada, région du Québec (SCF-Qc) a produit entre 2003 et 2007 la cartographie des milieux humides pour plusieurs sites au Québec.  Ces cartographies ont été réalisées dans le cadre de l’Inventaire canadien des terres humides (ICTH) initié en 2002, visant la classification des cinq grandes classes de milieux humides selon le Système de canadien de classification des milieux humides, soit bog, fen, marais, marécage et eau peu profonde.  L’approche choisie combine l’utilisation des images satellites Landsat-TM/ETM et RADARSAT-1 ainsi que la classification d’images basée sur les objets.\r
+\r
+Les sites qui ont été cartographiés sont répartis dans plusieurs écozones et représentent différents types de paysages et d’écosystèmes.  Ces sites sont le lac Saint-Pierre, le lac Brome, la Montérégie, le lac Saint-François (Appalaches), la Grande-Plée-Bleue, Montmagny, le cap Tourmente, la baie de l’Isle-Verte, le parc national de la Mauricie, les Iles-de-la-Madeleine, Radisson et Eastmain.  La superficie couverte par les douze sites est de 4 % du territoire québécois.  De plus, la méthode a été testé pour un site en Colombie-Britannique (Vancouver) ainsi qu'aux Territoires du Nord-Ouest (Kendall Island).\r
+\r
+Au total pour les douze sites, 8 % du territoire est couvert par les milieux humides.  Le pourcentage pour chacun des sites varie entre 2 % et 15 %.  La validation des classifications a été faite selon une méthode développée par le SCF-Qc basée sur l’interprétation visuelle des composés colorés Landsat.  La validation a été faite sur deux niveaux, soit entre le milieu humide par rapport au milieu sec, et soit entre les cinq types de milieux humides.  L’exactitude globale pour le premier niveau de validation varie entre 61 et 91 %, et entre 47 et 98 % pour le deuxième niveau.\r
+\r
+Les classifications ont été réalisées selon la méthodologie développée par Grenier et al.\r
+\r
+Grenier, M., Demers, A.-M., Labrecque, S., Benoit, M., Fournier R., and Drolet B. 2007. An object-oriented method to map wetland using RADARSAT-1 and Landsat-ETM images: test case on two sites in Quebec, Canada. Canadian Journal of Remote Sensing, Vol. 33, Suppl. 1, pp. S28-S45. """@fr ;
+    dct:identifier "2dab2fca-8f3f-4a0c-bb4d-a1a967267c9e" ;
+    dct:issued "2018-05-23T13:20:30.476154"^^xsd:dateTime ;
+    dct:modified "2018-05-23T13:20:30.476161"^^xsd:dateTime ;
+    dct:publisher <https://open.canada.ca/organization/49E2ADF4-AD7A-43EB-85C8-6433D37ED62C> ;
+    dct:spatial [ a dct:Location ;
+            locn:geometry "POLYGON ((-73.4100 46.6500, -72.2000 46.6500, -72.2000 45.7000, -73.4100 45.7000, -73.4100 46.6500))"^^gsp:wktLiteral,
+                "{\"type\": \"Polygon\", \"coordinates\": [[[-73.41, 46.65], [-72.2, 46.65], [-72.2, 45.7], [-73.41, 45.7], [-73.41, 46.65]]]}"^^<https://www.iana.org/assignments/media-types/application/vnd.geo+json> ] ;
+    dct:title "Canadian Wetland Inventory (CWI) ; Lac Saint-Pierre region"@en,
+        "Inventaire canadien des terres humides (ICTH) ; Région du lac Saint-Pierre"@fr ;
+    dcat:distribution <https://open.canada.ca/dataset/2dab2fca-8f3f-4a0c-bb4d-a1a967267c9e/resource/1c644966-6c53-429c-8f72-b5a692f683e1>,
+        <https://open.canada.ca/dataset/2dab2fca-8f3f-4a0c-bb4d-a1a967267c9e/resource/29fee307-48f1-4c36-8f48-c4d588b3d857>,
+        <https://open.canada.ca/dataset/2dab2fca-8f3f-4a0c-bb4d-a1a967267c9e/resource/707b66ea-6eae-4152-a703-9c3203d56352>,
+        <https://open.canada.ca/dataset/2dab2fca-8f3f-4a0c-bb4d-a1a967267c9e/resource/859a7cc1-133c-48da-85af-d426426026d0>,
+        <https://open.canada.ca/dataset/2dab2fca-8f3f-4a0c-bb4d-a1a967267c9e/resource/d879d02d-fe39-4982-bad8-853a24bf0324> ;
+    dcat:keyword "Habitats"@en,
+        "Lake Saint-Pierre"@en,
+        "Landcover"@en,
+        "Landsat"@en,
+        "Object-based classification"@en,
+        "Quebec"@en,
+        "Radarsat"@en,
+        "Wetland"@en,
+        "Classification orientée objet"@fr,
+        "Habitat"@fr,
+        "Lac Saint-Pierre"@fr,
+        "Landsat"@fr,
+        "Milieu humide"@fr,
+        "Occupation du sol"@fr,
+        "Québec"@fr,
+        "Radarsat"@fr .
+
+<https://open.canada.ca/dataset/2dab2fca-8f3f-4a0c-bb4d-a1a967267c9e/resource/1c644966-6c53-429c-8f72-b5a692f683e1> a dcat:Distribution ;
+    dct:format "PDF" ;
+    dct:issued "2018-05-23T13:20:31.494244"^^xsd:dateTime ;
+    dct:language "en" ;
+    dct:modified "2018-05-23T13:20:31.494244"^^xsd:dateTime ;
+    dct:title "Méthodologie de collection de données EN"@en,
+        "Méthodologie de collection de données EN"@fr ;
+    dcat:accessURL <http://data.ec.gc.ca/data/sites/systems/canadian-wetland-inventory-cwi-lac-saint-pierre-region/Poster_CWI_QCregion_english.pdf> .
+
+<https://open.canada.ca/dataset/2dab2fca-8f3f-4a0c-bb4d-a1a967267c9e/resource/29fee307-48f1-4c36-8f48-c4d588b3d857> a dcat:Distribution ;
+    dct:format "PDF" ;
+    dct:issued "2018-05-23T13:20:31.494252"^^xsd:dateTime ;
+    dct:language "fr" ;
+    dct:modified "2018-05-23T13:20:31.494252"^^xsd:dateTime ;
+    dct:title "Méthodologie de collection de données FRA"@en,
+        "Méthodologie de collection de données FRA"@fr ;
+    dcat:accessURL <http://data.ec.gc.ca/data/sites/systems/canadian-wetland-inventory-cwi-lac-saint-pierre-region/Affiche_ICTH_regionQC_franais.pdf> .
+
+<https://open.canada.ca/dataset/2dab2fca-8f3f-4a0c-bb4d-a1a967267c9e/resource/707b66ea-6eae-4152-a703-9c3203d56352> a dcat:Distribution ;
+    dct:format "SHP" ;
+    dct:issued "2018-05-23T13:20:31.494254"^^xsd:dateTime ;
+    dct:language "en",
+        "fr" ;
+    dct:modified "2018-05-23T13:20:31.494254"^^xsd:dateTime ;
+    dct:title "ICTH_CWI_LacSaintPierre.zip"@en,
+        "ICTH_CWI_LacSaintPierre.zip"@fr ;
+    dcat:accessURL <http://data.ec.gc.ca/data/sites/systems/canadian-wetland-inventory-cwi-lac-saint-pierre-region/ICTH_CWI_LacSaintPierre.zip> .
+
+<https://open.canada.ca/dataset/2dab2fca-8f3f-4a0c-bb4d-a1a967267c9e/resource/859a7cc1-133c-48da-85af-d426426026d0> a dcat:Distribution ;
+    dct:format "HTML" ;
+    dct:issued "2018-05-23T13:20:31.494259"^^xsd:dateTime ;
+    dct:language "fr" ;
+    dct:modified "2018-05-23T13:20:31.494259"^^xsd:dateTime ;
+    dct:title "View ECCC Data Mart (French)"@en,
+        "Voir le Dépôt de données d'ECCC (Français)"@fr ;
+    dcat:accessURL <http://data.ec.gc.ca/data/sites/systems/canadian-wetland-inventory-cwi-lac-saint-pierre-region?lang=fr> .
+
+<https://open.canada.ca/dataset/2dab2fca-8f3f-4a0c-bb4d-a1a967267c9e/resource/d879d02d-fe39-4982-bad8-853a24bf0324> a dcat:Distribution ;
+    dct:format "HTML" ;
+    dct:issued "2018-05-23T13:20:31.494257"^^xsd:dateTime ;
+    dct:language "en" ;
+    dct:modified "2018-05-23T13:20:31.494257"^^xsd:dateTime ;
+    dct:title "View ECCC Data Mart (English)"@en,
+        "Voir le Dépôt de données d'ECCC (Anglais)"@fr ;
+    dcat:accessURL <http://data.ec.gc.ca/data/sites/systems/canadian-wetland-inventory-cwi-lac-saint-pierre-region> .
+
+<https://open.canada.ca/organization/49E2ADF4-AD7A-43EB-85C8-6433D37ED62C> a foaf:Organization ;
+    foaf:name "Environment and Climate Change Canada"@en,
+        "Environnement et Changement climatique Canada"@fr .
+

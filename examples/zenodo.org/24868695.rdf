@@ -1,0 +1,136 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:adms="http://www.w3.org/ns/adms#" xmlns:bibo="http://purl.org/ontology/bibo/" xmlns:citedcat="https://w3id.org/citedcat-ap/" xmlns:dct="http://purl.org/dc/terms/" xmlns:dctype="http://purl.org/dc/dcmitype/" xmlns:dcat="http://www.w3.org/ns/dcat#" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:gsp="http://www.opengis.net/ont/geosparql#" xmlns:locn="http://www.w3.org/ns/locn#" xmlns:org="http://www.w3.org/ns/org#" xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:prov="http://www.w3.org/ns/prov#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:vcard="http://www.w3.org/2006/vcard/ns#" xmlns:wdrs="http://www.w3.org/2007/05/powder-s#">
+  <rdf:Description rdf:about="https://doi.org/10.5281/zenodo.24868695">
+    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Dataset"/>
+    <dct:type rdf:resource="http://purl.org/dc/dcmitype/Dataset"/>
+    <dct:identifier rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://doi.org/10.5281/zenodo.24868695</dct:identifier>
+    <foaf:page rdf:resource="https://doi.org/10.5281/zenodo.24868695"/>
+    <dct:creator>
+      <rdf:Description>
+        <rdf:type rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
+        <foaf:name>Meakpaiboonwattana, Prachnachai</foaf:name>
+        <foaf:givenName>Prachnachai</foaf:givenName>
+        <foaf:familyName>Meakpaiboonwattana</foaf:familyName>
+      </rdf:Description>
+    </dct:creator>
+    <dct:creator>
+      <rdf:Description>
+        <rdf:type rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
+        <foaf:name>Tarntong, Warittha</foaf:name>
+        <foaf:givenName>Warittha</foaf:givenName>
+        <foaf:familyName>Tarntong</foaf:familyName>
+      </rdf:Description>
+    </dct:creator>
+    <dct:creator>
+      <rdf:Description>
+        <rdf:type rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
+        <foaf:name>Mekratanavorakul, Thai</foaf:name>
+        <foaf:givenName>Thai</foaf:givenName>
+        <foaf:familyName>Mekratanavorakul</foaf:familyName>
+      </rdf:Description>
+    </dct:creator>
+    <dct:creator>
+      <rdf:Description>
+        <rdf:type rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
+        <foaf:name>Ragkhitwetsagul, Chaiyong</foaf:name>
+        <foaf:givenName>Chaiyong</foaf:givenName>
+        <foaf:familyName>Ragkhitwetsagul</foaf:familyName>
+      </rdf:Description>
+    </dct:creator>
+    <dct:creator>
+      <rdf:Description>
+        <rdf:type rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
+        <foaf:name>Sangaroonsilp, Pattaraporn</foaf:name>
+        <foaf:givenName>Pattaraporn</foaf:givenName>
+        <foaf:familyName>Sangaroonsilp</foaf:familyName>
+      </rdf:Description>
+    </dct:creator>
+    <dct:creator>
+      <rdf:Description>
+        <rdf:type rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
+        <foaf:name>Kula, Raula</foaf:name>
+        <foaf:givenName>Raula</foaf:givenName>
+        <foaf:familyName>Kula</foaf:familyName>
+      </rdf:Description>
+    </dct:creator>
+    <dct:creator>
+      <rdf:Description>
+        <rdf:type rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
+        <foaf:name>Choetkiertikul, Morakot</foaf:name>
+        <foaf:givenName>Morakot</foaf:givenName>
+        <foaf:familyName>Choetkiertikul</foaf:familyName>
+      </rdf:Description>
+    </dct:creator>
+    <dct:creator>
+      <rdf:Description>
+        <rdf:type rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
+        <foaf:name>Matsumoto, Kenichi</foaf:name>
+        <foaf:givenName>Kenichi</foaf:givenName>
+        <foaf:familyName>Matsumoto</foaf:familyName>
+      </rdf:Description>
+    </dct:creator>
+    <dct:creator>
+      <rdf:Description>
+        <rdf:type rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
+        <foaf:name>Sunetnanta, Thanwadee</foaf:name>
+        <foaf:givenName>Thanwadee</foaf:givenName>
+        <foaf:familyName>Sunetnanta</foaf:familyName>
+      </rdf:Description>
+    </dct:creator>
+    <dct:title>Social Media Reactions to Open Source Promotions: AI-Powered GitHub Project Posts on Hacker News</dct:title>
+    <dct:publisher>
+      <foaf:Agent>
+        <foaf:name>Zenodo</foaf:name>
+      </foaf:Agent>
+    </dct:publisher>
+    <dct:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#gYear">2026</dct:issued>
+    <dct:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-05</dct:issued>
+    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-05</dct:modified>
+    <owl:sameAs rdf:resource="https://zenodo.org/records/24868695"/>
+    <adms:identifier>
+      <adms:Identifier>
+        <skos:notation rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://zenodo.org/records/24868695</skos:notation>
+        <adms:schemeAgency>URL</adms:schemeAgency>
+      </adms:Identifier>
+    </adms:identifier>
+    <adms:identifier>
+      <adms:Identifier>
+        <skos:notation>oai:zenodo.org:24868695</skos:notation>
+        <adms:schemeAgency>oai</adms:schemeAgency>
+      </adms:Identifier>
+    </adms:identifier>
+    <citedcat:isSupplementTo>
+      <rdf:Description rdf:about="http://arxiv.org/abs/2506.12643v1">
+        <dct:identifier>http://arxiv.org/abs/2506.12643v1</dct:identifier>
+        <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Dataset"/>
+        <dct:type rdf:resource="http://purl.org/dc/dcmitype/Text"/>
+      </rdf:Description>
+    </citedcat:isSupplementTo>
+    <dct:isVersionOf>
+      <rdf:Description rdf:about="https://doi.org/10.5281/zenodo.15022575">
+        <dct:identifier>https://doi.org/10.5281/zenodo.15022575</dct:identifier>
+      </rdf:Description>
+    </dct:isVersionOf>
+    <dct:description>Fixes in this version: Added figures from the paper This work has been accepted at the research track of ICSME 2025: https://conf.researchr.org/track/icsme-2025/icsme-2025-papers Preprints of this work is available on arXiv: https://www.arxiv.org/abs/2506.12643</dct:description>
+    <dct:accessRights rdf:resource="http://publications.europa.eu/resource/authority/access-right/PUBLIC"/>
+    <dct:accessRights>
+      <dct:RightsStatement rdf:about="info:eu-repo/semantics/openAccess">
+        <rdfs:label/>
+      </dct:RightsStatement>
+    </dct:accessRights>
+    <dcat:distribution>
+      <dcat:Distribution>
+        <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/legalcode"/>
+        <dcat:accessURL rdf:resource="https://doi.org/10.5281/zenodo.24868695"/>
+      </dcat:Distribution>
+    </dcat:distribution>
+    <dcat:distribution>
+      <dcat:Distribution>
+        <dcat:downloadURL rdf:resource="https://zenodo.org/records/24868695/files/SM_Reactions_HN_GH_AI.zip"/>
+        <dcat:mediaType>application/zip</dcat:mediaType>
+        <dcat:byteSize>51856320</dcat:byteSize>
+        <dcat:accessURL rdf:resource="https://doi.org/10.5281/zenodo.24868695"/>
+      </dcat:Distribution>
+    </dcat:distribution>
+  </rdf:Description>
+</rdf:RDF>

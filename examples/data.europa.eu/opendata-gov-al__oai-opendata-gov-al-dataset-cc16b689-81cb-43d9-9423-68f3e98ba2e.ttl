@@ -1,0 +1,95 @@
+PREFIX dcat:  <http://www.w3.org/ns/dcat#>
+PREFIX dct:   <http://purl.org/dc/terms/>
+PREFIX foaf:  <http://xmlns.com/foaf/0.1/>
+PREFIX rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX vcard: <http://www.w3.org/2006/vcard/ns#>
+
+<http://data.europa.eu/88u/distribution/7eeb6f4b-d734-4807-9ab2-4542f8c59cf0>
+        rdf:type          dcat:Distribution;
+        dct:description   "Bizneset sipas pronësisë 2026"@sq;
+        dct:format        <http://publications.europa.eu/resource/authority/file-type/XML>;
+        dct:language      <http://publications.europa.eu/resource/authority/language/SQI>;
+        dct:license       <http://publications.europa.eu/resource/authority/licence/CC_BY_4_0>;
+        dct:rights        <http://publications.europa.eu/resource/authority/access-right/PUBLIC>;
+        dct:title         "Bizneset sipas pronësisë 2026(xml)"@sq;
+        dcat:accessURL    <https://opendata.gov.al/dataset/bizneset_sipas_pronesise_2026>;
+        dcat:byteSize     "406"^^<http://www.w3.org/2001/XMLSchema#decimal>;
+        dcat:downloadURL  <https://opendata.gov.al/files/Dataset/service/d00fd9ad-b48f-4e89-b5a1-89f2e6a56e4a/d00fd9ad-b48f-4e89-b5a1-89f2e6a56e4a_xml.xml>;
+        dcat:mediaType    <http://www.iana.org/assignments/media-types/text/xml> .
+
+<http://data.europa.eu/88u/distribution/8294e685-1dee-4b8e-8f02-51833a6f1ce5>
+        rdf:type          dcat:Distribution;
+        dct:description   "Bizneset sipas pronësisë 2026"@sq;
+        dct:format        <http://publications.europa.eu/resource/authority/file-type/JSON>;
+        dct:language      <http://publications.europa.eu/resource/authority/language/SQI>;
+        dct:license       <http://publications.europa.eu/resource/authority/licence/CC_BY_4_0>;
+        dct:rights        <http://publications.europa.eu/resource/authority/access-right/PUBLIC>;
+        dct:title         "Bizneset sipas pronësisë 2026(json)"@sq;
+        dcat:accessURL    <https://opendata.gov.al/dataset/bizneset_sipas_pronesise_2026>;
+        dcat:byteSize     "262"^^<http://www.w3.org/2001/XMLSchema#decimal>;
+        dcat:downloadURL  <https://opendata.gov.al/files/Dataset/service/d00fd9ad-b48f-4e89-b5a1-89f2e6a56e4a/d00fd9ad-b48f-4e89-b5a1-89f2e6a56e4a_json.json>;
+        dcat:mediaType    <http://www.iana.org/assignments/media-types/text/json> .
+
+<http://data.europa.eu/88u/distribution/b38db4e8-d07d-46cb-a118-1fe80b00b8e2>
+        rdf:type          dcat:Distribution;
+        dct:description   "Bizneset sipas pronësisë 2026"@sq;
+        dct:format        <http://publications.europa.eu/resource/authority/file-type/RDF>;
+        dct:language      <http://publications.europa.eu/resource/authority/language/SQI>;
+        dct:license       <http://publications.europa.eu/resource/authority/licence/CC_BY_4_0>;
+        dct:rights        <http://publications.europa.eu/resource/authority/access-right/PUBLIC>;
+        dct:title         "Bizneset sipas pronësisë 2026(rdf)"@sq;
+        dcat:accessURL    <https://opendata.gov.al/dataset/bizneset_sipas_pronesise_2026>;
+        dcat:byteSize     "1331"^^<http://www.w3.org/2001/XMLSchema#decimal>;
+        dcat:downloadURL  <https://opendata.gov.al/files/Dataset/service/d00fd9ad-b48f-4e89-b5a1-89f2e6a56e4a/d00fd9ad-b48f-4e89-b5a1-89f2e6a56e4a_rdf.rdf>;
+        dcat:mediaType    <http://www.iana.org/assignments/media-types/application/rdf+xml> .
+
+<http://opendata.gov.al/publisher/104>
+        rdf:type   foaf:Organization;
+        foaf:name  "Qëndra Kombëtare e Biznesit"@sq .
+
+<http://data.europa.eu/88u/distribution/77e5e45d-d25c-4f14-9f40-d6a8b0524745>
+        rdf:type          dcat:Distribution;
+        dct:description   "Bizneset sipas pronësisë 2026"@sq;
+        dct:format        <http://publications.europa.eu/resource/authority/file-type/CSV>;
+        dct:language      <http://publications.europa.eu/resource/authority/language/SQI>;
+        dct:license       <http://publications.europa.eu/resource/authority/licence/CC_BY_4_0>;
+        dct:rights        <http://publications.europa.eu/resource/authority/access-right/PUBLIC>;
+        dct:title         "Bizneset sipas pronësisë 2026(csv)"@sq;
+        dcat:accessURL    <https://opendata.gov.al/dataset/bizneset_sipas_pronesise_2026>;
+        dcat:byteSize     "109"^^<http://www.w3.org/2001/XMLSchema#decimal>;
+        dcat:downloadURL  <https://opendata.gov.al/files/Dataset/service/d00fd9ad-b48f-4e89-b5a1-89f2e6a56e4a/d00fd9ad-b48f-4e89-b5a1-89f2e6a56e4a_csv.csv>;
+        dcat:mediaType    <http://www.iana.org/assignments/media-types/text/csv> .
+
+<http://data.europa.eu/88u/dataset/oai-opendata-gov-al-dataset-cc16b689-81cb-43d9-9423-68f3e98ba2ec>
+        rdf:type                dcat:Dataset;
+        dct:accessRights        <http://publications.europa.eu/resource/authority/access-right/PUBLIC>;
+        dct:accrualPeriodicity  <http://publications.europa.eu/resource/authority/frequency/DAILY>;
+        dct:description         "Bizneset sipas pronësisë 2026"@sq;
+        dct:identifier          "cc16b689-81cb-43d9-9423-68f3e98ba2ec";
+        dct:issued              "2026-01-14"^^<http://www.w3.org/2001/XMLSchema#date>;
+        dct:language            <http://publications.europa.eu/resource/authority/language/SQI>;
+        dct:modified            "2026-11-30"^^<http://www.w3.org/2001/XMLSchema#date>;
+        dct:publisher           <http://opendata.gov.al/publisher/104>;
+        dct:spatial             <http://publications.europa.eu/resource/authority/country/ALB>;
+        dct:temporal            [ rdf:type        dct:PeriodOfTime;
+                                  dcat:endDate    "2026-12-31"^^<http://www.w3.org/2001/XMLSchema#date>;
+                                  dcat:startDate  "2026-01-01"^^<http://www.w3.org/2001/XMLSchema#date>
+                                ];
+        dct:title               "Bizneset sipas pronësisë 2026"@sq;
+        dcat:contactPoint       [ rdf:type            vcard:Organization;
+                                  vcard:fn            "Qëndra Kombëtare e Biznesit";
+                                  vcard:hasEmail      <mailto:info.qkb@qkb.gov.al>;
+                                  vcard:hasTelephone  [ rdf:type        vcard:Voice;
+                                                        vcard:hasValue  <tel:355>
+                                                      ]
+                                ];
+        dcat:distribution       <http://data.europa.eu/88u/distribution/7eeb6f4b-d734-4807-9ab2-4542f8c59cf0> , <http://data.europa.eu/88u/distribution/b38db4e8-d07d-46cb-a118-1fe80b00b8e2> , <http://data.europa.eu/88u/distribution/8294e685-1dee-4b8e-8f02-51833a6f1ce5> , <http://data.europa.eu/88u/distribution/77e5e45d-d25c-4f14-9f40-d6a8b0524745>;
+        dcat:keyword            "qkb"@sq , "qkr"@sq , "biznes"@sq , "statistika"@sq , "pronesi"@sq;
+        dcat:landingPage        <https://opendata.gov.al/dataset/bizneset_sipas_pronesise_2026>;
+        dcat:theme              <http://publications.europa.eu/resource/authority/data-theme/ECON> .
+
+<http://publications.europa.eu/resource/authority/licence/CC_BY_4_0>
+        rdf:type  dct:LicenseDocument .
+
+<http://publications.europa.eu/resource/authority/access-right/PUBLIC>
+        rdf:type  dct:RightsStatement .

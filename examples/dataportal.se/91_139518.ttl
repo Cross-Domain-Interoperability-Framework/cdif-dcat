@@ -1,0 +1,76 @@
+@prefix schema: <http://schema.org/> .
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix odrs: <http://schema.theodi.org/odrs#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
+@prefix store: <https://admin.dataportal.se/store/> .
+@prefix pubeu: <http://publications.europa.eu/resource/authority/> .
+@prefix es: <http://entrystore.org/terms/> .
+@prefix geosparql: <http://www.opengis.net/ont/geosparql#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+<https://statistikdatabasen.scb.se/dataset/TAB4643> a dcat:Dataset;
+  dcterms:modified "2026-11-27T08:00:00"^^xsd:dateTime;
+  dcterms:creator <http://dataportal.se/organisation/SE2021000837>;
+  dcterms:title "Arbetskraftsinsats (ENS2010) efter näringsgren SNI 2007.  Kvartal 1980K1 - 2026K3"@sv,
+    "Labour input (ESA2010) by industrial classifcation SNI 2007.  Quarter 1980K1 - 2026K3"@en;
+  dcterms:description "Arbetskraftsinsats (ENS2010) efter näringsgren SNI 2007, tabellinnehåll och kvartal"@sv,
+    "Labour input (ESA2010) by industrial classification (NACE Rev. 2), observations and quarter"@en;
+  dcterms:format "application/json";
+  dcterms:publisher <http://dataportal.se/organisation/SE2021000837>;
+  dcterms:license <http://creativecommons.org/publicdomain/zero/1.0/>;
+  dcterms:language <http://publications.europa.eu/resource/authority/language/SWE>,
+    <http://publications.europa.eu/resource/authority/language/ENG>;
+  dcat:distribution <https://statistikdatabasen.scb.se/distribution/sv/TAB4643>, <https://statistikdatabasen.scb.se/distribution/en/TAB4643>;
+  dcat:keyword "Nationalräkenskaper"@sv, "National accounts"@en, "Nationalräkenskaper, kvartals- och årsberäkningar"@sv,
+    "BNP, arbetskraftsinsats och arbetskraftskostnad, kvartalsdata, faktiska värden"@sv,
+    "GDP, labour input and labour cost, quarterly estimates, actual values"@en, "National accounts, quarterly and annual estimates"@en;
+  dcat:theme <http://publications.europa.eu/resource/authority/data-theme/ECON>;
+  dcat:landingPage <https://www.statistikdatabasen.scb.se/goto/sv/ssd/NR0103ENS2010T05KvN>,
+    <https://www.statistikdatabasen.scb.se/goto/en/ssd/NR0103ENS2010T05KvN>;
+  dcat:contactPoint <https://statistikdatabasen.scb.se/contactperson/4>, <https://statistikdatabasen.scb.se/contactperson/3176>;
+  dcterms:accrualPeriodicity <http://publications.europa.eu/resource/authority/frequency/QUARTERLY>;
+  dcterms:accessRights <http://publications.europa.eu/resource/authority/access-right/PUBLIC>;
+  dcterms:identifier "TAB4643" .
+
+<https://statistikdatabasen.scb.se/distribution/en/TAB4643> a dcat:Distribution;
+  dcterms:title "Metadata (en)"@en;
+  dcterms:format "application/json";
+  dcterms:license <http://creativecommons.org/publicdomain/zero/1.0/>;
+  dcterms:language <http://publications.europa.eu/resource/authority/language/ENG>;
+  dcat:accessURL <https://api.scb.se/OV0104/v1/doris/en/ssd/NR/NR0103/NR0103A/NR0103ENS2010T05KvN> .
+
+<https://statistikdatabasen.scb.se/contactperson/3176> a vcard:Individual;
+  vcard:fn "NR Info";
+  vcard:hasEmail <mailto:nrinfo@scb.se> .
+
+<https://statistikdatabasen.scb.se/contactperson/4> a vcard:Individual;
+  vcard:fn " Statistikservice";
+  vcard:hasEmail <mailto:information@scb.se> .
+
+<http://dataportal.se/organisation/SE2021000837> a foaf:Agent;
+  dcterms:description "SCB tillgängliggör statistik från ett flertal datamängder inom sin avgiftsfinansierade verksamhet. Dessa datamängder skräddarsys efter kundernas behov genom sambearbetningar från SCB:s olika register. SCB tar ut avgifter för dessa tjänster enligt principen om full kostnadstäckning, vilket innebär att avgiften ska motsvara den faktiska kostnaden för att producera och handlägga uppdraget. Avgiften bestäms av SCB i enlighet med avgiftsförordningen (1992:191) och myndighetens instruktion. Storleken på avgiften varierar beroende på uppdragets omfattning och komplexitet."@sv;
+  foaf:name "Statistikmyndigheten SCB - Statistiska centralbyrån"@sv;
+  foaf:mbox <mailto:px@scb.se>, <mailto:https://www.scb.se/>;
+  foaf:page <https://www.scb.se>;
+  dcterms:type <http://purl.org/adms/publishertype/NationalAuthority>;
+  dcterms:identifier "2021000837";
+  owl:sameAs <https://bolagsverket.se/vardefulla-datamangder-bulkfil/dataset/scb>, <https://bolagsverket.se/vardefulla-datamangder-api/dataset/scb>,
+    <https://www.dataportal.se/organisations/778_1b1c866785c22474e0adb68eec49a4b2>, <https://www.dataportal.se/organisations/612_5673>,
+    <https://www.dataportal.se/organisations/612_5672>;
+  <https://www.w3.org/ns/org#classification> <https://dataportal.se/concepts/orgAspects/feeFinanzing> .
+
+<https://statistikdatabasen.scb.se/distribution/sv/TAB4643> a dcat:Distribution;
+  dcterms:title "Metadata (sv)"@sv;
+  dcterms:format "application/json";
+  dcterms:license <http://creativecommons.org/publicdomain/zero/1.0/>;
+  dcterms:language <http://publications.europa.eu/resource/authority/language/SWE>;
+  dcat:accessURL <https://api.scb.se/OV0104/v1/doris/sv/ssd/NR/NR0103/NR0103A/NR0103ENS2010T05KvN> .

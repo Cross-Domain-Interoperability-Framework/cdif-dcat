@@ -1,0 +1,96 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix gsp: <http://www.opengis.net/ont/geosparql#> .
+@prefix locn: <http://www.w3.org/ns/locn#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://data.gov.au/dataset/784007ab-1475-4a06-98d2-bb8683ad7118> a dcat:Dataset ;
+    dct:description """Total magnetic intensity (TMI) data measures variations in the intensity of the Earth's magnetic field caused by the contrasting content of rock-forming minerals in the Earth crust. Magnetic anomalies can be either positive (field stronger than normal) or negative (field weaker) depending on the susceptibility of the rock. The data are processed via standard methods to ensure the response recorded is that due only to the rocks in the ground. The results produce datasets that can be interpreted to reveal the geological structure of the sub-surface. The processed data is checked for quality by GA geophysicists to ensure that the final data released by GA are fit-for-purpose.
+This MRTAS SW Tasmania tmi grid geodetic has a cell size of 0.001 degrees (approximately 96m). The units are in nanoTesla (or nT). The data used to produce this grid was acquired in 1965 by the TAS Government, and consisted of 22683 line-kilometres of data at 400m line spacing and 150m terrain clearance.""" ;
+    dct:identifier "784007ab-1475-4a06-98d2-bb8683ad7118" ;
+    dct:issued "2025-10-17T04:18:40.564818"^^xsd:dateTime ;
+    dct:language "eng" ;
+    dct:modified "2025-10-17T04:18:40.564825"^^xsd:dateTime ;
+    dct:publisher <https://data.gov.au/organization/91f054ec-d0c3-4d42-a89a-5daa2c7a6818> ;
+    dct:spatial [ a dct:Location ;
+            locn:geometry "POLYGON ((146.0342 -43.6577, 147.1052 -43.6577, 147.1052 -42.1117, 146.0342 -42.1117, 146.0342 -43.6577))"^^gsp:wktLiteral ] ;
+    dct:title "MRTAS SW Tasmania tmi grid geodetic" ;
+    dcat:distribution <https://data.gov.au/dataset/784007ab-1475-4a06-98d2-bb8683ad7118/resource/1be37db7-2670-4d06-88e0-c416dbb42997>,
+        <https://data.gov.au/dataset/784007ab-1475-4a06-98d2-bb8683ad7118/resource/6d86368a-bc64-461a-85a3-88de17765efe>,
+        <https://data.gov.au/dataset/784007ab-1475-4a06-98d2-bb8683ad7118/resource/bf3195b2-8996-40ec-8e99-3d4cfc10f580>,
+        <https://data.gov.au/dataset/784007ab-1475-4a06-98d2-bb8683ad7118/resource/cfc82468-d886-4900-be27-a02709ad178f>,
+        <https://data.gov.au/dataset/784007ab-1475-4a06-98d2-bb8683ad7118/resource/db6df454-5871-4d55-84f7-09eb611943c4>,
+        <https://data.gov.au/dataset/784007ab-1475-4a06-98d2-bb8683ad7118/resource/efb1ea00-0f8c-457d-9a74-e1ce0926017d> ;
+    dcat:keyword "Australia",
+        "EARTH SCIENCES",
+        "Earth sciences",
+        "GADDS2.0",
+        "NCI",
+        "Published_External",
+        "TAS",
+        "TMI",
+        "airborne digital data",
+        "geophysical survey",
+        "geophysics",
+        "grid",
+        "mag",
+        "magnetics",
+        "magnetism",
+        "palaeomagnetism",
+        "raster",
+        "survey 1046",
+        "total magnetic intensity" .
+
+<https://data.gov.au/dataset/784007ab-1475-4a06-98d2-bb8683ad7118/resource/1be37db7-2670-4d06-88e0-c416dbb42997> a dcat:Distribution ;
+    dct:description "The Geophysical Archive Data Delivery System (GADDS2) portal provides HTTP download of geophysics datasets in a number of formats. Point and line datasets are available in NetCDF and ASEG-GDF2. Grid datasets are available in NetCDF, GeoTIFF and ERS." ;
+    dct:format "HTML" ;
+    dct:issued "2025-10-17T04:18:40.569251"^^xsd:dateTime ;
+    dct:modified "2025-10-17T04:18:40.535448"^^xsd:dateTime ;
+    dct:title "File available for download in various formats from the GADDS2 portal" ;
+    dcat:accessURL <https://portal.ga.gov.au/persona/gadds> .
+
+<https://data.gov.au/dataset/784007ab-1475-4a06-98d2-bb8683ad7118/resource/6d86368a-bc64-461a-85a3-88de17765efe> a dcat:Distribution ;
+    dct:description "File download for MRTAS SW Tasmania tmi grid geodetic" ;
+    dct:issued "2025-10-17T04:18:40.569256"^^xsd:dateTime ;
+    dct:modified "2025-10-17T04:18:40.535588"^^xsd:dateTime ;
+    dct:title "MRTAS SW Tasmania tmi grid geodetic file download" ;
+    dcat:accessURL <https://thredds.nci.org.au/thredds/fileServer/iv65/Geoscience_Australia_Geophysics_Reference_Data_Collection/airborne_geophysics/TAS/grid/P1046/P1046-grid-tmi.nc> ;
+    dcat:mediaType "application/x-netcdf" .
+
+<https://data.gov.au/dataset/784007ab-1475-4a06-98d2-bb8683ad7118/resource/bf3195b2-8996-40ec-8e99-3d4cfc10f580> a dcat:Distribution ;
+    dct:description "OPeNDAP web service for MRTAS SW Tasmania tmi grid geodetic" ;
+    dct:format "HTML" ;
+    dct:issued "2025-10-17T04:18:40.569258"^^xsd:dateTime ;
+    dct:modified "2025-10-17T04:18:40.535788"^^xsd:dateTime ;
+    dct:title "MRTAS SW Tasmania tmi grid geodetic OPeNDAP" ;
+    dcat:accessURL <https://thredds.nci.org.au/thredds/dodsC/iv65/Geoscience_Australia_Geophysics_Reference_Data_Collection/airborne_geophysics/TAS/grid/P1046/P1046-grid-tmi.nc.html> .
+
+<https://data.gov.au/dataset/784007ab-1475-4a06-98d2-bb8683ad7118/resource/cfc82468-d886-4900-be27-a02709ad178f> a dcat:Distribution ;
+    dct:description "OGC Web Mapping Service (WMS) for MRTAS SW Tasmania tmi grid geodetic" ;
+    dct:format "WMS" ;
+    dct:issued "2025-10-17T04:18:40.569260"^^xsd:dateTime ;
+    dct:modified "2025-10-17T04:18:40.535882"^^xsd:dateTime ;
+    dct:title "MRTAS SW Tasmania tmi grid geodetic WMS" ;
+    dcat:accessURL <https://thredds.nci.org.au/thredds/wms/iv65/Geoscience_Australia_Geophysics_Reference_Data_Collection/airborne_geophysics/TAS/grid/P1046/P1046-grid-tmi.nc?service=WMS&version=1.3.0&request=GetCapabilities> .
+
+<https://data.gov.au/dataset/784007ab-1475-4a06-98d2-bb8683ad7118/resource/db6df454-5871-4d55-84f7-09eb611943c4> a dcat:Distribution ;
+    dct:description "NetCDF Subsetting Service (NCSS) for MRTAS SW Tasmania tmi grid geodetic" ;
+    dct:format "HTML" ;
+    dct:issued "2025-10-17T04:18:40.569257"^^xsd:dateTime ;
+    dct:modified "2025-10-17T04:18:40.535689"^^xsd:dateTime ;
+    dct:title "MRTAS SW Tasmania tmi grid geodetic NCSS" ;
+    dcat:accessURL <https://thredds.nci.org.au/thredds/ncss/grid/iv65/Geoscience_Australia_Geophysics_Reference_Data_Collection/airborne_geophysics/TAS/grid/P1046/P1046-grid-tmi.nc/dataset.html> .
+
+<https://data.gov.au/dataset/784007ab-1475-4a06-98d2-bb8683ad7118/resource/efb1ea00-0f8c-457d-9a74-e1ce0926017d> a dcat:Distribution ;
+    dct:description "OGC Web Coverage Service (WCS) for MRTAS SW Tasmania tmi grid geodetic" ;
+    dct:format "WCS" ;
+    dct:issued "2025-10-17T04:18:40.569261"^^xsd:dateTime ;
+    dct:modified "2025-10-17T04:18:40.535976"^^xsd:dateTime ;
+    dct:title "MRTAS SW Tasmania tmi grid geodetic WCS" ;
+    dcat:accessURL <https://thredds.nci.org.au/thredds/wcs/iv65/Geoscience_Australia_Geophysics_Reference_Data_Collection/airborne_geophysics/TAS/grid/P1046/P1046-grid-tmi.nc?service=WCS&version=1.0.0&request=GetCapabilities> .
+
+<https://data.gov.au/organization/91f054ec-d0c3-4d42-a89a-5daa2c7a6818> a foaf:Agent ;
+    foaf:mbox "clientservices@ga.gov.au" ;
+    foaf:name "Geoscience Australia Data" .
+

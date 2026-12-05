@@ -1,0 +1,108 @@
+PREFIX adms:   <http://www.w3.org/ns/adms#>
+PREFIX dcat:   <http://www.w3.org/ns/dcat#>
+PREFIX dcatap: <http://data.europa.eu/r5r/>
+PREFIX dct:    <http://purl.org/dc/terms/>
+PREFIX foaf:   <http://xmlns.com/foaf/0.1/>
+PREFIX locn:   <http://www.w3.org/ns/locn#>
+PREFIX prov:   <http://www.w3.org/ns/prov#>
+PREFIX rdf:    <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs:   <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX skos:   <http://www.w3.org/2004/02/skos/core#>
+PREFIX vcard:  <http://www.w3.org/2006/vcard/ns#>
+
+<http://data.europa.eu/88u/distribution/c9f231f7-7c70-44a9-bf59-a3b178764637>
+        rdf:type                      dcat:Distribution;
+        dct:accessRights              <http://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess/noLimitations>;
+        dct:license                   [ rdf:type    dct:LicenseDocument;
+                                        rdfs:label  "Use constraints: Data can be used freely given that the source is cited (following creative commons license CC-BY). The source should be cited as: “HELCOM HOLAS 3 Dataset (2023)\""@en
+                                      ];
+        dct:title                     "Wycieki ropy wpływające na środowisko morskie HOLAS 3 DATA"@pl-t-en-t0-mtec , "Scarichi di petrolio che influenzano i risultati dell'ambiente marino HOLAS 3 DATI"@it-t-en-t0-mtec , "Descargar Resultados de derrames de petróleo que afectan al medio marino HOLAS 3 DATOS"@es-t-en-t0-mtec , "Download Oliespild, der påvirker havmiljøet HOLAS 3 DATA"@da-t-en-t0-mtec , "Preuzmi Naftne izljeve koji utječu na rezultate morskog okoliša HOLAS 3 DATA"@hr-t-en-t0-mtec , "Lataa Meriympäristöön vaikuttavat öljypilvet HOLAS 3 DATA"@fi-t-en-t0-mtec , "Íoslódáil Ola-spills a théann i bhfeidhm ar an timpeallacht mhuirí torthaí HOLAS 3 DATA"@ga-t-en-t0-mtec , "Завантажити Нафторозливи, що впливають на морське середовище, результати HOLAS 3 ДАНІ"@uk-t-en-t0-mtec , "Download Oil-spills affecting the marine environment results HOLAS 3 DATA"@en , "Letöltés Olaj-spills befolyásoló tengeri környezet eredmények HOLAS 3 ADATOK"@hu-t-en-t0-mtec , "Stiahnuť Olejové úlomky ovplyvňujúce výsledky morského prostredia HOLAS 3 DATA"@sk-t-en-t0-mtec , "Κατεβάστε τα αποτελέσματα των πετρελαιοκηλίδων που επηρεάζουν το θαλάσσιο περιβάλλον"@el-t-en-t0-mtec , "Download Olielekken die van invloed zijn op het mariene milieu HOLAS 3 GEGEVENS"@nl-t-en-t0-mtec , "Herunterladen Ölverschmutzungen, die Auswirkungen auf die Meeresumwelt haben HOLAS 3 DATEN"@de-t-en-t0-mtec , "Stáhnout Ropné toky ovlivňující výsledky mořského prostředí HOLAS 3 DATA"@cs-t-en-t0-mtec , "Naložite Oil-spills, ki vplivajo na morsko okolje rezultati HOLAS 3 PODATKI"@sl-t-en-t0-mtec , "Descarca Vaporii de petrol care afecteaza rezultatele mediului marin HOLAS 3 DATA"@ro-t-en-t0-mtec , "Ladda ner Oljespill som påverkar marina miljöresultat HOLAS 3 DATA"@sv-t-en-t0-mtec , "Atsisiųsti Naftos išsiliejimai, veikiantys jūros aplinką HOLAS 3 DATA"@lt-t-en-t0-mtec , "Download It-tixrid taż-żejt li jaffettwa r-riżultati tal-ambjent tal-baħar HOLAS 3 DATA"@mt-t-en-t0-mtec , "Lejupielādēt Eļļas tabletes, kas ietekmē jūras vides rezultātus HOLAS 3 DATA"@lv-t-en-t0-mtec , "Изтегляне Нефтени разливи, влияещи върху морската среда Резултати от HOLAS 3 ДАННИ"@bg-t-en-t0-mtec , "Télécharger Résultats des déversements d'hydrocarbures affectant le milieu marin HOLAS 3 DATA"@fr-t-en-t0-mtec , "Descarregar Derrames de petróleo que afetam os resultados do ambiente marinho HOLAS 3 DADOS"@pt-t-en-t0-mtec , "Lae alla merekeskkonda mõjutavad õlipillid HOLAS 3 DATA"@et-t-en-t0-mtec;
+        adms:representationTechnique  <http://inspire.ec.europa.eu/metadata-codelist/SpatialRepresentationType/vector>;
+        dcat:accessURL                <https://maps.helcom.fi/website/MADS/download/?id=02c83f91-19df-46cd-b832-23e35f838620> .
+
+<http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/pointOfContact>
+        rdf:type  dcat:Role .
+
+<https://maps.helcom.fi/website/mapservice/?datasetID=02c83f91-19df-46cd-b832-23e35f838620>
+        rdf:type   foaf:Document;
+        dct:title  "View Oil-spills affecting the marine environment results HOLAS 3 data"@en .
+
+<http://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess/noLimitations>
+        rdf:type  dct:RightsStatement .
+
+<http://publications.europa.eu/resource/authority/language/ENG>
+        rdf:type  dct:LinguisticSystem .
+
+<http://www.opengis.net/def/crs/EPSG/0/3035>
+        rdf:type  dct:Standard;
+        dct:type  <http://inspire.ec.europa.eu/metadata-codelist/SpatialReferenceSystem> .
+
+<http://data.europa.eu/88u/dataset/02c83f91-19df-46cd-b832-23e35f838620>
+        rdf:type                      dcat:Dataset;
+        <http://data.europa.eu/930/referenceSystem>
+                <http://www.opengis.net/def/crs/EPSG/0/3035>;
+        <http://data.europa.eu/930/resourceType>
+                <http://inspire.ec.europa.eu/metadata-codelist/ResourceType/dataset>;
+        <http://data.europa.eu/930/topicCategory>
+                <http://inspire.ec.europa.eu/metadata-codelist/TopicCategory/environment>;
+        dcatap:applicableLegislation  <http://data.europa.eu/eli/dir/2007/2/oj>;
+        dct:created                   "2023-03-23"^^<http://www.w3.org/2001/XMLSchema#date>;
+        dct:description               "Този набор от данни съдържа основни данни за показателите, разработени в рамките на Третата цялостна оценка на здравето на екосистемите в Балтийско море (HOLAS 3) на HELCOM."@bg-t-en-t0-mtec , "Tento súbor údajov obsahuje údaje o hlavných ukazovateľoch vypracované v rámci tretieho holistického posúdenia zdravia ekosystému Baltského mora (HOLAS 3) komisie HELCOM."@sk-t-en-t0-mtec , "Dette datasæt indeholder centrale indikatordata, der er udviklet inden for rammerne af HELCOM's tredje holistiske vurdering af Østersøens økosystems sundhed (HOLAS 3)."@da-t-en-t0-mtec , "Cet ensemble de données contient des données d’indicateurs de base élaborées dans le cadre de la troisième évaluation holistique de la santé des écosystèmes de la mer Baltique (HOLAS 3) réalisée par HELCOM."@fr-t-en-t0-mtec , "Dan is-sett ta’ data fih data ewlenija tal-indikaturi żviluppata taħt it-Tielet Valutazzjoni Olistika tal-HELCOM tas-Saħħa tal-Ekosistema tal-Baħar Baltiku (HOLAS 3)."@mt-t-en-t0-mtec , "Tá croíshonraí táscaire sa tacar sonraí seo a forbraíodh faoin Tríú Measúnú Iomlánach HELCOM ar Shláinte Éiceachórais Mhuir Bhailt (HOLAS 3)."@ga-t-en-t0-mtec , "Este conjunto de dados contém dados dos indicadores principais desenvolvidos no âmbito da terceira avaliação holística da saúde dos ecossistemas do mar Báltico (HOLAS 3) da HELCOM."@pt-t-en-t0-mtec , "Tento soubor údajů obsahuje základní údaje o ukazatelích vypracované v rámci třetího komplexního posouzení zdraví ekosystémů v Baltském moři (HOLAS 3) vypracovaného Helsinskou komisí."@cs-t-en-t0-mtec , "Este conjunto de datos contiene datos de indicadores básicos desarrollados en el marco de la tercera evaluación holística de HELCOM sobre la salud de los ecosistemas del mar Báltico (HOLAS 3)."@es-t-en-t0-mtec , "Цей набір даних містить основні індикаторні дані, розроблені в рамках Третьої цілісної оцінки здоров'я екосистем Балтійського моря HELCOM (HOLAS 3)."@uk-t-en-t0-mtec , "Dieser Datensatz enthält Kernindikatordaten, die im Rahmen der HELCOM Third Holistic Assessment of the Ecosystem Health of the Baltic Sea (HOLAS 3) entwickelt wurden."@de-t-en-t0-mtec , "Ten zbiór danych zawiera podstawowe dane dotyczące wskaźników opracowane w ramach HELCOM Third Holistic Assessment of the Ecosystem Health of the Baltic Sea (HOLAS 3)."@pl-t-en-t0-mtec , "Ovaj skup podataka sadržava osnovne podatke o pokazateljima izrađene u okviru Treće sveobuhvatne procjene zdravlja ekosustava Baltičkog mora HELCOM-a (HOLAS 3)."@hr-t-en-t0-mtec , "Šī datu kopa satur pamatrādītāju datus, kas izstrādāti saskaņā ar HELCOM Trešo holistisko novērtējumu par Baltijas jūras ekosistēmu veselību (HOLAS 3)."@lv-t-en-t0-mtec , "This dataset contains core indicator data developed under the HELCOM Third Holistic Assessment of the Ecosystem Health of the Baltic Sea (HOLAS 3)."@en , "Detta dataset innehåller centrala indikatordata som tagits fram inom ramen för Helcoms tredje holistiska bedömning av Östersjöns ekosystemhälsa (HOLAS 3)."@sv-t-en-t0-mtec , "Acest set de date conține date privind indicatorii de bază elaborate în cadrul celei de a treia evaluări holistice a sănătății ecosistemelor din Marea Baltică (HOLAS 3)."@ro-t-en-t0-mtec , "Deze dataset bevat kernindicatorgegevens die zijn ontwikkeld in het kader van de derde holistische evaluatie van het ecosysteem voor de gezondheid van de Oostzee (HELCOM Third Holistic Assessment of the Ecosystem Health of the Baltic Sea, HOLAS 3)."@nl-t-en-t0-mtec , "Šiame duomenų rinkinyje pateikiami pagrindinių rodiklių duomenys, parengti pagal HELCOM trečiąjį holistinį Baltijos jūros ekosistemų būklės vertinimą (HOLAS 3)."@lt-t-en-t0-mtec , "Ta nabor podatkov vsebuje podatke o glavnih kazalnikih, razvite v okviru tretje celovite ocene zdravja ekosistemov Baltskega morja, ki jo je pripravil HELCOM (HOLAS 3)."@sl-t-en-t0-mtec , "Tämä tietoaineisto sisältää keskeiset indikaattoritiedot, jotka on kehitetty Itämeren ekosysteemien terveyttä koskevan HELCOMin kolmannen kokonaisvaltaisen arvioinnin (HOLAS 3) yhteydessä."@fi-t-en-t0-mtec , "See andmekogum sisaldab põhinäitajate andmeid, mis on välja töötatud HELCOMi Läänemere ökosüsteemi tervise kolmanda tervikliku hindamise (HOLAS 3) raames."@et-t-en-t0-mtec , "Αυτό το σύνολο δεδομένων περιέχει δεδομένα βασικών δεικτών που αναπτύχθηκαν στο πλαίσιο της τρίτης ολιστικής αξιολόγησης της HELCOM για την υγεία των οικοσυστημάτων της Βαλτικής Θάλασσας (HOLAS 3)."@el-t-en-t0-mtec , "Questa serie di dati contiene i dati degli indicatori fondamentali elaborati nell'ambito della terza valutazione olistica HELCOM della salute dell'ecosistema del Mar Baltico (HOLAS 3)."@it-t-en-t0-mtec , "Ez az adatkészlet a Balti-tenger ökoszisztéma-egészségének HELCOM harmadik holisztikus értékelése (HOLAS 3) keretében kidolgozott alapvető mutatóadatokat tartalmazza."@hu-t-en-t0-mtec;
+        dct:language                  <http://publications.europa.eu/resource/authority/language/ENG>;
+        dct:provenance                [ rdf:type    dct:ProvenanceStatement;
+                                        rdfs:label  "The dataset was created in order to update the information for the indicator under HOLAS 3. Following a data call submitted to Contracting Parties in April 2021. HELCOM HOLAS III Data call covers all current regular monitoring data reporting as well as supplemental data that is required for the State of the Baltic Sea report."@en
+                                      ];
+        dct:spatial                   [ rdf:type   dct:Location;
+                                        dcat:bbox  "POLYGON((7.530661 66.438436,33.849351 66.438436,33.849351 52.45589,7.530661 52.45589,7.530661 66.438436))"^^<http://www.opengis.net/ont/geosparql#wktLiteral>
+                                      ];
+        dct:temporal                  [ rdf:type        dct:PeriodOfTime;
+                                        dcat:endDate    "2021-12-31"^^<http://www.w3.org/2001/XMLSchema#date>;
+                                        dcat:startDate  "2016-01-01"^^<http://www.w3.org/2001/XMLSchema#date>
+                                      ];
+        dct:title                     "Ropné ložiská ovplyvňujúce morské prostredie HOLAS 3 DATA"@sk-t-en-t0-mtec , "Oliespild, der påvirker havmiljøet HOLAS 3 DATA"@da-t-en-t0-mtec , "Oil-spills affecting the marine environment results HOLAS 3 DATA"@en , "Naftne izljeve koji utječu na morski okoliš, rezultati HOLAS 3 DATA"@hr-t-en-t0-mtec , "Meriympäristöön vaikuttavat öljypilvet HOLAS 3 TIEDOT"@fi-t-en-t0-mtec , "Eļļas tabletes, kas ietekmē jūras vidi rezultāti HOLAS 3 DATA"@lv-t-en-t0-mtec , "Resultados de los derrames de petróleo que afectan al medio marino HOLAS 3 DATOS"@es-t-en-t0-mtec , "Нафторозливи, що впливають на морське середовище, результати HOLAS 3 ДАНІ"@uk-t-en-t0-mtec , "Efectele scurgerilor de petrol asupra mediului marin HOLAS 3 DATA"@ro-t-en-t0-mtec , "Merekeskkonda mõjutavate naftareostuste tulemused HOLAS 3 DATA"@et-t-en-t0-mtec , "Wycieki ropy wpływające na środowisko morskie HOLAS 3 DATA"@pl-t-en-t0-mtec , "Torthaí ola-spills a théann i bhfeidhm ar an timpeallacht mhuirí HOLAS 3 DATA"@ga-t-en-t0-mtec , "Derramamentos de petróleo que afectam o meio marinho resultados HOLAS 3 DADOS"@pt-t-en-t0-mtec , "It-tixrid taż-żejt li jaffettwa l-ambjent tal-baħar jirriżulta f'HOLAS 3 DATA"@mt-t-en-t0-mtec , "Olielekkages die van invloed zijn op het mariene milieu resultaten HOLAS 3 GEGEVENS"@nl-t-en-t0-mtec , "Risultati delle fuoriuscite di petrolio che incidono sull'ambiente marino HOLAS 3 DATI"@it-t-en-t0-mtec , "Oljeutsläpp som påverkar den marina miljön HOLAS 3 DATA"@sv-t-en-t0-mtec , "Posledice razlitja nafte, ki vplivajo na morsko okolje HOLAS 3 DATA"@sl-t-en-t0-mtec , "Ropné skvrny ovlivňující mořské prostředí - výsledky HOLAS 3 DATA"@cs-t-en-t0-mtec , "Auswirkungen von Ölverschmutzungen auf die Meeresumwelt HOLAS 3 DATEN"@de-t-en-t0-mtec , "Αποτελέσματα πετρελαιοκηλίδων που επηρεάζουν το θαλάσσιο περιβάλλον ΣΤΟΙΧΕΙΑ"@el-t-en-t0-mtec , "Résultats des déversements d'hydrocarbures affectant le milieu marin HOLAS 3 DATA"@fr-t-en-t0-mtec , "Нефтените разливи, засягащи морската среда, водят до HOLAS 3 ДАННИ"@bg-t-en-t0-mtec , "A tengeri környezetet érintő olajkiömlések eredményei HOLAS 3 ADATOK"@hu-t-en-t0-mtec , "Naftos išsiliejimų, turinčių įtakos jūros aplinkai, rezultatai HOLAS 3 DATA"@lt-t-en-t0-mtec;
+        dcat:contactPoint             [ rdf:type          vcard:Organization;
+                                        vcard:fn          "HELCOM Secretariat";
+                                        vcard:hasAddress  [ rdf:type  vcard:Address ];
+                                        vcard:hasEmail    <mailto:data@helcom.fi>
+                                      ];
+        dcat:distribution             <http://data.europa.eu/88u/distribution/c9f231f7-7c70-44a9-bf59-a3b178764637>;
+        dcat:keyword                  "MADS"@en , "Core indicator"@en , "HOLAS3"@en;
+        dcat:theme                    <http://publications.europa.eu/resource/authority/data-theme/ENVI>;
+        dcat:theme                    [ rdf:type        skos:Concept;
+                                        skos:inScheme   [ rdf:type    skos:ConceptScheme;
+                                                          dct:issued  "2018-08-16"^^<http://www.w3.org/2001/XMLSchema#date>;
+                                                          dct:title   "GEMET"@en
+                                                        ];
+                                        skos:prefLabel  "oil spill"
+                                      ];
+        dcat:theme                    [ rdf:type        skos:Concept;
+                                        skos:inScheme   [ rdf:type    skos:ConceptScheme;
+                                                          dct:issued  "2008-06-01"^^<http://www.w3.org/2001/XMLSchema#date>;
+                                                          dct:title   "GEMET - INSPIRE themes, version 1.0"@en
+                                                        ];
+                                        skos:prefLabel  "Oceanographic geographical features"
+                                      ];
+        prov:qualifiedAttribution     [ rdf:type      prov:Attribution;
+                                        dcat:hadRole  <http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/pointOfContact>;
+                                        prov:agent    [ rdf:type      foaf:Organization;
+                                                        locn:address  [ rdf:type  locn:Address ];
+                                                        foaf:mbox     <mailto:data@helcom.fi>;
+                                                        foaf:name     "HELCOM Secretariat"
+                                                      ]
+                                      ];
+        prov:wasUsedBy                [ rdf:type                   prov:Activity;
+                                        prov:generated             [ rdf:type         prov:Entity;
+                                                                     dct:description  ""@en;
+                                                                     dct:type         <http://inspire.ec.europa.eu/metadata-codelist/DegreeOfConformity/notEvaluated>
+                                                                   ];
+                                        prov:qualifiedAssociation  [ rdf:type      prov:Association;
+                                                                     prov:hadPlan  [ rdf:type             prov:Plan;
+                                                                                     prov:wasDerivedFrom  <http://data.europa.eu/eli/reg/2010/1089>
+                                                                                   ]
+                                                                   ]
+                                      ];
+        foaf:isPrimaryTopicOf         [] ;
+        foaf:page                     <https://maps.helcom.fi/website/mapservice/?datasetID=02c83f91-19df-46cd-b832-23e35f838620> .
+
+<http://data.europa.eu/eli/reg/2010/1089>
+        rdf:type  prov:Entity .

@@ -1,0 +1,61 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix ns1: <http://www.w3.org/ns/adms#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://publications.europa.eu/resource/authority/access-right/PUBLIC> a dcterms:RightsStatement .
+
+<https://dados.gov.pt/datasets/687086728c1cd0da8663311e?resource_id=4ef9c78a-ed20-4aad-9f0b-a9745991fe69> a dcat:Distribution ;
+    dcterms:description "Metainfo em formato json" ;
+    dcterms:format "json" ;
+    dcterms:identifier "4ef9c78a-ed20-4aad-9f0b-a9745991fe69" ;
+    dcterms:issued "2026-07-16T21:32:20.062000"^^xsd:dateTime ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-07-16T21:32:20.062000"^^xsd:dateTime ;
+    dcterms:title "Metainfo (JSON)" ;
+    dcat:accessURL <https://dados.gov.pt/api/1/datasets/r/4ef9c78a-ed20-4aad-9f0b-a9745991fe69> ;
+    dcat:downloadURL <https://www.ine.pt/ine/json_indicador/pindicaMeta.jsp?varcd=0001945&lang=PT> .
+
+<https://dados.gov.pt/datasets/687086728c1cd0da8663311e?resource_id=7b7f335b-5c26-4b3e-8e62-0376af5ad419> a dcat:Distribution ;
+    dcterms:description "Dataset em formato json" ;
+    dcterms:format "json" ;
+    dcterms:identifier "7b7f335b-5c26-4b3e-8e62-0376af5ad419" ;
+    dcterms:issued "2026-07-16T21:32:20.062000"^^xsd:dateTime ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-07-16T21:32:20.062000"^^xsd:dateTime ;
+    dcterms:title "Dados (JSON)" ;
+    dcat:accessURL <https://dados.gov.pt/api/1/datasets/r/7b7f335b-5c26-4b3e-8e62-0376af5ad419> ;
+    dcat:downloadURL <https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0001945&lang=PT> .
+
+<https://dados.gov.pt/organizations/5ae97fa2c8d8c915d5faa3c0> a foaf:Organization ;
+    rdfs:label "Instituto Nacional de Estatística" ;
+    foaf:homepage <https://www.ine.pt> ;
+    foaf:name "Instituto Nacional de Estatística" .
+
+<https://www.ine.pt/xurl/indx/0001945> a dcat:Dataset ;
+    dcterms:accessRights <http://publications.europa.eu/resource/authority/access-right/PUBLIC> ;
+    dcterms:accrualPeriodicity <http://purl.org/cld/freq/monthly> ;
+    dcterms:created "2026-02-11T10:21:21.542000"^^xsd:dateTime ;
+    dcterms:description """Índice de emprego na construção e obras públicas - bruto (Taxa de variação mensal - Base 2005 - %); Mensal - INE, Índices de volume de negócios e emprego (Base 2005)
+https://www.ine.pt/xurl/indx/0001945""" ;
+    dcterms:identifier "ine:0001945" ;
+    dcterms:modified "2013-11-15T00:00:00"^^xsd:dateTime ;
+    dcterms:publisher <https://dados.gov.pt/organizations/5ae97fa2c8d8c915d5faa3c0> ;
+    dcterms:title "Índice de emprego na construção e obras públicas - bruto (Taxa de variação mensal - Base 2005 - %)" ;
+    ns1:identifier [ a ns1:Identifier ;
+            dcterms:creator "dados.gov - Plataforma aberta de dados abertos da Administração Pública" ;
+            skos:notation "https://dados.gov.pt/datasets/687086728c1cd0da8663311e" ] ;
+    dcat:distribution <https://dados.gov.pt/datasets/687086728c1cd0da8663311e?resource_id=4ef9c78a-ed20-4aad-9f0b-a9745991fe69>,
+        <https://dados.gov.pt/datasets/687086728c1cd0da8663311e?resource_id=7b7f335b-5c26-4b3e-8e62-0376af5ad419> ;
+    dcat:keyword "2005",
+        "conjuntura",
+        "emprego",
+        "indice",
+        "ine",
+        "mercado-de-trabalho",
+        "www-ine-pt" ;
+    dcat:landingPage <https://www.ine.pt/xurl/indx/0001945> .
+

@@ -1,0 +1,111 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://dados.gov.pt/datasets/6a20ea41ae4ce232bbf3000b> a dcat:Dataset ;
+    dcterms:accessRights <http://publications.europa.eu/resource/authority/access-right/PUBLIC> ;
+    dcterms:accrualPeriodicity <http://publications.europa.eu/resource/authority/frequency/UNKNOWN> ;
+    dcterms:created "2026-03-09T00:00:00"^^xsd:dateTime ;
+    dcterms:description "Estabelecimentos Escolares Dados geográficos de Estabelecimentos Escolares do município de Cascais. Fonte: GeoCascais - https://geocascais.cascais.pt/ Projeção cartográfica: WGS84 (EPSG:4326)" ;
+    dcterms:identifier "6a20ea41ae4ce232bbf3000b" ;
+    dcterms:publisher <https://dados.gov.pt/organizations/5ae9d111c8d8c9726d2cdbdf> ;
+    dcterms:title "Estabelecimentos Escolares" ;
+    dcat:distribution <https://dados.gov.pt/datasets/6a20ea41ae4ce232bbf3000b?resource_id=1a610480-019d-4fdd-a972-096bee370a84>,
+        <https://dados.gov.pt/datasets/6a20ea41ae4ce232bbf3000b?resource_id=232dc986-8e55-4daf-b222-62ac9e21b95f>,
+        <https://dados.gov.pt/datasets/6a20ea41ae4ce232bbf3000b?resource_id=a19471f9-07c5-4864-928b-52d4b1b558b5>,
+        <https://dados.gov.pt/datasets/6a20ea41ae4ce232bbf3000b?resource_id=b28332fa-5622-4915-9f14-c3f88e10a2ab>,
+        <https://dados.gov.pt/datasets/6a20ea41ae4ce232bbf3000b?resource_id=b7b1fef2-960c-4934-a912-92f026ffd000>,
+        <https://dados.gov.pt/datasets/6a20ea41ae4ce232bbf3000b?resource_id=bde9f001-2bc9-4879-afa2-3bc5b8ccffa0>,
+        <https://dados.gov.pt/datasets/6a20ea41ae4ce232bbf3000b?resource_id=e6c2d611-3324-470d-b894-601d76b9e884> ;
+    dcat:keyword "dadosabertos-cascais-pt",
+        "educacao",
+        "ensino",
+        "equipamentos-escolares" ;
+    dcat:landingPage <https://geocascais.cascais.pt/> .
+
+<http://publications.europa.eu/resource/authority/access-right/PUBLIC> a dcterms:RightsStatement .
+
+<https://dados.gov.pt/datasets/6a20ea41ae4ce232bbf3000b?resource_id=1a610480-019d-4fdd-a972-096bee370a84> a dcat:Distribution ;
+    dcterms:description "Dados geográficos em formato JSON (WGS84)" ;
+    dcterms:format "json" ;
+    dcterms:identifier "1a610480-019d-4fdd-a972-096bee370a84" ;
+    dcterms:issued "2026-03-09T00:00:00"^^xsd:dateTime ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-04T00:00:00"^^xsd:dateTime ;
+    dcterms:title "Estabelecimento Escolar Público - JSON" ;
+    dcat:accessURL <https://dados.gov.pt/api/1/datasets/r/1a610480-019d-4fdd-a972-096bee370a84> ;
+    dcat:downloadURL <https://dadosabertos.cascais.pt/dataset/fe0f4605-d89e-49c2-8ce0-8386ddd85f99/resource/1a610480-019d-4fdd-a972-096bee370a84/download/geocascais-estabelecimentoescolar_20261204_171132.json> .
+
+<https://dados.gov.pt/datasets/6a20ea41ae4ce232bbf3000b?resource_id=232dc986-8e55-4daf-b222-62ac9e21b95f> a dcat:Distribution ;
+    dcterms:description "Dados geográficos em formato GeoPackage (WGS84)" ;
+    dcterms:format "gpkg" ;
+    dcterms:identifier "232dc986-8e55-4daf-b222-62ac9e21b95f" ;
+    dcterms:issued "2026-03-09T00:00:00"^^xsd:dateTime ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-04T00:00:00"^^xsd:dateTime ;
+    dcterms:title "Estabelecimento Escolar Público - GeoPackage" ;
+    dcat:accessURL <https://dados.gov.pt/api/1/datasets/r/232dc986-8e55-4daf-b222-62ac9e21b95f> ;
+    dcat:downloadURL <https://dadosabertos.cascais.pt/dataset/fe0f4605-d89e-49c2-8ce0-8386ddd85f99/resource/232dc986-8e55-4daf-b222-62ac9e21b95f/download/geocascais-estabelecimentoescolar_20261204_171132.gpkg> .
+
+<https://dados.gov.pt/datasets/6a20ea41ae4ce232bbf3000b?resource_id=a19471f9-07c5-4864-928b-52d4b1b558b5> a dcat:Distribution ;
+    dcterms:description "Dados geográficos em formato KML (WGS84)" ;
+    dcterms:format "kml" ;
+    dcterms:identifier "a19471f9-07c5-4864-928b-52d4b1b558b5" ;
+    dcterms:issued "2026-03-09T00:00:00"^^xsd:dateTime ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-04T00:00:00"^^xsd:dateTime ;
+    dcterms:title "Estabelecimento Escolar Público - KML" ;
+    dcat:accessURL <https://dados.gov.pt/api/1/datasets/r/a19471f9-07c5-4864-928b-52d4b1b558b5> ;
+    dcat:downloadURL <https://dadosabertos.cascais.pt/dataset/fe0f4605-d89e-49c2-8ce0-8386ddd85f99/resource/a19471f9-07c5-4864-928b-52d4b1b558b5/download/geocascais-estabelecimentoescolar_20261204_171132.kml> .
+
+<https://dados.gov.pt/datasets/6a20ea41ae4ce232bbf3000b?resource_id=b28332fa-5622-4915-9f14-c3f88e10a2ab> a dcat:Distribution ;
+    dcterms:description "Dados geográficos em formato DXF (WGS84)" ;
+    dcterms:format "dxf" ;
+    dcterms:identifier "b28332fa-5622-4915-9f14-c3f88e10a2ab" ;
+    dcterms:issued "2026-03-09T00:00:00"^^xsd:dateTime ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-04T00:00:00"^^xsd:dateTime ;
+    dcterms:title "Estabelecimento Escolar Público - DXF" ;
+    dcat:accessURL <https://dados.gov.pt/api/1/datasets/r/b28332fa-5622-4915-9f14-c3f88e10a2ab> ;
+    dcat:downloadURL <https://dadosabertos.cascais.pt/dataset/fe0f4605-d89e-49c2-8ce0-8386ddd85f99/resource/b28332fa-5622-4915-9f14-c3f88e10a2ab/download/geocascais-estabelecimentoescolar_20261204_171132.dxf> .
+
+<https://dados.gov.pt/datasets/6a20ea41ae4ce232bbf3000b?resource_id=b7b1fef2-960c-4934-a912-92f026ffd000> a dcat:Distribution ;
+    dcterms:description "Dados geográficos em formato GeoJSON (WGS84)" ;
+    dcterms:format "geojson" ;
+    dcterms:identifier "b7b1fef2-960c-4934-a912-92f026ffd000" ;
+    dcterms:issued "2026-03-09T00:00:00"^^xsd:dateTime ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-04T00:00:00"^^xsd:dateTime ;
+    dcterms:title "Estabelecimento Escolar Público - GeoJSON" ;
+    dcat:accessURL <https://dados.gov.pt/api/1/datasets/r/b7b1fef2-960c-4934-a912-92f026ffd000> ;
+    dcat:downloadURL <https://dadosabertos.cascais.pt/dataset/fe0f4605-d89e-49c2-8ce0-8386ddd85f99/resource/b7b1fef2-960c-4934-a912-92f026ffd000/download/geocascais-estabelecimentoescolar_20261204_171132.geojson> .
+
+<https://dados.gov.pt/datasets/6a20ea41ae4ce232bbf3000b?resource_id=bde9f001-2bc9-4879-afa2-3bc5b8ccffa0> a dcat:Distribution ;
+    dcterms:description "Dados geográficos em formato Shapefile (WGS84)" ;
+    dcterms:format "shp" ;
+    dcterms:identifier "bde9f001-2bc9-4879-afa2-3bc5b8ccffa0" ;
+    dcterms:issued "2026-03-09T00:00:00"^^xsd:dateTime ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-04T00:00:00"^^xsd:dateTime ;
+    dcterms:title "Estabelecimento Escolar Público - Shapefile" ;
+    dcat:accessURL <https://dados.gov.pt/api/1/datasets/r/bde9f001-2bc9-4879-afa2-3bc5b8ccffa0> ;
+    dcat:downloadURL <https://dadosabertos.cascais.pt/dataset/fe0f4605-d89e-49c2-8ce0-8386ddd85f99/resource/bde9f001-2bc9-4879-afa2-3bc5b8ccffa0/download/geocascais-estabelecimentoescolar_20261204_171132.zip> .
+
+<https://dados.gov.pt/datasets/6a20ea41ae4ce232bbf3000b?resource_id=e6c2d611-3324-470d-b894-601d76b9e884> a dcat:Distribution ;
+    dcterms:description "Dados geográficos em formato CSV (WGS84)" ;
+    dcterms:format "csv" ;
+    dcterms:identifier "e6c2d611-3324-470d-b894-601d76b9e884" ;
+    dcterms:issued "2026-03-09T00:00:00"^^xsd:dateTime ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-04T00:00:00"^^xsd:dateTime ;
+    dcterms:title "Estabelecimento Escolar Público - CSV" ;
+    dcat:accessURL <https://dados.gov.pt/api/1/datasets/r/e6c2d611-3324-470d-b894-601d76b9e884> ;
+    dcat:downloadURL <https://dadosabertos.cascais.pt/dataset/fe0f4605-d89e-49c2-8ce0-8386ddd85f99/resource/e6c2d611-3324-470d-b894-601d76b9e884/download/geocascais-estabelecimentoescolar_20261204_171132.csv> .
+
+<https://dados.gov.pt/organizations/5ae9d111c8d8c9726d2cdbdf> a foaf:Organization ;
+    rdfs:label "Câmara Municipal de Cascais" ;
+    foaf:homepage <http://www.cascais.pt> ;
+    foaf:name "Câmara Municipal de Cascais" .
+

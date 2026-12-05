@@ -1,0 +1,169 @@
+PREFIX adms:   <http://www.w3.org/ns/adms#>
+PREFIX dcat:   <http://www.w3.org/ns/dcat#>
+PREFIX dcatap: <http://data.europa.eu/r5r/>
+PREFIX dct:    <http://purl.org/dc/terms/>
+PREFIX dqv:    <http://www.w3.org/ns/dqv#>
+PREFIX foaf:   <http://xmlns.com/foaf/0.1/>
+PREFIX locn:   <http://www.w3.org/ns/locn#>
+PREFIX prov:   <http://www.w3.org/ns/prov#>
+PREFIX rdf:    <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs:   <http://www.w3.org/2000/01/rdf-schema#>
+
+<http://data.europa.eu/88u/distribution/0a70290b-9436-485a-88fa-582ee803c606>
+        rdf:type                      dcat:Distribution;
+        dct:accessRights              <http://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess/noLimitations>;
+        dct:description               "WFD Stazzjonijiet ta' monitoraġġ - Baħar Baltiku"@mt-t-en-t0-mtec , "Станции за мониторинг по РДВ — Балтийско море"@bg-t-en-t0-mtec , "KRW-monitoringstations - Oostzee"@nl-t-en-t0-mtec , "Stacje monitorowania RDW – Morze Bałtyckie"@pl-t-en-t0-mtec , "Estações de monitorização da DQA - Mar Báltico"@pt-t-en-t0-mtec , "Stations de surveillance de la DCE - Mer Baltique"@fr-t-en-t0-mtec , "Stații de monitorizare DCA - Marea Baltică"@ro-t-en-t0-mtec , "Станції моніторингу WFD - Балтійське море"@uk-t-en-t0-mtec , "Monitorovacie stanice podľa rámcovej smernice o vode – Baltské more"@sk-t-en-t0-mtec , "Σταθμοί παρακολούθησης ΟΠΥ - Βαλτική Θάλασσα"@el-t-en-t0-mtec , "A víz-keretirányelv szerinti megfigyelőállomások – Balti-tenger"@hu-t-en-t0-mtec , "Stazioni di monitoraggio della direttiva quadro sulle acque - Mar Baltico"@it-t-en-t0-mtec , "Veepoliitika raamdirektiivi seirejaamad – Läänemeri"@et-t-en-t0-mtec , "WFD Monitoring stations - Baltic Sea"@en , "Stáisiúin faireacháin WFD - Muir Bhailt"@ga-t-en-t0-mtec , "VPD Stebėjimo stotys - Baltijos jūra"@lt-t-en-t0-mtec , "Postaje za praćenje Okvirne direktive o vodama – Baltičko more"@hr-t-en-t0-mtec , "VRD-overvågningsstationer - Østersøen"@da-t-en-t0-mtec , "Övervakningsstationer för vattendirektivet – Östersjön"@sv-t-en-t0-mtec , "Vesipolitiikan puitedirektiivin seuranta-asemat - Itämeri"@fi-t-en-t0-mtec , "Postaje za spremljanje iz okvirne direktive o vodah – Baltsko morje"@sl-t-en-t0-mtec , "ŪPD monitoringa stacijas Baltijas jūrā"@lv-t-en-t0-mtec , "Estaciones de vigilancia de la DMA - Mar Báltico"@es-t-en-t0-mtec , "WRRL-Überwachungsstationen - Ostsee"@de-t-en-t0-mtec , "Monitorovací stanice rámcové směrnice o vodě – Baltské moře"@cs-t-en-t0-mtec;
+        dct:format                    <http://publications.europa.eu/resource/authority/file-type/SHP>;
+        dct:issued                    "2024-06-26"^^<http://www.w3.org/2001/XMLSchema#date>;
+        dct:license                   <https://creativecommons.org/licenses/by/4.0/>;
+        dct:license                   [ rdf:type    dct:LicenseDocument;
+                                        rdfs:label  "License"@en
+                                      ];
+        dct:modified                  "2024-06-26"^^<http://www.w3.org/2001/XMLSchema#date>;
+        adms:representationTechnique  <http://inspire.ec.europa.eu/metadata-codelist/SpatialRepresentationType/vector>;
+        dcat:accessURL                <https://inspire-geoportal.lt/resources/atom/asis/data/AAA/12.01_WaterFrameworkDirective_MonitoringStations_BalticSea.zip> .
+
+<http://data.europa.eu/88u/distribution/b82378a9-7e68-466a-98af-2a115800b96c>
+        rdf:type                      dcat:Distribution;
+        dct:accessRights              <http://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess/noLimitations>;
+        dct:description               "WRRL-Überwachungsstationen - Flüsse und Seen"@de-t-en-t0-mtec , "WFD Nadzorne postaje - rijeke i jezera"@hr-t-en-t0-mtec , "Veepoliitika raamdirektiivi kohased seirejaamad – jõed ja järved"@et-t-en-t0-mtec , "WFD Stazzjonijiet ta' monitoraġġ - xmajjar u lagi"@mt-t-en-t0-mtec , "VPD Stebėjimo stotys - upės ir ežerai"@lt-t-en-t0-mtec , "Övervakningsstationer för vattendirektivet – floder och sjöar"@sv-t-en-t0-mtec , "Stations de surveillance de la DCE - rivières et lacs"@fr-t-en-t0-mtec , "WFD Monitoring stations - rivers and lakes"@en , "Monitorovacie stanice RSV – rieky a jazerá"@sk-t-en-t0-mtec , "Stazioni di monitoraggio della direttiva quadro sulle acque - fiumi e laghi"@it-t-en-t0-mtec , "Станции за мониторинг по РДВ — реки и езера"@bg-t-en-t0-mtec , "Stáisiúin mhonatóireachta WFD - aibhneacha agus lochanna"@ga-t-en-t0-mtec , "Vesipolitiikan puitedirektiivin seuranta-asemat - joet ja järvet"@fi-t-en-t0-mtec , "Monitorovací stanice podle rámcové směrnice o vodě – řeky a jezera"@cs-t-en-t0-mtec , "Станції моніторингу ВФД - річки та озера"@uk-t-en-t0-mtec , "VRD-overvågningsstationer - floder og søer"@da-t-en-t0-mtec , "Estaciones de vigilancia de la DMA - ríos y lagos"@es-t-en-t0-mtec , "Stații de monitorizare DCA - râuri și lacuri"@ro-t-en-t0-mtec , "Estações de monitorização da DQA – rios e lagos"@pt-t-en-t0-mtec , "ŪPD monitoringa stacijas - upes un ezeri"@lv-t-en-t0-mtec , "Σταθμοί παρακολούθησης ΟΠΥ - ποταμοί και λίμνες"@el-t-en-t0-mtec , "Stacje monitorowania RDW – rzeki i jeziora"@pl-t-en-t0-mtec , "Okvirna direktiva o vodah – merilne postaje – reke in jezera"@sl-t-en-t0-mtec , "A víz-keretirányelv szerinti megfigyelőállomások – folyók és tavak"@hu-t-en-t0-mtec , "KRW-monitoringstations - rivieren en meren"@nl-t-en-t0-mtec;
+        dct:format                    <http://publications.europa.eu/resource/authority/file-type/SHP>;
+        dct:issued                    "2024-06-26"^^<http://www.w3.org/2001/XMLSchema#date>;
+        dct:license                   <https://creativecommons.org/licenses/by/4.0/>;
+        dct:license                   [ rdf:type    dct:LicenseDocument;
+                                        rdfs:label  "License"@en
+                                      ];
+        dct:modified                  "2024-06-26"^^<http://www.w3.org/2001/XMLSchema#date>;
+        adms:representationTechnique  <http://inspire.ec.europa.eu/metadata-codelist/SpatialRepresentationType/vector>;
+        dcat:accessURL                <https://inspire-geoportal.lt/resources/atom/asis/data/AAA/12.01_WaterFrameworkDirective_MonitoringStations_RiversAndLakes.zip> .
+
+<http://www.opengis.net/def/crs/EPSG/0/3346>
+        rdf:type  dct:Standard;
+        dct:type  <http://inspire.ec.europa.eu/metadata-codelist/SpatialReferenceSystem> .
+
+<http://data.europa.eu/eli/reg/2010/1089>
+        rdf:type  prov:Entity .
+
+<http://data.europa.eu/88u/distribution/63156371-3208-4e11-8537-4bfca1223064>
+        rdf:type                      dcat:Distribution;
+        dct:accessRights              <http://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess/noLimitations>;
+        dct:description               "VRD-overvågningsstationer - Curonian lagoon"@da-t-en-t0-mtec , "Estaciones de vigilancia de la DMA - Laguna de Curonia"@es-t-en-t0-mtec , "Stații de monitorizare DCA - Laguna Curoniană"@ro-t-en-t0-mtec , "WFD Nadzorne postaje - Kuronska laguna"@hr-t-en-t0-mtec , "Monitorovací stanice rámcové směrnice o vodě – Curonian lagoon"@cs-t-en-t0-mtec , "Stáisiúin faireacháin WFD - Murlach Curónach"@ga-t-en-t0-mtec , "Veepoliitika raamdirektiivi seirejaamad – Kura laguun"@et-t-en-t0-mtec , "Vesipolitiikan puitedirektiivin seuranta-asemat - Kuurin laguuni"@fi-t-en-t0-mtec , "Stacje monitorowania RDW – laguna kurońska"@pl-t-en-t0-mtec , "WFD Stazzjonijiet ta' monitoraġġ - laguna Kuronjana"@mt-t-en-t0-mtec , "WFD Monitoring stations - Curonian lagoon"@en , "KRW-monitoringstations - lagune van Curonië"@nl-t-en-t0-mtec , "Övervakningsstationer för vattendirektivet – Kuriska lagunen"@sv-t-en-t0-mtec , "VPD Stebėjimo stotys - Kuršių marios"@lt-t-en-t0-mtec , "Σταθμοί παρακολούθησης ΟΠΥ - Λιμνοθάλασσα της Κουρονίας"@el-t-en-t0-mtec , "Estações de monitorização da DQA - Lagoa da Curónia"@pt-t-en-t0-mtec , "ŪPD monitoringa stacijas - Kuršu lagūna"@lv-t-en-t0-mtec , "Monitorovacie stanice RSV - Curonian lagoon"@sk-t-en-t0-mtec , "WFD Monitoring állomások - Curonian lagúna"@hu-t-en-t0-mtec , "Станції моніторингу WFD - Куршська лагуна"@uk-t-en-t0-mtec , "Stazioni di monitoraggio della direttiva quadro sulle acque - Laguna di Curonia"@it-t-en-t0-mtec , "Stations de surveillance de la DCE - Lagune de Curon"@fr-t-en-t0-mtec , "Станции за мониторинг по РДВ — Куронска лагуна"@bg-t-en-t0-mtec , "WRRL-Überwachungsstationen - Kurische Lagune"@de-t-en-t0-mtec , "Nadzorne postaje na podlagi okvirne direktive o vodah – kuronska laguna"@sl-t-en-t0-mtec;
+        dct:format                    <http://publications.europa.eu/resource/authority/file-type/SHP>;
+        dct:issued                    "2024-06-26"^^<http://www.w3.org/2001/XMLSchema#date>;
+        dct:license                   <https://creativecommons.org/licenses/by/4.0/>;
+        dct:license                   [ rdf:type    dct:LicenseDocument;
+                                        rdfs:label  "License"@en
+                                      ];
+        dct:modified                  "2024-06-26"^^<http://www.w3.org/2001/XMLSchema#date>;
+        adms:representationTechnique  <http://inspire.ec.europa.eu/metadata-codelist/SpatialRepresentationType/vector>;
+        dcat:accessURL                <https://inspire-geoportal.lt/resources/atom/asis/data/AAA/12.01_WaterFrameworkDirective_MonitoringStations_CuronianLagoon.zip> .
+
+<http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/custodian>
+        rdf:type  dcat:Role .
+
+<http://data.europa.eu/88u/dataset/8b0a37bb-b68d-46c4-a43c-e93237c0f832>
+        rdf:type                      dcat:Dataset;
+        <http://data.europa.eu/930/custodian>
+                [ rdf:type      foaf:Organization;
+                  locn:address  [ rdf:type  locn:Address ];
+                  foaf:mbox     <mailto:pagalba@geoportal.lt>;
+                  foaf:name     "Construction Sector Development Agency"
+                ];
+        <http://data.europa.eu/930/referenceSystem>
+                <http://www.opengis.net/def/crs/EPSG/0/3346>;
+        <http://data.europa.eu/930/resourceType>
+                <http://inspire.ec.europa.eu/metadata-codelist/ResourceType/dataset>;
+        <http://data.europa.eu/930/topicCategory>
+                <http://inspire.ec.europa.eu/metadata-codelist/TopicCategory/environment>;
+        dcatap:applicableLegislation  <http://data.europa.eu/eli/dir/2007/2/oj>;
+        dct:accrualPeriodicity        <http://inspire.ec.europa.eu/metadata-codelist/MaintenanceFrequency/notPlanned>;
+        dct:conformsTo                <http://data.europa.eu/eli/reg/2010/1089>;
+        dct:description               "Podatki, pripravljeni za izvajanje okvirne direktive o vodah in direktive o morski strategiji."@sl-t-en-t0-mtec , "Data prepared for the implementation of the Water framework directive and Marine strategy directive."@en , "Date pregătite pentru punerea în aplicare a Directivei-cadru privind apa și a Directivei privind strategia pentru mediul marin."@ro-t-en-t0-mtec , "A víz-keretirányelv és a tengervédelmi stratégiáról szóló irányelv végrehajtásához készített adatok."@hu-t-en-t0-mtec , "Uppgifter som utarbetats för genomförandet av ramdirektivet om vatten och direktivet om en marin strategi."@sv-t-en-t0-mtec , "Údaje pripravené na vykonávanie rámcovej smernice o vode a smernice o morskej stratégii."@sk-t-en-t0-mtec , "Veepoliitika raamdirektiivi ja merestrateegia direktiivi rakendamiseks koostatud andmed."@et-t-en-t0-mtec , "Données préparées pour la mise en œuvre de la directive-cadre sur l’eau et de la directive «stratégie pour le milieu marin»."@fr-t-en-t0-mtec , "Duomenys, parengti Vandens pagrindų direktyvai ir Jūrų strategijos direktyvai įgyvendinti."@lt-t-en-t0-mtec , "Data udarbejdet med henblik på gennemførelsen af vandrammedirektivet og havstrategidirektivet."@da-t-en-t0-mtec , "Данни, изготвени за прилагането на Рамковата директива за водите и Директивата за морска стратегия."@bg-t-en-t0-mtec , "Dados preparados para a aplicação da Diretiva-Quadro Água e da Diretiva Estratégia Marinha."@pt-t-en-t0-mtec , "Dati sagatavoti Ūdens pamatdirektīvas un Jūras stratēģijas direktīvas īstenošanai."@lv-t-en-t0-mtec , "Daten für die Umsetzung der Wasserrahmenrichtlinie und der Meeresstrategierichtlinie."@de-t-en-t0-mtec , "Στοιχεία που εκπονήθηκαν για την εφαρμογή της οδηγίας-πλαισίου για τα ύδατα και της οδηγίας για τη θαλάσσια στρατηγική."@el-t-en-t0-mtec , "Dane przygotowane do wdrożenia ramowej dyrektywy wodnej i dyrektywy w sprawie strategii morskiej."@pl-t-en-t0-mtec , "Sonraí a ullmhaíodh chun an Treoir Réime maidir le hUisce agus an Treoir um Straitéis Mhuirí a chur chun feidhme."@ga-t-en-t0-mtec , "Dati preparati per l'attuazione della direttiva quadro sulle acque e della direttiva sulla strategia per l'ambiente marino."@it-t-en-t0-mtec , "Data mħejjija għall-implimentazzjoni tad-Direttiva Qafas dwar l-Ilma u d-Direttiva dwar l-Istrateġija Marina."@mt-t-en-t0-mtec , "Vesipolitiikan puitedirektiivin ja meristrategiadirektiivin täytäntöönpanoa varten laaditut tiedot."@fi-t-en-t0-mtec , "Podaci pripremljeni za provedbu Okvirne direktive o vodama i Direktive o pomorskoj strategiji."@hr-t-en-t0-mtec , "Gegevens die zijn opgesteld voor de uitvoering van de kaderrichtlijn water en de richtlijn mariene strategie."@nl-t-en-t0-mtec , "Datos preparados para la aplicación de la Directiva marco sobre el agua y la Directiva sobre la estrategia marina."@es-t-en-t0-mtec , "Údaje připravené pro provádění rámcové směrnice o vodě a směrnice o strategii pro mořské prostředí."@cs-t-en-t0-mtec , "Дані підготовлені для імплементації Водної рамкової директиви та Директиви морської стратегії."@uk-t-en-t0-mtec;
+        dct:identifier                "LT.AAA.HTS/12.01_MonitoringStations_RiversAndLakes" , "LT.AAA.HTS/12.01_MonitoringStations_CuronianLagoon" , "LT.AAA.HTS/12.01_MonitoringStations_BalticSea" , "8b0a37bb-b68d-46c4-a43c-e93237c0f832";
+        dct:issued                    "2024-06-26"^^<http://www.w3.org/2001/XMLSchema#date>;
+        dct:language                  <http://publications.europa.eu/resource/authority/language/ENG>;
+        dct:modified                  "2024-06-26"^^<http://www.w3.org/2001/XMLSchema#date>;
+        dct:provenance                [ rdf:type    dct:ProvenanceStatement;
+                                        rdfs:label  "-"@en
+                                      ];
+        dct:rightsHolder              [ rdf:type      foaf:Organization;
+                                        locn:address  [ rdf:type  locn:Address ];
+                                        foaf:mbox     <mailto:aaa@gamta.lt,%20pagalba@gamta.lt>;
+                                        foaf:name     "Environmental Protection Agency"
+                                      ];
+        dct:spatial                   [ rdf:type   dct:Location;
+                                        dcat:bbox  "POLYGON((20.5912 56.4511,26.8328 56.4511,26.8328 53.8484,20.5912 53.8484,20.5912 56.4511))"^^<http://www.opengis.net/ont/geosparql#wktLiteral>
+                                      ];
+        dct:title                     "INSPIRE Priority Data Set (as-is) - Водна рамкова директива. Станції моніторингу"@uk-t-en-t0-mtec , "INSPIRE Priority Data Set (as-is) – Okvirna direktiva o vodah. Postaje za spremljanje"@sl-t-en-t0-mtec , "INSPIRE Priority Data Set (as-is) - Vesipolitiikan puitedirektiivi. Seuranta-asemat"@fi-t-en-t0-mtec , "INSPIRE Priority Data Set (as-is) - Vízügyi keretirányelv. Megfigyelő állomások"@hu-t-en-t0-mtec , "INSPIRE prioriteetne andmekogum (praeguse seisuga) – veepoliitika raamdirektiiv. Seirejaamad"@et-t-en-t0-mtec , "Ensemble de données prioritaires INSPIRE (tel quel) - Directive-cadre sur l'eau. Stations de surveillance"@fr-t-en-t0-mtec , "INSPIRE Priority Data Set (as-is) - kaderrichtlijn water. Controlestations"@nl-t-en-t0-mtec , "INSPIRE prioritetinių duomenų rinkinys (kaip yra) – Vandens pagrindų direktyva. Stebėjimo stotys"@lt-t-en-t0-mtec , "Setul de date prioritare INSPIRE (ca atare) - Directiva-cadru privind apa. Stații de monitorizare"@ro-t-en-t0-mtec , "INSPIRE Priority Data Set (as-is) - Direttiva quadro sulle acque. Stazioni di monitoraggio"@it-t-en-t0-mtec , "Conjunto de dados prioritários INSPIRE (tal como está) – Diretiva-Quadro Água. Estações de monitorização"@pt-t-en-t0-mtec , "INSPIRE Id-Direttiva Qafas dwar is-Sett ta' Data ta' Prijorità (kif inhi) - dwar l-Ilma. Stazzjonijiet ta' monitoraġġ"@mt-t-en-t0-mtec , "INSPIRE Priority Data Set (as-is) - Water Framework Directive (Súbor prioritných údajov INSPIRE (tak ako je) – rámcová smernica o vode). Monitorovacie stanice"@sk-t-en-t0-mtec , "INSPIRE Priority Data Set (as-is) – ramdirektivet för vatten. Övervakningsstationer"@sv-t-en-t0-mtec , "INSPIRE Priority Data Set (as-is) - Okvirna direktiva o vodama. Postaje za praćenje"@hr-t-en-t0-mtec , "INSPIRE Priority Data Set (as-is) – ramowa dyrektywa wodna. Stacje monitorowania"@pl-t-en-t0-mtec , "Tacar Sonraí Tosaíochta INSPIRE (mar atá) - Treoir Réime maidir le hUisce. Stáisiúin faireacháin"@ga-t-en-t0-mtec , "INSPIRE Priority Data Set (as-is) - Water framework directive. Monitoring stations"@en , "INSPIRE Priority Data Set (as-is) — Рамкова директива за водите. Станции за мониторинг"@bg-t-en-t0-mtec , "Inspire-prioriteret datasæt (som det er) – vandrammedirektivet. Overvågningsstationer"@da-t-en-t0-mtec , "INSPIRE Prioritāro datu kopa (kā tāda) — Ūdens pamatdirektīva. Monitoringa stacijas"@lv-t-en-t0-mtec , "Conjunto de datos prioritarios INSPIRE (tal cual) - Directiva marco sobre el agua. Estaciones de vigilancia"@es-t-en-t0-mtec , "INSPIRE Priority Data Set (as-is) - Wasserrahmenrichtlinie. Überwachungsstationen"@de-t-en-t0-mtec , "INSPIRE Priority Data Set (as-is) - Water framework Directive (Σύνολο δεδομένων προτεραιότητας INSPIRE (ως έχει) - Οδηγία πλαίσιο για τα ύδατα). Σταθμοί παρακολούθησης"@el-t-en-t0-mtec , "INSPIRE Priority Data Set (as-is) - Rámcová směrnice o vodě. Monitorovací stanice"@cs-t-en-t0-mtec;
+        dcat:distribution             <http://data.europa.eu/88u/distribution/b82378a9-7e68-466a-98af-2a115800b96c> , <http://data.europa.eu/88u/distribution/63156371-3208-4e11-8537-4bfca1223064> , <http://data.europa.eu/88u/distribution/0a70290b-9436-485a-88fa-582ee803c606>;
+        dcat:landingPage              <https://www.inspire-geoportal.lt/geonetwork/srv/atom/describe/service?uuid=f398faeb-7ba8-4f8c-8308-0be38925c4ba>;
+        dcat:theme                    <http://inspire.ec.europa.eu/metadata-codelist/SpatialScope/national> , <http://www.naturalearthdata.com/ne_admin#Country/LTU> , <http://inspire.ec.europa.eu/metadata-codelist/PriorityDataset/MonitoringStations-dir-2000-60> , <http://inspire.ec.europa.eu/metadata-codelist/PriorityDataset/dir-2008-56> , <http://inspire.ec.europa.eu/metadata-codelist/PriorityDataset/MonitoringStations-dir-2008-56> , <http://inspire.ec.europa.eu/metadata-codelist/PriorityDataset/dir-2000-60> , <http://inspire.ec.europa.eu/theme/ef>;
+        dqv:hasQualityMeasurement     [ rdf:type             dqv:QualityMeasurement;
+                                        dqv:isMeasurementOf  <http://data.europa.eu/930/spatialResolutionAsScale>;
+                                        dqv:value            0.0001
+                                      ];
+        prov:qualifiedAttribution     [ rdf:type      prov:Attribution;
+                                        dcat:hadRole  <http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/owner>;
+                                        prov:agent    [ rdf:type      foaf:Organization;
+                                                        locn:address  [ rdf:type  locn:Address ];
+                                                        foaf:mbox     <mailto:aaa@gamta.lt,%20pagalba@gamta.lt>;
+                                                        foaf:name     "Environmental Protection Agency"
+                                                      ]
+                                      ];
+        prov:qualifiedAttribution     [ rdf:type      prov:Attribution;
+                                        dcat:hadRole  <http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/custodian>;
+                                        prov:agent    [ rdf:type      foaf:Organization;
+                                                        locn:address  [ rdf:type  locn:Address ];
+                                                        foaf:mbox     <mailto:pagalba@geoportal.lt>;
+                                                        foaf:name     "Construction Sector Development Agency"
+                                                      ]
+                                      ];
+        prov:wasUsedBy                [ rdf:type                   prov:Activity;
+                                        prov:generated             [ rdf:type         prov:Entity;
+                                                                     dct:description  "Conformant to the cited regulation."@en;
+                                                                     dct:type         <http://inspire.ec.europa.eu/metadata-codelist/DegreeOfConformity/notConformant>
+                                                                   ];
+                                        prov:qualifiedAssociation  [ rdf:type      prov:Association;
+                                                                     prov:hadPlan  [ rdf:type             prov:Plan;
+                                                                                     prov:wasDerivedFrom  <http://data.europa.eu/eli/reg/2010/1089>
+                                                                                   ]
+                                                                   ]
+                                      ];
+        prov:wasUsedBy                [ rdf:type                   prov:Activity;
+                                        prov:generated             [ rdf:type         prov:Entity;
+                                                                     dct:description  "Conformant to the cited regulation."@en;
+                                                                     dct:type         <http://inspire.ec.europa.eu/metadata-codelist/DegreeOfConformity/conformant>
+                                                                   ];
+                                        prov:qualifiedAssociation  [ rdf:type      prov:Association;
+                                                                     prov:hadPlan  [ rdf:type             prov:Plan;
+                                                                                     prov:wasDerivedFrom  <http://data.europa.eu/eli/reg/2010/1089>
+                                                                                   ]
+                                                                   ]
+                                      ];
+        foaf:isPrimaryTopicOf         []  .
+
+<https://www.inspire-geoportal.lt/geonetwork/srv/atom/describe/service?uuid=f398faeb-7ba8-4f8c-8308-0be38925c4ba>
+        rdf:type         foaf:Document;
+        dct:description  "INSPIRE ATOM Download Service (as-is predefined datasets) of Lithuania"@en;
+        dct:title        "INSPIRE ATOM Download Service (as-is predefined datasets) of Lithuania"@en .
+
+<https://creativecommons.org/licenses/by/4.0/>
+        rdf:type  dct:LicenseDocument .
+
+<http://data.europa.eu/930/spatialResolutionAsScale>
+        rdf:type  dqv:Metric .
+
+<http://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess/noLimitations>
+        rdf:type  dct:RightsStatement .
+
+<http://publications.europa.eu/resource/authority/language/ENG>
+        rdf:type  dct:LinguisticSystem .
+
+<http://publications.europa.eu/resource/authority/file-type/SHP>
+        rdf:type  dct:MediaType .
+
+<http://inspire.ec.europa.eu/metadata-codelist/MaintenanceFrequency/notPlanned>
+        rdf:type  dct:Frequency .
+
+<http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/owner>
+        rdf:type  dcat:Role .

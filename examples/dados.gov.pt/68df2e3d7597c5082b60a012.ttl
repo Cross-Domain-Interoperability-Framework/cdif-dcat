@@ -1,0 +1,61 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix ns1: <http://www.w3.org/ns/adms#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://publications.europa.eu/resource/authority/access-right/PUBLIC> a dcterms:RightsStatement .
+
+<https://dados.gov.pt/datasets/68df2e3d7597c5082b60a012?resource_id=84174b41-55aa-405d-904d-4caaf3c52e4b> a dcat:Distribution ;
+    dcterms:description "Metainfo em formato json" ;
+    dcterms:format "json" ;
+    dcterms:identifier "84174b41-55aa-405d-904d-4caaf3c52e4b" ;
+    dcterms:issued "2026-06-01T13:07:01.503000"^^xsd:dateTime ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-06-01T13:07:01.503000"^^xsd:dateTime ;
+    dcterms:title "Metainfo (JSON)" ;
+    dcat:accessURL <https://dados.gov.pt/api/1/datasets/r/84174b41-55aa-405d-904d-4caaf3c52e4b> ;
+    dcat:downloadURL <https://www.ine.pt/ine/json_indicador/pindicaMeta.jsp?varcd=0014568&lang=PT> .
+
+<https://dados.gov.pt/datasets/68df2e3d7597c5082b60a012?resource_id=ac3c8d21-52f2-4987-9716-5f4e041b5c20> a dcat:Distribution ;
+    dcterms:description "Dataset em formato json" ;
+    dcterms:format "json" ;
+    dcterms:identifier "ac3c8d21-52f2-4987-9716-5f4e041b5c20" ;
+    dcterms:issued "2026-06-01T13:07:01.503000"^^xsd:dateTime ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-06-01T13:07:01.503000"^^xsd:dateTime ;
+    dcterms:title "Dados (JSON)" ;
+    dcat:accessURL <https://dados.gov.pt/api/1/datasets/r/ac3c8d21-52f2-4987-9716-5f4e041b5c20> ;
+    dcat:downloadURL <https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014568&lang=PT> .
+
+<https://dados.gov.pt/organizations/5ae97fa2c8d8c915d5faa3c0> a foaf:Organization ;
+    rdfs:label "Instituto Nacional de Estatística" ;
+    foaf:homepage <https://www.ine.pt> ;
+    foaf:name "Instituto Nacional de Estatística" .
+
+<https://www.ine.pt/xurl/indx/0014568> a dcat:Dataset ;
+    dcterms:accessRights <http://publications.europa.eu/resource/authority/access-right/PUBLIC> ;
+    dcterms:accrualPeriodicity <http://purl.org/cld/freq/annual> ;
+    dcterms:created "2026-02-11T10:19:27.603000"^^xsd:dateTime ;
+    dcterms:description """Peso da mercadoria transportada pelos veículos pesados de mercadorias estrangeiros (t) por Região de carga (NUTS - 2024); Anual - Serviço de Estatística da União Europeia
+https://www.ine.pt/xurl/indx/0014568""" ;
+    dcterms:identifier "ine:0014568" ;
+    dcterms:modified "2026-10-19T00:00:00"^^xsd:dateTime ;
+    dcterms:publisher <https://dados.gov.pt/organizations/5ae97fa2c8d8c915d5faa3c0> ;
+    dcterms:title "Peso da mercadoria transportada pelos veículos pesados de mercadorias estrangeiros (t)" ;
+    ns1:identifier [ a ns1:Identifier ;
+            dcterms:creator "dados.gov - Plataforma aberta de dados abertos da Administração Pública" ;
+            skos:notation "https://dados.gov.pt/datasets/68df2e3d7597c5082b60a012" ] ;
+    dcat:distribution <https://dados.gov.pt/datasets/68df2e3d7597c5082b60a012?resource_id=84174b41-55aa-405d-904d-4caaf3c52e4b>,
+        <https://dados.gov.pt/datasets/68df2e3d7597c5082b60a012?resource_id=ac3c8d21-52f2-4987-9716-5f4e041b5c20> ;
+    dcat:keyword "europeia",
+        "ine",
+        "mercadoria",
+        "peso",
+        "transportes-e-comunicacoes",
+        "transportes-terrestres",
+        "www-ine-pt" ;
+    dcat:landingPage <https://www.ine.pt/xurl/indx/0014568> .
+

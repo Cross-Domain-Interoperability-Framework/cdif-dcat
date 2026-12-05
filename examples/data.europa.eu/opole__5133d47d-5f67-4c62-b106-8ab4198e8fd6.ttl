@@ -1,0 +1,84 @@
+PREFIX dcat: <http://www.w3.org/ns/dcat#>
+PREFIX dct:  <http://purl.org/dc/terms/>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+PREFIX locn: <http://www.w3.org/ns/locn#>
+PREFIX owl:  <http://www.w3.org/2002/07/owl#>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+
+<http://data.europa.eu/88u/dataset/5133d47d-5f67-4c62-b106-8ab4198e8fd6>
+        rdf:type                   dcat:Dataset;
+        rdfs:comment               "Spatial resolution (equivalent scale): 1:2000"@en;
+        dct:accrualPeriodicity     <http://inspire.ec.europa.eu/metadata-codelist/MaintenanceFrequencyCode/asNeeded>;
+        dct:conformsTo             [ dct:issued  "1994-07-07"^^<http://www.w3.org/2001/XMLSchema#date>;
+                                     dct:title   "Ustawa z dn. 7 lipca 1994 r. o zagospodarowaniu przestrzennym (Dz. U. 1994 nr 89, poz. 415 z późn. zm.)"@pl
+                                   ];
+        dct:conformsTo             [ dct:type         <http://inspire.ec.europa.eu/metadata-codelist/SpatialReferenceSystem>;
+                                     owl:versionInfo  "7.9"@pl;
+                                     skos:inScheme    [ rdf:type   skos:ConceptScheme;
+                                                        dct:title  "urn:ogc:def:crs:EPSG"@pl
+                                                      ];
+                                     skos:prefLabel   "2180"@pl
+                                   ];
+        dct:description            "Miejscowy plan zagospodarowania przestrzennego uchwalony przez Radę Gminy Reńska Wieś (powiat kędzierzyńsko-kozielski, województwo opolskie) w dn. 25 września 2002 r. dla obrębu Większyce Nr uchwały: XLIV/306/02."@pl , "A Reńska Wieś önkormányzatának tanácsa (Kędzierzyńsko-Kozielski kerület, Opolskie vajdaság) által elfogadott helyi területfejlesztési terv a d.\n2002. szeptember 25. Nagyobb régióra vonatkozó határozat száma:\nXLIV/306/02."@hu-t-pl-t0-mtec , "Plán miestneho územného rozvoja prijatý Radou obce Reńska Wieś (okres Kędzierzyńsko-Kozielski, Opolskie Voivodeship) na d.\n25. septembra 2002 pre uznesenie Veľkého regiónu č.:\nXLIV/306/02."@sk-t-pl-t0-mtec , "Plan voor lokale ruimtelijke ontwikkeling, goedgekeurd door de Raad van de gemeente Reńska Wieś (district Kędzierzyńsko-Kozielski, woiwodschap Opolskie) op d.\n25 september 2002 voor resolutie nr. van de Grotere regio:\nXLIV/306/02."@nl-t-pl-t0-mtec , "План місцевого просторового розвитку затверджений Радою муніципалітету Ренська Вісь (Кендзєжинський район, Опольське воєводство) на с. 25 вересня 2002 Резолюція Великого регіону No: XLIV/306/02."@uk-t-pl-t0-mtec , "Lokaler Raumentwicklungsplan, angenommen vom Rat der Gemeinde Reńska Wieś (Kędzierzyńsko-Kozielski Bezirk, Woiwodschaft Opolskie) am d.\n25. September 2002 für die Greater Region Resolution Nr.:\nXLIV/306/02."@de-t-pl-t0-mtec , "Lokalni prostorski razvojni načrt, ki ga je sprejel svet občine Reńska Wieś (okrožje Kędzierzyńsko-Kozielski, Opolskie Voivodeship) na območju d.\n25. september 2002 za sklep širše regije št.:\nXLIV/306/02."@sl-t-pl-t0-mtec , "Plan de desarrollo espacial local adoptado por el Consejo del Municipio de Reńska Wieś (distrito Kędzierzyńsko-Kozielski, Voivodato de Opolskie) en la d. 25 de septiembre de 2002 para la Región Mayor Resolución No: XLIV/306/02."@es-t-pl-t0-mtec , "Vietējās teritorijas attīstības plāns, ko pieņēmusi Reńska Wieś pašvaldības padome (Kędzierzyńsko-Kozielski rajons, Opolskie vojevodiste) d. 2002. gada 25. septembrī attiecībā uz Lielā reģiona rezolūciju Nr.: XLIV/306/02."@lv-t-pl-t0-mtec , "Piano di sviluppo territoriale locale adottato dal Consiglio del comune di Reńska Wieś (distretto di Kędzierzyńsko-Kozielski, Voivodato di Opolskie) sul d.\n25 settembre 2002 per la Risoluzione della Grande Regione n.\nXLIV/306/02."@it-t-pl-t0-mtec , "Pjan ta’ żvilupp spazjali lokali adottat mill-Kunsill tal-Muniċipalità ta’ Reńska Wieś (distrett ta’ Kędzierzyńsko-Kozielski, Opolskie Voivodeship) fuq id-d. 25 ta’ Settembru 2002 għar-Riżoluzzjoni tar-Reġjun il-Kbir Nru: XLIV/306/02."@mt-t-pl-t0-mtec , "Plano de ordenamento do território adotado pelo Conselho do Município de Reńska Wieś (distrito de Kędzierzyńsko-Kozielski, Voivodia de Opolskie) em d.\n25 de setembro de 2002 para a Resolução n.º da Grande Região:\nXLIV/306/02."@pt-t-pl-t0-mtec , "Lokalni plan prostornog razvoja koji je donijelo Vijeće općine Reńska Wieś (okrug Kędzierzyńsko-Kozielski, Opolski vojvodstvo) na d.\n25. rujna 2002. za Rezoluciju šire regije br.:\nXLIV/306/02."@hr-t-pl-t0-mtec , "Local spatial development plan adopted by the Council of the Reńska Wieś Municipality (Kędzierzyńsko-Kozielski district, Opolskie Voivodeship) on the d. 25 September 2002 for the Greater Region Resolution No: XLIV/306/02."@en-t-pl-t0-mtec , "Plan local d’aménagement du territoire adopté par le Conseil de la municipalité de Reńska Wieś (arrondissement de Kędzierzyńsko-Kozielski, Voïvodie d’Opolskie) le d.\n25 septembre 2002 pour la Grande Région Résolution no:\nXLIV/306/02."@fr-t-pl-t0-mtec , "Lokalplan for fysisk udvikling vedtaget af Rådet for Reńska Wieś kommune (Kędzierzyńsko-Kozielski-distriktet, Opolskie Voivodeship) om d. 25. september 2002 om resolution nr.: XLIV/306/02."@da-t-pl-t0-mtec , "Reńska Wieś savivaldybės tarybos (Kędzierzyńsko-Kozielski rajonas, Opolskie vaivadija) d. 2002 m. rugsėjo 25 d. Didžiojo regiono rezoliucija Nr.: XLIV/306/02."@lt-t-pl-t0-mtec , "Plán místního územního rozvoje přijatý Radou obce Reńska Wieś (okres Kędzierzyńsko-Kozielski, Opolskie Voivodeship) na d.\nZe dne 25. září 2002 k usnesení č.:\nXLIV/306/02."@cs-t-pl-t0-mtec , "Reńska Wieś omavalitsuse (Kędzierzyńsko-Kozielski piirkond, Opolskie vojevoodkond) poolt vastu võetud kohaliku ruumilise arengu kava d. Septembri 2002. aasta resolutsiooni nr: XLIV/306/02."@et-t-pl-t0-mtec , "Planul de dezvoltare a teritoriului local adoptat de Consiliul municipalității Reńska Wieś (districtul Kędzierzyńsko-Kozielski, Voievodatul Opolskie) privind d.\n25 septembrie 2002 pentru Rezoluția Regiunii Mari nr.:\nXLIV/306/02."@ro-t-pl-t0-mtec , "Lokal fysisk utvecklingsplan antagen av rådet i kommunen Reńska Wieś (distriktet Kędzierzyńsko-Kozielski, Opolskie Voivodeship) om d.\n25 september 2002 för den större regionens resolution nr:\nXLIV/306/02."@sv-t-pl-t0-mtec , "Reńska Wieśin kunnanvaltuuston (Kędzierzyńsko-Kozielski, Opolskien voivodikunta) hyväksymä paikallinen aluekehityssuunnitelma d. 25. syyskuuta 2002: Suuren alueen päätöslauselma nro: XLIV/306/02."@fi-t-pl-t0-mtec , "План за местно пространствено развитие, приет от Съвета на община Reńska Wieś (Kędzierzyńsko-Kozielski District, Opolskie Voivodeship) на d.\n25 септември 2002 г. за Резолюция № на Големия регион:\nXLIV/306/02."@bg-t-pl-t0-mtec , "Σχέδιο τοπικής χωροταξικής ανάπτυξης που εγκρίθηκε από το Συμβούλιο του δήμου Reńska Wieś (περιφέρεια Kędzierzyńsko-Kozielski, Opolskie Voivodeship) σχετικά με το δ.\n25 Σεπτεμβρίου 2002 για το ψήφισμα αριθ. της ευρύτερης περιφέρειας:\nXLIV/306/02."@el-t-pl-t0-mtec , "Plean forbartha spásúlachta áitiúla a ghlac Comhairle Bardas Reńska Wieś (ceantar Kędzierzyńsko-Kozielski, Opolskie Voivodeship) ar an d.\n25 Meán Fómhair 2002 le haghaidh Rún Uimh.\nXLIV/306/02."@ga-t-pl-t0-mtec;
+        dct:identifier             "PL.ZIPPZP.3702/1603062";
+        dct:issued                 "2002-11-04"^^<http://www.w3.org/2001/XMLSchema#date>;
+        dct:language               <http://publications.europa.eu/resource/authority/language/POL>;
+        dct:provenance             [ rdf:type    dct:ProvenanceStatement;
+                                     rdfs:label  "Uchwała Rady Gminy Reńska Wieś nr XLIV/306/02 z dn. 25 września 2002 r."@pl
+                                   ];
+        dct:rightsHolder           [ rdf:type       foaf:Organization;
+                                     locn:address   [ rdf:type  locn:Address ];
+                                     foaf:homepage  <http://www.renskawies.pl/bip/>;
+                                     foaf:mbox      <mailto:ug@renskawies.pl>;
+                                     foaf:name      "Skarb Państwa"
+                                   ];
+        dct:spatial                [ rdf:type       dct:Location;
+                                     locn:geometry  "<gml:Envelope srsName=\"http://www.opengis.net/def/EPSG/0/4326\"><gml:lowerCorner>50.3274 18.1143</gml:lowerCorner><gml:upperCorner>50.3321 18.1209</gml:upperCorner></gml:Envelope>"^^<http://www.opengis.net/ont/geosparql#gmlLiteral> , "POLYGON((18.1143 50.3321,18.1209 50.3321,18.1209 50.3274,18.1143 50.3274,18.1143 50.3321))"^^<http://www.opengis.net/ont/geosparql#wktLiteral>
+                                   ];
+        dct:subject                <http://inspire.ec.europa.eu/metadata-codelist/TopicCategory/planningCadastre>;
+        dct:title                  "Plan de zonificación local del municipio de Reńska Wieś, aldea de Większyce"@es-t-pl-t0-mtec , "Reńska Wieś pašvaldības vietējais zonējuma plāns, Większyce ciemats"@lv-t-pl-t0-mtec , "Lokalni prostorni plan općine Reńska Wieś, selo Większyce"@hr-t-pl-t0-mtec , "Miejscowy plan zagospodarowania przestrzennego gminy Reńska Wieś, sołectwo Większyce"@pl , "Pjan lokali ta’ tqassim f’żoni tal-muniċipalità ta’ Reńska Wieś, il-villaġġ ta’ Większyce"@mt-t-pl-t0-mtec , "Lokalområdeplan for kommunen Reńska Wieś, landsbyen Większyce"@da-t-pl-t0-mtec , "Lokalni prostorski načrt občine Reńska Wieś, vas Większyce"@sl-t-pl-t0-mtec , "Τοπικό χωροταξικό σχέδιο του δήμου Reńska Wieś, χωριό Większyce"@el-t-pl-t0-mtec , "Plan de zonage local de la municipalité de Reńska Wieś, village de Większyce"@fr-t-pl-t0-mtec , "Lokal zonindelningsplan för kommunen Reńska Wieś, byn Większyce"@sv-t-pl-t0-mtec , "Územní plán obce Reńska Wieś, obec Większyce"@cs-t-pl-t0-mtec , "Reńska Wieś savivaldybės, Większyce kaimas, vietos zonavimo planas"@lt-t-pl-t0-mtec , "План місцевого районування муніципалітету Reńska Wieś, с."@uk-t-pl-t0-mtec , "Местен устройствен план на община Reńska Wieś, село Większyce"@bg-t-pl-t0-mtec , "Piano di zonizzazione locale del comune di Reńska Wieś, villaggio di Większyce"@it-t-pl-t0-mtec , "Plano local de zoneamento do município de Reńska Wieś, aldeia de Większyce"@pt-t-pl-t0-mtec , "Reńska Wieśin kunnan paikallinen kaavoitussuunnitelma, Większycen kylä"@fi-t-pl-t0-mtec , "Większyce’i küla Reńska Wieś valla kohalik detailplaneering"@et-t-pl-t0-mtec , "Lokaler Zonenplan der Gemeinde Reńska Wieś, Dorf Większyce"@de-t-pl-t0-mtec , "Local zoning plan of the municipality of Reńska Wieś, village of Większyce"@en-t-pl-t0-mtec , "Plean criosaithe áitiúil de bhardas Reńska Wieś, sráidbhaile Większyce"@ga-t-pl-t0-mtec , "Planul local de zonare al comunei Reńska Wieś, satul Większyce"@ro-t-pl-t0-mtec , "Miestny územný plán obce Reńska Wieś, obec Większyce"@sk-t-pl-t0-mtec , "Reńska Wieś település helyi területrendezési terve, Większyce falu"@hu-t-pl-t0-mtec , "Plaatselijk bestemmingsplan van de gemeente Reńska Wieś, dorp Większyce"@nl-t-pl-t0-mtec;
+        dct:type                   <http://inspire.ec.europa.eu/metadata-codelist/ResourceType/dataset>;
+        dcat:keyword               "Użytkowanie terenu"@pl , "Land cover"@pl , "XLIV/306/02"@pl , "Gospodarowanie obszarem/strefy ograniczone/regulacyjne oraz jednostki sprawozdawcze"@pl , "miejscowy plan zagospodarowania przestrzennego"@pl , "Land use"@pl , "XLIV/306/2002"@pl , "mpzp"@pl;
+        dcat:landingPage           <http://www.mapy.opolskie.pl>;
+        dcat:theme                 <http://eurovoc.europa.eu/100156> , <http://eurovoc.europa.eu/4630> , <http://publications.europa.eu/resource/authority/data-theme/AGRI> , <http://inspire.ec.europa.eu/theme/lu>;
+        prov:qualifiedAttribution  [ rdf:type    prov:Attribution;
+                                     dct:type    <http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/distributor>;
+                                     prov:agent  [ rdf:type       foaf:Organization;
+                                                   locn:address   [ rdf:type           locn:Address;
+                                                                    locn:postCode      "47-208";
+                                                                    locn:postName      "Reńska Wieś";
+                                                                    locn:thoroughfare  "ul. Pawłowicka 1"
+                                                                  ];
+                                                   foaf:homepage  <http://www.renskawies.pl/bip/>;
+                                                   foaf:mbox      <mailto:ug@renskawies.pl>;
+                                                   foaf:name      "Urząd Gminy Reńska Wieś";
+                                                   foaf:phone     <tel:+%2B48774820350>
+                                                 ]
+                                   ];
+        prov:wasUsedBy             [ rdf:type                   prov:Activity;
+                                     prov:generated             [ dct:description  "Zgodność nie została oceniona"@pl;
+                                                                  dct:type         <http://inspire.ec.europa.eu/metadata-codelist/DegreeOfConformity/notConformant>
+                                                                ];
+                                     prov:qualifiedAssociation  [ prov:hadPlan  [ prov:wasDerivedFrom  [ dct:issued  "2010-12-08"^^<http://www.w3.org/2001/XMLSchema#date>;
+                                                                                                         dct:title   "Rozporządzenie Komisji (UE) NR 1089/2010 z dnia 23 listopada 2010 r. w sprawie wykonania dyrektywy 2007/2/WE Parlamentu Europejskiego i Rady w zakresie interoperacyjności zbiorów i usług danych przestrzennych"@pl
+                                                                                                       ]
+                                                                                ]
+                                                                ]
+                                   ];
+        prov:wasUsedBy             [ rdf:type                   prov:Activity;
+                                     prov:generated             [ dct:description  "zgodny"@pl;
+                                                                  dct:type         <http://inspire.ec.europa.eu/metadata-codelist/DegreeOfConformity/conformant>
+                                                                ];
+                                     prov:qualifiedAssociation  [ prov:hadPlan  [ prov:wasDerivedFrom  [ dct:issued  "1994-07-07"^^<http://www.w3.org/2001/XMLSchema#date>;
+                                                                                                         dct:title   "Ustawa z dn. 7 lipca 1994 r. o zagospodarowaniu przestrzennym (Dz. U. 1994 nr 89, poz. 415 z późn. zm.)"@pl
+                                                                                                       ]
+                                                                                ]
+                                                                ]
+                                   ];
+        foaf:isPrimaryTopicOf      []  .
+
+<http://www.mapy.opolskie.pl>
+        rdf:type  foaf:Document .

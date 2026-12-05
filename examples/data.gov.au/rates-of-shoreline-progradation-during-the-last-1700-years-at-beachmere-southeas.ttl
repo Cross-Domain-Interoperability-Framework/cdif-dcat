@@ -1,0 +1,47 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix gsp: <http://www.opengis.net/ont/geosparql#> .
+@prefix locn: <http://www.w3.org/ns/locn#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://data.gov.au/dataset/9f8b7701-43d2-4534-a7f3-1ce14f1fb794> a dcat:Dataset ;
+    dct:description "The morphology and chronostratigraphy of seven beach ridges at Beachmere, southeastern Queensland, Australia, provide a record of changes in shoreline accretion and relative sea level over the last 1,700 years. Optical dating of beds of pebbly sand that form the inner 7th ridge reveals that 1,700 -140 yrs ago relative sea level at the site was approximately 1 m higher than at present. During the subsequent 600 yrs, the coast prograded at ~ 0.16 m yr-1 until ridge 6 was emplaced 1,140 ?80 yrs ago; this increased to a rate of ~0.40 m yr-1 as ridges 5 (optical age: 860 ?70 yrs) to 1 (140 - 50 yrs) were emplaced. A relatively wide (~200 m) intertidal to supratidal flat between ridges 4 (690 - 60 yrs) and 3 (190 ?40 yrs) marks a change from well-defined and regularly spaced ridges, 7 - 4 (~ 95 m apart), to lower amplitude closely spaced ridges, 3 ? 1 (&lt; 33 m apart). Ridges 3 ? 1 have Optical ages that overlap within their 1 ? uncertainty and probably represent a rapid phase of shoreline accretion related to an increase in sediment supply associated with European settlement. The optical age of ridge 1 (140 ? 50 yrs), which sits immediately behind the modern beach, provides a maximum age for the onset of the modern erosional regime at the site." ;
+    dct:identifier "9f8b7701-43d2-4534-a7f3-1ce14f1fb794" ;
+    dct:issued "2026-04-30T14:22:22.877067"^^xsd:dateTime ;
+    dct:language "eng" ;
+    dct:modified "2026-04-30T14:22:22.877074"^^xsd:dateTime ;
+    dct:publisher <https://data.gov.au/organization/91f054ec-d0c3-4d42-a89a-5daa2c7a6818> ;
+    dct:spatial [ a dct:Location ;
+            locn:geometry "POLYGON ((153.0200 -27.1200, 153.0400 -27.1200, 153.0400 -27.1100, 153.0200 -27.1100, 153.0200 -27.1200))"^^gsp:wktLiteral ] ;
+    dct:title "Rates of Shoreline Progradation During the Last 1,700 Years at Beachmere, Southeastern Queensland, Australia, Based on Optical Ages of Beach Ridges" ;
+    dcat:distribution <https://data.gov.au/dataset/9f8b7701-43d2-4534-a7f3-1ce14f1fb794/resource/bf4ad108-3760-4206-9162-8c415ecf8b58>,
+        <https://data.gov.au/dataset/9f8b7701-43d2-4534-a7f3-1ce14f1fb794/resource/e50a4854-5a9d-4f5e-9c6d-f2fd4488d514> ;
+    dcat:keyword "AU-QLD",
+        "Earth Sciences",
+        "External Publication",
+        "Published_External",
+        "Scientific Journal Paper",
+        "erosion",
+        "geochronology",
+        "marine" .
+
+<https://data.gov.au/dataset/9f8b7701-43d2-4534-a7f3-1ce14f1fb794/resource/bf4ad108-3760-4206-9162-8c415ecf8b58> a dcat:Distribution ;
+    dct:format "HTML" ;
+    dct:issued "2026-04-30T14:22:22.878721"^^xsd:dateTime ;
+    dct:modified "2026-04-30T14:22:22.864799"^^xsd:dateTime ;
+    dct:title "Unnamed resource" ;
+    dcat:accessURL <http://www.abs.gov.au/ausstats/abs@.nsf/Latestproducts/1297.0Main%20Features32008?opendocument&tabname=Summary&prodno=1297.0&issue=2008&num=&view=> .
+
+<https://data.gov.au/dataset/9f8b7701-43d2-4534-a7f3-1ce14f1fb794/resource/e50a4854-5a9d-4f5e-9c6d-f2fd4488d514> a dcat:Distribution ;
+    dct:description "Link to Publication" ;
+    dct:format "HTML" ;
+    dct:issued "2026-04-30T14:22:22.878717"^^xsd:dateTime ;
+    dct:modified "2026-04-30T14:22:22.864725"^^xsd:dateTime ;
+    dct:title "Link to Publication" ;
+    dcat:accessURL <http://dx.doi.org/10.2112/04-0375.1> .
+
+<https://data.gov.au/organization/91f054ec-d0c3-4d42-a89a-5daa2c7a6818> a foaf:Agent ;
+    foaf:mbox "clientservices@ga.gov.au" ;
+    foaf:name "Geoscience Australia Data" .
+

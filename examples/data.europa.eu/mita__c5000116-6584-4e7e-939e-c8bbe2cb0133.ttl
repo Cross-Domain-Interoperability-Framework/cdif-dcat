@@ -1,0 +1,123 @@
+PREFIX dcat:   <http://www.w3.org/ns/dcat#>
+PREFIX dcatap: <http://data.europa.eu/r5r/>
+PREFIX dct:    <http://purl.org/dc/terms/>
+PREFIX foaf:   <http://xmlns.com/foaf/0.1/>
+PREFIX locn:   <http://www.w3.org/ns/locn#>
+PREFIX org:    <http://www.w3.org/ns/org#>
+PREFIX prov:   <http://www.w3.org/ns/prov#>
+PREFIX rdf:    <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs:   <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX vcard:  <http://www.w3.org/2006/vcard/ns#>
+
+<http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/pointOfContact>
+        rdf:type  dcat:Role .
+
+<http://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess/noLimitations>
+        rdf:type  dct:RightsStatement .
+
+<urn:edp-geo-harvest:c5000116-6584-4e7e-939e-c8bbe2cb0133_ds>
+        rdf:type                  dcat:DataService;
+        <http://data.europa.eu/930/serviceProtocol>
+                <http://www.opengeospatial.org/standards/wfs>;
+        <http://data.europa.eu/930/serviceType>
+                <http://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceType/download>;
+        dct:title                 "WFS"@en;
+        dcat:endpointDescription  <https://haleconnect.com/ows/services/org.1261.3b0affc1-fa22-4d0a-90e3-549bb7c7755b_wfs?SERVICE=WFS&Request=GetCapabilities>;
+        dcat:endpointURL          <https://haleconnect.com/ows/services/org.1261.3b0affc1-fa22-4d0a-90e3-549bb7c7755b_wfs> .
+
+_:b0    rdf:type       foaf:Organization;
+        locn:address   [ rdf:type           locn:Address;
+                         locn:adminUnitL1   "Malta";
+                         locn:postCode      "FRN 1230";
+                         locn:postName      "Floriana";
+                         locn:thoroughfare  "St Francis Ravelin"
+                       ];
+        org:hasMember  [ rdf:type      foaf:Person;
+                         org:memberOf  _:b0;
+                         foaf:name     "Planning Authority"
+                       ];
+        foaf:homepage  <https://www.pa.org.mt>;
+        foaf:mbox      <mailto:inspire@pa.org.mt>;
+        foaf:name      "Planning Authority Malta" .
+
+<http://www.opengis.net/def/crs/EPSG/0/4326>
+        rdf:type  dct:Standard;
+        dct:type  <http://inspire.ec.europa.eu/metadata-codelist/SpatialReferenceSystem> .
+
+<http://data.europa.eu/88u/distribution/90df9d51-56ca-4a52-895f-cdcec4602ddf>
+        rdf:type            dcat:Distribution;
+        dct:accessRights    <http://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess/noLimitations>;
+        dct:format          <http://publications.europa.eu/resource/authority/file-type/WFS_SRVC>;
+        dct:issued          "2023-03-28"^^<http://www.w3.org/2001/XMLSchema#date>;
+        dct:license         [ rdf:type    dct:LicenseDocument;
+                              rdfs:label  "Attribution-NonCommercial-NoDerivatives 4.0 International"@en
+                            ];
+        dct:modified        "2024-08-14"^^<http://www.w3.org/2001/XMLSchema#date>;
+        dct:title           "download"@en;
+        dcat:accessService  <urn:edp-geo-harvest:c5000116-6584-4e7e-939e-c8bbe2cb0133_ds>;
+        dcat:accessURL      <https://haleconnect.com/ows/services/org.1261.3b0affc1-fa22-4d0a-90e3-549bb7c7755b_wfs?SERVICE=WFS&Request=GetCapabilities> .
+
+<http://www.opengeospatial.org/standards/wfs>
+        rdf:type  dct:Standard .
+
+<http://www.opengis.net/def/crs/EPSG/0/25832>
+        rdf:type  dct:Standard;
+        dct:type  <http://inspire.ec.europa.eu/metadata-codelist/SpatialReferenceSystem> .
+
+<http://www.opengis.net/def/crs/EPSG/0/3035>
+        rdf:type  dct:Standard;
+        dct:type  <http://inspire.ec.europa.eu/metadata-codelist/SpatialReferenceSystem> .
+
+<http://data.europa.eu/eli/reg/2009/976>
+        rdf:type  prov:Entity .
+
+<http://data.europa.eu/88u/dataset/c5000116-6584-4e7e-939e-c8bbe2cb0133>
+        rdf:type                      dcat:Dataset;
+        <http://data.europa.eu/930/referenceSystem>
+                <http://www.opengis.net/def/crs/EPSG/0/3035> , <http://www.opengis.net/def/crs/EPSG/0/4326> , <http://www.opengis.net/def/crs/EPSG/0/25832>;
+        <http://data.europa.eu/930/resourceType>
+                <http://inspire.ec.europa.eu/metadata-codelist/ResourceType/dataset>;
+        dcatap:applicableLegislation  <http://data.europa.eu/eli/dir/2007/2/oj>;
+        dct:conformsTo                <http://data.europa.eu/eli/reg/2009/976>;
+        dct:created                   "2023-03-28"^^<http://www.w3.org/2001/XMLSchema#date>;
+        dct:description               "ΑΜ.EnterpriseHubs"@el-t-en-t0-mtec , "AM.EnterpriseHubs"@sk-t-en-t0-mtec , "AM.EnterpriseHubs"@it-t-en-t0-mtec , "AM.EnterpriseHubs"@cs-t-en-t0-mtec , "AM.EnterpriseHubs"@es-t-en-t0-mtec , "AM.EnterpriseHubs"@hu-t-en-t0-mtec , "AM.EnterpriseHubs"@hr-t-en-t0-mtec , "AM.EnterpriseHubs"@ro-t-en-t0-mtec , "AM.EnterpriseHubs"@fi-t-en-t0-mtec , "AM.EnterpriseHubs"@et-t-en-t0-mtec , "AM.Uzņēmējdarbības centri"@lv-t-en-t0-mtec , "AM.EnterpriseHubs"@nl-t-en-t0-mtec , "AM.EnterpriseHubs"@uk-t-en-t0-mtec , "AM.EnterpriseHubs"@sv-t-en-t0-mtec , "AM.EnterpriseHubs"@fr-t-en-t0-mtec , "AM.Podjetniška vozlišča"@sl-t-en-t0-mtec , "AM.EnterpriseHubs"@ga-t-en-t0-mtec , "AM.Įmonių centrai"@lt-t-en-t0-mtec , "AM.EnterpriseHubs"@de-t-en-t0-mtec , "AM.EnterpriseHubs"@bg-t-en-t0-mtec , "AM.EnterpriseHubs"@da-t-en-t0-mtec , "AM.EnterpriseHubs"@en , "AM.EnterpriseHubs"@mt-t-en-t0-mtec , "AM.EnterpriseHubs"@pt-t-en-t0-mtec , "AM.EnterpriseHubs"@pl-t-en-t0-mtec;
+        dct:issued                    "2023-03-28"^^<http://www.w3.org/2001/XMLSchema#date>;
+        dct:modified                  "2024-08-14"^^<http://www.w3.org/2001/XMLSchema#date>;
+        dct:spatial                   [ rdf:type   dct:Location;
+                                        dcat:bbox  "POLYGON((14.2517695 36.0399674,14.5279438 36.0399674,14.5279438 35.818709,14.2517695 35.818709,14.2517695 36.0399674))"^^<http://www.opengis.net/ont/geosparql#wktLiteral>
+                                      ];
+        dct:title                     "AM.EnterpriseHubs"@es-t-en-t0-mtec , "AM.EnterpriseHubs"@da-t-en-t0-mtec , "AM.EnterpriseHubs"@sv-t-en-t0-mtec , "AM.EnterpriseHubs"@pl-t-en-t0-mtec , "AM.EnterpriseHubs"@mt-t-en-t0-mtec , "AM.Uzņēmējdarbības centri"@lv-t-en-t0-mtec , "AM.EnterpriseHubs"@ga-t-en-t0-mtec , "AM.EnterpriseHubs"@cs-t-en-t0-mtec , "AM.EnterpriseHubs"@hr-t-en-t0-mtec , "AM.Podjetniška vozlišča"@sl-t-en-t0-mtec , "AM.EnterpriseHubs"@et-t-en-t0-mtec , "AM.EnterpriseHubs"@nl-t-en-t0-mtec , "AM.Įmonių centrai"@lt-t-en-t0-mtec , "ΑΜ.EnterpriseHubs"@el-t-en-t0-mtec , "AM.EnterpriseHubs"@bg-t-en-t0-mtec , "AM.EnterpriseHubs"@it-t-en-t0-mtec , "AM.EnterpriseHubs"@uk-t-en-t0-mtec , "AM.EnterpriseHubs"@en , "AM.EnterpriseHubs"@fr-t-en-t0-mtec , "AM.EnterpriseHubs"@de-t-en-t0-mtec , "AM.EnterpriseHubs"@fi-t-en-t0-mtec , "AM.EnterpriseHubs"@ro-t-en-t0-mtec , "AM.EnterpriseHubs"@hu-t-en-t0-mtec , "AM.EnterpriseHubs"@sk-t-en-t0-mtec , "AM.EnterpriseHubs"@pt-t-en-t0-mtec;
+        dcat:contactPoint             [ rdf:type                 vcard:Individual;
+                                        vcard:fn                 "Planning Authority";
+                                        vcard:hasAddress         [ rdf:type              vcard:Address;
+                                                                   vcard:country-name    "Malta";
+                                                                   vcard:locality        "Floriana";
+                                                                   vcard:postal-code     "FRN 1230";
+                                                                   vcard:street-address  "St Francis Ravelin"
+                                                                 ];
+                                        vcard:hasEmail           <mailto:inspire@pa.org.mt>;
+                                        vcard:hasURL             <https://www.pa.org.mt>;
+                                        vcard:organization-name  "Planning Authority Malta"
+                                      ];
+        dcat:distribution             <http://data.europa.eu/88u/distribution/90df9d51-56ca-4a52-895f-cdcec4602ddf>;
+        dcat:keyword                  "environmental planning"@en , "land use planning"@en , "infoFeatureAccessService"@en;
+        dcat:theme                    <http://inspire.ec.europa.eu/theme/am>;
+        prov:qualifiedAttribution     [ rdf:type      prov:Attribution;
+                                        dcat:hadRole  <http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/pointOfContact>;
+                                        prov:agent    _:b0
+                                      ];
+        prov:wasUsedBy                [ rdf:type                   prov:Activity;
+                                        prov:generated             [ rdf:type         prov:Entity;
+                                                                     dct:description  "See the referenced specification"@en;
+                                                                     dct:type         <http://inspire.ec.europa.eu/metadata-codelist/DegreeOfConformity/conformant>
+                                                                   ];
+                                        prov:qualifiedAssociation  [ rdf:type      prov:Association;
+                                                                     prov:hadPlan  [ rdf:type             prov:Plan;
+                                                                                     prov:wasDerivedFrom  <http://data.europa.eu/eli/reg/2009/976>
+                                                                                   ]
+                                                                   ]
+                                      ];
+        foaf:isPrimaryTopicOf         []  .
+
+<http://publications.europa.eu/resource/authority/file-type/WFS_SRVC>
+        rdf:type  dct:MediaType .

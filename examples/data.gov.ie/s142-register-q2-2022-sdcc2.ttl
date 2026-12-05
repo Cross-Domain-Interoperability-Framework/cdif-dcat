@@ -1,0 +1,104 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://data.gov.ie/dataset/c898584b-a225-47ba-9006-26c0be5f9236> a dcat:Dataset ;
+    dct:accrualPeriodicity "Irregular" ;
+    dct:created "2026-11-25T12:04:50"^^xsd:dateTime ;
+    dct:description """<span style='font-family:Calibri, sans-serif;'><font size='3'>Register
+of payments made as provided for in the Local Government Act 2001 to
+Councillors and the Register of Individual attendance records at Council
+Meetings for all Councillors. These registers include details of the following;<br />
+Annual Representational Payment (Salary) which is subject to tax and statutory
+deductions.<br />
+The Annual Allowance which is primarily in respect of expenses incurred through
+attendance at Council meetings. It is made up of three elements: travel to and
+from meetings, subsistence, postage and miscellaneous expenses incurred in
+their representational role. The amending regulations (S.I. No. 494 of 2017)
+provided for the introduction of a new vouched expenses allowance that elected
+members may choose to opt for in place of the existing fixed annual rate for
+miscellaneous expenses. There are attendance thresholds in place which
+determine the amount due to each Councillor. Payments in respect of travel and
+subsistence expenses incurred through attendance at conferences/seminars etc.<br />
+Attendance Registers: This outlines details of Individual attendance records at
+Council Meetings for all Councillors.<br />
+When examining these details the following should be taken into consideration;<br />
+The Mayor /Deputy Mayor’s Allowance:  The
+Local Government Act provides that a Local Authority can pay an allowance for
+reasonable expenses to its Mayor and Deputy Mayor for their term of office;
+these payments are subject to statutory deductions. Please note the term of
+office of Mayor and Deputy Mayor straddles two calendar years as they are
+elected at the annual meeting held at the end of June each year.<br />
+The Strategic Policy Committee Chair Allowance is to cover all expenses
+relating to the position, including meetings of the Corporate Policy Group
+(High Level Strategic Group of the Council which meets a minimum of 12 times
+per year, compromising of the Mayor, Chief Executive and SPC Chairs), meetings
+with Local Authority Officials and /or meetings with external groups.</font></span>"""@en ;
+    dct:identifier "c898584b-a225-47ba-9006-26c0be5f9236" ;
+    dct:issued "2023-05-16"^^xsd:date ;
+    dct:language <http://publications.europa.eu/resource/authority/language/ENG> ;
+    dct:modified "2026-11-25T12:04:50"^^xsd:dateTime ;
+    dct:publisher <https://data.gov.ie/organization/south-dublin-county-council> ;
+    dct:spatial [ a dct:Location ;
+            skos:prefLabel "South Dublin" ] ;
+    dct:title "S142 Register Q2 2022 SDCC"@en ;
+    dcat:contactPoint [ a vcard:Organization ;
+            vcard:fn "SDCC GIS Officer" ;
+            vcard:hasEmail <mailto:gisoff@sdublincoco.ie> ] ;
+    dcat:distribution <https://data.gov.ie/dataset/c898584b-a225-47ba-9006-26c0be5f9236/resource/5f088c21-8dac-41f7-af43-78b1799c7bbe>,
+        <https://data.gov.ie/dataset/c898584b-a225-47ba-9006-26c0be5f9236/resource/891f64f3-cc8c-482f-82ac-d93d1d358caa> ;
+    dcat:keyword "Corporate",
+        "Councillor",
+        "Councillors",
+        "Expenses",
+        "S142",
+        "SDCC",
+        "dgigovernment" ;
+    dcat:landingPage <https://data.smartdublin.ie/dataset/s142-register-q2-2022-sdcc2> ;
+    dcat:theme <Government>,
+        <http://publications.europa.eu/resource/authority/data-theme/GOVE> .
+
+<http://publications.europa.eu/resource/authority/language/ENG> a dct:LinguisticSystem .
+
+<https://data-sdublincoco.opendata.arcgis.com/maps/6b99ba79f39d4ae59ea5958d03a1e281_0> a rdfs:Resource .
+
+<https://data.gov.ie/dataset/c898584b-a225-47ba-9006-26c0be5f9236/resource/5f088c21-8dac-41f7-af43-78b1799c7bbe> a dcat:Distribution ;
+    dct:format [ a dct:IMT,
+                dct:MediaTypeOrExtent ;
+            rdfs:label "ArcGIS GeoServices REST API" ;
+            rdf:value <https://www.iana.org/assignments/media-types/application/json> ] ;
+    dct:issued "2026-11-25T09:18:06"^^xsd:dateTime ;
+    dct:modified "2026-11-25T12:04:50"^^xsd:dateTime ;
+    dct:title "ArcGIS GeoService" ;
+    dcat:accessURL <https://services1.arcgis.com/PxbTDTskGHCe4sv6/arcgis/rest/services/S142_Register_Q2_2022_SDCC/FeatureServer> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/application/json> .
+
+<https://data.gov.ie/dataset/c898584b-a225-47ba-9006-26c0be5f9236/resource/891f64f3-cc8c-482f-82ac-d93d1d358caa> a dcat:Distribution ;
+    dct:format [ a dct:IMT,
+                dct:MediaTypeOrExtent ;
+            rdfs:label "HTML" ;
+            rdf:value <https://www.iana.org/assignments/media-types/text/html> ] ;
+    dct:issued "2026-11-25T09:18:06"^^xsd:dateTime ;
+    dct:modified "2026-11-25T12:04:50"^^xsd:dateTime ;
+    dct:title "ArcGIS Hub Dataset" ;
+    dcat:accessURL <https://data-sdublincoco.opendata.arcgis.com/maps/6b99ba79f39d4ae59ea5958d03a1e281_0> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/html> .
+
+<https://data.gov.ie/organization/south-dublin-county-council> a foaf:Agent ;
+    foaf:name "South Dublin County Council" .
+
+<https://data.smartdublin.ie/dataset/s142-register-q2-2022-sdcc2> a foaf:Document .
+
+<https://services1.arcgis.com/PxbTDTskGHCe4sv6/arcgis/rest/services/S142_Register_Q2_2022_SDCC/FeatureServer> a rdfs:Resource .
+
+"Irregular" a dct:Frequency .
+
+<https://www.iana.org/assignments/media-types/application/json> a dct:MediaType .
+
+<https://www.iana.org/assignments/media-types/text/html> a dct:MediaType .
+

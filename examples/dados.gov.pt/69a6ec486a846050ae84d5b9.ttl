@@ -1,0 +1,46 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix ns1: <http://spdx.org/rdf/terms#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://dados.gov.pt/datasets/69a6ec486a846050ae84d5b9> a dcat:Dataset ;
+    dcterms:accessRights <http://publications.europa.eu/resource/authority/access-right/PUBLIC> ;
+    dcterms:accrualPeriodicity <http://publications.europa.eu/resource/authority/frequency/UNKNOWN> ;
+    dcterms:created "2026-03-03T14:12:24.174000"^^xsd:dateTime ;
+    dcterms:description "Situação dos Contratos-2022" ;
+    dcterms:identifier "69a6ec486a846050ae84d5b9" ;
+    dcterms:issued "2026-03-03T14:12:24.174000"^^xsd:dateTime ;
+    dcterms:modified "2026-03-03T14:12:29.076000"^^xsd:dateTime ;
+    dcterms:publisher <https://dados.gov.pt/organizations/68c13698fd05cbe03de74d41> ;
+    dcterms:temporal [ a dcterms:PeriodOfTime ;
+            dcat:endDate "2022-12-31"^^xsd:date ;
+            dcat:startDate "2022-01-01"^^xsd:date ] ;
+    dcterms:title "Situação dos Contratos-2022" ;
+    dcat:distribution <https://dados.gov.pt/datasets/69a6ec486a846050ae84d5b9?resource_id=12341802-37c7-4f69-9c29-28bacb8dc72a> ;
+    dcat:landingPage <https://dados.gov.pt/datasets/situacao-dos-contratos-2022> .
+
+<http://publications.europa.eu/resource/authority/access-right/PUBLIC> a dcterms:RightsStatement .
+
+<https://dados.gov.pt/datasets/69a6ec486a846050ae84d5b9?resource_id=12341802-37c7-4f69-9c29-28bacb8dc72a> a dcat:Distribution ;
+    dcterms:description "None" ;
+    dcterms:format "pdf" ;
+    dcterms:identifier "12341802-37c7-4f69-9c29-28bacb8dc72a" ;
+    dcterms:issued "2026-03-03T14:12:27.887000"^^xsd:dateTime ;
+    dcterms:modified "2026-03-03T14:12:29.072000"^^xsd:dateTime ;
+    dcterms:rights "Licença não especificada" ;
+    dcterms:title "045-situacao-dos-contratos.pdf" ;
+    ns1:checksum [ a ns1:Checksum ;
+            ns1:algorithm ns1:checksumAlgorithm_sha1 ;
+            ns1:checksumValue "caa4229ee49e7ae7ec9d9a4e6d1baa3e80bc34b6" ] ;
+    dcat:accessURL <https://dados.gov.pt/api/1/datasets/r/12341802-37c7-4f69-9c29-28bacb8dc72a> ;
+    dcat:byteSize 359277 ;
+    dcat:downloadURL <https://dados.gov.pt/s/resources/situacao-dos-contratos-2022/20260303-141227/045-situacao-dos-contratos.pdf> ;
+    dcat:mediaType "application/pdf" .
+
+<https://dados.gov.pt/organizations/68c13698fd05cbe03de74d41> a foaf:Organization ;
+    rdfs:label "Câmara Municipal da Calheta" ;
+    foaf:homepage <http://www.cmcalheta.pt> ;
+    foaf:name "Câmara Municipal da Calheta" .
+

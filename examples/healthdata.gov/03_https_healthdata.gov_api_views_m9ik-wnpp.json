@@ -1,0 +1,53 @@
+{
+ "@context": "https://project-open-data.cio.gov/v1.1/schema/catalog.jsonld",
+ "@id": "https://healthdata.gov/data.json",
+ "@type": "dcat:Catalog",
+ "conformsTo": "https://project-open-data.cio.gov/v1.1/schema",
+ "describedBy": "https://project-open-data.cio.gov/v1.1/schema/catalog.json",
+ "dataset": [
+  {
+   "accessLevel": "public",
+   "landingPage": "https://healthdata.gov/d/m9ik-wnpp",
+   "bureauCode": [
+    "009:30"
+   ],
+   "issued": "2025-07-14",
+   "@type": "dcat:Dataset",
+   "modified": "2025-09-06",
+   "keyword": [
+    "oklahoma",
+    "mental-health-services",
+    "block-grant",
+    "samhsa",
+    "outcome-measures"
+   ],
+   "contactPoint": {
+    "@type": "vcard:Contact",
+    "fn": "SAMHSA",
+    "hasEmail": "mailto:SAMHSAInfo@samhsa.hhs.gov"
+   },
+   "publisher": {
+    "@type": "org:Organization",
+    "name": "Substance Abuse and Mental Health Services Administration"
+   },
+   "identifier": "https://healthdata.gov/api/views/m9ik-wnpp",
+   "description": "This is the 2022 Uniform Reporting System (URS) Output Tables for Oklahoma. The URS state reporting system is collected annually to support the Community Mental Health Services Block Grant program. State Mental Health Authorities report on National Outcome Measures (NOMS), evidence-based practices, and utilization measures providing an overview of state mental health delivery systems.",
+   "title": "2022 Uniform Reporting System (URS) Table For Oklahoma",
+   "programCode": [
+    "009:068"
+   ],
+   "distribution": [
+    {
+     "mediaType": "text/html",
+     "downloadURL": "https://www.samhsa.gov/data/report/2022-uniform-reporting-system-urs-table-oklahoma",
+     "description": "Visit the original government dataset for complete information, documentation, and data access.",
+     "@type": "dcat:Distribution",
+     "title": "Official Government Data Source"
+    }
+   ],
+   "theme": [
+    "SAMHSA"
+   ]
+  }
+ ]
+}

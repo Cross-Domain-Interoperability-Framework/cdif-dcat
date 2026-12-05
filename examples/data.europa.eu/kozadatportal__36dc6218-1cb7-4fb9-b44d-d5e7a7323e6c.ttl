@@ -1,0 +1,64 @@
+PREFIX dcat:  <http://www.w3.org/ns/dcat#>
+PREFIX dct:   <http://purl.org/dc/terms/>
+PREFIX foaf:  <http://xmlns.com/foaf/0.1/>
+PREFIX rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX skos:  <http://www.w3.org/2004/02/skos/core#>
+PREFIX vcard: <http://www.w3.org/2006/vcard/ns#>
+
+<https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.spreadsheetml.sheet>
+        rdf:type  dct:MediaType .
+
+<https://kozadatportal.hu/organization/f79175ff-83bc-4a13-a6bc-dabd29e182a5>
+        rdf:type       foaf:Organization , foaf:Agent;
+        foaf:homepage  <https://kormany.hu/igazsagugyi-miniszterium>;
+        foaf:mbox      <mailto:tarsadalmikapcsolatok@im.gov.hu>;
+        foaf:name      "Igazságügyi Minisztérium" .
+
+<http://data.europa.eu/88u/distribution/3ac3855a-2a83-4013-8cd7-ecff8cca7e3f>
+        rdf:type                 dcat:Distribution;
+        dct:description          "V njem so predstavljeni podatki o prometu forenzičnih sodnih izvršiteljev, načini zaključka, znesek denarne terjatve, trajanje zaključenih zadev, število uspešnih dražb nepremičnin, razčlenjeno po okrožjih in mesecih.\n"@sl-t-hu-t0-mtec , "Presenta los datos de tráfico de casos de los agentes judiciales forenses, los métodos de finalización, el monto de la reclamación monetaria, la duración de los casos completados, el número de subastas inmobiliarias exitosas, desglosadas por condado y mensualmente.\n"@es-t-hu-t0-mtec , "Наведено дані про рух справ судових приставів, способи завершення, суму грошового позову, тривалість завершених справ, кількість успішних аукціонів з нерухомості, розбитих по округах та щомісяця.\n"@uk-t-hu-t0-mtec , "Cuirtear i láthair ann sonraí cástráchta na mbáillí fóiréinseacha, na modhanna críochnaithe, méid an éilimh airgeadaíochta, fad na gcásanna críochnaithe, líon na gceantanna eastáit réadaigh rathúla, arna miondealú de réir contae agus go míosúil.\n"@ga-t-hu-t0-mtec , "Bemutatja a törvényszéki végrehajtók ügyforgalmi adatait, a befejezési módokat, a pénzkövetelés összegét a befejezett ügyek időtartama, eredményes ingatlan árverések számát, megyénként és havi bontásban.\n" , "Prezentuje provozní údaje soudních exekutorů, způsoby dokončení, výši peněžité pohledávky, dobu trvání ukončených případů, počet úspěšných aukcí nemovitostí v členění podle krajů a měsíčně.\n"@cs-t-hu-t0-mtec , "Es enthält die Verkehrsdaten der Gerichtsvollzieher, die Modalitäten der Fertigstellung, die Höhe der Geldforderung, die Dauer der abgeschlossenen Fälle, die Anzahl der erfolgreichen Immobilienauktionen, aufgeschlüsselt nach Landkreis und Monat.\n"@de-t-hu-t0-mtec , "Jame pateikiami teismo antstolių bylų srauto duomenys, užbaigimo metodai, piniginio reikalavimo suma, užbaigtų bylų trukmė, sėkmingų nekilnojamojo turto aukcionų skaičius, suskirstytas pagal apskritis ir mėnesį.\n"@lt-t-hu-t0-mtec , "Uvádzajú sa v ňom prevádzkové údaje súdnych exekútorov, spôsoby plnenia, výška peňažnej pohľadávky, trvanie skončených prípadov, počet úspešných aukcií nehnuteľností v členení podľa krajov a mesiacov.\n"@sk-t-hu-t0-mtec , "Przedstawiono w nim dane o ruchu sądowym komorników sądowych, metody realizacji, kwotę roszczenia pieniężnego, czas trwania zakończonych spraw, liczbę udanych aukcji nieruchomości, w podziale na powiaty i miesiące.\n"@pl-t-hu-t0-mtec , "Apresenta os dados de tráfego dos oficiais de justiça forenses, os métodos de conclusão, o montante do crédito pecuniário, a duração dos processos concluídos, o número de leilões imobiliários bem-sucedidos, discriminados por condado e mensalmente.\n"@pt-t-hu-t0-mtec , "Den præsenterer sagstrafikdata for retsmedicinske fogeder, gennemførelsesmetoder, pengekravets størrelse, varigheden af de afsluttede sager, antallet af vellykkede ejendomsauktioner opdelt efter amt og månedligt.\n"@da-t-hu-t0-mtec , "Παρουσιάζει τα στοιχεία κίνησης υποθέσεων των δικαστικών επιμελητών, τις μεθόδους ολοκλήρωσης, το ποσό της χρηματικής απαίτησης, τη διάρκεια των περατωθεισών υποθέσεων, τον αριθμό των επιτυχών πλειστηριασμών ακινήτων, κατανεμημένων ανά νομό και ανά μήνα.\n"@el-t-hu-t0-mtec , "Het presenteert de verkeersgegevens van forensische gerechtsdeurwaarders, de methoden van voltooiing, het bedrag van de geldvordering, de duur van de voltooide zaken, het aantal succesvolle vastgoedveilingen, uitgesplitst per provincie en maandelijks.\n"@nl-t-hu-t0-mtec , "Siinä esitetään rikosteknisten ulosottomiesten tapausliikennetiedot, suoritustavat, rahasaatavan määrä, käsiteltyjen tapausten kesto, onnistuneiden kiinteistöhuutokauppojen lukumäärä maakunnittain ja kuukausittain.\n"@fi-t-hu-t0-mtec , "Acesta prezintă datele privind traficul de caz al executorilor judecătorești criminaliști, metodele de completare, valoarea creanței pecuniare, durata cazurilor finalizate, numărul de licitații imobiliare reușite, defalcate pe județe și pe luni.\n"@ro-t-hu-t0-mtec , "Den presenterar ärendetrafikuppgifter för kriminaltekniska exekutionstjänstemän, metoderna för slutförande, beloppet för penningfordran, de avslutade målens varaktighet, antalet framgångsrika fastighetsauktioner, uppdelade per län och månad.\n"@sv-t-hu-t0-mtec , "Prikazani su podaci o prometu predmeta forenzičkih sudskih izvršitelja, načini izvršenja, iznos novčane tražbine, trajanje zaključenih predmeta, broj uspješnih dražbi nekretnina, raščlanjeni prema županiji i mjesecu.\n"@hr-t-hu-t0-mtec , "Hija tippreżenta d-data dwar it-traffiku tal-kawżi tal-bailiffs forensiċi, il-metodi ta’ tlestija, l-ammont tal-pretensjoni monetarja, it-tul tal-kawżi kompluti, l-għadd ta’ rkantijiet tal-proprjetà immobbli li jirnexxu, imqassma skont il-kontea u kull xahar.\n"@mt-t-hu-t0-mtec , "Tajā sniegti tiesu izpildītāju lietu plūsmas dati, izpildes metodes, naudas prasījuma summa, pabeigto lietu ilgums, sekmīgo nekustamā īpašuma izsoļu skaits sadalījumā pa apgabaliem un mēnešiem.\n"@lv-t-hu-t0-mtec , "It presents the case traffic data of forensic bailiffs, the methods of completion, the amount of the monetary claim, the duration of the completed cases, the number of successful real estate auctions, broken down by county and monthly.\n"@en-t-hu-t0-mtec , "Selles esitatakse kohtutäiturite kohtuasjade liiklusandmed, täitmise viisid, rahalise nõude suurus, lõpetatud kohtuasjade kestus, edukate kinnisvaraoksjonite arv maakonna ja kuu kaupa.\n"@et-t-hu-t0-mtec , "В него са представени данните за трафика по делата на съдебните изпълнители, методите за изпълнение, размерът на паричното вземане, продължителността на приключените дела, броят на успешните търгове за недвижими имоти, разбити по окръжни и месечни.\n"@bg-t-hu-t0-mtec , "Il présente les données relatives au trafic des huissiers de justice, les méthodes d'exécution, le montant de la créance monétaire, la durée des affaires clôturées, le nombre de ventes aux enchères immobilières réussies, ventilées par comté et par mois.\n"@fr-t-hu-t0-mtec , "Presenta i dati sul traffico dei casi degli ufficiali giudiziari forensi, i metodi di completamento, l'importo del credito monetario, la durata dei casi completati, il numero di aste immobiliari riuscite, suddivise per contea e mensilmente.\n"@it-t-hu-t0-mtec;
+        dct:format               <http://publications.europa.eu/resource/authority/file-type/XLSX>;
+        dct:issued               "2021-12-15T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+        dct:modified             "2022-05-11T07:59:26.351551"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+        dct:title                "Attività degli ufficiali giudiziari nel 2019. Q1"@it-t-hu-t0-mtec , "Attivitajiet tal-marixxalli tal-qorti fl-2019. Q1"@mt-t-hu-t0-mtec , "Aktivnosti sudskih izvršitelja u 2019. tromjesečje"@hr-t-hu-t0-mtec , "Fogedernes virksomhed i 2019. Spørgsmål 1"@da-t-hu-t0-mtec , "Kohtutäiturite tegevus 2019. aastal. I kvartal"@et-t-hu-t0-mtec , "Gníomhaíochtaí báillí cúirte in 2019. C1"@ga-t-hu-t0-mtec , "Activités des huissiers de justice en 2019. T1"@fr-t-hu-t0-mtec , "Haastemiesten toiminta vuonna 2019. Q1"@fi-t-hu-t0-mtec , "Činnosti súdnych exekútorov v roku 2019. štvrťrok"@sk-t-hu-t0-mtec , "Činnost soudních exekutorů v roce 2019. ČTVRTLETÍ"@cs-t-hu-t0-mtec , "Actividades de los agentes judiciales en 2019. Q1"@es-t-hu-t0-mtec , "Дейности на съдебните изпълнители през 2019 г. Въпрос 1"@bg-t-hu-t0-mtec , "Atividades dos oficiais de justiça em 2019. Q1"@pt-t-hu-t0-mtec , "Działalność komorników sądowych w 2019 r. I kw."@pl-t-hu-t0-mtec , "Tätigkeiten von Gerichtsvollziehern im Jahr 2019. Q1"@de-t-hu-t0-mtec , "Törvényszéki végrehajtók tevékenysége 2019. I. negyedév" , "Dejavnosti sodnih izvršiteljev v letu 2019. četrtletje"@sl-t-hu-t0-mtec , "Activitățile executorilor judecătorești în 2019. Q1"@ro-t-hu-t0-mtec , "Verksamhet som utförs av exekutionstjänstemän 2019. Första kvartalet"@sv-t-hu-t0-mtec , "Activiteiten van gerechtsdeurwaarders in 2019. Q1"@nl-t-hu-t0-mtec , "Tiesu izpildītāju darbība 2019. gadā. cet."@lv-t-hu-t0-mtec , "Δραστηριότητες δικαστικών επιμελητών το 2019. Ε1"@el-t-hu-t0-mtec , "Activities of court bailiffs in 2019. Q1"@en-t-hu-t0-mtec , "Teismo antstolių veikla 2019 m. 1 ketvirtis"@lt-t-hu-t0-mtec , "Діяльність судових приставів у 2019 році. Q1"@uk-t-hu-t0-mtec;
+        dcat:accessURL           <https://igazsagugyistatisztika.kormany.hu/download/1/ec/92000/tvh-stat_2019_I_negyed%C3%A9v_internet.xlsx>;
+        dcat:byteSize            "138966"^^<http://www.w3.org/2001/XMLSchema#decimal>;
+        dcat:mediaType           <https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.spreadsheetml.sheet>;
+        dcat:temporalResolution  "P1M"^^<http://www.w3.org/2001/XMLSchema#duration> .
+
+<http://publications.europa.eu/resource/authority/atu/HUN>
+        rdf:type        dct:Location;
+        skos:prefLabel  "Hungary"@en , "Magyarország"@hu .
+
+<http://publications.europa.eu/resource/authority/file-type/XLSX>
+        rdf:type  dct:MediaTypeOrExtent , dct:FileFormat .
+
+<http://data.europa.eu/88u/dataset/36dc6218-1cb7-4fb9-b44d-d5e7a7323e6c>
+        rdf:type                 dcat:Dataset;
+        dct:accessRights         <http://publications.europa.eu/resource/authority/access-right/PUBLIC>;
+        dct:description          "Bemutatja a törvényszéki végrehajtók ügyforgalmi adatait, a befejezési módokat, a pénzkövetelés összegét a befejezett ügyek időtartama, eredményes ingatlan árverések számát, megyénként és havi bontásban.\n";
+        dct:identifier           "36dc6218-1cb7-4fb9-b44d-d5e7a7323e6c";
+        dct:issued               "2021-12-15T07:36:23.486234"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+        dct:modified             "2022-06-13T11:53:49.150237"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+        dct:publisher            <https://kozadatportal.hu/organization/f79175ff-83bc-4a13-a6bc-dabd29e182a5>;
+        dct:spatial              <http://publications.europa.eu/resource/authority/atu/HUN>;
+        dct:temporal             [ rdf:type                       dct:PeriodOfTime;
+                                   <http://schema.org/endDate>    "2019-03-31T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+                                   <http://schema.org/startDate>  "2019-01-01T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime>
+                                 ];
+        dct:title                "Törvényszéki végrehajtók tevékenysége 2019. I. negyedév";
+        dcat:contactPoint        [ rdf:type        vcard:Kind;
+                                   vcard:hasEmail  <https://kozadatportal.hu/statisztika@im.gov.hu>
+                                 ];
+        dcat:distribution        <http://data.europa.eu/88u/distribution/3ac3855a-2a83-4013-8cd7-ecff8cca7e3f>;
+        dcat:keyword             "bírósági eljárás" , "jogi szakma" , "statisztika";
+        dcat:temporalResolution  "P1M"^^<http://www.w3.org/2001/XMLSchema#duration>;
+        dcat:theme               <http://publications.europa.eu/resource/authority/data-theme/JUST> .
+
+<http://publications.europa.eu/resource/authority/access-right/PUBLIC>
+        rdf:type        dct:RightsStatement;
+        skos:prefLabel  "Publikus"@hu , "public"@en .
+
+<http://publications.europa.eu/resource/authority/data-theme/JUST>
+        rdf:type        skos:Concept;
+        skos:prefLabel  "Justice, legal system and public safety"@en , "Igazságügy, jogrendszer és közbiztonság"@hu .

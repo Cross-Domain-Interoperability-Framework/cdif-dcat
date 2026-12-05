@@ -1,0 +1,217 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://open.canada.ca/dataset/29586cde-7e90-45cc-983e-394421e762ba> a dcat:Dataset ;
+    dct:accrualPeriodicity "unknown" ;
+    dct:description """The Canada Communicable Disease Report (CCDR) is a bilingual, peer-reviewed, open-access, online scientific journal published by the Public Health Agency of Canada (PHAC). It provides timely, authoritative and practical information on infectious diseases to clinicians, public health professionals, and policy-makers to inform policy, program development and practice.\r
+"""@en,
+        """Le Relevé des maladies transmissibles au Canada (RMTC) est un journal scientifique bilingue révisé par les pairs et en accès libre en ligne publié par l’Agence de la santé publique du Canada (ASPC). Il fournit de l’information opportune et pratique sur les maladies infectieuses aux cliniciens, aux professionnels de la santé publique et aux responsables des politiques qui éclaire les politiques, le développement des programmes et les pratiques.\r
+"""@fr ;
+    dct:identifier "29586cde-7e90-45cc-983e-394421e762ba" ;
+    dct:issued "2018-12-06T17:11:41.875275"^^xsd:dateTime ;
+    dct:modified "2018-12-06T17:11:41.875283"^^xsd:dateTime ;
+    dct:publisher <https://open.canada.ca/organization/1C71053B-AA64-4646-956B-41631C396018> ;
+    dct:title "CCDR: Volume 44-10, October 4, 2018: Climate change and Lyme disease"@en,
+        "RMTC : Volume 44-10, le 4 octobre 2018 : Changements climatiques et maladie de Lyme"@fr ;
+    dcat:distribution <https://open.canada.ca/dataset/29586cde-7e90-45cc-983e-394421e762ba/resource/00926749-72c5-4128-9fe2-ef9d938435ee>,
+        <https://open.canada.ca/dataset/29586cde-7e90-45cc-983e-394421e762ba/resource/01ba663c-a424-44f5-b066-6e69ab941e7b>,
+        <https://open.canada.ca/dataset/29586cde-7e90-45cc-983e-394421e762ba/resource/128b9c8a-6424-46dd-8b4b-846e603f1e7e>,
+        <https://open.canada.ca/dataset/29586cde-7e90-45cc-983e-394421e762ba/resource/26d6224f-0185-4c7b-b349-859093ddecca>,
+        <https://open.canada.ca/dataset/29586cde-7e90-45cc-983e-394421e762ba/resource/2aebbad6-0043-4673-8f24-74182aa2dcb2>,
+        <https://open.canada.ca/dataset/29586cde-7e90-45cc-983e-394421e762ba/resource/350621b3-a227-485b-ae50-371f2f673c86>,
+        <https://open.canada.ca/dataset/29586cde-7e90-45cc-983e-394421e762ba/resource/3c8c87be-4f96-48e5-8051-08f0a3814459>,
+        <https://open.canada.ca/dataset/29586cde-7e90-45cc-983e-394421e762ba/resource/3c92372c-3a19-4dc7-b429-a56cec2be18a>,
+        <https://open.canada.ca/dataset/29586cde-7e90-45cc-983e-394421e762ba/resource/441ef943-6141-4e4c-a86e-61b84ae6d1fc>,
+        <https://open.canada.ca/dataset/29586cde-7e90-45cc-983e-394421e762ba/resource/48268b07-7176-4b1a-a575-4656f0512784>,
+        <https://open.canada.ca/dataset/29586cde-7e90-45cc-983e-394421e762ba/resource/5569f555-b1f1-4549-8ddf-61f7afa45960>,
+        <https://open.canada.ca/dataset/29586cde-7e90-45cc-983e-394421e762ba/resource/68ab26eb-5953-4b93-b719-e11ac38216db>,
+        <https://open.canada.ca/dataset/29586cde-7e90-45cc-983e-394421e762ba/resource/7b94d62e-0948-4118-9720-899ca515634e>,
+        <https://open.canada.ca/dataset/29586cde-7e90-45cc-983e-394421e762ba/resource/8ae570a6-ff9a-438b-85c8-566d9c7b4229>,
+        <https://open.canada.ca/dataset/29586cde-7e90-45cc-983e-394421e762ba/resource/91bc9b39-1e23-402f-9088-df8ef09e4189>,
+        <https://open.canada.ca/dataset/29586cde-7e90-45cc-983e-394421e762ba/resource/94c31498-9fe6-44f0-b000-70abbe1e39f7>,
+        <https://open.canada.ca/dataset/29586cde-7e90-45cc-983e-394421e762ba/resource/db25ea05-5192-48a6-a559-37eeef81910c>,
+        <https://open.canada.ca/dataset/29586cde-7e90-45cc-983e-394421e762ba/resource/df4264f4-4001-4ba0-be80-c6e849cc0467> ;
+    dcat:keyword "Ixodes scapularis"@en,
+        "Nunavik"@en,
+        "Salmonella"@en,
+        "climate driven infectious diseases"@en,
+        "infection"@en,
+        "lyme disease"@en,
+        "tick"@en,
+        "tuberculosis"@en,
+        "Ixodes scapularis"@fr,
+        "Nunavik"@fr,
+        "Salmonella"@fr,
+        "infection"@fr,
+        "maladie de Lyme"@fr,
+        "maladies infectieuses liées à la variabilité climatique"@fr,
+        "tuberculose"@fr .
+
+<https://open.canada.ca/dataset/29586cde-7e90-45cc-983e-394421e762ba/resource/00926749-72c5-4128-9fe2-ef9d938435ee> a dcat:Distribution ;
+    dct:format "HTML" ;
+    dct:issued "2018-12-06T17:11:42.461285"^^xsd:dateTime ;
+    dct:language "fr" ;
+    dct:modified "2018-12-06T17:11:42.461285"^^xsd:dateTime ;
+    dct:title "Results of a population screening intervention for tuberculosis in a Nunavik village, Quebec, 2015–2016"@en,
+        "Résultats d’une intervention de dépistage communautaire de la tuberculose dans un village du Nunavik, au Québec, de 2015 à 2016"@fr ;
+    dcat:accessURL <https://www.canada.ca/fr/sante-publique/services/rapports-publications/releve-maladies-transmissibles-canada-rmtc/numero-mensuel/2018-44/numero-10-4-octobre-2018/article-4-depistage-tuberculose-nunavik-quebec.html> .
+
+<https://open.canada.ca/dataset/29586cde-7e90-45cc-983e-394421e762ba/resource/01ba663c-a424-44f5-b066-6e69ab941e7b> a dcat:Distribution ;
+    dct:format "HTML" ;
+    dct:issued "2018-12-06T17:11:42.461292"^^xsd:dateTime ;
+    dct:language "fr" ;
+    dct:modified "2018-12-06T17:11:42.461292"^^xsd:dateTime ;
+    dct:title "Advancing knowledge and increasing capacity to address climate-driven infectious diseases in Canada"@en,
+        "Avancement des connaissances et capacité croissante pour faire face aux maladies infectieuses liées à la variabilité climatique au Canada"@fr ;
+    dcat:accessURL <https://www.canada.ca/fr/sante-publique/services/rapports-publications/releve-maladies-transmissibles-canada-rmtc/numero-mensuel/2018-44/numero-10-4-octobre-2018/article-6-subventions-contributions-maladie-lyme-2018.html> .
+
+<https://open.canada.ca/dataset/29586cde-7e90-45cc-983e-394421e762ba/resource/128b9c8a-6424-46dd-8b4b-846e603f1e7e> a dcat:Distribution ;
+    dct:format "HTML" ;
+    dct:issued "2018-12-06T17:11:42.461297"^^xsd:dateTime ;
+    dct:language "fr" ;
+    dct:modified "2018-12-06T17:11:42.461297"^^xsd:dateTime ;
+    dct:title "Correction for Can Commun Dis Rep Supplement 2018;44(9)"@en,
+        "\"Corrections du Relevé des maladies transmissibles au Canada 2018;44(9)"@fr ;
+    dcat:accessURL <https://www.canada.ca/fr/sante-publique/services/rapports-publications/releve-maladies-transmissibles-canada-rmtc/numero-mensuel/2018-44/numero-10-4-octobre-2018/article-7-corrections-rmtc-44-9.html> .
+
+<https://open.canada.ca/dataset/29586cde-7e90-45cc-983e-394421e762ba/resource/26d6224f-0185-4c7b-b349-859093ddecca> a dcat:Distribution ;
+    dct:format "HTML" ;
+    dct:issued "2018-12-06T17:11:42.461268"^^xsd:dateTime ;
+    dct:language "en" ;
+    dct:modified "2018-12-06T17:11:42.461268"^^xsd:dateTime ;
+    dct:title "A scoping review of Lyme disease research relevant to public health – Supplementary References"@en,
+        "Maladie de Lyme : Revue exploratoire examen de la portée des écrits dans un contexte de santé publique — Références Supplémentaire"@fr ;
+    dcat:accessURL <https://www.canada.ca/en/public-health/services/reports-publications/canada-communicable-disease-report-ccdr/monthly-issue/2018-44/issue-10-october-4-2018/article-3a-lyme-disease-supplementary-references-2018.html> .
+
+<https://open.canada.ca/dataset/29586cde-7e90-45cc-983e-394421e762ba/resource/2aebbad6-0043-4673-8f24-74182aa2dcb2> a dcat:Distribution ;
+    dct:format "HTML" ;
+    dct:issued "2018-12-06T17:11:42.461290"^^xsd:dateTime ;
+    dct:language "fr" ;
+    dct:modified "2018-12-06T17:11:42.461290"^^xsd:dateTime ;
+    dct:title "Outbreak of Salmonella Chailey infections linked to precut coconut pieces — United States and Canada, 2017"@en,
+        "Éclosion d’infections à la bactérie Salmonella Chailey associée à des morceaux de noix de coco précoupés — États-Unis et Canada, 2017"@fr ;
+    dcat:accessURL <https://www.canada.ca/fr/sante-publique/services/rapports-publications/releve-maladies-transmissibles-canada-rmtc/numero-mensuel/2018-44/numero-10-4-octobre-2018/article-5-eclosion-salmonella-chailey-2017.html> .
+
+<https://open.canada.ca/dataset/29586cde-7e90-45cc-983e-394421e762ba/resource/350621b3-a227-485b-ae50-371f2f673c86> a dcat:Distribution ;
+    dct:format "HTML" ;
+    dct:issued "2018-12-06T17:11:42.461287"^^xsd:dateTime ;
+    dct:language "en" ;
+    dct:modified "2018-12-06T17:11:42.461287"^^xsd:dateTime ;
+    dct:title "Outbreak of Salmonella Chailey infections linked to precut coconut pieces — United States and Canada, 2017"@en,
+        "Éclosion d’infections à la bactérie Salmonella Chailey associée à des morceaux de noix de coco précoupés — États-Unis et Canada, 2017"@fr ;
+    dcat:accessURL <https://www.canada.ca/en/public-health/services/reports-publications/canada-communicable-disease-report-ccdr/monthly-issue/2018-44/issue-10-october-4-2018/article-5-salmonella-chailey-outbreak-2017.html> .
+
+<https://open.canada.ca/dataset/29586cde-7e90-45cc-983e-394421e762ba/resource/3c8c87be-4f96-48e5-8051-08f0a3814459> a dcat:Distribution ;
+    dct:format "PDF" ;
+    dct:issued "2018-12-06T17:11:42.461250"^^xsd:dateTime ;
+    dct:language "fr" ;
+    dct:modified "2018-12-06T17:11:42.461250"^^xsd:dateTime ;
+    dct:title "CCDR: Volume 44-10, October 4, 2018: Climate change and Lyme disease"@en,
+        "RMTC : Volume 44-10, le 4 octobre 2018 : Changements climatiques et maladie de Lyme"@fr ;
+    dcat:accessURL <https://www.canada.ca/content/dam/phac-aspc/documents/services/reports-publications/canada-communicable-disease-report-ccdr/monthly-issue/2018-44/issue-10-october-4-2018/ccdrv44i10-fra.pdf> .
+
+<https://open.canada.ca/dataset/29586cde-7e90-45cc-983e-394421e762ba/resource/3c92372c-3a19-4dc7-b429-a56cec2be18a> a dcat:Distribution ;
+    dct:format "HTML" ;
+    dct:issued "2018-12-06T17:11:42.461261"^^xsd:dateTime ;
+    dct:language "fr" ;
+    dct:modified "2018-12-06T17:11:42.461261"^^xsd:dateTime ;
+    dct:title "Ixodes scapularis tick distribution and infection rates in Ottawa, Ontario, 2017"@en,
+        "Distribution géographique de la tique Ixodes scapularis et taux d’infection en 2017 à Ottawa (Ontario)"@fr ;
+    dcat:accessURL <https://www.canada.ca/fr/sante-publique/services/rapports-publications/releve-maladies-transmissibles-canada-rmtc/numero-mensuel/2018-44/numero-10-4-octobre-2018/article-2-distribution-tiques-ottawa-2017.html> .
+
+<https://open.canada.ca/dataset/29586cde-7e90-45cc-983e-394421e762ba/resource/441ef943-6141-4e4c-a86e-61b84ae6d1fc> a dcat:Distribution ;
+    dct:format "HTML" ;
+    dct:issued "2018-12-06T17:11:42.461299"^^xsd:dateTime ;
+    dct:language "en" ;
+    dct:modified "2018-12-06T17:11:42.461299"^^xsd:dateTime ;
+    dct:title "Advancing knowledge and increasing capacity to address climate-driven infectious diseases in Canada"@en,
+        "Avancement des connaissances et capacité croissante pour faire face aux maladies infectieuses liées à la variabilité climatique au Canada"@fr ;
+    dcat:accessURL <https://www.canada.ca/en/public-health/services/reports-publications/canada-communicable-disease-report-ccdr/monthly-issue/2018-44/issue-10-october-4-2018/article-6-lyme-disease-grants-contributions-2018.html> .
+
+<https://open.canada.ca/dataset/29586cde-7e90-45cc-983e-394421e762ba/resource/48268b07-7176-4b1a-a575-4656f0512784> a dcat:Distribution ;
+    dct:format "HTML" ;
+    dct:issued "2018-12-06T17:11:42.461253"^^xsd:dateTime ;
+    dct:language "en" ;
+    dct:modified "2018-12-06T17:11:42.461253"^^xsd:dateTime ;
+    dct:title "The continued rise of Lyme disease in Ontario, Canada: 2017"@en,
+        "La poursuite de la progression de la maladie de Lyme en Ontario, Canada en 2017"@fr ;
+    dcat:accessURL <https://www.canada.ca/en/public-health/services/reports-publications/canada-communicable-disease-report-ccdr/monthly-issue/2018-44/issue-10-october-4-2018/article-1-lyme-disease-ontario-2017.html> .
+
+<https://open.canada.ca/dataset/29586cde-7e90-45cc-983e-394421e762ba/resource/5569f555-b1f1-4549-8ddf-61f7afa45960> a dcat:Distribution ;
+    dct:format "HTML" ;
+    dct:issued "2018-12-06T17:11:42.461283"^^xsd:dateTime ;
+    dct:language "en" ;
+    dct:modified "2018-12-06T17:11:42.461283"^^xsd:dateTime ;
+    dct:title "Results of a population screening intervention for tuberculosis in a Nunavik village, Quebec, 2015–2016"@en,
+        "Résultats d’une intervention de dépistage communautaire de la tuberculose dans un village du Nunavik, au Québec, de 2015 à 2016"@fr ;
+    dcat:accessURL <https://www.canada.ca/en/public-health/services/reports-publications/canada-communicable-disease-report-ccdr/monthly-issue/2018-44/issue-10-october-4-2018/article-4-screening-tuberculosis-nunavik-quebec.html> .
+
+<https://open.canada.ca/dataset/29586cde-7e90-45cc-983e-394421e762ba/resource/68ab26eb-5953-4b93-b719-e11ac38216db> a dcat:Distribution ;
+    dct:format "HTML" ;
+    dct:issued "2018-12-06T17:11:42.461256"^^xsd:dateTime ;
+    dct:language "fr" ;
+    dct:modified "2018-12-06T17:11:42.461256"^^xsd:dateTime ;
+    dct:title "The continued rise of Lyme disease in Ontario, Canada: 2017"@en,
+        "La poursuite de la progression de la maladie de Lyme en Ontario, Canada en 2017"@fr ;
+    dcat:accessURL <https://www.canada.ca/fr/sante-publique/services/rapports-publications/releve-maladies-transmissibles-canada-rmtc/numero-mensuel/2018-44/numero-10-4-octobre-2018/article-1-lyme-maladie-ontario-2017.html> .
+
+<https://open.canada.ca/dataset/29586cde-7e90-45cc-983e-394421e762ba/resource/7b94d62e-0948-4118-9720-899ca515634e> a dcat:Distribution ;
+    dct:format "HTML" ;
+    dct:issued "2018-12-06T17:11:42.461281"^^xsd:dateTime ;
+    dct:language "fr" ;
+    dct:modified "2018-12-06T17:11:42.461281"^^xsd:dateTime ;
+    dct:title "A scoping review of Lyme disease research relevant to public health – Supplementary References"@en,
+        "Maladie de Lyme : Revue exploratoire examen de la portée des écrits dans un contexte de santé publique — Références Supplémentaire"@fr ;
+    dcat:accessURL <https://www.canada.ca/fr/sante-publique/services/rapports-publications/releve-maladies-transmissibles-canada-rmtc/numero-mensuel/2018-44/numero-10-4-octobre-2018/article-3a-references-supplementaires-maladie-lyme-2018.html> .
+
+<https://open.canada.ca/dataset/29586cde-7e90-45cc-983e-394421e762ba/resource/8ae570a6-ff9a-438b-85c8-566d9c7b4229> a dcat:Distribution ;
+    dct:format "HTML" ;
+    dct:issued "2018-12-06T17:11:42.461263"^^xsd:dateTime ;
+    dct:language "en" ;
+    dct:modified "2018-12-06T17:11:42.461263"^^xsd:dateTime ;
+    dct:title "A scoping review of Lyme disease research relevant to public health"@en,
+        "Maladie de Lyme : Revue exploratoire examen de la portée des écrits dans un contexte de santé publique"@fr ;
+    dcat:accessURL <https://www.canada.ca/en/public-health/services/reports-publications/canada-communicable-disease-report-ccdr/monthly-issue/2018-44/issue-10-october-4-2018/article-3-scoping-review-lyme-disease.html> .
+
+<https://open.canada.ca/dataset/29586cde-7e90-45cc-983e-394421e762ba/resource/91bc9b39-1e23-402f-9088-df8ef09e4189> a dcat:Distribution ;
+    dct:format "HTML" ;
+    dct:issued "2018-12-06T17:11:42.461266"^^xsd:dateTime ;
+    dct:language "fr" ;
+    dct:modified "2018-12-06T17:11:42.461266"^^xsd:dateTime ;
+    dct:title "A scoping review of Lyme disease research relevant to public health"@en,
+        "Maladie de Lyme : Revue exploratoire examen de la portée des écrits dans un contexte de santé publique"@fr ;
+    dcat:accessURL <https://www.canada.ca/fr/sante-publique/services/rapports-publications/releve-maladies-transmissibles-canada-rmtc/numero-mensuel/2018-44/numero-10-4-octobre-2018/article-3-maladie-lyme-examen-portee-ecrits.html> .
+
+<https://open.canada.ca/dataset/29586cde-7e90-45cc-983e-394421e762ba/resource/94c31498-9fe6-44f0-b000-70abbe1e39f7> a dcat:Distribution ;
+    dct:format "HTML" ;
+    dct:issued "2018-12-06T17:11:42.461258"^^xsd:dateTime ;
+    dct:language "en" ;
+    dct:modified "2018-12-06T17:11:42.461258"^^xsd:dateTime ;
+    dct:title "Ixodes scapularis tick distribution and infection rates in Ottawa, Ontario, 2017"@en,
+        "Distribution géographique de la tique Ixodes scapularis et taux d’infection en 2017 à Ottawa (Ontario)"@fr ;
+    dcat:accessURL <https://www.canada.ca/en/public-health/services/reports-publications/canada-communicable-disease-report-ccdr/monthly-issue/2018-44/issue-10-october-4-2018/article-2-tick-distribution-ottawa-2017.html> .
+
+<https://open.canada.ca/dataset/29586cde-7e90-45cc-983e-394421e762ba/resource/db25ea05-5192-48a6-a559-37eeef81910c> a dcat:Distribution ;
+    dct:format "HTML" ;
+    dct:issued "2018-12-06T17:11:42.461295"^^xsd:dateTime ;
+    dct:language "en" ;
+    dct:modified "2018-12-06T17:11:42.461295"^^xsd:dateTime ;
+    dct:title "Correction for Can Commun Dis Rep Supplement 2018;44(9)"@en,
+        "\"Corrections du Relevé des maladies transmissibles au Canada 2018;44(9)"@fr ;
+    dcat:accessURL <https://www.canada.ca/en/public-health/services/reports-publications/canada-communicable-disease-report-ccdr/monthly-issue/2018-44/issue-10-october-4-2018/article-7-ccdr-corrections-44-9.html> .
+
+<https://open.canada.ca/dataset/29586cde-7e90-45cc-983e-394421e762ba/resource/df4264f4-4001-4ba0-be80-c6e849cc0467> a dcat:Distribution ;
+    dct:format "PDF" ;
+    dct:issued "2018-12-06T17:11:42.461241"^^xsd:dateTime ;
+    dct:language "en" ;
+    dct:modified "2018-12-06T17:11:42.461241"^^xsd:dateTime ;
+    dct:title "CCDR: Volume 44-10, October 4, 2018: Climate change and Lyme disease"@en,
+        "RMTC : Volume 44-10, le 4 octobre 2018 : Changements climatiques et maladie de Lyme"@fr ;
+    dcat:accessURL <https://www.canada.ca/content/dam/phac-aspc/documents/services/reports-publications/canada-communicable-disease-report-ccdr/monthly-issue/2018-44/issue-10-october-4-2018/ccdrv44i10-eng.pdf> .
+
+<https://open.canada.ca/organization/1C71053B-AA64-4646-956B-41631C396018> a foaf:Organization ;
+    foaf:name "Public Health Agency of Canada"@en,
+        "Agence de la santé publique du Canada"@fr .
+

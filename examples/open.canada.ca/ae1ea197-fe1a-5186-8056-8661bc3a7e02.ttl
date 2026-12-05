@@ -1,0 +1,83 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix gsp: <http://www.opengis.net/ont/geosparql#> .
+@prefix locn: <http://www.w3.org/ns/locn#> .
+@prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://open.canada.ca/dataset/ae1ea197-fe1a-5186-8056-8661bc3a7e02> a dcat:Dataset ;
+    dct:accrualPeriodicity "as_needed" ;
+    dct:description "This airborne or shipborne geophysical survey recorded the following parameters: Total Field Magnetic, Radiometric, Very Low Frequency. The flight line spacing is 250 m. The survey was flown between 1986-06-14 and 1986-06-18. The data were Digitally acquired. Platform: Fixed-wing."@en,
+        "Les données enregistrées durant ce levé géophysique aéroporté ou marin sont : Champ magnétique total, Radiométrique, très basse fréquence. L'espacement des lignes est de 250 m. Le levé a été effectué pendant la période allant de 1986-06-14 et 1986-06-18. Les données furent Enregistrées numériquement. Plat-forme : Avion."@fr ;
+    dct:identifier "ae1ea197-fe1a-5186-8056-8661bc3a7e02" ;
+    dct:issued "2016-09-25T05:50:42.026898"^^xsd:dateTime ;
+    dct:modified "2017-01-30T08:06:58.173496"^^xsd:dateTime ;
+    dct:publisher <https://open.canada.ca/organization/9391E0A2-9717-4755-B548-4499C21F917B> ;
+    dct:spatial [ a dct:Location ;
+            locn:geometry "POLYGON ((-77.8415 45.1744, -77.8415 45.0052, -77.6584 45.0052, -77.6584 45.1744, -77.8415 45.1744))"^^gsp:wktLiteral,
+                "{\"type\": \"Polygon\", \"coordinates\": [[[-77.8415, 45.1744], [-77.8415, 45.0052], [-77.6584, 45.0052], [-77.6584, 45.1744], [-77.8415, 45.1744]]]}"^^<https://www.iana.org/assignments/media-types/application/vnd.geo+json> ] ;
+    dct:title "CAGDB - NATGAM - Bancroft VLF"@en,
+        "BDGAC - NATGAM - Bancroft VLF"@fr ;
+    dcat:contactPoint [ a vcard:Organization ;
+            vcard:hasEmail <mailto:NRCan.geogratis-geogratis.RNCan@canada.ca> ] ;
+    dcat:distribution <https://open.canada.ca/dataset/ae1ea197-fe1a-5186-8056-8661bc3a7e02/resource/823d6bac-cab6-468c-b6f7-aaff919ba82b>,
+        <https://open.canada.ca/dataset/ae1ea197-fe1a-5186-8056-8661bc3a7e02/resource/9944f451-7e98-41e9-932f-0991ead5a1f0> ;
+    dcat:keyword "airborne"@en,
+        "earth sciences"@en,
+        "electromagnetic anomalies"@en,
+        "electromagnetic surveys"@en,
+        "gamma-ray spectrometers"@en,
+        "gamma-ray surveys"@en,
+        "geophysics"@en,
+        "magnetic surveys"@en,
+        "potassium"@en,
+        "radioactivity"@en,
+        "thorium"@en,
+        "thorium-potassium ratios"@en,
+        "total field magnetics"@en,
+        "uranium"@en,
+        "uranium potassium ratios"@en,
+        "uranium thorium ratios"@en,
+        "anomalies électromagnétiques"@fr,
+        "champ magnétique total"@fr,
+        "géophysique"@fr,
+        "levés magnétiques"@fr,
+        "levés magnétiques aériens"@fr,
+        "levés par rayons gamma aériens"@fr,
+        "levés électromagnétiques"@fr,
+        "levés électromagnétiques aériens"@fr,
+        "potassium"@fr,
+        "radioactivité"@fr,
+        "rapports thorium-potassium"@fr,
+        "rapports uranium-potassium"@fr,
+        "rapports uranium-thorium"@fr,
+        "sciences de la terre"@fr,
+        "spectomètres à rayons gamma"@fr,
+        "thorium"@fr,
+        "uranium"@fr .
+
+<https://open.canada.ca/dataset/ae1ea197-fe1a-5186-8056-8661bc3a7e02/resource/823d6bac-cab6-468c-b6f7-aaff919ba82b> a dcat:Distribution ;
+    dct:format "other" ;
+    dct:issued "2017-01-30T03:06:58.983291"^^xsd:dateTime ;
+    dct:language "en",
+        "fr" ;
+    dct:modified "2017-01-30T03:06:58.983291"^^xsd:dateTime ;
+    dct:title "Download data and grids in various file formats, French application"@en,
+        "Télécharger des données et des grilles en formats de fichiers variés, application en Français"@fr ;
+    dcat:accessURL <http://gdr.agg.nrcan.gc.ca/gdrdap/dap/index-fra.php?data_file_name=Bancroft+VLF.gdb> .
+
+<https://open.canada.ca/dataset/ae1ea197-fe1a-5186-8056-8661bc3a7e02/resource/9944f451-7e98-41e9-932f-0991ead5a1f0> a dcat:Distribution ;
+    dct:format "other" ;
+    dct:issued "2017-01-30T03:06:58.983258"^^xsd:dateTime ;
+    dct:language "en",
+        "fr" ;
+    dct:modified "2017-01-30T03:06:58.983258"^^xsd:dateTime ;
+    dct:title "Download data and grids in various file formats, English application"@en,
+        "Télécharger des données et des grilles en formats de fichiers variés, application en Anglais"@fr ;
+    dcat:accessURL <http://gdr.agg.nrcan.gc.ca/gdrdap/dap/index-eng.php?data_file_name=Bancroft+VLF.gdb> .
+
+<https://open.canada.ca/organization/9391E0A2-9717-4755-B548-4499C21F917B> a foaf:Organization ;
+    foaf:name "Natural Resources Canada"@en,
+        "Ressources naturelles Canada"@fr .
+

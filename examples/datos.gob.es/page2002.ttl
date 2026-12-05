@@ -1,0 +1,111 @@
+@prefix dct:   <http://purl.org/dc/terms/> .
+@prefix rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xsd:   <http://www.w3.org/2001/XMLSchema#> .
+@prefix api:   <http://purl.org/linked-data/api/vocab#> .
+@prefix dcat:  <http://www.w3.org/ns/dcat#> .
+
+<https://datos.gob.es/catalogo/a05003423-distribucion-de-la-renta-s80-s20-para-los-menores-de-0-a-17-anos-canarias-por-anos/resource/1aaa69d8-4c37-4b89-8680-c98680791505>
+        a               dcat:Distribution ;
+        dct:format      <https://datos.gob.es/catalogo/a05003423-distribucion-de-la-renta-s80-s20-para-los-menores-de-0-a-17-anos-canarias-por-anos/resource/1aaa69d8-4c37-4b89-8680-c98680791505/format> ;
+        dct:title       "Cubo estadístico. ISTAC:E30453A_000042 (JSON)"@es ;
+        dcat:accessURL  <https://datos.canarias.es/api/estadisticas/statistical-resources/v1.0/datasets/ISTAC/E30453A_000042/1.3.json> .
+
+<https://datos.gob.es/catalogo/a05003423-distribucion-de-la-renta-s80-s20-para-los-menores-de-0-a-17-anos-canarias-por-anos/resource/6eee28b9-6c46-4d7d-aabb-cc0b88885543/format>
+        a          dct:IMT ;
+        rdf:value  "text/html" .
+
+<https://datos.gob.es/catalogo/a05003423-distribucion-de-la-renta-s80-s20-para-los-menores-de-0-a-17-anos-canarias-por-anos/resource/048b36b6-1b48-436a-881d-e4ef90fb1695/format>
+        a          dct:IMT ;
+        rdf:value  "text/csv" .
+
+<https://datos.gob.es/catalogo/a05003423-distribucion-de-la-renta-s80-s20-para-los-menores-de-0-a-17-anos-canarias-por-anos/resource/a5672c7a-09a3-4fe0-9623-f114a8c1210a/format>
+        a          dct:IMT ;
+        rdf:value  "text/tab-separated-values" .
+
+<https://datos.gob.es/catalogo/a05003423-distribucion-de-la-renta-s80-s20-para-los-menores-de-0-a-17-anos-canarias-por-anos/resource/a20284a8-a103-413a-a963-83bdffb63866>
+        a               dcat:Distribution ;
+        dct:format      <https://datos.gob.es/catalogo/a05003423-distribucion-de-la-renta-s80-s20-para-los-menores-de-0-a-17-anos-canarias-por-anos/resource/a20284a8-a103-413a-a963-83bdffb63866/format> ;
+        dct:title       "Cubo estadístico. ISTAC:E30453A_000042 (JSONSTAT)"@es ;
+        dcat:accessURL  <https://datos.canarias.es/api/estadisticas/statistical-resources/v1.0/datasets/ISTAC/E30453A_000042/1.3.jsonstat> .
+
+<https://datos.gob.es/catalogo/a05003423-distribucion-de-la-renta-s80-s20-para-los-menores-de-0-a-17-anos-canarias-por-anos/resource/769f7fff-516d-47ed-82f8-8ba27833789e/format>
+        a          dct:IMT ;
+        rdf:value  "application/xml" .
+
+<https://datos.gob.es/catalogo/a05003423-distribucion-de-la-renta-s80-s20-para-los-menores-de-0-a-17-anos-canarias-por-anos/resource/6eee28b9-6c46-4d7d-aabb-cc0b88885543>
+        a               dcat:Distribution ;
+        dct:format      <https://datos.gob.es/catalogo/a05003423-distribucion-de-la-renta-s80-s20-para-los-menores-de-0-a-17-anos-canarias-por-anos/resource/6eee28b9-6c46-4d7d-aabb-cc0b88885543/format> ;
+        dct:title       "Cubo estadístico. ISTAC:E30453A_000042 (HTML)"@es ;
+        dcat:accessURL  <https://www3.gobiernodecanarias.org/istac/statistical-visualizer/visualizer/data.html?resourceType=dataset&agencyId=ISTAC&resourceId=E30453A_000042&version=1.3> .
+
+<https://datos.gob.es/catalogo/a05003423-distribucion-de-la-renta-s80-s20-para-los-menores-de-0-a-17-anos-canarias-por-anos/resource/73e55d20-16d7-4d47-8fe3-9bdb49228af8/format>
+        a          dct:IMT ;
+        rdf:value  "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" .
+
+<https://datos.gob.es/catalogo/a05003423-distribucion-de-la-renta-s80-s20-para-los-menores-de-0-a-17-anos-canarias-por-anos/resource/73e55d20-16d7-4d47-8fe3-9bdb49228af8>
+        a               dcat:Distribution ;
+        dct:format      <https://datos.gob.es/catalogo/a05003423-distribucion-de-la-renta-s80-s20-para-los-menores-de-0-a-17-anos-canarias-por-anos/resource/73e55d20-16d7-4d47-8fe3-9bdb49228af8/format> ;
+        dct:title       "Cubo estadístico. ISTAC:E30453A_000042 (XLSX)"@es ;
+        dcat:accessURL  <https://datos.canarias.es/api/estadisticas/statistical-resources/v1.0/datasets/ISTAC/E30453A_000042/1.3.xlsx> .
+
+<https://datos.gob.es/catalogo/a05003423-distribucion-de-la-renta-s80-s20-para-los-menores-de-0-a-17-anos-canarias-por-anos/resource/1aaa69d8-4c37-4b89-8680-c98680791505/format>
+        a          dct:IMT ;
+        rdf:value  "application/json" .
+
+<https://datos.gob.es/catalogo/a05003423-distribucion-de-la-renta-s80-s20-para-los-menores-de-0-a-17-anos-canarias-por-anos/resource/048b36b6-1b48-436a-881d-e4ef90fb1695>
+        a               dcat:Distribution ;
+        dct:format      <https://datos.gob.es/catalogo/a05003423-distribucion-de-la-renta-s80-s20-para-los-menores-de-0-a-17-anos-canarias-por-anos/resource/048b36b6-1b48-436a-881d-e4ef90fb1695/format> ;
+        dct:title       "Cubo estadístico. ISTAC:E30453A_000042 (CSV)"@es ;
+        dcat:accessURL  <https://datos.canarias.es/api/estadisticas/statistical-resources/v1.0/datasets/ISTAC/E30453A_000042/1.3.csv> .
+
+<https://datos.gob.es/catalogo/a05003423-distribucion-de-la-renta-s80-s20-para-los-menores-de-0-a-17-anos-canarias-por-anos/resource/769f7fff-516d-47ed-82f8-8ba27833789e>
+        a               dcat:Distribution ;
+        dct:format      <https://datos.gob.es/catalogo/a05003423-distribucion-de-la-renta-s80-s20-para-los-menores-de-0-a-17-anos-canarias-por-anos/resource/769f7fff-516d-47ed-82f8-8ba27833789e/format> ;
+        dct:title       "Cubo estadístico. ISTAC:E30453A_000042 (XML)"@es ;
+        dcat:accessURL  <https://datos.canarias.es/api/estadisticas/statistical-resources/v1.0/datasets/ISTAC/E30453A_000042/1.3.xml> .
+
+<https://datos.gob.es/catalogo/a05003423-distribucion-de-la-renta-s80-s20-para-los-menores-de-0-a-17-anos-canarias-por-anos>
+        a                  dcat:Dataset ;
+        dct:description    "En esta tabla se ofrecen datos anuales sobre distribución estimada de la renta S80/S20 en Canarias para los menores de 0 a 17 años."@es ;
+        dct:identifier     "https://datos.canarias.es/catalogos/estadisticas/dataset/urn-siemac-org-siemac-metamac-infomodel-statisticalresources-dataset-istac-e30453a_000042" ;
+        dct:issued         "2024-07-22T09:14:15+02:00"^^xsd:dateTime ;
+        dct:language       <http://publications.europa.eu/resource/authority/language/ENG> , <http://publications.europa.eu/resource/authority/language/SPA> ;
+        dct:modified       "2026-11-04T19:13:37+01:00"^^xsd:dateTime ;
+        dct:publisher      <http://datos.gob.es/recurso/sector-publico/org/Organismo/A05003423> ;
+        dct:title          "Distribución de la renta S80/S20 para los menores de 0 a 17 años. Canarias por años"@es ;
+        dcat:distribution  <https://datos.gob.es/catalogo/a05003423-distribucion-de-la-renta-s80-s20-para-los-menores-de-0-a-17-anos-canarias-por-anos/resource/a20284a8-a103-413a-a963-83bdffb63866> , <https://datos.gob.es/catalogo/a05003423-distribucion-de-la-renta-s80-s20-para-los-menores-de-0-a-17-anos-canarias-por-anos/resource/a5672c7a-09a3-4fe0-9623-f114a8c1210a> , <https://datos.gob.es/catalogo/a05003423-distribucion-de-la-renta-s80-s20-para-los-menores-de-0-a-17-anos-canarias-por-anos/resource/73e55d20-16d7-4d47-8fe3-9bdb49228af8> , <https://datos.gob.es/catalogo/a05003423-distribucion-de-la-renta-s80-s20-para-los-menores-de-0-a-17-anos-canarias-por-anos/resource/769f7fff-516d-47ed-82f8-8ba27833789e> , <https://datos.gob.es/catalogo/a05003423-distribucion-de-la-renta-s80-s20-para-los-menores-de-0-a-17-anos-canarias-por-anos/resource/048b36b6-1b48-436a-881d-e4ef90fb1695> , <https://datos.gob.es/catalogo/a05003423-distribucion-de-la-renta-s80-s20-para-los-menores-de-0-a-17-anos-canarias-por-anos/resource/1aaa69d8-4c37-4b89-8680-c98680791505> , <https://datos.gob.es/catalogo/a05003423-distribucion-de-la-renta-s80-s20-para-los-menores-de-0-a-17-anos-canarias-por-anos/resource/6eee28b9-6c46-4d7d-aabb-cc0b88885543> ;
+        dcat:keyword       "Statistical cube"@es , "Cubo estadístico"@es ;
+        dcat:theme         <http://datos.gob.es/kos/sector-publico/sector/sociedad-bienestar> .
+
+<https://datos.gob.es/catalogo/a05003423-distribucion-de-la-renta-s80-s20-para-los-menores-de-0-a-17-anos-canarias-por-anos/resource/a5672c7a-09a3-4fe0-9623-f114a8c1210a>
+        a               dcat:Distribution ;
+        dct:format      <https://datos.gob.es/catalogo/a05003423-distribucion-de-la-renta-s80-s20-para-los-menores-de-0-a-17-anos-canarias-por-anos/resource/a5672c7a-09a3-4fe0-9623-f114a8c1210a/format> ;
+        dct:title       "Cubo estadístico. ISTAC:E30453A_000042 (TSV)"@es ;
+        dcat:accessURL  <https://datos.canarias.es/api/estadisticas/statistical-resources/v1.0/datasets/ISTAC/E30453A_000042/1.3.tsv> .
+
+<https://datos.gob.es/catalogo/a05003423-distribucion-de-la-renta-s80-s20-para-los-menores-de-0-a-17-anos-canarias-por-anos/resource/a20284a8-a103-413a-a963-83bdffb63866/format>
+        a          dct:IMT ;
+        rdf:value  "application/json" .
+
+<http://datos.gob.es/apidata/catalog/dataset.ttl>
+        a               api:ListEndpoint ;
+        dct:hasPart     <http://datos.gob.es/apidata/catalog/dataset.ttl?_pageSize=1&_page=2002> ;
+        api:definition  <http://datos.gob.es/apidata/catalog/meta/dataset.ttl> .
+
+<http://datos.gob.es/apidata/catalog/dataset.ttl?_pageSize=1&_page=2002>
+        a                            api:Page ;
+        <http://a9.com/-/spec/opensearch/1.1/itemsPerPage>
+                "1"^^xsd:long ;
+        <http://a9.com/-/spec/opensearch/1.1/startIndex>
+                "2003"^^xsd:long ;
+        dct:isPartOf                 <http://datos.gob.es/apidata/catalog/dataset.ttl> ;
+        api:definition               <http://datos.gob.es/apidata/catalog/meta/dataset.ttl> ;
+        api:extendedMetadataVersion  <http://datos.gob.es/apidata/catalog/dataset.ttl?_pageSize=1&_page=2002&_metadata=all> ;
+        api:items                    ( <https://datos.gob.es/catalogo/a05003423-distribucion-de-la-renta-s80-s20-para-los-menores-de-0-a-17-anos-canarias-por-anos> ) ;
+        api:page                     "2002"^^xsd:long ;
+        <http://www.w3.org/1999/xhtml/vocab#first>
+                <http://datos.gob.es/apidata/catalog/dataset.ttl?_page=0> ;
+        <http://www.w3.org/1999/xhtml/vocab#next>
+                <http://datos.gob.es/apidata/catalog/dataset.ttl?_page=2003> ;
+        <http://www.w3.org/1999/xhtml/vocab#prev>
+                <http://datos.gob.es/apidata/catalog/dataset.ttl?_page=2001> .

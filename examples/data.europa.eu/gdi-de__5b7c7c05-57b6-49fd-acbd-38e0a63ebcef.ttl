@@ -1,0 +1,178 @@
+PREFIX adms:   <http://www.w3.org/ns/adms#>
+PREFIX dcat:   <http://www.w3.org/ns/dcat#>
+PREFIX dcatap: <http://data.europa.eu/r5r/>
+PREFIX dct:    <http://purl.org/dc/terms/>
+PREFIX edp:    <https://europeandataportal.eu/voc#>
+PREFIX foaf:   <http://xmlns.com/foaf/0.1/>
+PREFIX locn:   <http://www.w3.org/ns/locn#>
+PREFIX prov:   <http://www.w3.org/ns/prov#>
+PREFIX rdf:    <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs:   <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX skos:   <http://www.w3.org/2004/02/skos/core#>
+PREFIX spdx:   <http://spdx.org/rdf/terms#>
+PREFIX vcard:  <http://www.w3.org/2006/vcard/ns#>
+
+<http://data.europa.eu/88u/dataset/5b7c7c05-57b6-49fd-acbd-38e0a63ebcef>
+        rdf:type                      dcat:Dataset;
+        <http://data.europa.eu/930/referenceSystem>
+                <http://www.opengis.net/def/crs/EPSG/0/25832>;
+        <http://data.europa.eu/930/resourceType>
+                <http://inspire.ec.europa.eu/metadata-codelist/ResourceType/dataset>;
+        <http://data.europa.eu/930/topicCategory>
+                <http://inspire.ec.europa.eu/metadata-codelist/TopicCategory/planningCadastre>;
+        dcatap:applicableLegislation  <http://data.europa.eu/eli/dir/2007/2/2019-06-26>;
+        dct:created                   "2020-08-14"^^<http://www.w3.org/2001/XMLSchema#date>;
+        dct:description               "Το σχέδιο ανάπτυξης (BPL) περιέχει τις νομικά δεσμευτικές διατάξεις για την τάξη της αστικής ανάπτυξης. Καταρχήν, το σχέδιο ανάπτυξης πρέπει να καταρτίζεται από το σχέδιο χρήσης γης. Τα διαθέσιμα δεδομένα είναι το σχέδιο ανάπτυξης «Halde IV» της πόλης Burladingen από το XPlanung 5.0. Περιγραφή: Χρήση: Γ.Α."@el-t-de-t0-mtec , "Планът за развитие (BPL) съдържа правно обвързващи разпоредби за реда за градско развитие. По принцип планът за развитие трябва да бъде разработен въз основа на плана за земеползване. Наличните данни са от плана за развитие „Halde IV“ на град Бурладинген от XPlanung 5.0. Описание: Използване: ВА."@bg-t-de-t0-mtec , "Plán rozvoja (BPL) obsahuje právne záväzné ustanovenia pre poriadok rozvoja miest. V zásade sa plán rozvoja musí vypracovať z územného plánu. Dostupné údaje sú plán rozvoja „Halde IV“ mesta Burladingen z XPlanung 5.0. Opis: Použitie: WA."@sk-t-de-t0-mtec , "План розвитку (BPL) містить юридично обов'язкові положення щодо порядку містобудування. В принципі, план забудови повинен розроблятися з плану землекористування. * Наявними даними є план розвитку ‘Halde IV’ міста Бурладінген від XPlanung 5.0. Опис об'єкта: Використання: WA."@uk-t-de-t0-mtec , "Planul de dezvoltare (BPL) conține prevederile obligatorii din punct de vedere juridic pentru ordinul de dezvoltare urbană. În principiu, planul de dezvoltare trebuie elaborat pornind de la planul de utilizare a terenului. Datele disponibile sunt planul de dezvoltare „Halde IV” al orașului Burladingen din XPlanung 5.0. Descriere: Utilizare: WA"@ro-t-de-t0-mtec , "Il-pjan ta’ żvilupp (BPL) fih l-istipulazzjonijiet legalment vinkolanti għall-ordni tal-iżvilupp urban. Fil-prinċipju, il-pjan ta’ żvilupp irid jiġi żviluppat mill-pjan tal-użu tal-art. Id-data disponibbli hija l-pjan ta’ żvilupp “Halde IV” tal-belt ta’ Burladingen minn XPlanung 5.0. Deskrizzjoni: Użu: WA."@mt-t-de-t0-mtec , "Arengukava sisaldab õiguslikult siduvaid sätteid linnaarengu korralduse kohta. Põhimõtteliselt tuleb arengukava välja töötada maakasutuskavast lähtuvalt. Kättesaadavad andmed on Burladingeni linna arengukava „Halde IV“, mis pärineb dokumendist XPlanung 5.0. Kirjeldus: Kasutamine: WA."@et-t-de-t0-mtec , "Het ontwikkelingsplan (BPL) bevat de juridisch bindende bepalingen voor de stedenbouwkundige ordening. In principe moet het ontwikkelingsplan worden ontwikkeld op basis van het landgebruiksplan. De beschikbare gegevens zijn het ontwikkelingsplan “Halde IV” van de stad Burladingen van XPlanung 5.0. Beschrijving: Gebruik: WA."@nl-t-de-t0-mtec , "Kehittämissuunnitelma (BPL) sisältää oikeudellisesti sitovat määräykset kaupunkikehitystä koskevasta määräyksestä. Periaatteessa kehittämissuunnitelmaa on kehitettävä maankäyttösuunnitelmasta käsin. Käytettävissä olevat tiedot ovat Burladingenin kaupungin kehittämissuunnitelma ”Halde IV”, XPlanung 5.0. Kuvaus: Käyttö: WA."@fi-t-de-t0-mtec , "Plan zagospodarowania przestrzennego (BPL) zawiera prawnie wiążące postanowienia dotyczące porządku zagospodarowania przestrzennego. Zasadniczo plan zagospodarowania przestrzennego musi być opracowany na podstawie planu zagospodarowania przestrzennego. Dostępne dane to plan zagospodarowania przestrzennego „Halde IV” miasta Burladingen z XPlanung 5.0. Opis: Zastosowanie: WA."@pl-t-de-t0-mtec , "The development plan (BPL) contains the legally binding stipulations for the urban development order. In principle, the development plan must be developed from the land use plan. The available data is the development plan ‘Halde IV’ of the city of Burladingen from XPlanung 5.0. Description: Use: WA."@en-t-de-t0-mtec , "Udviklingsplanen (BPL) indeholder de juridisk bindende bestemmelser for byudviklingsbekendtgørelsen. I princippet skal udviklingsplanen udarbejdes på grundlag af arealanvendelsesplanen. De tilgængelige data er udviklingsplanen \"Halde IV\" for byen Burladingen fra XPlanung 5.0. Beskrivelse: Anvendelse: WA."@da-t-de-t0-mtec , "Utvecklingsplanen (BPL) innehåller de rättsligt bindande bestämmelserna för stadsutvecklingsordningen. I princip ska utvecklingsplanen utarbetas utifrån markanvändningsplanen. Tillgängliga uppgifter är utvecklingsplanen ”Halde IV” för staden Burladingen från XPlanung 5.0. Beskrivning: Användning: WA."@sv-t-de-t0-mtec , "Der Bebauungsplan (BPL) enthält die rechtsverbindlichen Festsetzungen für die städtebauliche Ordnung. Grundsätzlich gilt, dass der Bebauungsplan aus dem Flächennutzungsplan zu entwickeln ist. Bei den vorliegenden Daten handelt es sich um den Bebauungsplan „Halde IV“ der Stadt Burladingen aus XPlanung 5.0. Beschreibung: Nutzung: WA."@de , "Tá na coinníollacha atá ceangailteach ó thaobh dlí don ordú forbartha uirbí sa phlean forbartha (BPL). I bprionsabal, ní mór an plean forbartha a fhorbairt ón bplean úsáide talún. Is iad na sonraí atá ar fáil plean forbartha ‘Halde IV’ chathair Burladingen ó XPlanung 5.0. Cur síos: Úsáid: WA."@ga-t-de-t0-mtec , "Attīstības plānā (BPL) ir ietverti juridiski saistoši noteikumi par pilsētbūvniecības kārtību. Principā attīstības plāns jāizstrādā, pamatojoties uz zemes izmantošanas plānu. Pieejamie dati ir Burladingenas pilsētas attīstības plāns Halde IV no XPlanung 5.0. Apraksts: Izmantošana: WA."@lv-t-de-t0-mtec , "Il piano di sviluppo (BPL) contiene le disposizioni giuridicamente vincolanti per l'ordine di sviluppo urbano. In linea di principio, il piano di sviluppo deve essere elaborato a partire dal piano di uso del suolo. I dati disponibili sono il piano di sviluppo «Halde IV» della città di Burladingen tratto da XPlanung 5.0. Descrizione: Uso: WA."@it-t-de-t0-mtec , "Le plan d'urbanisme (BPL) contient les dispositions juridiquement contraignantes en matière d'urbanisme. En principe, le plan d’aménagement doit être élaboré à partir du plan d’affectation des sols. Les données disponibles sont le plan d’urbanisme «Halde IV» de la ville de Burladingen de XPlanung 5.0. Description : Utilisation : WA."@fr-t-de-t0-mtec , "Razvojni načrt (BPL) vsebuje pravno zavezujoče določbe za urbanistično ureditev. Načeloma je treba razvojni načrt pripraviti na podlagi načrta rabe zemljišč. Razpoložljivi podatki so razvojni načrt „Halde IV“ mesta Burladingen iz XPlanung 5.0. Opis: Uporaba: WA."@sl-t-de-t0-mtec , "El plan de desarrollo (BPL) contiene las estipulaciones jurídicamente vinculantes para el orden de desarrollo urbano. En principio, el plan de desarrollo debe desarrollarse a partir del plan de uso del suelo. Los datos disponibles son el plan de desarrollo «Halde IV» de la ciudad de Burladingen de XPlanung 5.0. Descripción: Uso: WA (en inglés)."@es-t-de-t0-mtec , "Plan razvoja (BPL) sadržava pravno obvezujuće odredbe za redoslijed urbanističkog razvoja. Plan razvoja u načelu se mora izraditi iz plana korištenja zemljišta. Dostupni su podaci razvojni plan „Halde IV” grada Burladingena iz XPlanung 5.0. Opis: Upotreba: WA."@hr-t-de-t0-mtec , "O plano de desenvolvimento (BPL) contém as disposições juridicamente vinculativas para a ordem de desenvolvimento urbano. Em princípio, o plano de desenvolvimento deve ser elaborado a partir do plano de utilização dos solos. Os dados disponíveis são o plano de desenvolvimento «Halde IV» da cidade de Burladingen da XPlanung 5.0. Descrição: Utilização: WA."@pt-t-de-t0-mtec , "Plán rozvoje (BPL) obsahuje právně závazná ustanovení pro nařízení rozvoje měst. Plán rozvoje musí být v zásadě vypracován z územního plánu. Dostupné údaje jsou plán rozvoje „Halde IV“ města Burladingen z XPlanung 5.0. Popis: Použití: WA."@cs-t-de-t0-mtec , "A fejlesztési terv (BPL) tartalmazza a városfejlesztési rend jogilag kötelező érvényű előírásait. A fejlesztési tervet elvileg a földhasználati tervből kell kidolgozni. A rendelkezésre álló adatok Burladingen város „Halde IV” fejlesztési terve az XPlanung 5.0-tól. Leírás: Felhasználás: WA."@hu-t-de-t0-mtec , "Plėtros plane pateikiamos teisiškai privalomos miesto plėtros tvarkos nuostatos. Iš esmės plėtros planas turi būti parengtas remiantis žemės naudojimo planu. Turimi duomenys yra „XPlanung 5.0“ Burladingeno miesto plėtros planas „Halde IV“. Apibūdinimas: Naudojimas: WA."@lt-t-de-t0-mtec;
+        dct:identifier                "www.burladingen.de/3a5ef889-79a6-44af-9149-6fc4641ddaed";
+        dct:issued                    "2020-08-14"^^<http://www.w3.org/2001/XMLSchema#date>;
+        dct:language                  <http://publications.europa.eu/resource/authority/language/DEU>;
+        dct:modified                  "2021-07-23"^^<http://www.w3.org/2001/XMLSchema#date>;
+        dct:provenance                [ rdf:type    dct:ProvenanceStatement;
+                                        rdfs:label  "Digitalisierung"@de
+                                      ];
+        dct:spatial                   [ rdf:type   dct:Location;
+                                        dcat:bbox  "POLYGON((9.0657712 48.311887,9.0666297 48.311887,9.0666297 48.3111037,9.0657712 48.3111037,9.0657712 48.311887))"^^<http://www.opengis.net/ont/geosparql#wktLiteral>
+                                      ];
+        dct:title                     "XPlanung duomenų rinkinys BPL „Halde IV“"@lt-t-de-t0-mtec , "Setul de date XPlanung BPL „Halde IV”"@ro-t-de-t0-mtec , "XPlanung-Datensatz BPL „Halde IV“"@de , "Zbiór danych XPlanung BPL „Halde IV”"@pl-t-de-t0-mtec , "Ensemble de données XPlanung BPL «Halde IV»"@fr-t-de-t0-mtec , "Datový soubor XPlanung BPL „Halde IV“"@cs-t-de-t0-mtec , "Conjunto de dados XPlanung BPL «Halde IV»"@pt-t-de-t0-mtec , "Σύνολο δεδομένων XPlanung BPL «Halde IV»"@el-t-de-t0-mtec , "Insieme di dati XPlanung BPL «Halde IV»"@it-t-de-t0-mtec , "Nabor podatkov XPlanung BPL „Halde IV“"@sl-t-de-t0-mtec , "XPlanung-datauppsättning BPL ”Halde IV”"@sv-t-de-t0-mtec , "Tacar sonraí XPlanung BPL ‘Halde IV’"@ga-t-de-t0-mtec , "Conjunto de datos XPlanung BPL «Halde IV»"@es-t-de-t0-mtec , "XPlanung datu kopa BPL “Halde IV”"@lv-t-de-t0-mtec , "XPlanung набор от данни BPL „Halde IV“"@bg-t-de-t0-mtec , "XPlanung dataset BPL ‘Halde IV’"@en-t-de-t0-mtec , "XPlanung-data-aineisto BPL ”Halde IV”"@fi-t-de-t0-mtec , "XPlanung datasæt BPL »Halde IV«"@da-t-de-t0-mtec , "XPlanung BPL „Halde IV” adatkészlet"@hu-t-de-t0-mtec , "XPlanung-dataset BPL „Halde IV”"@nl-t-de-t0-mtec , "Súbor údajov XPlanung BPL „Halde IV“"@sk-t-de-t0-mtec , "XPlanung skup podataka BPL „Halde IV”"@hr-t-de-t0-mtec , "* Набір даних XPlanung BPL ‘Halde IV’"@uk-t-de-t0-mtec , "Sett ta’ data XPlanung BPL “Halde IV”"@mt-t-de-t0-mtec , "XPlanungi andmestik BPL „Halde IV“"@et-t-de-t0-mtec;
+        dcat:contactPoint             [ rdf:type            vcard:Organization;
+                                        vcard:fn            "Stadt Burladingen";
+                                        vcard:hasAddress    [ rdf:type              vcard:Address;
+                                                              vcard:country-name    "Deutschland";
+                                                              vcard:locality        "Burladingen";
+                                                              vcard:postal-code     "72393";
+                                                              vcard:region          "Baden-Württemberg";
+                                                              vcard:street-address  "Hauptstraße 49"
+                                                            ];
+                                        vcard:hasEmail      <mailto:info@burladingen.de>;
+                                        vcard:hasTelephone  <tel:+07475892-100>;
+                                        vcard:hasURL        <http://www.burladingen.de>
+                                      ];
+        dcat:distribution             <http://data.europa.eu/88u/distribution/17e56112-64b3-41fc-89bc-6b6d39b7fab2> , <http://data.europa.eu/88u/distribution/d86a4a36-fa03-4f90-abbe-e381ef84043c>;
+        dcat:inSeries                 <urn:edp-geo-harvest:85ed1e9d-ff12-477b-95a4-02e0954ce3c0>;
+        dcat:keyword                  "XPlanGML"@de , "Stadt Burladingen"@de , "present,empty"@de , "Bebauungspläne"@de , "Bauleitpläne"@de , "Bauvorschrift"@de , "Bauplätze"@de , "GDI-BW"@de , "Bebauungsplan"@de , "XPlanung 5.0"@de , "Bauplatz"@de , "XPlanung"@de , "Halde IV"@de , "B-Plan"@de , "Bauleitplan"@de;
+        dcat:theme                    <http://publications.europa.eu/resource/authority/data-theme/AGRI>;
+        dcat:theme                    [ rdf:type        skos:Concept;
+                                        skos:inScheme   [ rdf:type    skos:ConceptScheme;
+                                                          dct:issued  "2008-06-01"^^<http://www.w3.org/2001/XMLSchema#date>;
+                                                          dct:title   "GEMET - INSPIRE themes, version 1.0"@de
+                                                        ];
+                                        skos:prefLabel  "Bodennutzung"
+                                      ];
+        prov:qualifiedAttribution     [ rdf:type      prov:Attribution;
+                                        dcat:hadRole  <http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/pointOfContact>;
+                                        prov:agent    [ rdf:type       foaf:Organization;
+                                                        locn:address   [ rdf:type           locn:Address;
+                                                                         locn:adminUnitL1   "Deutschland";
+                                                                         locn:adminUnitL2   "Baden-Württemberg";
+                                                                         locn:postCode      "72393";
+                                                                         locn:postName      "Burladingen";
+                                                                         locn:thoroughfare  "Hauptstraße 49"
+                                                                       ];
+                                                        foaf:homepage  <http://www.burladingen.de>;
+                                                        foaf:mbox      <mailto:info@burladingen.de>;
+                                                        foaf:name      "Stadt Burladingen";
+                                                        foaf:phone     <tel:+%2807475%29%20892-100>
+                                                      ]
+                                      ];
+        prov:wasUsedBy                [ rdf:type                   prov:Activity;
+                                        prov:generated             [ rdf:type         prov:Entity;
+                                                                     dct:description  "Siehe referenzierte Spezifikation"@de;
+                                                                     dct:type         <http://inspire.ec.europa.eu/metadata-codelist/DegreeOfConformity/notConformant>
+                                                                   ];
+                                        prov:qualifiedAssociation  [ rdf:type      prov:Association;
+                                                                     prov:hadPlan  [ rdf:type             prov:Plan;
+                                                                                     prov:wasDerivedFrom  [ rdf:type    prov:Entity;
+                                                                                                            dct:issued  "2013-12-10"^^<http://www.w3.org/2001/XMLSchema#date>;
+                                                                                                            dct:title   "INSPIRE Data Specification on Land Use - Technical Guidelines"@de
+                                                                                                          ]
+                                                                                   ]
+                                                                   ]
+                                      ];
+        prov:wasUsedBy                [ rdf:type                   prov:Activity;
+                                        prov:generated             [ rdf:type         prov:Entity;
+                                                                     dct:description  ""@de;
+                                                                     dct:type         <http://inspire.ec.europa.eu/metadata-codelist/DegreeOfConformity/notConformant>
+                                                                   ];
+                                        prov:qualifiedAssociation  [ rdf:type      prov:Association;
+                                                                     prov:hadPlan  [ rdf:type             prov:Plan;
+                                                                                     prov:wasDerivedFrom  [ rdf:type    prov:Entity;
+                                                                                                            dct:issued  "2010-12-08"^^<http://www.w3.org/2001/XMLSchema#date>;
+                                                                                                            dct:title   "VERORDNUNG (EG) Nr. 1089/2010 DER KOMMISSION vom 23. November 2010 zur Durchführung der Richtlinie 2007/2/EG des Europäischen Parlaments und des Rates hinsichtlich der Interoperabilität von Geodatensätzen und -diensten"@de
+                                                                                                          ]
+                                                                                   ]
+                                                                   ]
+                                      ];
+        foaf:isPrimaryTopicOf         []  .
+
+<http://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess/noLimitations>
+        rdf:type  dct:RightsStatement .
+
+<http://data.europa.eu/88u/distribution/17e56112-64b3-41fc-89bc-6b6d39b7fab2>
+        rdf:type                      dcat:Distribution;
+        dct:accessRights              <http://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess/noLimitations>;
+        dct:format                    <http://publications.europa.eu/resource/authority/file-type/WMS_SRVC>;
+        dct:identifier                "https://geodienste.komm.one/ows/services/org.440.b0bb0cfc-9045-4b97-84b8-6cedb49c6856_wms/org.440.8e0ddfdb-7282-4b4d-bab4-a4ede7cfeba6?SERVICE=WMS&Request=GetCapabilities";
+        dct:issued                    "2020-08-14"^^<http://www.w3.org/2001/XMLSchema#date>;
+        dct:license                   [ rdf:type    dct:LicenseDocument;
+                                        rdfs:label  "Die dargestellten Daten geben den Inhalt der Bebauungspläne wieder. Es handelt sich hier um keine rechtlich verbindlichen Informationen. Amtliche Auskünfte sind bei der jeweiligen Gemeindeverwaltung (Datenherr) zu erfragen."@de
+                                      ];
+        dct:modified                  "2021-07-23"^^<http://www.w3.org/2001/XMLSchema#date>;
+        adms:representationTechnique  <http://inspire.ec.europa.eu/metadata-codelist/SpatialRepresentationType/vector>;
+        dcat:accessService            [ rdf:type                  dcat:DataService;
+                                        <http://data.europa.eu/930/serviceProtocol>
+                                                <http://www.opengeospatial.org/standards/wms>;
+                                        <http://data.europa.eu/930/serviceType>
+                                                <http://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceType/view>;
+                                        dct:title                 "N/A"@de;
+                                        dcat:endpointDescription  <https://geodienste.komm.one/ows/services/org.440.b0bb0cfc-9045-4b97-84b8-6cedb49c6856_wms/org.440.8e0ddfdb-7282-4b4d-bab4-a4ede7cfeba6?SERVICE=WMS&Request=GetCapabilities>;
+                                        dcat:endpointURL          <https://geodienste.komm.one/ows/services/org.440.b0bb0cfc-9045-4b97-84b8-6cedb49c6856_wms/org.440.8e0ddfdb-7282-4b4d-bab4-a4ede7cfeba6>
+                                      ];
+        dcat:accessURL                <https://geodienste.komm.one/ows/services/org.440.b0bb0cfc-9045-4b97-84b8-6cedb49c6856_wms/org.440.8e0ddfdb-7282-4b4d-bab4-a4ede7cfeba6?SERVICE=WMS&Request=GetCapabilities> .
+
+<http://www.opengis.net/def/crs/EPSG/0/25832>
+        rdf:type  dct:Standard;
+        dct:type  <http://inspire.ec.europa.eu/metadata-codelist/SpatialReferenceSystem> .
+
+<http://www.opengeospatial.org/standards/wfs>
+        rdf:type  dct:Standard .
+
+<http://data.europa.eu/88u/distribution/d86a4a36-fa03-4f90-abbe-e381ef84043c>
+        rdf:type                      dcat:Distribution;
+        dct:accessRights              <http://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess/noLimitations>;
+        dct:format                    <http://publications.europa.eu/resource/authority/file-type/WFS_SRVC>;
+        dct:identifier                "https://geodienste.komm.one/ows/services/org.440.b0bb0cfc-9045-4b97-84b8-6cedb49c6856_wfs/org.440.8e0ddfdb-7282-4b4d-bab4-a4ede7cfeba6?SERVICE=WFS&Request=GetCapabilities";
+        dct:issued                    "2020-08-14"^^<http://www.w3.org/2001/XMLSchema#date>;
+        dct:license                   [ rdf:type    dct:LicenseDocument;
+                                        rdfs:label  "Die dargestellten Daten geben den Inhalt der Bebauungspläne wieder. Es handelt sich hier um keine rechtlich verbindlichen Informationen. Amtliche Auskünfte sind bei der jeweiligen Gemeindeverwaltung (Datenherr) zu erfragen."@de
+                                      ];
+        dct:modified                  "2021-07-23"^^<http://www.w3.org/2001/XMLSchema#date>;
+        adms:representationTechnique  <http://inspire.ec.europa.eu/metadata-codelist/SpatialRepresentationType/vector>;
+        dcat:accessService            [ rdf:type                  dcat:DataService;
+                                        <http://data.europa.eu/930/serviceProtocol>
+                                                <http://www.opengeospatial.org/standards/wfs>;
+                                        <http://data.europa.eu/930/serviceType>
+                                                <http://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceType/download>;
+                                        dct:title                 "N/A"@de;
+                                        dcat:endpointDescription  <https://geodienste.komm.one/ows/services/org.440.b0bb0cfc-9045-4b97-84b8-6cedb49c6856_wfs/org.440.8e0ddfdb-7282-4b4d-bab4-a4ede7cfeba6?SERVICE=WFS&Request=GetCapabilities>;
+                                        dcat:endpointURL          <https://geodienste.komm.one/ows/services/org.440.b0bb0cfc-9045-4b97-84b8-6cedb49c6856_wfs/org.440.8e0ddfdb-7282-4b4d-bab4-a4ede7cfeba6>
+                                      ];
+        dcat:accessURL                <https://geodienste.komm.one/ows/services/org.440.b0bb0cfc-9045-4b97-84b8-6cedb49c6856_wfs/org.440.8e0ddfdb-7282-4b4d-bab4-a4ede7cfeba6?SERVICE=WFS&Request=GetCapabilities> .
+
+<http://www.opengeospatial.org/standards/wms>
+        rdf:type  dct:Standard .
+
+<http://publications.europa.eu/resource/authority/file-type/WMS_SRVC>
+        rdf:type  dct:MediaType .
+
+<http://publications.europa.eu/resource/authority/file-type/WFS_SRVC>
+        rdf:type  dct:MediaType .
+
+<http://data.europa.eu/88u/record/5b7c7c05-57b6-49fd-acbd-38e0a63ebcef>
+        dct:creator        <http://piveau.io>;
+        dct:modified       "2026-05-30T19:50:45Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+        spdx:checksum      [ rdf:type            spdx:Checksum;
+                             spdx:algorithm      spdx:checksumAlgorithm_md5;
+                             spdx:checksumValue  "d41d015a23e96459ab12f2699ec069"
+                           ];
+        edp:transReceived  "2026-04-26T01:48:56Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+        edp:transStatus    edp:TransCompleted .

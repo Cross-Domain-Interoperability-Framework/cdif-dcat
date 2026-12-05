@@ -1,0 +1,108 @@
+@prefix dct:   <http://purl.org/dc/terms/> .
+@prefix rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xsd:   <http://www.w3.org/2001/XMLSchema#> .
+@prefix api:   <http://purl.org/linked-data/api/vocab#> .
+@prefix dcat:  <http://www.w3.org/ns/dcat#> .
+
+<https://datos.gob.es/catalogo/a15002917-datos-meteorologicos-diarios-para-la-estacion-oloriz/resource/3f8d9dc2-6908-499c-9435-874c449bf601>
+        a               dcat:Distribution ;
+        dct:format      <http://publications.europa.eu/resource/authority/file-type/ODS> ;
+        dct:identifier  "https://datosabiertos.navarra.es/datastore/dump/23d20194-c666-4527-8e4f-9ccb3a5d4b4a?format=ods&bom=True"^^xsd:string ;
+        dct:title       "Oloriz estazioa - ODS"@eu , "Estación Oloriz - ODS"@es ;
+        dcat:accessURL  <https://datosabiertos.navarra.es/datastore/dump/23d20194-c666-4527-8e4f-9ccb3a5d4b4a?format=ods&bom=True> .
+
+<https://datos.gob.es/catalogo/a15002917-datos-meteorologicos-diarios-para-la-estacion-oloriz/resource/fc1d017d-f740-4a7c-b447-11e36f2d3486>
+        a               dcat:Distribution ;
+        dct:format      <http://publications.europa.eu/resource/authority/file-type/HTML> ;
+        dct:identifier  "https://datosabiertos.navarra.es/dataset/datos-meteorologicos-diarios-para-la-estacion-oloriz/resource/23d20194-c666-4527-8e4f-9ccb3a5d4b4a?view_id=5992632f-3f22-4cb5-b3e2-3d87d5102cd4"^^xsd:string ;
+        dct:title       "Oloriz estazioa - Tabla"@eu , "Estación Oloriz - Tabla"@es ;
+        dcat:accessURL  <https://datosabiertos.navarra.es/dataset/datos-meteorologicos-diarios-para-la-estacion-oloriz/resource/23d20194-c666-4527-8e4f-9ccb3a5d4b4a?view_id=5992632f-3f22-4cb5-b3e2-3d87d5102cd4> .
+
+<https://datos.gob.es/catalogo/a15002917-datos-meteorologicos-diarios-para-la-estacion-oloriz/resource/aa322079-2f80-4366-8712-74c249e47213>
+        a               dcat:Distribution ;
+        dct:format      <http://publications.europa.eu/resource/authority/file-type/JSON> ;
+        dct:identifier  "https://datosabiertos.navarra.es/datastore/dump/23d20194-c666-4527-8e4f-9ccb3a5d4b4a?format=json&bom=True"^^xsd:string ;
+        dct:title       "Oloriz estazioa - JSON - API"@eu , "Estación Oloriz - JSON - API"@es ;
+        dcat:accessURL  <https://datosabiertos.navarra.es/datastore/dump/23d20194-c666-4527-8e4f-9ccb3a5d4b4a?format=json&bom=True> .
+
+<https://datos.gob.es/catalogo/a15002917-datos-meteorologicos-diarios-para-la-estacion-oloriz>
+        a                       dcat:Dataset ;
+        dct:accrualPeriodicity  <http://publications.europa.eu/resource/authority/frequency/DAILY> ;
+        dct:description         "Estación manual de Gobierno de Navarra. Valores meteorológicos diarios por cada uno de los sensores de la estación indicada"@es , "Nafarroako Gobernuaren ezkuzko estazioa. Eguneko balio meteorologikoak adierazitako estazioko sentsore bakoitzeko"@eu ;
+        dct:identifier          "https://datosabiertos.navarra.es/dataset/datos-meteorologicos-diarios-para-la-estacion-oloriz"^^xsd:string ;
+        dct:issued              "2026-10-30T10:42:24.339886Z"^^xsd:dateTime ;
+        dct:language            <http://publications.europa.eu/resource/authority/language/EUS> , <http://publications.europa.eu/resource/authority/language/SPA> ;
+        dct:license             <http://publications.europa.eu/resource/authority/licence/CC_BY_4_0> ;
+        dct:modified            "2026-11-13T05:04:56.533912Z"^^xsd:dateTime ;
+        dct:publisher           <http://datos.gob.es/recurso/sector-publico/org/Organismo/A15002917> ;
+        dct:spatial             <http://datos.gob.es/recurso/sector-publico/territorio/Autonomia/Comunidad-Foral-Navarra> ;
+        dct:temporal            <https://datosabiertos.navarra.es/federador.rdf/bnode/N930e4e0349e24a48905ab721aa0e9965> ;
+        dct:title               "Datos meteorológicos diarios para la estación Oloriz"@es , "Eguneko datu meteorologikoak Oloriz estaziorako"@eu ;
+        dcat:distribution       <https://datos.gob.es/catalogo/a15002917-datos-meteorologicos-diarios-para-la-estacion-oloriz/resource/fc1d017d-f740-4a7c-b447-11e36f2d3486> , <https://datos.gob.es/catalogo/a15002917-datos-meteorologicos-diarios-para-la-estacion-oloriz/resource/95379afb-7269-4157-bdc1-921d905600d8> , <https://datos.gob.es/catalogo/a15002917-datos-meteorologicos-diarios-para-la-estacion-oloriz/resource/84bed1b6-5cbc-4e32-9a68-aefac469fce6> , <https://datos.gob.es/catalogo/a15002917-datos-meteorologicos-diarios-para-la-estacion-oloriz/resource/09a270c9-4f63-4826-aad8-8b8a03ebfd0d> , <https://datos.gob.es/catalogo/a15002917-datos-meteorologicos-diarios-para-la-estacion-oloriz/resource/3f8d9dc2-6908-499c-9435-874c449bf601> , <https://datos.gob.es/catalogo/a15002917-datos-meteorologicos-diarios-para-la-estacion-oloriz/resource/aa322079-2f80-4366-8712-74c249e47213> , <https://datos.gob.es/catalogo/a15002917-datos-meteorologicos-diarios-para-la-estacion-oloriz/resource/82022c0c-8090-4453-854b-fa7524f6dcdb> , <https://datos.gob.es/catalogo/a15002917-datos-meteorologicos-diarios-para-la-estacion-oloriz/resource/417f131b-6385-4b1f-ac9f-89fdbffe136f> , <https://datos.gob.es/catalogo/a15002917-datos-meteorologicos-diarios-para-la-estacion-oloriz/resource/8022f290-e02d-4a8f-b3e9-c471591dc22b> ;
+        dcat:keyword            "Lluvia"@es , "Ezkuzkoa"@eu , "Precipitación"@es , "Meteo"@eu , "Meteo"@es , "Meteorología"@es , "Estación"@es , "Eguraldia"@eu , "Sentsore meteorologikoak"@eu , "Euria"@eu , "Meteorologia"@eu , "Manual"@es , "Sensores meteorológicos"@es , "Tenperatura"@eu , "Prezipitazioa"@eu , "Temperatura"@es , "Tiempo"@es , "Estazioa"@eu ;
+        dcat:theme              <http://datos.gob.es/kos/sector-publico/sector/medio-ambiente> .
+
+<https://datos.gob.es/catalogo/a15002917-datos-meteorologicos-diarios-para-la-estacion-oloriz/resource/09a270c9-4f63-4826-aad8-8b8a03ebfd0d>
+        a               dcat:Distribution ;
+        dct:format      <http://publications.europa.eu/resource/authority/file-type/JSON> ;
+        dct:identifier  "https://datosabiertos.navarra.es/datastore/dump/23d20194-c666-4527-8e4f-9ccb3a5d4b4a?format=json&bom=True"^^xsd:string ;
+        dct:title       "Estación Oloriz - JSON"@es , "Oloriz estazioa - JSON"@eu ;
+        dcat:accessURL  <https://datosabiertos.navarra.es/datastore/dump/23d20194-c666-4527-8e4f-9ccb3a5d4b4a?format=json&bom=True> .
+
+<https://datos.gob.es/catalogo/a15002917-datos-meteorologicos-diarios-para-la-estacion-oloriz/resource/84bed1b6-5cbc-4e32-9a68-aefac469fce6>
+        a               dcat:Distribution ;
+        dct:format      <http://publications.europa.eu/resource/authority/file-type/XML> ;
+        dct:identifier  "https://datosabiertos.navarra.es/datastore/dump/23d20194-c666-4527-8e4f-9ccb3a5d4b4a?format=xml&bom=True"^^xsd:string ;
+        dct:title       "Oloriz estazioa - XML"@eu , "Estación Oloriz - XML"@es ;
+        dcat:accessURL  <https://datosabiertos.navarra.es/datastore/dump/23d20194-c666-4527-8e4f-9ccb3a5d4b4a?format=xml&bom=True> .
+
+<https://datos.gob.es/catalogo/a15002917-datos-meteorologicos-diarios-para-la-estacion-oloriz/resource/8022f290-e02d-4a8f-b3e9-c471591dc22b>
+        a               dcat:Distribution ;
+        dct:format      <http://publications.europa.eu/resource/authority/file-type/TSV> ;
+        dct:identifier  "https://datosabiertos.navarra.es/datastore/dump/23d20194-c666-4527-8e4f-9ccb3a5d4b4a?format=tsv&bom=True"^^xsd:string ;
+        dct:title       "Estación Oloriz - TSV"@es , "Oloriz estazioa - TSV"@eu ;
+        dcat:accessURL  <https://datosabiertos.navarra.es/datastore/dump/23d20194-c666-4527-8e4f-9ccb3a5d4b4a?format=tsv&bom=True> .
+
+<https://datos.gob.es/catalogo/a15002917-datos-meteorologicos-diarios-para-la-estacion-oloriz/resource/95379afb-7269-4157-bdc1-921d905600d8>
+        a               dcat:Distribution ;
+        dct:format      <http://publications.europa.eu/resource/authority/file-type/CSV> ;
+        dct:identifier  "https://datosabiertos.navarra.es/datastore/dump/23d20194-c666-4527-8e4f-9ccb3a5d4b4a?format=csv&bom=True"^^xsd:string ;
+        dct:title       "Estación Oloriz - CSV"@es , "Oloriz estazioa - CSV"@eu ;
+        dcat:accessURL  <https://datosabiertos.navarra.es/datastore/dump/23d20194-c666-4527-8e4f-9ccb3a5d4b4a?format=csv&bom=True> .
+
+<https://datos.gob.es/catalogo/a15002917-datos-meteorologicos-diarios-para-la-estacion-oloriz/resource/417f131b-6385-4b1f-ac9f-89fdbffe136f>
+        a               dcat:Distribution ;
+        dct:format      <http://publications.europa.eu/resource/authority/file-type/CSV> ;
+        dct:identifier  "https://datosabiertos.navarra.es/dataset/cafc7bd0-38bc-405d-bbb6-2bf469491671/resource/23d20194-c666-4527-8e4f-9ccb3a5d4b4a/download/oloriz_2026_dia.csv"^^xsd:string ;
+        dct:title       "Oloriz estazioa"@eu , "Estación Oloriz"@es ;
+        dcat:accessURL  <https://datosabiertos.navarra.es/dataset/cafc7bd0-38bc-405d-bbb6-2bf469491671/resource/23d20194-c666-4527-8e4f-9ccb3a5d4b4a/download/oloriz_2026_dia.csv> .
+
+<https://datos.gob.es/catalogo/a15002917-datos-meteorologicos-diarios-para-la-estacion-oloriz/resource/82022c0c-8090-4453-854b-fa7524f6dcdb>
+        a               dcat:Distribution ;
+        dct:format      <http://publications.europa.eu/resource/authority/file-type/XLSX> ;
+        dct:identifier  "https://datosabiertos.navarra.es/datastore/dump/23d20194-c666-4527-8e4f-9ccb3a5d4b4a?format=xlsx&bom=True"^^xsd:string ;
+        dct:title       "Oloriz estazioa - XLSX"@eu , "Estación Oloriz - XLSX"@es ;
+        dcat:accessURL  <https://datosabiertos.navarra.es/datastore/dump/23d20194-c666-4527-8e4f-9ccb3a5d4b4a?format=xlsx&bom=True> .
+
+<http://datos.gob.es/apidata/catalog/dataset.ttl>
+        a               api:ListEndpoint ;
+        dct:hasPart     <http://datos.gob.es/apidata/catalog/dataset.ttl?_pageSize=1&_page=622> ;
+        api:definition  <http://datos.gob.es/apidata/catalog/meta/dataset.ttl> .
+
+<http://datos.gob.es/apidata/catalog/dataset.ttl?_pageSize=1&_page=622>
+        a                            api:Page ;
+        <http://a9.com/-/spec/opensearch/1.1/itemsPerPage>
+                "1"^^xsd:long ;
+        <http://a9.com/-/spec/opensearch/1.1/startIndex>
+                "623"^^xsd:long ;
+        dct:isPartOf                 <http://datos.gob.es/apidata/catalog/dataset.ttl> ;
+        api:definition               <http://datos.gob.es/apidata/catalog/meta/dataset.ttl> ;
+        api:extendedMetadataVersion  <http://datos.gob.es/apidata/catalog/dataset.ttl?_pageSize=1&_page=622&_metadata=all> ;
+        api:items                    ( <https://datos.gob.es/catalogo/a15002917-datos-meteorologicos-diarios-para-la-estacion-oloriz> ) ;
+        api:page                     "622"^^xsd:long ;
+        <http://www.w3.org/1999/xhtml/vocab#first>
+                <http://datos.gob.es/apidata/catalog/dataset.ttl?_page=0> ;
+        <http://www.w3.org/1999/xhtml/vocab#next>
+                <http://datos.gob.es/apidata/catalog/dataset.ttl?_page=623> ;
+        <http://www.w3.org/1999/xhtml/vocab#prev>
+                <http://datos.gob.es/apidata/catalog/dataset.ttl?_page=621> .

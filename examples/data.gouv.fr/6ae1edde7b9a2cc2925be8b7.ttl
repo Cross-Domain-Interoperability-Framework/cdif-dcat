@@ -1,0 +1,187 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix ns1: <http://spdx.org/rdf/terms#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://www.data.gouv.fr/datasets/6ae1edde7b9a2cc2925be8b7> a dcat:Dataset ;
+    dcterms:accessRights <http://publications.europa.eu/resource/authority/access-right/PUBLIC> ;
+    dcterms:accrualPeriodicity <http://publications.europa.eu/resource/authority/frequency/AS_NEEDED> ;
+    dcterms:created "2026-10-28T12:43:10.206000"^^xsd:dateTime ;
+    dcterms:description """# Consignes à colis et points relais : Paris (75)
+
+**Une publication de Mohamed EL GNANI et Linkuma.**
+
+Préparation et publication : [Mohamed EL GNANI](https://www.data.gouv.fr/users/mohamed-el-gnani). Projet : [Linkuma](https://linkuma.com).
+
+Ce jeu recense **1824 fiches de consignes à colis et points relais** dans le département Paris, à partir des informations affichées par Google Maps. Fin de collecte : 2026-10-28T12:42:55+00:00 (UTC). 
+
+Chaque point comporte le nom, le type déclaré, les réseaux affichés, l’adresse, les coordonnées WGS84, la commune et son code INSEE, les contacts et horaires disponibles et le lien source. Les consignes automatiques, relais en commerce ou guichet et catégories de consigne sans précision d’automatisation sont distingués. Le type reste indéterminé quand les informations ne permettent pas de trancher. Aucun avis individuel, profil ou photo n’est inclus.
+
+Les coordonnées sont rattachées aux contours communaux officiels de geo.api.gouv.fr. Les consignes à bagages et commerces Relay sans service colis attesté sont écartés, ainsi que les entrepôts ou sièges sans point public explicite. Une ligne représente une fiche, pas un nombre de casiers. Plusieurs points ou réseaux peuvent partager une adresse.
+
+Recensement non exhaustif et déclaratif, sans vérification sur place. Les réseaux cités ne garantissent ni les transporteurs acceptés ni les opérations de dépôt, retrait ou retour. Les valeurs inconnues restent vides. Les horaires sont ceux de la fiche ; ils ne certifient pas l’accès à l’équipement ni sa disponibilité.
+
+Ressources : CSV, GeoJSON, Excel, horaires affichés, synthèse communale, dictionnaire, LIRE-MOI et archive complète.
+
+Source tierce : Google Maps. Licence des données de tiers non précisée ; la préparation des fichiers ne transfère pas les droits de la source.
+""" ;
+    dcterms:identifier "6ae1edde7b9a2cc2925be8b7" ;
+    dcterms:issued "2026-10-28T12:43:10.206000"^^xsd:dateTime ;
+    dcterms:modified "2026-10-28T12:43:23.464000"^^xsd:dateTime ;
+    dcterms:publisher <https://www.data.gouv.fr/users/6ac75acfe57ab449a5a7ed3d> ;
+    dcterms:temporal [ a dcterms:PeriodOfTime ;
+            dcat:endDate "2026-10-28"^^xsd:date ;
+            dcat:startDate "2026-10-28"^^xsd:date ] ;
+    dcterms:title "Consignes à colis et points relais — Paris (75) — Mohamed EL GNANI et Linkuma" ;
+    dcat:distribution <https://www.data.gouv.fr/datasets/6ae1edde7b9a2cc2925be8b7?resource_id=0a398ab5-77d5-4c34-9d00-994b018ba284>,
+        <https://www.data.gouv.fr/datasets/6ae1edde7b9a2cc2925be8b7?resource_id=b051df5b-5ac2-471b-a02f-4c670b63338f>,
+        <https://www.data.gouv.fr/datasets/6ae1edde7b9a2cc2925be8b7?resource_id=b92899af-8015-4e8b-8a5a-3ea21b708843>,
+        <https://www.data.gouv.fr/datasets/6ae1edde7b9a2cc2925be8b7?resource_id=dc822181-edc3-4814-b67d-6fe8e4f7da1f>,
+        <https://www.data.gouv.fr/datasets/6ae1edde7b9a2cc2925be8b7?resource_id=f4504cff-17fe-44e8-b4b8-1f6a9962ceb8>,
+        <https://www.data.gouv.fr/datasets/6ae1edde7b9a2cc2925be8b7?resource_id=f8cf0764-bceb-46cc-abfc-da5e3774d25f>,
+        <https://www.data.gouv.fr/datasets/6ae1edde7b9a2cc2925be8b7?resource_id=fa545f0a-0757-4341-87bb-6d20675382cc>,
+        <https://www.data.gouv.fr/datasets/6ae1edde7b9a2cc2925be8b7?resource_id=fbdbd0b5-6b05-4491-8585-e077dd6ecaa8> ;
+    dcat:keyword "consignes-colis",
+        "departement-75",
+        "google-maps",
+        "linkuma",
+        "logistique",
+        "points-relais" ;
+    dcat:landingPage <https://www.data.gouv.fr/datasets/consignes-a-colis-et-points-relais-paris-75-mohamed-el-gnani-et-linkuma> .
+
+<http://publications.europa.eu/resource/authority/access-right/PUBLIC> a dcterms:RightsStatement .
+
+<https://www.data.gouv.fr/datasets/6ae1edde7b9a2cc2925be8b7?resource_id=0a398ab5-77d5-4c34-9d00-994b018ba284> a dcat:Distribution ;
+    dcterms:description "Comptages dans les communes du département ; zéro ne certifie pas une absence de service. Préparation et publication : Mohamed EL GNANI. Projet : [Linkuma](https://linkuma.com). Source : Google Maps." ;
+    dcterms:format "csv" ;
+    dcterms:identifier "0a398ab5-77d5-4c34-9d00-994b018ba284" ;
+    dcterms:issued "2026-10-28T12:43:20.808000"^^xsd:dateTime ;
+    dcterms:modified "2026-10-28T12:43:20.948000"^^xsd:dateTime ;
+    dcterms:rights "License Not Specified" ;
+    dcterms:title "Synthèse par commune — CSV — Mohamed EL GNANI et Linkuma" ;
+    ns1:checksum [ a ns1:Checksum ;
+            ns1:algorithm ns1:checksumAlgorithm_sha1 ;
+            ns1:checksumValue "779a83f3f2f46b74cf3eb3ef89c0f6c953c6bf7d" ] ;
+    dcat:accessURL <https://www.data.gouv.fr/api/1/datasets/r/0a398ab5-77d5-4c34-9d00-994b018ba284> ;
+    dcat:byteSize 222 ;
+    dcat:downloadURL <https://static.data.gouv.fr/resources/consignes-a-colis-et-points-relais-paris-75-mohamed-el-gnani-et-linkuma/20261028-124320/synthese-par-commune.csv> ;
+    dcat:mediaType "text/csv" .
+
+<https://www.data.gouv.fr/datasets/6ae1edde7b9a2cc2925be8b7?resource_id=b051df5b-5ac2-471b-a02f-4c670b63338f> a dcat:Distribution ;
+    dcterms:description "Les mêmes points et attributs pour un usage cartographique. Préparation et publication : Mohamed EL GNANI. Projet : [Linkuma](https://linkuma.com). Source : Google Maps." ;
+    dcterms:format "geojson" ;
+    dcterms:identifier "b051df5b-5ac2-471b-a02f-4c670b63338f" ;
+    dcterms:issued "2026-10-28T12:43:15.195000"^^xsd:dateTime ;
+    dcterms:modified "2026-10-28T12:43:15.350000"^^xsd:dateTime ;
+    dcterms:rights "License Not Specified" ;
+    dcterms:title "Consignes à colis et points relais — GeoJSON — Mohamed EL GNANI et Linkuma" ;
+    ns1:checksum [ a ns1:Checksum ;
+            ns1:algorithm ns1:checksumAlgorithm_sha1 ;
+            ns1:checksumValue "0cdba157d2afb7ec255f78bb7729507f283d6336" ] ;
+    dcat:accessURL <https://www.data.gouv.fr/api/1/datasets/r/b051df5b-5ac2-471b-a02f-4c670b63338f> ;
+    dcat:byteSize 3152785 ;
+    dcat:downloadURL <https://static.data.gouv.fr/resources/consignes-a-colis-et-points-relais-paris-75-mohamed-el-gnani-et-linkuma/20261028-124314/consignes-points-relais-colis-75.geojson> ;
+    dcat:mediaType "application/geo+json" .
+
+<https://www.data.gouv.fr/datasets/6ae1edde7b9a2cc2925be8b7?resource_id=b92899af-8015-4e8b-8a5a-3ea21b708843> a dcat:Distribution ;
+    dcterms:description "Horaires effectivement affichés et dates sources ; jointure par id_point. Préparation et publication : Mohamed EL GNANI. Projet : [Linkuma](https://linkuma.com). Source : Google Maps." ;
+    dcterms:format "csv" ;
+    dcterms:identifier "b92899af-8015-4e8b-8a5a-3ea21b708843" ;
+    dcterms:issued "2026-10-28T12:43:20.352000"^^xsd:dateTime ;
+    dcterms:modified "2026-10-28T12:43:20.567000"^^xsd:dateTime ;
+    dcterms:rights "License Not Specified" ;
+    dcterms:title "Horaires affichés — CSV — Mohamed EL GNANI et Linkuma" ;
+    ns1:checksum [ a ns1:Checksum ;
+            ns1:algorithm ns1:checksumAlgorithm_sha1 ;
+            ns1:checksumValue "6ff062c2c492164ed6b851096928063db399041c" ] ;
+    dcat:accessURL <https://www.data.gouv.fr/api/1/datasets/r/b92899af-8015-4e8b-8a5a-3ea21b708843> ;
+    dcat:byteSize 2826165 ;
+    dcat:downloadURL <https://static.data.gouv.fr/resources/consignes-a-colis-et-points-relais-paris-75-mohamed-el-gnani-et-linkuma/20261028-124318/horaires-affiches.csv> ;
+    dcat:mediaType "text/csv" .
+
+<https://www.data.gouv.fr/datasets/6ae1edde7b9a2cc2925be8b7?resource_id=dc822181-edc3-4814-b67d-6fe8e4f7da1f> a dcat:Distribution ;
+    dcterms:description "Définition des champs et précautions de lecture. Préparation et publication : Mohamed EL GNANI. Projet : [Linkuma](https://linkuma.com). Source : Google Maps." ;
+    dcterms:format "csv" ;
+    dcterms:identifier "dc822181-edc3-4814-b67d-6fe8e4f7da1f" ;
+    dcterms:issued "2026-10-28T12:43:21.259000"^^xsd:dateTime ;
+    dcterms:modified "2026-10-28T12:43:21.422000"^^xsd:dateTime ;
+    dcterms:rights "License Not Specified" ;
+    dcterms:title "Dictionnaire des colonnes — Mohamed EL GNANI et Linkuma" ;
+    ns1:checksum [ a ns1:Checksum ;
+            ns1:algorithm ns1:checksumAlgorithm_sha1 ;
+            ns1:checksumValue "109b2d719f7b7b5a74a9b2b158fd0f7741864dce" ] ;
+    dcat:accessURL <https://www.data.gouv.fr/api/1/datasets/r/dc822181-edc3-4814-b67d-6fe8e4f7da1f> ;
+    dcat:byteSize 12556 ;
+    dcat:downloadURL <https://static.data.gouv.fr/resources/consignes-a-colis-et-points-relais-paris-75-mohamed-el-gnani-et-linkuma/20261028-124321/dictionnaire-colonnes.csv> ;
+    dcat:mediaType "text/csv" .
+
+<https://www.data.gouv.fr/datasets/6ae1edde7b9a2cc2925be8b7?resource_id=f4504cff-17fe-44e8-b4b8-1f6a9962ceb8> a dcat:Distribution ;
+    dcterms:description "Périmètre, formats, méthode, attributions et limites. Préparation et publication : Mohamed EL GNANI. Projet : [Linkuma](https://linkuma.com). Source : Google Maps." ;
+    dcterms:format "txt" ;
+    dcterms:identifier "f4504cff-17fe-44e8-b4b8-1f6a9962ceb8" ;
+    dcterms:issued "2026-10-28T12:43:21.753000"^^xsd:dateTime ;
+    dcterms:modified "2026-10-28T12:43:21.896000"^^xsd:dateTime ;
+    dcterms:rights "License Not Specified" ;
+    dcterms:title "LIRE-MOI — périmètre et provenance — Mohamed EL GNANI et Linkuma" ;
+    ns1:checksum [ a ns1:Checksum ;
+            ns1:algorithm ns1:checksumAlgorithm_sha1 ;
+            ns1:checksumValue "b16a832bfcb6ab8cf91ab06df7381ee24005bfc7" ] ;
+    dcat:accessURL <https://www.data.gouv.fr/api/1/datasets/r/f4504cff-17fe-44e8-b4b8-1f6a9962ceb8> ;
+    dcat:byteSize 3841 ;
+    dcat:downloadURL <https://static.data.gouv.fr/resources/consignes-a-colis-et-points-relais-paris-75-mohamed-el-gnani-et-linkuma/20261028-124321/lire-moi.txt> ;
+    dcat:mediaType "text/plain" .
+
+<https://www.data.gouv.fr/datasets/6ae1edde7b9a2cc2925be8b7?resource_id=f8cf0764-bceb-46cc-abfc-da5e3774d25f> a dcat:Distribution ;
+    dcterms:description "Classeur de consultation : points et horaires affichés, codes et identifiants conservés comme texte. Préparation et publication : Mohamed EL GNANI. Projet : [Linkuma](https://linkuma.com). Source : Google Maps." ;
+    dcterms:format "xlsx" ;
+    dcterms:identifier "f8cf0764-bceb-46cc-abfc-da5e3774d25f" ;
+    dcterms:issued "2026-10-28T12:43:17.958000"^^xsd:dateTime ;
+    dcterms:modified "2026-10-28T12:43:18.084000"^^xsd:dateTime ;
+    dcterms:rights "License Not Specified" ;
+    dcterms:title "Consignes à colis et points relais — Excel — Mohamed EL GNANI et Linkuma" ;
+    ns1:checksum [ a ns1:Checksum ;
+            ns1:algorithm ns1:checksumAlgorithm_sha1 ;
+            ns1:checksumValue "a98c1425a32f883ad3cd3fa6ac8ca8a5fa59c800" ] ;
+    dcat:accessURL <https://www.data.gouv.fr/api/1/datasets/r/f8cf0764-bceb-46cc-abfc-da5e3774d25f> ;
+    dcat:byteSize 945823 ;
+    dcat:downloadURL <https://static.data.gouv.fr/resources/consignes-a-colis-et-points-relais-paris-75-mohamed-el-gnani-et-linkuma/20261028-124315/consignes-points-relais-colis-75.xlsx> ;
+    dcat:mediaType "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" .
+
+<https://www.data.gouv.fr/datasets/6ae1edde7b9a2cc2925be8b7?resource_id=fa545f0a-0757-4341-87bb-6d20675382cc> a dcat:Distribution ;
+    dcterms:description "Archive complète des fichiers et documents de présentation. Préparation et publication : Mohamed EL GNANI. Projet : [Linkuma](https://linkuma.com). Source : Google Maps." ;
+    dcterms:format "zip" ;
+    dcterms:identifier "fa545f0a-0757-4341-87bb-6d20675382cc" ;
+    dcterms:issued "2026-10-28T12:43:23.091000"^^xsd:dateTime ;
+    dcterms:modified "2026-10-28T12:43:23.207000"^^xsd:dateTime ;
+    dcterms:rights "License Not Specified" ;
+    dcterms:title "Tous les fichiers — ZIP — Mohamed EL GNANI et Linkuma" ;
+    ns1:checksum [ a ns1:Checksum ;
+            ns1:algorithm ns1:checksumAlgorithm_sha1 ;
+            ns1:checksumValue "1eb16902e3c3a8f1e77e74bddfd9f36ea16a7898" ] ;
+    dcat:accessURL <https://www.data.gouv.fr/api/1/datasets/r/fa545f0a-0757-4341-87bb-6d20675382cc> ;
+    dcat:byteSize 1169243 ;
+    dcat:downloadURL <https://static.data.gouv.fr/resources/consignes-a-colis-et-points-relais-paris-75-mohamed-el-gnani-et-linkuma/20261028-124322/consignes-points-relais-colis-75.zip> ;
+    dcat:mediaType "application/zip" .
+
+<https://www.data.gouv.fr/datasets/6ae1edde7b9a2cc2925be8b7?resource_id=fbdbd0b5-6b05-4491-8585-e077dd6ecaa8> a dcat:Distribution ;
+    dcterms:description "1824 fiches avec adresses, coordonnées et liens vers la source. Préparation et publication : Mohamed EL GNANI. Projet : [Linkuma](https://linkuma.com). Source : Google Maps." ;
+    dcterms:format "csv" ;
+    dcterms:identifier "fbdbd0b5-6b05-4491-8585-e077dd6ecaa8" ;
+    dcterms:issued "2026-10-28T12:43:14.292000"^^xsd:dateTime ;
+    dcterms:modified "2026-10-28T12:43:14.408000"^^xsd:dateTime ;
+    dcterms:rights "License Not Specified" ;
+    dcterms:title "Consignes à colis et points relais — CSV — Mohamed EL GNANI et Linkuma" ;
+    ns1:checksum [ a ns1:Checksum ;
+            ns1:algorithm ns1:checksumAlgorithm_sha1 ;
+            ns1:checksumValue "cf46d092bd9b5946b1731c5dbdbe03f296224899" ] ;
+    dcat:accessURL <https://www.data.gouv.fr/api/1/datasets/r/fbdbd0b5-6b05-4491-8585-e077dd6ecaa8> ;
+    dcat:byteSize 1026301 ;
+    dcat:downloadURL <https://static.data.gouv.fr/resources/consignes-a-colis-et-points-relais-paris-75-mohamed-el-gnani-et-linkuma/20261028-124310/consignes-points-relais-colis-75.csv> ;
+    dcat:mediaType "text/csv" .
+
+<https://www.data.gouv.fr/users/6ac75acfe57ab449a5a7ed3d> a foaf:Person ;
+    rdfs:label "Mohamed EL GNANI" ;
+    foaf:name "Mohamed EL GNANI" .
+

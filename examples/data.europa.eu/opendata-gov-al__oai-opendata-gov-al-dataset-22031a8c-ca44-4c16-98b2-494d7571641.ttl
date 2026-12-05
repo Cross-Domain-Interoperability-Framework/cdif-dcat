@@ -1,0 +1,94 @@
+PREFIX dcat:  <http://www.w3.org/ns/dcat#>
+PREFIX dct:   <http://purl.org/dc/terms/>
+PREFIX foaf:  <http://xmlns.com/foaf/0.1/>
+PREFIX rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX vcard: <http://www.w3.org/2006/vcard/ns#>
+
+<http://data.europa.eu/88u/distribution/84b96a3c-fa0a-46f5-859c-ad2e51d8ed19>
+        rdf:type          dcat:Distribution;
+        dct:description   "Të dhëna mbi numrin e nxënësve sipas shpërndarjes gjeografike dhe tipit të shkollës sipas ciklit të arsimit"@sq;
+        dct:format        <http://publications.europa.eu/resource/authority/file-type/JSON>;
+        dct:language      <http://publications.europa.eu/resource/authority/language/SQI>;
+        dct:license       <http://publications.europa.eu/resource/authority/licence/CC_BY_4_0>;
+        dct:rights        <http://publications.europa.eu/resource/authority/access-right/PUBLIC>;
+        dct:title         "Numri i nxënësve sipas shpërndarjes gjeografike dhe tipit të shkollës sipas ciklit të arsimit(json)"@sq;
+        dcat:accessURL    <https://opendata.gov.al/dataset/numri_i_nxenesve_sipas_shperndarjes_gjeografike_dhe_tipit_te_shkolles_sipas_ciklit_te_arsimit>;
+        dcat:byteSize     "2599"^^<http://www.w3.org/2001/XMLSchema#decimal>;
+        dcat:downloadURL  <https://opendata.gov.al/files/Dataset/service/3ec7c45b-7c3e-4fda-992a-2d51f22e1358/3ec7c45b-7c3e-4fda-992a-2d51f22e1358_json.json>;
+        dcat:mediaType    <http://www.iana.org/assignments/media-types/text/json> .
+
+<http://data.europa.eu/88u/distribution/11b69e5d-9dd4-4def-ae96-fa5f69966d39>
+        rdf:type          dcat:Distribution;
+        dct:description   "Të dhëna mbi numrin e nxënësve sipas shpërndarjes gjeografike dhe tipit të shkollës sipas ciklit të arsimit"@sq;
+        dct:format        <http://publications.europa.eu/resource/authority/file-type/CSV>;
+        dct:language      <http://publications.europa.eu/resource/authority/language/SQI>;
+        dct:license       <http://publications.europa.eu/resource/authority/licence/CC_BY_4_0>;
+        dct:rights        <http://publications.europa.eu/resource/authority/access-right/PUBLIC>;
+        dct:title         "Numri i nxënësve sipas shpërndarjes gjeografike dhe tipit të shkollës sipas ciklit të arsimit(csv)"@sq;
+        dcat:accessURL    <https://opendata.gov.al/dataset/numri_i_nxenesve_sipas_shperndarjes_gjeografike_dhe_tipit_te_shkolles_sipas_ciklit_te_arsimit>;
+        dcat:byteSize     "867"^^<http://www.w3.org/2001/XMLSchema#decimal>;
+        dcat:downloadURL  <https://opendata.gov.al/files/Dataset/service/3ec7c45b-7c3e-4fda-992a-2d51f22e1358/3ec7c45b-7c3e-4fda-992a-2d51f22e1358_csv.csv>;
+        dcat:mediaType    <http://www.iana.org/assignments/media-types/text/csv> .
+
+<http://opendata.gov.al/publisher/100>
+        rdf:type   foaf:Organization;
+        foaf:name  "Ministria e Arsimit, Sportit dhe Rinisë"@sq .
+
+<http://data.europa.eu/88u/dataset/oai-opendata-gov-al-dataset-22031a8c-ca44-4c16-98b2-494d75716416>
+        rdf:type                dcat:Dataset;
+        dct:accessRights        <http://publications.europa.eu/resource/authority/access-right/PUBLIC>;
+        dct:accrualPeriodicity  <http://publications.europa.eu/resource/authority/frequency/DAILY>;
+        dct:description         "Të dhëna mbi numrin e nxënësve sipas shpërndarjes gjeografike dhe tipit të shkollës sipas ciklit të arsimit"@sq;
+        dct:identifier          "22031a8c-ca44-4c16-98b2-494d75716416";
+        dct:issued              "2026-08-11"^^<http://www.w3.org/2001/XMLSchema#date>;
+        dct:language            <http://publications.europa.eu/resource/authority/language/SQI>;
+        dct:modified            "2026-11-29"^^<http://www.w3.org/2001/XMLSchema#date>;
+        dct:publisher           <http://opendata.gov.al/publisher/100>;
+        dct:spatial             <http://publications.europa.eu/resource/authority/country/ALB>;
+        dct:temporal            [ rdf:type        dct:PeriodOfTime;
+                                  dcat:startDate  "2026-08-11"^^<http://www.w3.org/2001/XMLSchema#date>
+                                ];
+        dct:title               "Numri i nxënësve sipas shpërndarjes gjeografike dhe tipit të shkollës sipas ciklit të arsimit"@sq;
+        dcat:contactPoint       [ rdf:type            vcard:Organization;
+                                  vcard:fn            "Ministria e Arsimit, Sportit dhe Rinisë";
+                                  vcard:hasEmail      <mailto:ordinatori@arsimi.gov.al>;
+                                  vcard:hasTelephone  [ rdf:type        vcard:Voice;
+                                                        vcard:hasValue  <tel:355>
+                                                      ]
+                                ];
+        dcat:distribution       <http://data.europa.eu/88u/distribution/4556b6c2-d3fb-4a84-8261-e8d3869a355f> , <http://data.europa.eu/88u/distribution/b48e73f8-ea9b-421c-ae2b-a5850908fd97> , <http://data.europa.eu/88u/distribution/84b96a3c-fa0a-46f5-859c-ad2e51d8ed19> , <http://data.europa.eu/88u/distribution/11b69e5d-9dd4-4def-ae96-fa5f69966d39>;
+        dcat:keyword            "shkolla"@sq , "institucione"@sq , "total"@sq , "status"@sq , "arsim"@sq , "publik"@sq , "zva"@sq , "statistika"@sq , "private"@sq , "numer"@sq;
+        dcat:landingPage        <https://opendata.gov.al/dataset/numri_i_nxenesve_sipas_shperndarjes_gjeografike_dhe_tipit_te_shkolles_sipas_ciklit_te_arsimit>;
+        dcat:theme              <http://publications.europa.eu/resource/authority/data-theme/EDUC> .
+
+<http://data.europa.eu/88u/distribution/b48e73f8-ea9b-421c-ae2b-a5850908fd97>
+        rdf:type          dcat:Distribution;
+        dct:description   "Të dhëna mbi numrin e nxënësve sipas shpërndarjes gjeografike dhe tipit të shkollës sipas ciklit të arsimit"@sq;
+        dct:format        <http://publications.europa.eu/resource/authority/file-type/XML>;
+        dct:language      <http://publications.europa.eu/resource/authority/language/SQI>;
+        dct:license       <http://publications.europa.eu/resource/authority/licence/CC_BY_4_0>;
+        dct:rights        <http://publications.europa.eu/resource/authority/access-right/PUBLIC>;
+        dct:title         "Numri i nxënësve sipas shpërndarjes gjeografike dhe tipit të shkollës sipas ciklit të arsimit(xml)"@sq;
+        dcat:accessURL    <https://opendata.gov.al/dataset/numri_i_nxenesve_sipas_shperndarjes_gjeografike_dhe_tipit_te_shkolles_sipas_ciklit_te_arsimit>;
+        dcat:byteSize     "3496"^^<http://www.w3.org/2001/XMLSchema#decimal>;
+        dcat:downloadURL  <https://opendata.gov.al/files/Dataset/service/3ec7c45b-7c3e-4fda-992a-2d51f22e1358/3ec7c45b-7c3e-4fda-992a-2d51f22e1358_xml.xml>;
+        dcat:mediaType    <http://www.iana.org/assignments/media-types/text/xml> .
+
+<http://publications.europa.eu/resource/authority/licence/CC_BY_4_0>
+        rdf:type  dct:LicenseDocument .
+
+<http://data.europa.eu/88u/distribution/4556b6c2-d3fb-4a84-8261-e8d3869a355f>
+        rdf:type          dcat:Distribution;
+        dct:description   "Të dhëna mbi numrin e nxënësve sipas shpërndarjes gjeografike dhe tipit të shkollës sipas ciklit të arsimit"@sq;
+        dct:format        <http://publications.europa.eu/resource/authority/file-type/RDF>;
+        dct:language      <http://publications.europa.eu/resource/authority/language/SQI>;
+        dct:license       <http://publications.europa.eu/resource/authority/licence/CC_BY_4_0>;
+        dct:rights        <http://publications.europa.eu/resource/authority/access-right/PUBLIC>;
+        dct:title         "Numri i nxënësve sipas shpërndarjes gjeografike dhe tipit të shkollës sipas ciklit të arsimit(rdf)"@sq;
+        dcat:accessURL    <https://opendata.gov.al/dataset/numri_i_nxenesve_sipas_shperndarjes_gjeografike_dhe_tipit_te_shkolles_sipas_ciklit_te_arsimit>;
+        dcat:byteSize     "7658"^^<http://www.w3.org/2001/XMLSchema#decimal>;
+        dcat:downloadURL  <https://opendata.gov.al/files/Dataset/service/3ec7c45b-7c3e-4fda-992a-2d51f22e1358/3ec7c45b-7c3e-4fda-992a-2d51f22e1358_rdf.rdf>;
+        dcat:mediaType    <http://www.iana.org/assignments/media-types/text/rdf> .
+
+<http://publications.europa.eu/resource/authority/access-right/PUBLIC>
+        rdf:type  dct:RightsStatement .

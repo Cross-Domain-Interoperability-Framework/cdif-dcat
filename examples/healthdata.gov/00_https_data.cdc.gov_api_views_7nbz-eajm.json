@@ -1,0 +1,67 @@
+{
+ "@context": "https://project-open-data.cio.gov/v1.1/schema/catalog.jsonld",
+ "@id": "https://healthdata.gov/data.json",
+ "@type": "dcat:Catalog",
+ "conformsTo": "https://project-open-data.cio.gov/v1.1/schema",
+ "describedBy": "https://project-open-data.cio.gov/v1.1/schema/catalog.json",
+ "dataset": [
+  {
+   "accessLevel": "public",
+   "landingPage": "https://www.cdc.gov/rsvvaxview/dashboard/monoclonal-antibody-coverage-infants.html",
+   "bureauCode": [
+    "009:20"
+   ],
+   "issued": "2025-12-02",
+   "@type": "dcat:Dataset",
+   "modified": "2026-09-10",
+   "keyword": [
+    "iqvia",
+    "nis-acm",
+    "rsv vaccination",
+    "vsd",
+    "iis",
+    "cms"
+   ],
+   "contactPoint": {
+    "@type": "vcard:Contact",
+    "fn": "VaxView Team",
+    "hasEmail": "mailto:VaxView@cdc.gov"
+   },
+   "publisher": {
+    "@type": "org:Organization",
+    "name": "Centers for Disease Control and Prevention"
+   },
+   "identifier": "https://data.cdc.gov/api/views/7nbz-eajm",
+   "description": "• Infant Protection Against RSV by Maternal RSV Vaccination or Receipt of Monoclonal Antibody, and Intent for RSV Monoclonal Antibody Receipt, Reported by Females Aged 18-49 Years Who Have an Infant <8 Months During the RSV Season (Born Since April 1, 2025), by Month of Interview\n\n• Monthly estimates of infant protection against RSV by maternal RSV vaccination or infant receipt of RSV monoclonal antibody (nirsevimab or clesrovimab), as well as intent for RSV monoclonal antibody receipt, were calculated using data from the National Immunization Surveys (NIS) – Fall Respiratory Virus Module (NIS–FRVM) (https://www.cdc.gov/nis/about/index.html). The NIS–FRVM is an ongoing random-digit-dial cellular telephone survey of households with adults 18 years and older. Data were reported by adult females aged 18–49 years with infants under the age of 8 months during the RSV season (born since April 1, 2025). All estimates are based upon parent-reported receipt of RSV monoclonal antibody.",
+   "title": "Infant Protection Against Respiratory Syncytial Virus (RSV) by Maternal RSV Vaccination or Receipt of RSV Monoclonal Antibody, and Intent for RSV Monoclonal Antibody Receipt Reported by Females Aged 18-49 Years Who Have an Infant <8 Months During the RSV",
+   "programCode": [
+    "009:020"
+   ],
+   "distribution": [
+    {
+     "@type": "dcat:Distribution",
+     "downloadURL": "https://data.cdc.gov/api/v3/views/7nbz-eajm/export.csv?accessType=DOWNLOAD",
+     "mediaType": "text/csv"
+    },
+    {
+     "@type": "dcat:Distribution",
+     "downloadURL": "https://data.cdc.gov/api/v3/views/7nbz-eajm/query.json?accessType=DOWNLOAD",
+     "mediaType": "application/json"
+    },
+    {
+     "@type": "dcat:Distribution",
+     "downloadURL": "https://data.cdc.gov/api/v3/views/7nbz-eajm/query.xml?accessType=DOWNLOAD",
+     "mediaType": "application/xml"
+    }
+   ],
+   "spatial": "United States",
+   "license": "https://www.usa.gov/government-works",
+   "theme": [
+    "Pregnancy & Vaccination"
+   ],
+   "language": [
+    "English"
+   ]
+  }
+ ]
+}

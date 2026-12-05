@@ -1,0 +1,61 @@
+PREFIX dcat:   <http://www.w3.org/ns/dcat#>
+PREFIX dcatap: <http://data.europa.eu/r5r/>
+PREFIX dct:    <http://purl.org/dc/terms/>
+PREFIX foaf:   <http://xmlns.com/foaf/0.1/>
+PREFIX locn:   <http://www.w3.org/ns/locn#>
+PREFIX prov:   <http://www.w3.org/ns/prov#>
+PREFIX rdf:    <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs:   <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX vcard:  <http://www.w3.org/2006/vcard/ns#>
+
+<http://www.opengis.net/def/crs/EPSG/0/4258>
+        rdf:type  dct:Standard;
+        dct:type  <http://inspire.ec.europa.eu/metadata-codelist/SpatialReferenceSystem> .
+
+<http://data.europa.eu/88u/dataset/60893907-7aa4-4baa-9580-11bd0a010833>
+        rdf:type                      dcat:Dataset;
+        <http://data.europa.eu/930/purpose>
+                ""@en;
+        <http://data.europa.eu/930/referenceSystem>
+                <http://www.opengis.net/def/crs/EPSG/0/4258>;
+        <http://data.europa.eu/930/resourceType>
+                <http://inspire.ec.europa.eu/metadata-codelist/ResourceType/dataset>;
+        <http://data.europa.eu/930/topicCategory>
+                <http://inspire.ec.europa.eu/metadata-codelist/TopicCategory/environment> , <http://inspire.ec.europa.eu/metadata-codelist/TopicCategory/geoscientificInformation>;
+        dcatap:applicableLegislation  <http://data.europa.eu/eli/dir/2007/2/oj>;
+        dct:accrualPeriodicity        <http://inspire.ec.europa.eu/metadata-codelist/MaintenanceFrequency/notPlanned>;
+        dct:description               "Zonas gruntsūdens tilpēs vai gruntsūdens tilpēs, kas kritiska ķīmiskā sastāva dēļ var radīt darbības problēmas seklai ģeotermālai izmantošanai."@lv-t-en-t0-mtec , "Strefy wewnątrz jednolitych części wód podziemnych lub jednolitych części wód podziemnych potencjalnie prowadzące do problemów operacyjnych związanych z płytkim wykorzystaniem geotermalnym ze względu na krytyczny skład chemiczny."@pl-t-en-t0-mtec , "Ζώνες εντός συστημάτων υπόγειων υδάτων ή συστημάτων υπόγειων υδάτων που ενδέχεται να οδηγήσουν σε λειτουργικά προβλήματα για ρηχή γεωθερμική χρήση λόγω κρίσιμης χημικής σύνθεσης."@el-t-en-t0-mtec , "Območja znotraj teles podzemne vode ali teles podzemne vode, ki bi lahko povzročila operativne težave pri plitvi geotermalni uporabi zaradi kritične kemične sestave."@sl-t-en-t0-mtec , "Zone all'interno di corpi idrici sotterranei o corpi idrici sotterranei che potrebbero causare problemi operativi per l'uso geotermico poco profondo a causa di una composizione chimica critica."@it-t-en-t0-mtec , "Pohjavesimuodostumien tai pohjavesimuodostumien sisäiset vyöhykkeet, jotka voivat aiheuttaa toiminnallisia ongelmia matalassa geotermisessä käytössä kriittisen kemiallisen koostumuksen vuoksi."@fi-t-en-t0-mtec , "Zonas no interior de massas de águas subterrâneas ou de massas de águas subterrâneas que possam causar problemas operacionais de utilização geotérmica superficial devido a uma composição química crítica."@pt-t-en-t0-mtec , "Gebiete innerhalb von Grundwasserkörpern oder Grundwasserkörpern, die aufgrund einer kritischen chemischen Zusammensetzung zu Betriebsproblemen für eine flache geothermische Nutzung führen können."@de-t-en-t0-mtec , "Zones inside groundwater bodies or groundwater bodies potentially leading to operational problems for shallow geothermal use due to a critical chemical composition."@en , "Požeminio vandens telkiniuose arba požeminio vandens telkiniuose esančios zonos, dėl kurių gali kilti eksploatavimo problemų, susijusių su sekliu geoterminiu naudojimu dėl kritinės cheminės sudėties."@lt-t-en-t0-mtec , "Zonas dentro de masas de agua subterránea o masas de agua subterránea que pueden dar lugar a problemas operativos para uso geotérmico poco profundo debido a una composición química crítica."@es-t-en-t0-mtec , "Zonele din interiorul corpurilor de apă subterană sau al corpurilor de apă subterană care ar putea duce la probleme operaționale pentru utilizarea geotermală la mică adâncime din cauza unei compoziții chimice critice."@ro-t-en-t0-mtec , "Zone unutar tijela podzemnih voda ili tijela podzemnih voda koje mogu dovesti do operativnih problema za plitku geotermalnu uporabu zbog kritičnog kemijskog sastava."@hr-t-en-t0-mtec , "Zones situées à l’intérieur de masses d’eau souterraine ou de masses d’eau souterraine pouvant entraîner des problèmes opérationnels pour une utilisation géothermique peu profonde en raison d’une composition chimique critique."@fr-t-en-t0-mtec , "Zóny uvnitř útvarů podzemních vod nebo útvarů podzemních vod, které mohou vést k provozním problémům pro mělké geotermální využití v důsledku kritického chemického složení."@cs-t-en-t0-mtec , "Zóny vnútri útvarov podzemnej vody alebo útvarov podzemnej vody, ktoré môžu viesť k prevádzkovým problémom pri plytkom geotermálnom využívaní v dôsledku kritického chemického zloženia."@sk-t-en-t0-mtec , "Зони в рамките на подземни водни обекти или подземни водни обекти, които потенциално водят до оперативни проблеми за плитко геотермално използване поради критичен химичен състав."@bg-t-en-t0-mtec , "Criosanna laistigh de dhobharlaigh screamhuisce nó de dhobharlaigh screamhuisce a d’fhéadfadh a bheith ina gcúis le fadhbanna oibríochtúla le haghaidh úsáid gheoiteirmeach éadomhain mar gheall ar chomhdhéanamh ceimiceach criticiúil."@ga-t-en-t0-mtec , "Põhjaveekogumites või põhjaveekogumites asuvad alad, mis võivad kriitilise keemilise koostise tõttu põhjustada madala geotermilise kasutamise probleeme."@et-t-en-t0-mtec , "Områden i grundvattenförekomster eller grundvattenförekomster som kan leda till driftsproblem för ytlig geotermisk användning på grund av en kritisk kemisk sammansättning."@sv-t-en-t0-mtec , "Zones in grondwaterlichamen of grondwaterlichamen die door een kritische chemische samenstelling kunnen leiden tot operationele problemen voor ondiep geothermisch gebruik."@nl-t-en-t0-mtec , "A felszín alatti víztesteken vagy felszín alatti víztesteken belüli zónák, amelyek kritikus kémiai összetételük miatt üzemeltetési problémákhoz vezethetnek a sekély geotermikus felhasználás tekintetében."@hu-t-en-t0-mtec , "Zoner inde i grundvandsforekomster eller grundvandsforekomster, der potentielt kan føre til driftsproblemer for overfladisk geotermisk anvendelse på grund af en kritisk kemisk sammensætning."@da-t-en-t0-mtec , "Зони всередині об'єктів підземних вод або об'єктів підземних вод потенційно призводять до проблем експлуатації для неглибокого геотермального використання через критичний хімічний склад."@uk-t-en-t0-mtec , "Żoni fil-korpi tal-ilma ta’ taħt l-art jew fil-korpi tal-ilma ta’ taħt l-art li potenzjalment iwasslu għal problemi operazzjonali għall-użu ġeotermali baxx minħabba kompożizzjoni kimika kritika."@mt-t-en-t0-mtec;
+        dct:issued                    "2021-06-22"^^<http://www.w3.org/2001/XMLSchema#date>;
+        dct:language                  <http://publications.europa.eu/resource/authority/language/ENG>;
+        dct:provenance                [ rdf:type    dct:ProvenanceStatement;
+                                        rdfs:label  "Dataset compiled by the Geological Survey Organisations participating in MUSE"@en
+                                      ];
+        dct:spatial                   [ rdf:type   dct:Location;
+                                        dcat:bbox  "POLYGON((-13.301 71.335,23.965 71.335,23.965 34.684,-13.301 34.684,-13.301 71.335))"^^<http://www.opengis.net/ont/geosparql#wktLiteral>
+                                      ];
+        dct:title                     "Chémia podzemných vôd"@sk-t-en-t0-mtec , "Chimica delle acque sotterranee"@it-t-en-t0-mtec , "Kimika tal-ilma ta’ taħt l-art"@mt-t-en-t0-mtec , "Химия на подземните води"@bg-t-en-t0-mtec , "Felszín alatti vizek kémiája"@hu-t-en-t0-mtec , "Požeminio vandens chemija"@lt-t-en-t0-mtec , "Chemie van grondwater"@nl-t-en-t0-mtec , "Põhjavee keemia"@et-t-en-t0-mtec , "Chemia wód podziemnych"@pl-t-en-t0-mtec , "Chimia apelor subterane"@ro-t-en-t0-mtec , "Grundvandskemi"@da-t-en-t0-mtec , "Grundvattenkemi"@sv-t-en-t0-mtec , "Chimie des eaux souterraines"@fr-t-en-t0-mtec , "Ceimic screamhuisce"@ga-t-en-t0-mtec , "Kemija podzemne vode"@sl-t-en-t0-mtec , "Χημεία υπόγειων υδάτων"@el-t-en-t0-mtec , "Kemija podzemnih voda"@hr-t-en-t0-mtec , "Gruntsūdeņu ķīmija"@lv-t-en-t0-mtec , "Química de las aguas subterráneas"@es-t-en-t0-mtec , "Química das águas subterrâneas"@pt-t-en-t0-mtec , "Groundwater chemistry"@en , "Chemie podzemních vod"@cs-t-en-t0-mtec , "Pohjavesikemia"@fi-t-en-t0-mtec , "Grundwasserchemie"@de-t-en-t0-mtec , "Хімія підземних вод"@uk-t-en-t0-mtec;
+        dcat:contactPoint             [ rdf:type          vcard:Organization;
+                                        vcard:fn          "Geological Survey of Austria";
+                                        vcard:hasAddress  [ rdf:type  vcard:Address ];
+                                        vcard:hasEmail    <mailto:person-05@example.org>
+                                      ];
+        dcat:keyword                  "shallow geothermal energy, chemistry"@en;
+        dcat:theme                    <https://data.geoscience.earth/ncl/egdi/keyword/2061> , <https://data.geoscience.earth/ncl/egdi/keyword/2137> , <http://inspire.ec.europa.eu/metadata-codelist/SpatialScope/european> , <http://inspire.ec.europa.eu/theme/hy> , <https://data.geoscience.earth/ncl/project/21>;
+        prov:qualifiedAttribution     [ rdf:type      prov:Attribution;
+                                        dcat:hadRole  <http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/pointOfContact>;
+                                        prov:agent    [ rdf:type      foaf:Organization;
+                                                        locn:address  [ rdf:type  locn:Address ];
+                                                        foaf:mbox     <mailto:person-05@example.org>;
+                                                        foaf:name     "Geological Survey of Austria"
+                                                      ]
+                                      ];
+        foaf:isPrimaryTopicOf         []  .
+
+<http://publications.europa.eu/resource/authority/language/ENG>
+        rdf:type  dct:LinguisticSystem .
+
+<http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/pointOfContact>
+        rdf:type  dcat:Role .
+
+<http://inspire.ec.europa.eu/metadata-codelist/MaintenanceFrequency/notPlanned>
+        rdf:type  dct:Frequency .

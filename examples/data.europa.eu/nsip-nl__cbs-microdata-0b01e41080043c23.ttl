@@ -1,0 +1,27 @@
+PREFIX dcat:  <http://www.w3.org/ns/dcat#>
+PREFIX dct:   <http://purl.org/dc/terms/>
+PREFIX foaf:  <http://xmlns.com/foaf/0.1/>
+PREFIX rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX vcard: <http://www.w3.org/2006/vcard/ns#>
+
+<https://www.cbs.nl/nl-nl/onze-diensten/maatwerk-en-microdata/microdata-zelf-onderzoek-doen>
+        rdf:type  foaf:Document .
+
+<http://standaarden.overheid.nl/owms/terms/Centraal_Bureau_voor_de_Statistiek>
+        rdf:type   foaf:Agent;
+        foaf:name  "Centraal_Bureau_voor_de_Statistiek" .
+
+<http://data.europa.eu/88u/dataset/cbs-microdata-0b01e41080043c23>
+        rdf:type           dcat:Dataset;
+        dct:accessRights   <http://publications.europa.eu/resource/authority/access-right/NON_PUBLIC>;
+        dct:description    "Beschrijft op jaarbasis de door bedrijven gerealiseerde investeringen in materiële vaste activa en lease, in Vervoer, opslag en communicatie.\n\nMeer informatie over het verkrijgen van toegang tot de data:\n\n> https://www.cbs.nl/nl-nl/onze-diensten/maatwerk-en-microdata/microdata-zelf-onderzoek-doen\n\n\n### Populatie\nBedrijfseenheden\n\n"@nl;
+        dct:language       <http://publications.europa.eu/resource/authority/language/NLD>;
+        dct:publisher      <http://standaarden.overheid.nl/owms/terms/Centraal_Bureau_voor_de_Statistiek>;
+        dct:title          "Investeringen en lease; Vervoer, opslag en communicatie (01-01-2006 - 01-01-2008)"@nl;
+        dcat:contactPoint  [ rdf:type        vcard:Kind;
+                             vcard:fn        "Centraal Bureau voor de Statistiek (CBS)";
+                             vcard:hasEmail  <mailto:undefined>
+                           ];
+        dcat:keyword       "Bedrijven"@nl , "Microdata"@nl , "Verloskundige"@nl , "Data Governance Act"@nl , "Opslag"@nl , "ODISSEI"@nl , "Activa"@nl , "DGA"@nl , "Investeringen"@nl , "Communicatie"@nl;
+        dcat:theme         <http://standaarden.overheid.nl/owms/terms/Verkeer_(thema)> , <http://standaarden.overheid.nl/owms/terms/Economie>;
+        foaf:page          <https://www.cbs.nl/nl-nl/onze-diensten/maatwerk-en-microdata/microdata-zelf-onderzoek-doen> .

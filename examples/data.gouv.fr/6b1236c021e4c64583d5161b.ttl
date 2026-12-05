@@ -1,0 +1,125 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix ns1: <http://www.w3.org/2006/vcard/ns#> .
+@prefix ns2: <http://www.w3.org/ns/adms#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://descartes-dev.cete-mediterranee.i2/7d8ebd39-0050-409d-8acf-8d12929d37cf> a dcat:Dataset ;
+    dcterms:accessRights <http://publications.europa.eu/resource/authority/access-right/PUBLIC> ;
+    dcterms:created "2017-06-06T00:00:00"^^xsd:dateTime ;
+    dcterms:description "N_PERIMETRE_PPRI_S_073" ;
+    dcterms:identifier "http://descartes-dev.cete-mediterranee.i2/7d8ebd39-0050-409d-8acf-8d12929d37cf" ;
+    dcterms:issued "2026-12-03T00:00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-04T00:00:00"^^xsd:dateTime ;
+    dcterms:publisher <https://www.data.gouv.fr/organizations/58aef31c88ee3821f6d0496a> ;
+    dcterms:title "N_PERIMETRE_PPRI_S_073" ;
+    ns2:identifier [ a ns2:Identifier ;
+            dcterms:creator "data.gouv.fr" ;
+            skos:notation "https://www.data.gouv.fr/datasets/6b1236c021e4c64583d5161b" ] ;
+    dcat:contactPoint <https://www.data.gouv.fr/api/1/contacts/6a83d3ea6eb89eb6c15b8061/> ;
+    dcat:distribution <https://www.data.gouv.fr/datasets/6b1236c021e4c64583d5161b?resource_id=01a8a376-a71c-4b49-96a0-11667fa003ef>,
+        <https://www.data.gouv.fr/datasets/6b1236c021e4c64583d5161b?resource_id=42d3439c-9dc7-4bf8-9e91-b83f509fc280>,
+        <https://www.data.gouv.fr/datasets/6b1236c021e4c64583d5161b?resource_id=5c0ab343-7fde-48ec-834f-6977285f439d>,
+        <https://www.data.gouv.fr/datasets/6b1236c021e4c64583d5161b?resource_id=7c04b837-ef52-45da-b108-b5ecd4e71925>,
+        <https://www.data.gouv.fr/datasets/6b1236c021e4c64583d5161b?resource_id=8fa9764c-d890-4713-a337-68eaedca31ad>,
+        <https://www.data.gouv.fr/datasets/6b1236c021e4c64583d5161b?resource_id=fc7c5e45-1387-40d0-be85-1c93520030da> ;
+    dcat:keyword "donnees-ouvertes",
+        "risque-zonages-risque-naturel" ;
+    dcat:landingPage <http://catalogue.geo-ide.developpement-durable.gouv.fr/catalogue/srv/fre/catalog.search#/metadata/fr-120066022-jdd-fafb37f2-fe76-4fca-a873-a6263ea4af8f> .
+
+<http://publications.europa.eu/resource/authority/access-right/PUBLIC> a dcterms:RightsStatement .
+
+<https://www.data.gouv.fr/datasets/6b1236c021e4c64583d5161b?resource_id=01a8a376-a71c-4b49-96a0-11667fa003ef> a dcat:Distribution ;
+    dcterms:description "" ;
+    dcterms:format "wfs" ;
+    dcterms:identifier "01a8a376-a71c-4b49-96a0-11667fa003ef" ;
+    dcterms:license <https://www.etalab.gouv.fr/licence-ouverte-open-licence> ;
+    dcterms:title "URL du GetCapabilities du service wfs sur intranet" ;
+    dcat:accessService [ a dcat:DataService ;
+            dcterms:conformsTo <http://www.opengeospatial.org/standards/wfs> ;
+            dcterms:license <https://www.etalab.gouv.fr/licence-ouverte-open-licence> ;
+            dcterms:title "URL du GetCapabilities du service wfs sur intranet" ;
+            dcat:contactPoint <https://www.data.gouv.fr/api/1/contacts/6a83d3ea6eb89eb6c15b8061/> ;
+            dcat:endpointDescription <https://ogc.geo-ide.e2.rie.gouv.fr/wxs?map=/opt/data/stack/mapfiles/1.4/org_38088/7d8ebd39-0050-409d-8acf-8d12929d37cf.intranet.map&SERVICE=WFS&REQUEST=GetCapabilities> ;
+            dcat:endpointURL <https://ogc.geo-ide.e2.rie.gouv.fr/wxs> ] ;
+    dcat:accessURL <https://www.data.gouv.fr/api/1/datasets/r/01a8a376-a71c-4b49-96a0-11667fa003ef> ;
+    dcat:downloadURL <https://ogc.geo-ide.e2.rie.gouv.fr/wxs?map=/opt/data/stack/mapfiles/1.4/org_38088/7d8ebd39-0050-409d-8acf-8d12929d37cf.intranet.map&SERVICE=WFS&REQUEST=GetCapabilities> .
+
+<https://www.data.gouv.fr/datasets/6b1236c021e4c64583d5161b?resource_id=42d3439c-9dc7-4bf8-9e91-b83f509fc280> a dcat:Distribution ;
+    dcterms:description "" ;
+    dcterms:format "wms" ;
+    dcterms:identifier "42d3439c-9dc7-4bf8-9e91-b83f509fc280" ;
+    dcterms:license <https://www.etalab.gouv.fr/licence-ouverte-open-licence> ;
+    dcterms:title "URL du GetCapabilities du service wms sur intranet" ;
+    dcat:accessService [ a dcat:DataService ;
+            dcterms:conformsTo <http://www.opengeospatial.org/standards/wms> ;
+            dcterms:license <https://www.etalab.gouv.fr/licence-ouverte-open-licence> ;
+            dcterms:title "URL du GetCapabilities du service wms sur intranet" ;
+            dcat:contactPoint <https://www.data.gouv.fr/api/1/contacts/6a83d3ea6eb89eb6c15b8061/> ;
+            dcat:endpointDescription <https://ogc.geo-ide.e2.rie.gouv.fr/wxs?map=/opt/data/stack/mapfiles/1.4/org_38088/7d8ebd39-0050-409d-8acf-8d12929d37cf.intranet.map&SERVICE=WMS&REQUEST=GetCapabilities> ;
+            dcat:endpointURL <https://ogc.geo-ide.e2.rie.gouv.fr/wxs> ] ;
+    dcat:accessURL <https://www.data.gouv.fr/api/1/datasets/r/42d3439c-9dc7-4bf8-9e91-b83f509fc280> ;
+    dcat:downloadURL <https://ogc.geo-ide.e2.rie.gouv.fr/wxs?map=/opt/data/stack/mapfiles/1.4/org_38088/7d8ebd39-0050-409d-8acf-8d12929d37cf.intranet.map&SERVICE=WMS&REQUEST=GetCapabilities> .
+
+<https://www.data.gouv.fr/datasets/6b1236c021e4c64583d5161b?resource_id=5c0ab343-7fde-48ec-834f-6977285f439d> a dcat:Distribution ;
+    dcterms:description "" ;
+    dcterms:format "wfs" ;
+    dcterms:identifier "5c0ab343-7fde-48ec-834f-6977285f439d" ;
+    dcterms:license <https://www.etalab.gouv.fr/licence-ouverte-open-licence> ;
+    dcterms:title "URL du GetCapabilities du service wfs sur internet" ;
+    dcat:accessService [ a dcat:DataService ;
+            dcterms:conformsTo <http://www.opengeospatial.org/standards/wfs> ;
+            dcterms:license <https://www.etalab.gouv.fr/licence-ouverte-open-licence> ;
+            dcterms:title "URL du GetCapabilities du service wfs sur internet" ;
+            dcat:contactPoint <https://www.data.gouv.fr/api/1/contacts/6a83d3ea6eb89eb6c15b8061/> ;
+            dcat:endpointDescription <https://ogc.geo-ide.developpement-durable.gouv.fr/wxs?map=/opt/data/stack/mapfiles/1.4/org_38088/7d8ebd39-0050-409d-8acf-8d12929d37cf.internet.map&SERVICE=WFS&REQUEST=GetCapabilities> ;
+            dcat:endpointURL <https://ogc.geo-ide.developpement-durable.gouv.fr/wxs> ] ;
+    dcat:accessURL <https://www.data.gouv.fr/api/1/datasets/r/5c0ab343-7fde-48ec-834f-6977285f439d> ;
+    dcat:downloadURL <https://ogc.geo-ide.developpement-durable.gouv.fr/wxs?map=/opt/data/stack/mapfiles/1.4/org_38088/7d8ebd39-0050-409d-8acf-8d12929d37cf.internet.map&SERVICE=WFS&REQUEST=GetCapabilities> .
+
+<https://www.data.gouv.fr/datasets/6b1236c021e4c64583d5161b?resource_id=7c04b837-ef52-45da-b108-b5ecd4e71925> a dcat:Distribution ;
+    dcterms:description "" ;
+    dcterms:format "wms" ;
+    dcterms:identifier "7c04b837-ef52-45da-b108-b5ecd4e71925" ;
+    dcterms:license <https://www.etalab.gouv.fr/licence-ouverte-open-licence> ;
+    dcterms:title "URL du GetCapabilities du service wms sur internet" ;
+    dcat:accessService [ a dcat:DataService ;
+            dcterms:conformsTo <http://www.opengeospatial.org/standards/wms> ;
+            dcterms:license <https://www.etalab.gouv.fr/licence-ouverte-open-licence> ;
+            dcterms:title "URL du GetCapabilities du service wms sur internet" ;
+            dcat:contactPoint <https://www.data.gouv.fr/api/1/contacts/6a83d3ea6eb89eb6c15b8061/> ;
+            dcat:endpointDescription <https://ogc.geo-ide.developpement-durable.gouv.fr/wxs?map=/opt/data/stack/mapfiles/1.4/org_38088/7d8ebd39-0050-409d-8acf-8d12929d37cf.internet.map&SERVICE=WMS&REQUEST=GetCapabilities> ;
+            dcat:endpointURL <https://ogc.geo-ide.developpement-durable.gouv.fr/wxs> ] ;
+    dcat:accessURL <https://www.data.gouv.fr/api/1/datasets/r/7c04b837-ef52-45da-b108-b5ecd4e71925> ;
+    dcat:downloadURL <https://ogc.geo-ide.developpement-durable.gouv.fr/wxs?map=/opt/data/stack/mapfiles/1.4/org_38088/7d8ebd39-0050-409d-8acf-8d12929d37cf.internet.map&SERVICE=WMS&REQUEST=GetCapabilities> .
+
+<https://www.data.gouv.fr/datasets/6b1236c021e4c64583d5161b?resource_id=8fa9764c-d890-4713-a337-68eaedca31ad> a dcat:Distribution ;
+    dcterms:description "" ;
+    dcterms:format "esri shapefile (shp)" ;
+    dcterms:identifier "8fa9764c-d890-4713-a337-68eaedca31ad" ;
+    dcterms:license <https://www.etalab.gouv.fr/licence-ouverte-open-licence> ;
+    dcterms:title "Téléchargement simple (Atom) du jeu et des documents associés via intranet" ;
+    dcat:accessURL <https://www.data.gouv.fr/api/1/datasets/r/8fa9764c-d890-4713-a337-68eaedca31ad> ;
+    dcat:downloadURL <https://atom.geo-ide.e2.rie.gouv.fr/atomArchive/GetResource?id=7d8ebd39-0050-409d-8acf-8d12929d37cf&dataType=dataset> .
+
+<https://www.data.gouv.fr/datasets/6b1236c021e4c64583d5161b?resource_id=fc7c5e45-1387-40d0-be85-1c93520030da> a dcat:Distribution ;
+    dcterms:description "" ;
+    dcterms:format "esri shapefile (shp)" ;
+    dcterms:identifier "fc7c5e45-1387-40d0-be85-1c93520030da" ;
+    dcterms:license <https://www.etalab.gouv.fr/licence-ouverte-open-licence> ;
+    dcterms:title "Téléchargement simple (Atom) du jeu et des documents associés via internet" ;
+    dcat:accessURL <https://www.data.gouv.fr/api/1/datasets/r/fc7c5e45-1387-40d0-be85-1c93520030da> ;
+    dcat:downloadURL <https://atom.geo-ide.developpement-durable.gouv.fr/atomArchive/GetResource?id=7d8ebd39-0050-409d-8acf-8d12929d37cf&dataType=dataset> .
+
+<https://www.data.gouv.fr/organizations/58aef31c88ee3821f6d0496a> a foaf:Organization ;
+    rdfs:label "DDT Savoie" ;
+    foaf:name "DDT Savoie" .
+
+<https://www.data.gouv.fr/api/1/contacts/6a83d3ea6eb89eb6c15b8061/> a ns1:Kind ;
+    ns1:fn "DDT 73 (Direction Départementale des Territoires de la Savoie)" ;
+    ns1:hasEmail <mailto:ddt@savoie.gouv.fr> ;
+    ns1:hasURL <http://www.observatoire.savoie.equipement-agriculture.gouv.fr/> .
+

@@ -1,0 +1,103 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcatap: <http://data.europa.eu/r5r/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://data.gov.ie/dataset/56a10e2a-8063-4e13-8971-22bf146db207> a dcat:Dataset ;
+    dcatap:hvdCategory <http://data.europa.eu/bna/c_e1da4e07> ;
+    dct:created "2021-07-09T06:06:11"^^xsd:dateTime ;
+    dct:description "Satisfaction Indicator Mean Score"@en ;
+    dct:identifier "56a10e2a-8063-4e13-8971-22bf146db207" ;
+    dct:issued "2021-07-09T06:06:11"^^xsd:dateTime ;
+    dct:language <http://publications.europa.eu/resource/authority/language/ENG> ;
+    dct:modified "2025-11-17T01:15:36"^^xsd:dateTime ;
+    dct:publisher <https://data.gov.ie/organization/central-statistics-office> ;
+    dct:title "WBA08 - Satisfaction Indicator Mean Score"@en ;
+    dcat:contactPoint [ a vcard:Organization ;
+            vcard:fn "Gerard Reilly" ;
+            vcard:hasEmail <mailto:icw@cso.ie> ],
+        [ a vcard:Organization ;
+            vcard:hasTelephone "(+353) 21 453 5700" ] ;
+    dcat:distribution <https://data.gov.ie/dataset/56a10e2a-8063-4e13-8971-22bf146db207/resource/3ec4e2db-6914-4b7a-84ad-1164140fee10>,
+        <https://data.gov.ie/dataset/56a10e2a-8063-4e13-8971-22bf146db207/resource/8110ac91-36b4-40b3-9c8e-672be0c75ab7>,
+        <https://data.gov.ie/dataset/56a10e2a-8063-4e13-8971-22bf146db207/resource/98ee564b-257d-4617-b91f-c9b5a8741eaf>,
+        <https://data.gov.ie/dataset/56a10e2a-8063-4e13-8971-22bf146db207/resource/fc60f197-73f7-4ef2-b7d3-5cfe55b0960b> ;
+    dcat:keyword "WBA08",
+        "cso",
+        "social-modules" ;
+    dcat:landingPage <https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/WBA08/JSON-stat/2.0/en> ;
+    dcat:theme <Government>,
+        <http://publications.europa.eu/resource/authority/data-theme/GOVE> .
+
+<http://data.europa.eu/bna/c_e1da4e07> a skos:Concept ;
+    skos:inScheme <http://data.europa.eu/bna/asd487ae75> ;
+    skos:prefLabel "Statistics"@en,
+        "Staidreamh"@ga .
+
+<http://publications.europa.eu/resource/authority/language/ENG> a dct:LinguisticSystem .
+
+<https://data.gov.ie/dataset/56a10e2a-8063-4e13-8971-22bf146db207/resource/3ec4e2db-6914-4b7a-84ad-1164140fee10> a dcat:Distribution ;
+    dct:format [ a dct:MediaTypeOrExtent ;
+            rdfs:label "CSV" ;
+            rdf:value "CSV" ] ;
+    dct:issued "2025-11-17T01:15:36"^^xsd:dateTime ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:modified "2025-11-17T01:15:36"^^xsd:dateTime ;
+    dct:title "Satisfaction Indicator Mean Score" ;
+    dcat:accessURL <https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/WBA08/CSV/1.0/en> ;
+    dcat:downloadURL <https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/WBA08/CSV/1.0/en> .
+
+<https://data.gov.ie/dataset/56a10e2a-8063-4e13-8971-22bf146db207/resource/8110ac91-36b4-40b3-9c8e-672be0c75ab7> a dcat:Distribution ;
+    dct:format [ a dct:MediaTypeOrExtent ;
+            rdfs:label "px" ;
+            rdf:value "px" ] ;
+    dct:issued "2025-11-17T01:15:36"^^xsd:dateTime ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:modified "2025-11-17T01:15:36"^^xsd:dateTime ;
+    dct:title "Satisfaction Indicator Mean Score" ;
+    dcat:accessURL <https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/WBA08/PX/2013/en> ;
+    dcat:downloadURL <https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/WBA08/PX/2013/en> .
+
+<https://data.gov.ie/dataset/56a10e2a-8063-4e13-8971-22bf146db207/resource/98ee564b-257d-4617-b91f-c9b5a8741eaf> a dcat:Distribution ;
+    dct:format [ a dct:MediaTypeOrExtent ;
+            rdfs:label "XLSX" ;
+            rdf:value "XLSX" ] ;
+    dct:issued "2025-11-17T01:15:36"^^xsd:dateTime ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:modified "2025-11-17T01:15:36"^^xsd:dateTime ;
+    dct:title "Satisfaction Indicator Mean Score" ;
+    dcat:accessURL <https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/WBA08/XLSX/2007/en> ;
+    dcat:downloadURL <https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/WBA08/XLSX/2007/en> .
+
+<https://data.gov.ie/dataset/56a10e2a-8063-4e13-8971-22bf146db207/resource/fc60f197-73f7-4ef2-b7d3-5cfe55b0960b> a dcat:Distribution ;
+    dct:format [ a dct:MediaTypeOrExtent ;
+            rdfs:label "json-stat" ;
+            rdf:value "json-stat" ] ;
+    dct:issued "2025-11-17T01:15:36"^^xsd:dateTime ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:modified "2025-11-17T01:15:36"^^xsd:dateTime ;
+    dct:title "Satisfaction Indicator Mean Score" ;
+    dcat:accessURL <https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/WBA08/JSON-stat/1.0/en> ;
+    dcat:downloadURL <https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/WBA08/JSON-stat/1.0/en> .
+
+<https://data.gov.ie/organization/central-statistics-office> a foaf:Agent ;
+    foaf:name "Central Statistics Office" .
+
+<https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/WBA08/JSON-stat/2.0/en> a foaf:Document .
+
+<https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/WBA08/CSV/1.0/en> a rdfs:Resource .
+
+<https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/WBA08/JSON-stat/1.0/en> a rdfs:Resource .
+
+<https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/WBA08/PX/2013/en> a rdfs:Resource .
+
+<https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/WBA08/XLSX/2007/en> a rdfs:Resource .
+
+<https://creativecommons.org/licenses/by/4.0/> a dct:LicenseDocument ;
+    dct:type <http://purl.org/adms/licencetype/UnknownIPR> .
+

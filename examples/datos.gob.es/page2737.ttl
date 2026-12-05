@@ -1,0 +1,122 @@
+@prefix dct:   <http://purl.org/dc/terms/> .
+@prefix rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xsd:   <http://www.w3.org/2001/XMLSchema#> .
+@prefix api:   <http://purl.org/linked-data/api/vocab#> .
+@prefix dcat:  <http://www.w3.org/ns/dcat#> .
+
+<https://datos.gob.es/catalogo/a05003423-indicadores-laborales-barrios-de-canarias-2022/resource/4562703c-3566-4207-a8c7-25b9bf454c6f/format>
+        a          dct:IMT ;
+        rdf:value  "application/vnd.oasis.opendocument.spreadsheet" .
+
+<https://datos.gob.es/catalogo/a05003423-indicadores-laborales-barrios-de-canarias-2022/resource/d677b58b-f0bf-46c5-bead-9288612b3c10/format>
+        a          dct:IMT ;
+        rdf:value  "application/vnd.google-earth.kml+xml" .
+
+<https://datos.gob.es/catalogo/a05003423-indicadores-laborales-barrios-de-canarias-2022/resource/e08987d2-2e82-4fab-9ff6-45c3317efd54>
+        a               dcat:Distribution ;
+        dct:format      <https://datos.gob.es/catalogo/a05003423-indicadores-laborales-barrios-de-canarias-2022/resource/e08987d2-2e82-4fab-9ff6-45c3317efd54/format> ;
+        dct:title       "Indicadores laborales. Barrios de Canarias. 2022 (geoJSON)"@es ;
+        dcat:accessURL  <https://datos.canarias.es/api/estadisticas/geographical-resources/epareg/ows?service=WFS&version=1.1.0&request=GetFeature&typeName=Barrios-2022&outputFormat=application/json> .
+
+<https://datos.gob.es/catalogo/a05003423-indicadores-laborales-barrios-de-canarias-2022/resource/37ef6be5-922f-4058-94bc-eb0a7ab15149/format>
+        a          dct:IMT ;
+        rdf:value  "text/wms" .
+
+<https://datos.gob.es/catalogo/a05003423-indicadores-laborales-barrios-de-canarias-2022/resource/3cd1305c-56b2-4798-818a-6945560bda2c>
+        a               dcat:Distribution ;
+        dct:format      <https://datos.gob.es/catalogo/a05003423-indicadores-laborales-barrios-de-canarias-2022/resource/3cd1305c-56b2-4798-818a-6945560bda2c/format> ;
+        dct:title       "Indicadores laborales. Barrios de Canarias. 2022 (GPKG)"@es ;
+        dcat:accessURL  <https://datos.canarias.es/api/estadisticas/geographical-resources/epareg/ows?service=WFS&version=1.1.0&request=GetFeature&typeName=Barrios-2022&outputFormat=geopkg> .
+
+<https://datos.gob.es/catalogo/a05003423-indicadores-laborales-barrios-de-canarias-2022/resource/6cf06119-2d97-4c89-abd9-7b59969f0198>
+        a               dcat:Distribution ;
+        dct:format      <https://datos.gob.es/catalogo/a05003423-indicadores-laborales-barrios-de-canarias-2022/resource/6cf06119-2d97-4c89-abd9-7b59969f0198/format> ;
+        dct:title       "Indicadores laborales. Barrios de Canarias. 2022 (WFS)"@es ;
+        dcat:accessURL  <https://datos.canarias.es/api/estadisticas/geographical-resources/epareg/ows?service=WFS&request=GetCapabilities> .
+
+<https://datos.gob.es/catalogo/a05003423-indicadores-laborales-barrios-de-canarias-2022>
+        a                  dcat:Dataset ;
+        dct:description    "Este conjunto de datos contiene los principales __indicadores laborales__ calculados para la delimitación territorial de __barrios__ de Canarias, a partir de registros administrativos de población y del mercado laboral a esta fecha: población activa, población ocupada, población parada, tasa de paro y tasa de salarización, así como diferentes distribuciones de los mismos."@es ;
+        dct:identifier     "https://datos.canarias.es/catalogos/estadisticas/dataset/indicadores-laborales-barrios-canarias-2022" ;
+        dct:issued         "2025-01-29T22:31:50+01:00"^^xsd:dateTime ;
+        dct:language       <http://publications.europa.eu/resource/authority/language/SPA> ;
+        dct:modified       "2025-01-29T22:31:51+01:00"^^xsd:dateTime ;
+        dct:publisher      <http://datos.gob.es/recurso/sector-publico/org/Organismo/A05003423> ;
+        dct:title          "Indicadores laborales. Barrios de Canarias. 2022"@es ;
+        dcat:distribution  <https://datos.gob.es/catalogo/a05003423-indicadores-laborales-barrios-de-canarias-2022/resource/c1314723-6b41-4a46-92f9-59ec3ec5ffa4> , <https://datos.gob.es/catalogo/a05003423-indicadores-laborales-barrios-de-canarias-2022/resource/6cf06119-2d97-4c89-abd9-7b59969f0198> , <https://datos.gob.es/catalogo/a05003423-indicadores-laborales-barrios-de-canarias-2022/resource/4562703c-3566-4207-a8c7-25b9bf454c6f> , <https://datos.gob.es/catalogo/a05003423-indicadores-laborales-barrios-de-canarias-2022/resource/37ef6be5-922f-4058-94bc-eb0a7ab15149> , <https://datos.gob.es/catalogo/a05003423-indicadores-laborales-barrios-de-canarias-2022/resource/3cd1305c-56b2-4798-818a-6945560bda2c> , <https://datos.gob.es/catalogo/a05003423-indicadores-laborales-barrios-de-canarias-2022/resource/e08987d2-2e82-4fab-9ff6-45c3317efd54> , <https://datos.gob.es/catalogo/a05003423-indicadores-laborales-barrios-de-canarias-2022/resource/d677b58b-f0bf-46c5-bead-9288612b3c10> , <https://datos.gob.es/catalogo/a05003423-indicadores-laborales-barrios-de-canarias-2022/resource/65604a06-d826-422d-9d47-915af1e79228> ;
+        dcat:keyword       "Cubo estadístico"@es , "Indicadores laborales"@es , "Cartografía"@es , "Empleo"@es ;
+        dcat:theme         <http://datos.gob.es/kos/sector-publico/sector/empleo> .
+
+<https://datos.gob.es/catalogo/a05003423-indicadores-laborales-barrios-de-canarias-2022/resource/65604a06-d826-422d-9d47-915af1e79228>
+        a               dcat:Distribution ;
+        dct:format      <https://datos.gob.es/catalogo/a05003423-indicadores-laborales-barrios-de-canarias-2022/resource/65604a06-d826-422d-9d47-915af1e79228/format> ;
+        dct:title       "Indicadores laborales. Barrios de Canarias. 2022 (GML)"@es ;
+        dcat:accessURL  <https://datos.canarias.es/api/estadisticas/geographical-resources/epareg/ows?service=WFS&version=1.1.0&request=GetFeature&typeName=Barrios-2022&outputFormat=gml32> .
+
+<https://datos.gob.es/catalogo/a05003423-indicadores-laborales-barrios-de-canarias-2022/resource/37ef6be5-922f-4058-94bc-eb0a7ab15149>
+        a               dcat:Distribution ;
+        dct:format      <https://datos.gob.es/catalogo/a05003423-indicadores-laborales-barrios-de-canarias-2022/resource/37ef6be5-922f-4058-94bc-eb0a7ab15149/format> ;
+        dct:title       "Indicadores laborales. Barrios de Canarias. 2022 (WMS)"@es ;
+        dcat:accessURL  <https://datos.canarias.es/api/estadisticas/geographical-resources/epareg/ows?service=WMS&request=GetCapabilities> .
+
+<https://datos.gob.es/catalogo/a05003423-indicadores-laborales-barrios-de-canarias-2022/resource/3cd1305c-56b2-4798-818a-6945560bda2c/format>
+        a          dct:IMT ;
+        rdf:value  "application/geopackage+sqlite3" .
+
+<https://datos.gob.es/catalogo/a05003423-indicadores-laborales-barrios-de-canarias-2022/resource/c1314723-6b41-4a46-92f9-59ec3ec5ffa4>
+        a               dcat:Distribution ;
+        dct:format      <https://datos.gob.es/catalogo/a05003423-indicadores-laborales-barrios-de-canarias-2022/resource/c1314723-6b41-4a46-92f9-59ec3ec5ffa4/format> ;
+        dct:title       "Indicadores laborales. Barrios de Canarias. 2022 (CSV)"@es ;
+        dcat:accessURL  <https://datos.canarias.es/api/estadisticas/geographical-resources/epareg/ows?service=WFS&version=1.1.0&request=GetFeature&typeName=Barrios-2022&outputFormat=csv> .
+
+<https://datos.gob.es/catalogo/a05003423-indicadores-laborales-barrios-de-canarias-2022/resource/6cf06119-2d97-4c89-abd9-7b59969f0198/format>
+        a          dct:IMT ;
+        rdf:value  "application/gml+xml" .
+
+<https://datos.gob.es/catalogo/a05003423-indicadores-laborales-barrios-de-canarias-2022/resource/e08987d2-2e82-4fab-9ff6-45c3317efd54/format>
+        a          dct:IMT ;
+        rdf:value  "application/vnd.geo+json" .
+
+<https://datos.gob.es/catalogo/a05003423-indicadores-laborales-barrios-de-canarias-2022/resource/d677b58b-f0bf-46c5-bead-9288612b3c10>
+        a               dcat:Distribution ;
+        dct:format      <https://datos.gob.es/catalogo/a05003423-indicadores-laborales-barrios-de-canarias-2022/resource/d677b58b-f0bf-46c5-bead-9288612b3c10/format> ;
+        dct:title       "Indicadores laborales. Barrios de Canarias. 2022 (KML)"@es ;
+        dcat:accessURL  <https://datos.canarias.es/api/estadisticas/geographical-resources/epareg/ows?service=WFS&version=1.1.0&request=GetFeature&typeName=Barrios-2022&outputFormat=application/vnd.google-earth.kml+xml> .
+
+<https://datos.gob.es/catalogo/a05003423-indicadores-laborales-barrios-de-canarias-2022/resource/4562703c-3566-4207-a8c7-25b9bf454c6f>
+        a               dcat:Distribution ;
+        dct:format      <https://datos.gob.es/catalogo/a05003423-indicadores-laborales-barrios-de-canarias-2022/resource/4562703c-3566-4207-a8c7-25b9bf454c6f/format> ;
+        dct:title       "Diccionario de datos"@es ;
+        dcat:accessURL  <https://datos.canarias.es/catalogos/estadisticas/dataset/7ef3900a-aeb0-426d-818a-40d9ca00cbae/resource/f2aebbbc-da5b-46c6-ad3c-aa0c2e9a78b6/download/diccionario.ods> ;
+        dcat:byteSize   "35225"^^xsd:decimal .
+
+<https://datos.gob.es/catalogo/a05003423-indicadores-laborales-barrios-de-canarias-2022/resource/65604a06-d826-422d-9d47-915af1e79228/format>
+        a          dct:IMT ;
+        rdf:value  "application/gml+xml" .
+
+<https://datos.gob.es/catalogo/a05003423-indicadores-laborales-barrios-de-canarias-2022/resource/c1314723-6b41-4a46-92f9-59ec3ec5ffa4/format>
+        a          dct:IMT ;
+        rdf:value  "text/csv" .
+
+<http://datos.gob.es/apidata/catalog/dataset.ttl>
+        a               api:ListEndpoint ;
+        dct:hasPart     <http://datos.gob.es/apidata/catalog/dataset.ttl?_pageSize=1&_page=2737> ;
+        api:definition  <http://datos.gob.es/apidata/catalog/meta/dataset.ttl> .
+
+<http://datos.gob.es/apidata/catalog/dataset.ttl?_pageSize=1&_page=2737>
+        a                            api:Page ;
+        <http://a9.com/-/spec/opensearch/1.1/itemsPerPage>
+                "1"^^xsd:long ;
+        <http://a9.com/-/spec/opensearch/1.1/startIndex>
+                "2738"^^xsd:long ;
+        dct:isPartOf                 <http://datos.gob.es/apidata/catalog/dataset.ttl> ;
+        api:definition               <http://datos.gob.es/apidata/catalog/meta/dataset.ttl> ;
+        api:extendedMetadataVersion  <http://datos.gob.es/apidata/catalog/dataset.ttl?_pageSize=1&_page=2737&_metadata=all> ;
+        api:items                    ( <https://datos.gob.es/catalogo/a05003423-indicadores-laborales-barrios-de-canarias-2022> ) ;
+        api:page                     "2737"^^xsd:long ;
+        <http://www.w3.org/1999/xhtml/vocab#first>
+                <http://datos.gob.es/apidata/catalog/dataset.ttl?_page=0> ;
+        <http://www.w3.org/1999/xhtml/vocab#next>
+                <http://datos.gob.es/apidata/catalog/dataset.ttl?_page=2738> ;
+        <http://www.w3.org/1999/xhtml/vocab#prev>
+                <http://datos.gob.es/apidata/catalog/dataset.ttl?_page=2736> .
