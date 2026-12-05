@@ -78,11 +78,22 @@ core/           CDIF core: SHACL shapes, frame, JSON Schema
 discovery/      CDIF discovery: SHACL shapes, frame, JSON Schema
 validate.py     checks files against every profile and reports per profile
 tests/          a valid record in Turtle and JSON-LD, and one test per rule
-docs/           user guide
+examples/       DCAT records harvested from public catalogues, and the script that fetched them
+docs/           user guide, and a test summary for the example records
 AGENTS.md       guidance for AI coding agents working in this repository
 ```
 
 Run the tests with `python -m pytest tests -q`.
+
+## Example records
+
+`examples/` holds 219 DCAT records sampled in December 2026 from 15 public catalogue APIs, one folder per catalogue: data.europa.eu, national portals in Europe, Canada and Australia, Zenodo, and three United States `data.json` feeds. `examples/SOURCES.json` gives the URL each file was fetched from, and `examples/harvest.py` is the script that fetched them.
+
+```bash
+python validate.py examples
+```
+
+About a third of these records meet CDIF core. The [test summary](docs/CorpusTestSummary.md) gives the results by catalogue and by rule.
 
 ## Limits
 
