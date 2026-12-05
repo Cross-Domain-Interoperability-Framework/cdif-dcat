@@ -65,10 +65,6 @@ Run `python validate.py ../converters/DCAT/dcatExamplesOK` and convert the CDIF 
 - **Not expressible from CDIF discovery:** `schema:variableMeasured` and `schema:measurementTechnique` have no DCAT counterpart in the crosswalk, so they are neither checked nor counted as discovery content.
 - **The example corpus is mostly fragments.** Most files in `dcatExamplesOK` illustrate one property and were never complete records, so its pass rate says little about the profile. No dataset there with fewer than ten properties meets core.
 
-## Known gaps upstream
-
-- Several `profile-core/examples` give `spdx:checksum` without `@type: spdx:Checksum`, which CDIF core itself requires; converted to DCAT they fail `DCATChecksumShape`.
-
 ## Goal
 
 A **DCAT profile for CDIF**: rules that check a native DCAT record against the requirements of the CDIF profiles, without first converting it to CDIF's schema.org form.
@@ -101,7 +97,7 @@ The paths below assume the other CDIF repositories are cloned beside this one, f
 
 - `../converters/DCAT/dcatExamplesOK/` — 238 upstream DCAT files that describe a `dcat:Dataset`, one directory per flavour, plus the 50-dataset PSDI catalogue. Real-world input in both Turtle and JSON-LD. Many examples ship in several serializations that are **not the same graph**.
 - `../converters/DCAT/cdifOK/` — the same records converted to CDIF, each validating against the profile it declares (`INDEX.json` records provenance). The declared profiles are an expected verdict for the DCAT original, bearing in mind the converter filled the gaps listed above.
-- Any valid CDIF record run through `python DCAT/cdif_to_dcat.py record.jsonld -o out/` (from `../converters`) yields a DCAT record that should pass, apart from the upstream gaps listed above; `../profile-*/examples/` are valid CDIF records.
+- Any valid CDIF record run through `python DCAT/cdif_to_dcat.py record.jsonld -o out/` (from `../converters`) yields a DCAT record that should pass, unless the record relies on a nil placeholder URL, which the converter does not carry over; `../profile-*/examples/` are valid CDIF records.
 
 ## Conventions carried over from CDIF
 
