@@ -47,7 +47,7 @@ Compare the changed `*Rules.shacl` and `*StructuredSchema.json` in the profile r
 
 ### Check against real records
 
-Run `python validate.py ../converters/DCAT/dcatExamplesOK` and convert the CDIF examples as described under [Test data](#test-data). Read the caveat about fragments under [Decisions made](#decisions-made) before drawing conclusions from the pass rate.
+Run `python validate.py examples` and `python validate.py ../converters/DCAT/dcatExamplesOK`, and convert the CDIF examples as described under [Test data](#test-data). Read the caveat about fragments under [Decisions made](#decisions-made) before drawing conclusions from the pass rate.
 
 ## How the profiles relate
 
@@ -95,6 +95,7 @@ The paths below assume the other CDIF repositories are cloned beside this one, f
 
 ## Test data
 
+- `examples/` — 219 full records sampled on 2026-12-05 from 15 public catalogue APIs, one folder per catalogue (DCAT-AP and national variants, plain DCAT, DCAT-US 1.1 `data.json`). `SOURCES.json` gives each file's source URL and `harvest.py` is the script that fetched them; a rerun fetches different records. About a third meet core. Unlike the converters corpus these are complete records as catalogues publish them, so this is the set to check a rule change against. `docs/CorpusTestSummary.md` has the results for both sets.
 - `../converters/DCAT/dcatExamplesOK/` — 238 upstream DCAT files that describe a `dcat:Dataset`, one directory per flavour, plus the 50-dataset PSDI catalogue. Real-world input in both Turtle and JSON-LD. Many examples ship in several serializations that are **not the same graph**.
 - `../converters/DCAT/cdifOK/` — the same records converted to CDIF, each validating against the profile it declares (`INDEX.json` records provenance). The declared profiles are an expected verdict for the DCAT original, bearing in mind the converter filled the gaps listed above.
 - Any valid CDIF record run through `python DCAT/cdif_to_dcat.py record.jsonld -o out/` (from `../converters`) yields a DCAT record that should pass, unless the record relies on a nil placeholder URL, which the converter does not carry over; `../profile-*/examples/` are valid CDIF records.
