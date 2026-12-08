@@ -3,9 +3,11 @@
     python examples/harvest.py <output directory>
 
 Writes about ten records per catalogue to <output directory>/<catalogue>/ and
-the URL each came from to <output directory>/SOURCES.json. The catalogues
-change, so a new run fetches different records; examples/ holds the run of
-2026-12-05. Needs the requests package.
+the URL each came from to <output directory>/SOURCES.json. Every email address
+in a record is replaced with masked-NN@example.org. The catalogues change, so a
+new run fetches different records; examples/ holds the run of 2026-12-05, in
+which only the addresses that name a person were replaced, chosen by hand.
+Needs the requests package.
 """
 import json, pathlib, random, re, sys, time, warnings
 warnings.filterwarnings("ignore")
@@ -20,11 +22,16 @@ def get(u, **k):
         return r if r.status_code == 200 else None
     except Exception as e:
         return None
+EMAIL = re.compile(rb"[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)+")
+MASKED = {}
+def mask(content):
+    """Replace every email address; a script cannot tell a person's address from an office's."""
+    return EMAIL.sub(lambda m: MASKED.setdefault(m.group(0).lower(), b"masked-%02d@example.org" % (len(MASKED) + 1)), content)
 def save(src, name, ext, content, url):
     if content is None or len(content) > 1_500_000: return False
     d = OUT / src; d.mkdir(parents=True, exist_ok=True)
     name = re.sub(r"[^A-Za-z0-9._-]+", "_", str(name))[:80]
-    (d / f"{name}.{ext}").write_bytes(content if isinstance(content, bytes) else content.encode("utf-8"))
+    (d / f"{name}.{ext}").write_bytes(mask(content if isinstance(content, bytes) else content.encode("utf-8")))
     LOG.append({"source": src, "file": f"{src}/{name}.{ext}", "url": url}); return True
 def ckan(src, base):
     r = get(base + "/api/3/action/package_list"); names = r.json()["result"] if r else []
