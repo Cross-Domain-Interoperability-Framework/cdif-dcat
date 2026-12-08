@@ -87,7 +87,7 @@ Run the tests with `python -m pytest tests -q`.
 
 ## Example records
 
-`examples/` holds 219 DCAT records sampled in December 2026 from 15 public catalogue APIs, one folder per catalogue: data.europa.eu, national portals in Europe, Canada and Australia, Zenodo, and three United States `data.json` feeds. `examples/SOURCES.json` gives the URL each file was fetched from, and `examples/harvest.py` is the script that fetched them.
+`examples/` holds 219 DCAT records sampled in December 2026 from 15 public catalogue APIs, one folder per catalogue: data.europa.eu, national portals in Europe, Canada and Australia, Zenodo, and three United States `data.json` feeds. `examples/SOURCES.json` gives the URL each file was fetched from, and `examples/harvest.py` is the script that fetched them. The records belong to their publishers; `examples/ATTRIBUTION.md` lists each catalogue's reuse terms and the attribution it requires.
 
 ```bash
 python validate.py examples
